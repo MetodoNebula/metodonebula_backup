@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Blog de Método Nebula</title><link>https://metodonebula.es/blog/</link><description>Guías académicas y de carrera de Método Nebula.</description>
     <item>
+      <title>IB Mathematics 2027 curriculum: what students should check before planning revision</title>
+      <link>https://metodonebula.es/blog/ib-mathematics-2027-curriculum-what-changes-en/</link>
+      <guid>https://metodonebula.es/blog/ib-mathematics-2027-curriculum-what-changes-en/</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A practical guide to the IB Mathematics curriculum transition from 2027: how to check the correct AA or AI guide, assessment session and revision materials.</description>
+    </item>
+    <item>
+      <title>GCSE and IB tutor in Spain: seven questions to choose the right online support</title>
+      <link>https://metodonebula.es/blog/gcse-ib-tutor-spain-questions-parents-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-ib-tutor-spain-questions-parents-en/</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How families in Spain can choose online GCSE, IGCSE or IB support for Maths, Physics and Chemistry: programme fit, evidence, language and study structure.</description>
+    </item>
+    <item>
       <title>IB study resources for Mathematics, Physics and Chemistry</title>
       <link>https://metodonebula.es/blog/ib-study-resources-mathematics-physics-chemistry-en/</link>
       <guid>https://metodonebula.es/blog/ib-study-resources-mathematics-physics-chemistry-en/</guid>
@@ -148,13 +162,6 @@
       <description>Aprende a usar factores de conversión en 3.º ESO para cambiar unidades sin perder magnitudes, con ejercicios resueltos paso a paso.</description>
     </item>
     <item>
-      <title>Gráficas de MRU y MRUA en 4º ESO: ejercicios interpretados</title>
-      <link>https://metodonebula.es/blog/graficas-mru-mrua-4-eso-ejercicios/</link>
-      <guid>https://metodonebula.es/blog/graficas-mru-mrua-4-eso-ejercicios/</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Aprende a leer gráficas de posición, velocidad y aceleración en MRU y MRUA con ejercicios resueltos, unidades y errores habituales.</description>
-    </item>
-    <item>
       <title>Integrales inmediatas: ejercicios resueltos paso a paso</title>
       <link>https://metodonebula.es/blog/integrales-inmediatas-ejercicios-resueltos/</link>
       <guid>https://metodonebula.es/blog/integrales-inmediatas-ejercicios-resueltos/</guid>
@@ -169,6 +176,27 @@
       <description>Aprende a resolver límites trigonométricos con los límites notables, equivalencias, identidades y ejercicios resueltos paso a paso.</description>
     </item>
     <item>
+      <title>Regla de la cadena: ejercicios resueltos paso a paso</title>
+      <link>https://metodonebula.es/blog/regla-cadena-ejercicios-resueltos/</link>
+      <guid>https://metodonebula.es/blog/regla-cadena-ejercicios-resueltos/</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Aprende la regla de la cadena con una fórmula clara, cómo reconocer funciones compuestas, ejercicios resueltos y errores frecuentes.</description>
+    </item>
+    <item>
+      <title>Gráficas de MRU y MRUA en 4º ESO: ejercicios interpretados</title>
+      <link>https://metodonebula.es/blog/graficas-mru-mrua-4-eso-ejercicios/</link>
+      <guid>https://metodonebula.es/blog/graficas-mru-mrua-4-eso-ejercicios/</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Aprende a leer gráficas de posición, velocidad y aceleración en MRU y MRUA con ejercicios resueltos, unidades y errores habituales.</description>
+    </item>
+    <item>
+      <title>Sistemas de ecuaciones en 3º ESO: problemas resueltos paso a paso</title>
+      <link>https://metodonebula.es/blog/sistemas-ecuaciones-3-eso-problemas-resueltos/</link>
+      <guid>https://metodonebula.es/blog/sistemas-ecuaciones-3-eso-problemas-resueltos/</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Resuelve sistemas de ecuaciones de 3º ESO con sustitución, igualación y reducción: problemas explicados, comprobaciones y errores frecuentes.</description>
+    </item>
+    <item>
       <title>Disoluciones y molaridad en 1º Bachillerato: problemas resueltos</title>
       <link>https://metodonebula.es/blog/molaridad-disoluciones-1-bachillerato-ejercicios/</link>
       <guid>https://metodonebula.es/blog/molaridad-disoluciones-1-bachillerato-ejercicios/</guid>
@@ -176,18 +204,18 @@
       <description>Aprende a calcular molaridad, moles, masa y volumen en disoluciones con ejercicios resueltos de 1º Bachillerato y control de unidades.</description>
     </item>
     <item>
-      <title>Notación científica en 4 ESO: cómo operar y ejercicios resueltos</title>
-      <link>https://metodonebula.es/blog/notacion-cientifica-4-eso-ejercicios-resueltos/</link>
-      <guid>https://metodonebula.es/blog/notacion-cientifica-4-eso-ejercicios-resueltos/</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Aprende notación científica en 4 ESO con potencias de diez, operaciones, orden de magnitud, cifras significativas y ejercicios desarrollados.</description>
-    </item>
-    <item>
       <title>Plano inclinado con y sin rozamiento: ejercicios resueltos de 1º Bachillerato</title>
       <link>https://metodonebula.es/blog/plano-inclinado-1-bachillerato-ejercicios-resueltos/</link>
       <guid>https://metodonebula.es/blog/plano-inclinado-1-bachillerato-ejercicios-resueltos/</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
       <description>Resuelve problemas de plano inclinado con y sin rozamiento: diagrama de fuerzas, descomposición del peso, normal y aceleración paso a paso.</description>
+    </item>
+    <item>
+      <title>t de Student en Psicología: ejercicios resueltos e interpretación</title>
+      <link>https://metodonebula.es/blog/t-student-psicologia-ejercicios-resueltos/</link>
+      <guid>https://metodonebula.es/blog/t-student-psicologia-ejercicios-resueltos/</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Aprende cuándo usar la t de Student en Psicología, cómo interpretar t, p e intervalos de confianza, con ejercicios resueltos paso a paso.</description>
     </item>
     <item>
       <title>Examen resuelto de Química: junio de 2023 · modelo 1</title>
@@ -260,25 +288,11 @@
       <description>Examen completo de Química resuelto de forma cercana y rigurosa, con planteamientos, operaciones y explicaciones.</description>
     </item>
     <item>
-      <title>Regla de la cadena: ejercicios resueltos paso a paso</title>
-      <link>https://metodonebula.es/blog/regla-cadena-ejercicios-resueltos/</link>
-      <guid>https://metodonebula.es/blog/regla-cadena-ejercicios-resueltos/</guid>
+      <title>Notación científica en 4 ESO: cómo operar y ejercicios resueltos</title>
+      <link>https://metodonebula.es/blog/notacion-cientifica-4-eso-ejercicios-resueltos/</link>
+      <guid>https://metodonebula.es/blog/notacion-cientifica-4-eso-ejercicios-resueltos/</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Aprende la regla de la cadena con una fórmula clara, cómo reconocer funciones compuestas, ejercicios resueltos y errores frecuentes.</description>
-    </item>
-    <item>
-      <title>Sistemas de ecuaciones en 3º ESO: problemas resueltos paso a paso</title>
-      <link>https://metodonebula.es/blog/sistemas-ecuaciones-3-eso-problemas-resueltos/</link>
-      <guid>https://metodonebula.es/blog/sistemas-ecuaciones-3-eso-problemas-resueltos/</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Resuelve sistemas de ecuaciones de 3º ESO con sustitución, igualación y reducción: problemas explicados, comprobaciones y errores frecuentes.</description>
-    </item>
-    <item>
-      <title>t de Student en Psicología: ejercicios resueltos e interpretación</title>
-      <link>https://metodonebula.es/blog/t-student-psicologia-ejercicios-resueltos/</link>
-      <guid>https://metodonebula.es/blog/t-student-psicologia-ejercicios-resueltos/</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Aprende cuándo usar la t de Student en Psicología, cómo interpretar t, p e intervalos de confianza, con ejercicios resueltos paso a paso.</description>
+      <description>Aprende notación científica en 4 ESO con potencias de diez, operaciones, orden de magnitud, cifras significativas y ejercicios desarrollados.</description>
     </item>
     <item>
       <title>Chi-cuadrado en Psicología: tablas de contingencia paso a paso</title>
@@ -309,13 +323,6 @@
       <description>Aprende la ley de Ohm en 4º ESO con circuitos, unidades, conversiones y ejercicios resueltos de tensión, intensidad y resistencia.</description>
     </item>
     <item>
-      <title>IB Tutor: how Método Nebula supports Mathematics, Physics and Chemistry</title>
-      <link>https://metodonebula.es/blog/ib-tutor-metodo-nebula-campus-en/</link>
-      <guid>https://metodonebula.es/blog/ib-tutor-metodo-nebula-campus-en/</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Looking for an IB tutor? Discover Método Nebula's structured support for IB Mathematics, Physics and Chemistry, combining tailored sessions with the virtual Campus.</description>
-    </item>
-    <item>
       <title>Proporcionalidad directa e inversa en 2º ESO: problemas resueltos</title>
       <link>https://metodonebula.es/blog/proporcionalidad-directa-inversa-2-eso-ejercicios/</link>
       <guid>https://metodonebula.es/blog/proporcionalidad-directa-inversa-2-eso-ejercicios/</guid>
@@ -323,18 +330,18 @@
       <description>Aprende proporcionalidad directa e inversa en 2º ESO con tablas, regla de tres, problemas resueltos y errores habituales.</description>
     </item>
     <item>
+      <title>IB Tutor: how Método Nebula supports Mathematics, Physics and Chemistry</title>
+      <link>https://metodonebula.es/blog/ib-tutor-metodo-nebula-campus-en/</link>
+      <guid>https://metodonebula.es/blog/ib-tutor-metodo-nebula-campus-en/</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Looking for an IB tutor? Discover Método Nebula's structured support for IB Mathematics, Physics and Chemistry, combining tailored sessions with the virtual Campus.</description>
+    </item>
+    <item>
       <title>Fracciones algebraicas en 4º ESO: simplificar y operar con ejemplos</title>
       <link>https://metodonebula.es/blog/fracciones-algebraicas-4-eso-ejercicios/</link>
       <guid>https://metodonebula.es/blog/fracciones-algebraicas-4-eso-ejercicios/</guid>
       <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
       <description>Aprende a simplificar, sumar, restar, multiplicar y dividir fracciones algebraicas en 4º ESO con ejercicios resueltos y restricciones.</description>
-    </item>
-    <item>
-      <title>IB Mathematics AI probability: binomial and normal distributions</title>
-      <link>https://metodonebula.es/blog/ib-mathematics-ai-binomial-normal-distribution-en/</link>
-      <guid>https://metodonebula.es/blog/ib-mathematics-ai-binomial-normal-distribution-en/</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <description>IB Mathematics AI probability distributions explained with binomial conditions, normal-model standardization, technology and worked examples.</description>
     </item>
     <item>
       <title>Convocatoria extraordinaria PAU: un plan de 30 días para remontar sin empezar de cero</title>
@@ -351,6 +358,20 @@
       <description>Aprende semejanza y escalas en 2º ESO con razones, planos, mapas y problemas resueltos paso a paso.</description>
     </item>
     <item>
+      <title>IB Mathematics AI probability: binomial and normal distributions</title>
+      <link>https://metodonebula.es/blog/ib-mathematics-ai-binomial-normal-distribution-en/</link>
+      <guid>https://metodonebula.es/blog/ib-mathematics-ai-binomial-normal-distribution-en/</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+      <description>IB Mathematics AI probability distributions explained with binomial conditions, normal-model standardization, technology and worked examples.</description>
+    </item>
+    <item>
+      <title>Física GCSE: reflexión y refracción sin confundir frecuencia, velocidad y longitud de onda</title>
+      <link>https://metodonebula.es/blog/gcse-physics-waves-refraction/</link>
+      <guid>https://metodonebula.es/blog/gcse-physics-waves-refraction/</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Domina reflexión y refracción en Física GCSE: normales, ángulos, velocidad, frecuencia, longitud de onda y preguntas de examen.</description>
+    </item>
+    <item>
       <title>Ecuaciones bicuadradas de 4º ESO: guía y ejercicios resueltos</title>
       <link>https://metodonebula.es/blog/ecuaciones-bicuadradas-4-eso-ejercicios/</link>
       <guid>https://metodonebula.es/blog/ecuaciones-bicuadradas-4-eso-ejercicios/</guid>
@@ -365,11 +386,11 @@
       <description>Reflection and refraction GCSE Physics: normals, angles, wave speed, wavelength, frequency and exam questions.</description>
     </item>
     <item>
-      <title>Física GCSE: reflexión y refracción sin confundir frecuencia, velocidad y longitud de onda</title>
-      <link>https://metodonebula.es/blog/gcse-physics-waves-refraction/</link>
-      <guid>https://metodonebula.es/blog/gcse-physics-waves-refraction/</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Domina reflexión y refracción en Física GCSE: normales, ángulos, velocidad, frecuencia, longitud de onda y preguntas de examen.</description>
+      <title>Movimiento armónico simple en PAU: de la proyección circular a energía, velocidad y aceleración</title>
+      <link>https://metodonebula.es/blog/pau-fisica-movimiento-armonico-simple/</link>
+      <guid>https://metodonebula.es/blog/pau-fisica-movimiento-armonico-simple/</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Domina el MAS en Física PAU: ecuación, fase, velocidad, aceleración, energía, muelles y péndulos con un ejemplo resuelto.</description>
     </item>
     <item>
       <title>Caída libre y lanzamiento vertical: problemas de 4º ESO</title>
@@ -379,13 +400,6 @@
       <description>Resuelve problemas de caída libre y lanzamiento vertical en 4º ESO con signos, fórmulas, gráficas y ejercicios paso a paso.</description>
     </item>
     <item>
-      <title>IB Mathematics AA integration: areas, volumes and interpretation</title>
-      <link>https://metodonebula.es/blog/ib-mathematics-aa-integration-applications-en/</link>
-      <guid>https://metodonebula.es/blog/ib-mathematics-aa-integration-applications-en/</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-      <description>IB Mathematics AA integration explained with definite integrals, signed area, volumes of revolution and fully worked original examples.</description>
-    </item>
-    <item>
       <title>Matemáticas II · PAU 2026 · Cantabria — examen resuelto</title>
       <link>https://metodonebula.es/blog/matematicas-ii-pau-2026-cantabria/</link>
       <guid>https://metodonebula.es/blog/matematicas-ii-pau-2026-cantabria/</guid>
@@ -393,25 +407,11 @@
       <description>Examen de Matemáticas II de la PAU 2026 de Cantabria resuelto con todos los pasos y alternativas.</description>
     </item>
     <item>
-      <title>Movimiento armónico simple en PAU: de la proyección circular a energía, velocidad y aceleración</title>
-      <link>https://metodonebula.es/blog/pau-fisica-movimiento-armonico-simple/</link>
-      <guid>https://metodonebula.es/blog/pau-fisica-movimiento-armonico-simple/</guid>
+      <title>IB Mathematics AA integration: areas, volumes and interpretation</title>
+      <link>https://metodonebula.es/blog/ib-mathematics-aa-integration-applications-en/</link>
+      <guid>https://metodonebula.es/blog/ib-mathematics-aa-integration-applications-en/</guid>
       <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Domina el MAS en Física PAU: ecuación, fase, velocidad, aceleración, energía, muelles y péndulos con un ejemplo resuelto.</description>
-    </item>
-    <item>
-      <title>Mezclas y disoluciones en ESO: cómo elegir filtración, destilación o cromatografía con criterio</title>
-      <link>https://metodonebula.es/blog/eso-fisica-quimica-mezclas-disoluciones-separacion/</link>
-      <guid>https://metodonebula.es/blog/eso-fisica-quimica-mezclas-disoluciones-separacion/</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Mezclas y disoluciones en ESO: filtración, decantación, destilación y cromatografía explicadas con ejercicios.</description>
-    </item>
-    <item>
-      <title>Geometría analítica en 4º ESO: rectas, pendientes y distancias</title>
-      <link>https://metodonebula.es/blog/geometria-analitica-4-eso-rectas-ejercicios/</link>
-      <guid>https://metodonebula.es/blog/geometria-analitica-4-eso-rectas-ejercicios/</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Aprende geometría analítica en 4º ESO: pendiente, ecuación de la recta, distancia entre puntos y ejercicios resueltos.</description>
+      <description>IB Mathematics AA integration explained with definite integrals, signed area, volumes of revolution and fully worked original examples.</description>
     </item>
     <item>
       <title>Cómo corregir un simulacro de PAU para subir nota: el sistema que convierte fallos en un plan</title>
@@ -428,6 +428,34 @@
       <description>Guía para problemas de Química PAU que combinan pureza, reactivo limitante, rendimiento experimental, material y fuentes de error.</description>
     </item>
     <item>
+      <title>Geometría analítica en 4º ESO: rectas, pendientes y distancias</title>
+      <link>https://metodonebula.es/blog/geometria-analitica-4-eso-rectas-ejercicios/</link>
+      <guid>https://metodonebula.es/blog/geometria-analitica-4-eso-rectas-ejercicios/</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Aprende geometría analítica en 4º ESO: pendiente, ecuación de la recta, distancia entre puntos y ejercicios resueltos.</description>
+    </item>
+    <item>
+      <title>Mezclas y disoluciones en ESO: cómo elegir filtración, destilación o cromatografía con criterio</title>
+      <link>https://metodonebula.es/blog/eso-fisica-quimica-mezclas-disoluciones-separacion/</link>
+      <guid>https://metodonebula.es/blog/eso-fisica-quimica-mezclas-disoluciones-separacion/</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Mezclas y disoluciones en ESO: filtración, decantación, destilación y cromatografía explicadas con ejercicios.</description>
+    </item>
+    <item>
+      <title>Química GCSE: análisis químico con 6 ejercicios resueltos</title>
+      <link>https://metodonebula.es/blog/gcse-chemistry-chemical-analysis-worked-examples/</link>
+      <guid>https://metodonebula.es/blog/gcse-chemistry-chemical-analysis-worked-examples/</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Seis ejercicios resueltos GCSE de cromatografía, Rf, pureza, pruebas de gases, cationes, aniones y elección del método analítico.</description>
+    </item>
+    <item>
+      <title>GCSE Chemistry Chemical Analysis: 6 Worked Exam Questions</title>
+      <link>https://metodonebula.es/blog/gcse-chemistry-chemical-analysis-worked-examples-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-chemistry-chemical-analysis-worked-examples-en/</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Six worked GCSE Chemistry questions on chromatography, Rf, purity, gas tests, cations, anions and choosing an analytical method.</description>
+    </item>
+    <item>
       <title>Energía mecánica con rozamiento: problemas resueltos de 4º ESO</title>
       <link>https://metodonebula.es/blog/energia-mecanica-rozamiento-4-eso-problemas/</link>
       <guid>https://metodonebula.es/blog/energia-mecanica-rozamiento-4-eso-problemas/</guid>
@@ -442,32 +470,11 @@
       <description>Aprende las leyes de Newton en ESO con diagramas de fuerzas, resultante, rozamiento, peso, normal y ejercicios resueltos.</description>
     </item>
     <item>
-      <title>GCSE Chemistry Chemical Analysis: 6 Worked Exam Questions</title>
-      <link>https://metodonebula.es/blog/gcse-chemistry-chemical-analysis-worked-examples-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-chemistry-chemical-analysis-worked-examples-en/</guid>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Six worked GCSE Chemistry questions on chromatography, Rf, purity, gas tests, cations, anions and choosing an analytical method.</description>
-    </item>
-    <item>
-      <title>Química GCSE: análisis químico con 6 ejercicios resueltos</title>
-      <link>https://metodonebula.es/blog/gcse-chemistry-chemical-analysis-worked-examples/</link>
-      <guid>https://metodonebula.es/blog/gcse-chemistry-chemical-analysis-worked-examples/</guid>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Seis ejercicios resueltos GCSE de cromatografía, Rf, pureza, pruebas de gases, cationes, aniones y elección del método analítico.</description>
-    </item>
-    <item>
       <title>IB Chemistry organic reactions: mechanisms, functional groups and evidence</title>
       <link>https://metodonebula.es/blog/ib-chemistry-organic-reaction-mechanisms-en/</link>
       <guid>https://metodonebula.es/blog/ib-chemistry-organic-reaction-mechanisms-en/</guid>
       <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
       <description>IB Chemistry organic reactions explained through functional groups, reaction mechanisms, conditions, structural formulas and original examples.</description>
-    </item>
-    <item>
-      <title>Ley de Hooke y muelles: ejercicios de 4º ESO con gráficas</title>
-      <link>https://metodonebula.es/blog/ley-hooke-muelles-4-eso-ejercicios/</link>
-      <guid>https://metodonebula.es/blog/ley-hooke-muelles-4-eso-ejercicios/</guid>
-      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Aprende la ley de Hooke en 4º ESO con muelles, fuerza elástica, gráficas y ejercicios resueltos paso a paso.</description>
     </item>
     <item>
       <title>Matrices y determinantes en PAU: cuándo usar inversa, Gauss o propiedades sin hacer cuentas de más</title>
@@ -484,39 +491,11 @@
       <description>Método completo para volumetrías de Química PAU: reacción ajustada, equivalencia, moles, concentración, material e indicadores.</description>
     </item>
     <item>
-      <title>Disoluciones tampón: ejercicios resueltos de Henderson–Hasselbalch</title>
-      <link>https://metodonebula.es/blog/disoluciones-tampon-henderson-hasselbalch-ejercicios-resueltos/</link>
-      <guid>https://metodonebula.es/blog/disoluciones-tampon-henderson-hasselbalch-ejercicios-resueltos/</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Aprende a resolver ejercicios de disoluciones tampón: ecuación de Henderson–Hasselbalch, adición de ácido o base y límites de la capacidad buffer.</description>
-    </item>
-    <item>
-      <title>GCSE Chemistry: acids, bases and salts without guessing equations</title>
-      <link>https://metodonebula.es/blog/gcse-chemistry-acids-bases-salts-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-chemistry-acids-bases-salts-en/</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Learn acids, bases and salts for GCSE: pH, neutralisation, ionic equations, salt preparation and simple calculations.</description>
-    </item>
-    <item>
-      <title>Química GCSE: ácidos, bases y sales con un método que evita ecuaciones al azar</title>
-      <link>https://metodonebula.es/blog/gcse-chemistry-acids-bases-salts/</link>
-      <guid>https://metodonebula.es/blog/gcse-chemistry-acids-bases-salts/</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Aprende ácidos, bases y sales en GCSE: pH, neutralización, ecuaciones iónicas, preparación de sales y cálculos sencillos.</description>
-    </item>
-    <item>
-      <title>IB Chemistry acids, bases, pH and titration calculations</title>
-      <link>https://metodonebula.es/blog/ib-chemistry-acids-bases-ph-titration-en/</link>
-      <guid>https://metodonebula.es/blog/ib-chemistry-acids-bases-ph-titration-en/</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
-      <description>IB Chemistry acids and bases explained with pH, conjugate pairs, strong and weak acids, titration calculations and worked examples.</description>
-    </item>
-    <item>
-      <title>Integrales trigonométricas: ejercicios universitarios resueltos</title>
-      <link>https://metodonebula.es/blog/integrales-trigonometricas-ejercicios-resueltos/</link>
-      <guid>https://metodonebula.es/blog/integrales-trigonometricas-ejercicios-resueltos/</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Aprende a resolver integrales trigonométricas con identidades, sustitución y ejercicios universitarios resueltos paso a paso.</description>
+      <title>Ley de Hooke y muelles: ejercicios de 4º ESO con gráficas</title>
+      <link>https://metodonebula.es/blog/ley-hooke-muelles-4-eso-ejercicios/</link>
+      <guid>https://metodonebula.es/blog/ley-hooke-muelles-4-eso-ejercicios/</guid>
+      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Aprende la ley de Hooke en 4º ESO con muelles, fuerza elástica, gráficas y ejercicios resueltos paso a paso.</description>
     </item>
     <item>
       <title>Electromagnetismo PAU: 3 ejercicios resueltos de campos, fuerzas e inducción</title>
@@ -526,25 +505,39 @@
       <description>Electromagnetismo para Física PAU: campo, fuerza de Lorentz, movimiento de cargas, flujo, inducción, ejemplo y errores típicos.</description>
     </item>
     <item>
-      <title>GCSE Physics Density, Pressure and Gas Laws: 5 Worked Questions</title>
-      <link>https://metodonebula.es/blog/gcse-physics-density-pressure-gas-laws-worked-examples-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-physics-density-pressure-gas-laws-worked-examples-en/</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Five worked GCSE Physics questions on density, pressure in solids and fluids, atmospheric pressure and pressure-volume relationships.</description>
+      <title>Química GCSE: ácidos, bases y sales con un método que evita ecuaciones al azar</title>
+      <link>https://metodonebula.es/blog/gcse-chemistry-acids-bases-salts/</link>
+      <guid>https://metodonebula.es/blog/gcse-chemistry-acids-bases-salts/</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Aprende ácidos, bases y sales en GCSE: pH, neutralización, ecuaciones iónicas, preparación de sales y cálculos sencillos.</description>
     </item>
     <item>
-      <title>Física GCSE: densidad, presión y gases con 5 ejercicios resueltos</title>
-      <link>https://metodonebula.es/blog/gcse-physics-density-pressure-gas-laws-worked-examples/</link>
-      <guid>https://metodonebula.es/blog/gcse-physics-density-pressure-gas-laws-worked-examples/</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Cinco ejercicios resueltos GCSE de densidad, presión en sólidos y fluidos, presión atmosférica y relaciones presión-volumen.</description>
+      <title>GCSE Chemistry: acids, bases and salts without guessing equations</title>
+      <link>https://metodonebula.es/blog/gcse-chemistry-acids-bases-salts-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-chemistry-acids-bases-salts-en/</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Learn acids, bases and salts for GCSE: pH, neutralisation, ionic equations, salt preparation and simple calculations.</description>
     </item>
     <item>
-      <title>Movimiento circular uniforme: ejercicios de 1º Bachillerato</title>
-      <link>https://metodonebula.es/blog/movimiento-circular-uniforme-1-bachillerato-ejercicios/</link>
-      <guid>https://metodonebula.es/blog/movimiento-circular-uniforme-1-bachillerato-ejercicios/</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Aprende movimiento circular uniforme con periodo, frecuencia, velocidad angular y aceleración centrípeta mediante ejercicios resueltos.</description>
+      <title>Disoluciones tampón: ejercicios resueltos de Henderson–Hasselbalch</title>
+      <link>https://metodonebula.es/blog/disoluciones-tampon-henderson-hasselbalch-ejercicios-resueltos/</link>
+      <guid>https://metodonebula.es/blog/disoluciones-tampon-henderson-hasselbalch-ejercicios-resueltos/</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Aprende a resolver ejercicios de disoluciones tampón: ecuación de Henderson–Hasselbalch, adición de ácido o base y límites de la capacidad buffer.</description>
+    </item>
+    <item>
+      <title>Integrales trigonométricas: ejercicios universitarios resueltos</title>
+      <link>https://metodonebula.es/blog/integrales-trigonometricas-ejercicios-resueltos/</link>
+      <guid>https://metodonebula.es/blog/integrales-trigonometricas-ejercicios-resueltos/</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Aprende a resolver integrales trigonométricas con identidades, sustitución y ejercicios universitarios resueltos paso a paso.</description>
+    </item>
+    <item>
+      <title>IB Chemistry acids, bases, pH and titration calculations</title>
+      <link>https://metodonebula.es/blog/ib-chemistry-acids-bases-ph-titration-en/</link>
+      <guid>https://metodonebula.es/blog/ib-chemistry-acids-bases-ph-titration-en/</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>IB Chemistry acids and bases explained with pH, conjugate pairs, strong and weak acids, titration calculations and worked examples.</description>
     </item>
     <item>
       <title>Óptica geométrica PAU: 3 ejercicios resueltos de lentes, espejos y signos</title>
@@ -554,11 +547,25 @@
       <description>Resuelve óptica geométrica PAU con convenio de signos, ecuación de lentes, aumento, diagramas de rayos e interpretación de imágenes.</description>
     </item>
     <item>
-      <title>Derivadas de 2º Bachillerato: ejercicios tipo examen resueltos</title>
-      <link>https://metodonebula.es/blog/derivadas-2-bachillerato-ejercicios-examen/</link>
-      <guid>https://metodonebula.es/blog/derivadas-2-bachillerato-ejercicios-examen/</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Practica derivadas de 2º de Bachillerato con ejercicios tipo examen: reglas, cadena, producto, cociente y comprobaciones.</description>
+      <title>Física GCSE: densidad, presión y gases con 5 ejercicios resueltos</title>
+      <link>https://metodonebula.es/blog/gcse-physics-density-pressure-gas-laws-worked-examples/</link>
+      <guid>https://metodonebula.es/blog/gcse-physics-density-pressure-gas-laws-worked-examples/</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Cinco ejercicios resueltos GCSE de densidad, presión en sólidos y fluidos, presión atmosférica y relaciones presión-volumen.</description>
+    </item>
+    <item>
+      <title>GCSE Physics Density, Pressure and Gas Laws: 5 Worked Questions</title>
+      <link>https://metodonebula.es/blog/gcse-physics-density-pressure-gas-laws-worked-examples-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-physics-density-pressure-gas-laws-worked-examples-en/</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Five worked GCSE Physics questions on density, pressure in solids and fluids, atmospheric pressure and pressure-volume relationships.</description>
+    </item>
+    <item>
+      <title>Movimiento circular uniforme: ejercicios de 1º Bachillerato</title>
+      <link>https://metodonebula.es/blog/movimiento-circular-uniforme-1-bachillerato-ejercicios/</link>
+      <guid>https://metodonebula.es/blog/movimiento-circular-uniforme-1-bachillerato-ejercicios/</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Aprende movimiento circular uniforme con periodo, frecuencia, velocidad angular y aceleración centrípeta mediante ejercicios resueltos.</description>
     </item>
     <item>
       <title>Probabilidad en ESO: aprende a contar bien y evita los errores que cambian todo</title>
@@ -568,25 +575,11 @@
       <description>Probabilidad en ESO con espacio muestral, sucesos, Laplace, árboles, ejemplos, comprobaciones y ejercicios resueltos.</description>
     </item>
     <item>
-      <title>GCSE Physics: half-life and radioactivity through graphs that explain decay</title>
-      <link>https://metodonebula.es/blog/gcse-physics-radioactivity-half-life-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-physics-radioactivity-half-life-en/</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Half-life GCSE Physics explained: radioactive decay, activity, graphs, calculations, safety and exam-style questions.</description>
-    </item>
-    <item>
       <title>Física GCSE: vida media y radiactividad con gráficas que explican el decaimiento</title>
       <link>https://metodonebula.es/blog/gcse-physics-radioactivity-half-life/</link>
       <guid>https://metodonebula.es/blog/gcse-physics-radioactivity-half-life/</guid>
       <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
       <description>Entiende la desintegración radiactiva y la vida media en Física GCSE: proceso aleatorio, curva exponencial, actividad, cálculos y seguridad.</description>
-    </item>
-    <item>
-      <title>IB Physics uncertainties and graphs: data analysis with worked examples</title>
-      <link>https://metodonebula.es/blog/ib-physics-uncertainties-graphs-data-analysis-en/</link>
-      <guid>https://metodonebula.es/blog/ib-physics-uncertainties-graphs-data-analysis-en/</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-      <description>IB Physics data analysis explained through uncertainty, percentage uncertainty, gradients, error bars and original worked examples.</description>
     </item>
     <item>
       <title>Física PAU: cómo interpretar gráficas, datos experimentales e incertidumbre con rigor</title>
@@ -596,11 +589,25 @@
       <description>Guía de Física PAU para interpretar pendientes, áreas, linealizaciones, cifras significativas, incertidumbres y conclusiones experimentales.</description>
     </item>
     <item>
-      <title>Configuración electrónica y tabla periódica en Bachillerato: cómo justificar tendencias sin memorizar flechas</title>
-      <link>https://metodonebula.es/blog/bachillerato-quimica-periodicidad-configuracion/</link>
-      <guid>https://metodonebula.es/blog/bachillerato-quimica-periodicidad-configuracion/</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Configuración electrónica y tabla periódica en Bachillerato: radio, ionización, electronegatividad, apantallamiento e iones.</description>
+      <title>Derivadas de 2º Bachillerato: ejercicios tipo examen resueltos</title>
+      <link>https://metodonebula.es/blog/derivadas-2-bachillerato-ejercicios-examen/</link>
+      <guid>https://metodonebula.es/blog/derivadas-2-bachillerato-ejercicios-examen/</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Practica derivadas de 2º de Bachillerato con ejercicios tipo examen: reglas, cadena, producto, cociente y comprobaciones.</description>
+    </item>
+    <item>
+      <title>GCSE Physics: half-life and radioactivity through graphs that explain decay</title>
+      <link>https://metodonebula.es/blog/gcse-physics-radioactivity-half-life-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-physics-radioactivity-half-life-en/</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Half-life GCSE Physics explained: radioactive decay, activity, graphs, calculations, safety and exam-style questions.</description>
+    </item>
+    <item>
+      <title>IB Physics uncertainties and graphs: data analysis with worked examples</title>
+      <link>https://metodonebula.es/blog/ib-physics-uncertainties-graphs-data-analysis-en/</link>
+      <guid>https://metodonebula.es/blog/ib-physics-uncertainties-graphs-data-analysis-en/</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <description>IB Physics data analysis explained through uncertainty, percentage uncertainty, gradients, error bars and original worked examples.</description>
     </item>
     <item>
       <title>Cinética química: ejercicios resueltos de orden de reacción y Arrhenius</title>
@@ -617,46 +624,18 @@
       <description>Prepárate para Cálculo I en Ingeniería con un simulacro de límites, derivadas e integrales, criterios de corrección y estrategia.</description>
     </item>
     <item>
+      <title>Configuración electrónica y tabla periódica en Bachillerato: cómo justificar tendencias sin memorizar flechas</title>
+      <link>https://metodonebula.es/blog/bachillerato-quimica-periodicidad-configuracion/</link>
+      <guid>https://metodonebula.es/blog/bachillerato-quimica-periodicidad-configuracion/</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Configuración electrónica y tabla periódica en Bachillerato: radio, ionización, electronegatividad, apantallamiento e iones.</description>
+    </item>
+    <item>
       <title>Trigonometría en Bachillerato: cómo elegir entre seno, coseno y tangente sin probar fórmulas</title>
       <link>https://metodonebula.es/blog/bachillerato-matematicas-trigonometria-triangulos/</link>
       <guid>https://metodonebula.es/blog/bachillerato-matematicas-trigonometria-triangulos/</guid>
       <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
       <description>Método para resolver triángulos en Bachillerato: razones trigonométricas, leyes de senos y cosenos, ambigüedad y ejemplos.</description>
-    </item>
-    <item>
-      <title>Examen de Matemáticas de 3º ESO: modelo resuelto</title>
-      <link>https://metodonebula.es/blog/examen-matematicas-3-eso-modelo-resuelto/</link>
-      <guid>https://metodonebula.es/blog/examen-matematicas-3-eso-modelo-resuelto/</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Practica Matemáticas de 3º ESO con un modelo de examen resuelto: ecuaciones, funciones, proporcionalidad y comprobaciones.</description>
-    </item>
-    <item>
-      <title>GCSE Maths Simultaneous Equations: 5 Worked Exam Questions</title>
-      <link>https://metodonebula.es/blog/gcse-maths-simultaneous-equations-worked-examples-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-maths-simultaneous-equations-worked-examples-en/</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Five worked GCSE simultaneous equations questions using elimination, substitution, graphs, context and a linear-quadratic system.</description>
-    </item>
-    <item>
-      <title>Matemáticas GCSE: sistemas de ecuaciones con 5 ejercicios resueltos paso a paso</title>
-      <link>https://metodonebula.es/blog/gcse-maths-simultaneous-equations-worked-examples/</link>
-      <guid>https://metodonebula.es/blog/gcse-maths-simultaneous-equations-worked-examples/</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Cinco ejercicios resueltos de sistemas de ecuaciones GCSE: eliminación, sustitución, gráficas, problemas y sistemas lineal-cuadrático.</description>
-    </item>
-    <item>
-      <title>IB Mathematics AI: regression, correlation and technology interpretation</title>
-      <link>https://metodonebula.es/blog/ib-mathematics-ai-regression-correlation-technology-en/</link>
-      <guid>https://metodonebula.es/blog/ib-mathematics-ai-regression-correlation-technology-en/</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <description>IB Mathematics AI regression and correlation explained with technology output, residuals, interpolation, extrapolation and interpretation.</description>
-    </item>
-    <item>
-      <title>PAU 2025 Matemáticas II: examen resuelto de Madrid</title>
-      <link>https://metodonebula.es/blog/matematicas-ii-pau-2025-madrid/</link>
-      <guid>https://metodonebula.es/blog/matematicas-ii-pau-2025-madrid/</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Examen PAU 2025 de Matemáticas II de Madrid, con todos los enunciados y soluciones desarrolladas de álgebra, análisis, geometría y probabilidad.</description>
     </item>
     <item>
       <title>Física PAU: el formulario razonado que conecta ecuaciones, unidades y comprobaciones</title>
@@ -666,25 +645,39 @@
       <description>Cómo construir un formulario útil de Física PAU con leyes, hipótesis, unidades SI, despejes y controles dimensionales.</description>
     </item>
     <item>
-      <title>Electricidad y circuitos en ESO: entiende qué ocurre antes de usar la ley de Ohm</title>
-      <link>https://metodonebula.es/blog/eso-fisica-quimica-electricidad-circuitos/</link>
-      <guid>https://metodonebula.es/blog/eso-fisica-quimica-electricidad-circuitos/</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Electricidad y circuitos en ESO: corriente, voltaje, resistencia, serie, paralelo, ley de Ohm y ejercicios.</description>
+      <title>Matemáticas GCSE: sistemas de ecuaciones con 5 ejercicios resueltos paso a paso</title>
+      <link>https://metodonebula.es/blog/gcse-maths-simultaneous-equations-worked-examples/</link>
+      <guid>https://metodonebula.es/blog/gcse-maths-simultaneous-equations-worked-examples/</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Cinco ejercicios resueltos de sistemas de ecuaciones GCSE: eliminación, sustitución, gráficas, problemas y sistemas lineal-cuadrático.</description>
     </item>
     <item>
-      <title>Examen de Matemáticas de 2º ESO: modelo resuelto</title>
-      <link>https://metodonebula.es/blog/examen-matematicas-2-eso-modelo-resuelto/</link>
-      <guid>https://metodonebula.es/blog/examen-matematicas-2-eso-modelo-resuelto/</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Practica un examen global de Matemáticas de 2º ESO con fracciones, proporcionalidad, geometría y soluciones explicadas.</description>
+      <title>GCSE Maths Simultaneous Equations: 5 Worked Exam Questions</title>
+      <link>https://metodonebula.es/blog/gcse-maths-simultaneous-equations-worked-examples-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-maths-simultaneous-equations-worked-examples-en/</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Five worked GCSE simultaneous equations questions using elimination, substitution, graphs, context and a linear-quadratic system.</description>
     </item>
     <item>
-      <title>GCSE Maths: transformations and vectors without getting lost on the grid</title>
-      <link>https://metodonebula.es/blog/gcse-maths-transformations-vectors-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-maths-transformations-vectors-en/</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Master GCSE translations, rotations, reflections, enlargements and vectors with correct notation, centres and scale factors.</description>
+      <title>Examen de Matemáticas de 3º ESO: modelo resuelto</title>
+      <link>https://metodonebula.es/blog/examen-matematicas-3-eso-modelo-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-matematicas-3-eso-modelo-resuelto/</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Practica Matemáticas de 3º ESO con un modelo de examen resuelto: ecuaciones, funciones, proporcionalidad y comprobaciones.</description>
+    </item>
+    <item>
+      <title>PAU 2025 Matemáticas II: examen resuelto de Madrid</title>
+      <link>https://metodonebula.es/blog/matematicas-ii-pau-2025-madrid/</link>
+      <guid>https://metodonebula.es/blog/matematicas-ii-pau-2025-madrid/</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Examen PAU 2025 de Matemáticas II de Madrid, con todos los enunciados y soluciones desarrolladas de álgebra, análisis, geometría y probabilidad.</description>
+    </item>
+    <item>
+      <title>IB Mathematics AI: regression, correlation and technology interpretation</title>
+      <link>https://metodonebula.es/blog/ib-mathematics-ai-regression-correlation-technology-en/</link>
+      <guid>https://metodonebula.es/blog/ib-mathematics-ai-regression-correlation-technology-en/</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+      <description>IB Mathematics AI regression and correlation explained with technology output, residuals, interpolation, extrapolation and interpretation.</description>
     </item>
     <item>
       <title>Matemáticas GCSE: transformaciones y vectores sin perderte en el plano</title>
@@ -694,11 +687,39 @@
       <description>Domina traslaciones, giros, simetrías, ampliaciones y vectores GCSE con notación correcta, centros y factores de escala.</description>
     </item>
     <item>
-      <title>IB Mathematics AA: differential equations and modelling</title>
-      <link>https://metodonebula.es/blog/ib-mathematics-aa-differential-equations-modelling-en/</link>
-      <guid>https://metodonebula.es/blog/ib-mathematics-aa-differential-equations-modelling-en/</guid>
+      <title>GCSE Maths: transformations and vectors without getting lost on the grid</title>
+      <link>https://metodonebula.es/blog/gcse-maths-transformations-vectors-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-maths-transformations-vectors-en/</guid>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Master GCSE translations, rotations, reflections, enlargements and vectors with correct notation, centres and scale factors.</description>
+    </item>
+    <item>
+      <title>Examen de Matemáticas de 2º ESO: modelo resuelto</title>
+      <link>https://metodonebula.es/blog/examen-matematicas-2-eso-modelo-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-matematicas-2-eso-modelo-resuelto/</guid>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Practica un examen global de Matemáticas de 2º ESO con fracciones, proporcionalidad, geometría y soluciones explicadas.</description>
+    </item>
+    <item>
+      <title>Electricidad y circuitos en ESO: entiende qué ocurre antes de usar la ley de Ohm</title>
+      <link>https://metodonebula.es/blog/eso-fisica-quimica-electricidad-circuitos/</link>
+      <guid>https://metodonebula.es/blog/eso-fisica-quimica-electricidad-circuitos/</guid>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Electricidad y circuitos en ESO: corriente, voltaje, resistencia, serie, paralelo, ley de Ohm y ejercicios.</description>
+    </item>
+    <item>
+      <title>Termoquímica PAU: ley de Hess, entalpías y signos sin perder energía por el camino</title>
+      <link>https://metodonebula.es/blog/pau-quimica-termoquimica-hess-entalpia/</link>
+      <guid>https://metodonebula.es/blog/pau-quimica-termoquimica-hess-entalpia/</guid>
       <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
-      <description>IB Mathematics AA differential equations explained with separation of variables, initial conditions, exponential models and interpretation.</description>
+      <description>Domina termoquímica PAU: entalpía, ley de Hess, entalpías de formación, energías de enlace, calorimetría y signos.</description>
+    </item>
+    <item>
+      <title>Mecánica de fluidos: ejercicios resueltos de continuidad y Bernoulli</title>
+      <link>https://metodonebula.es/blog/mecanica-fluidos-bernoulli-continuidad-ejercicios-resueltos/</link>
+      <guid>https://metodonebula.es/blog/mecanica-fluidos-bernoulli-continuidad-ejercicios-resueltos/</guid>
+      <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Aprende a plantear ejercicios de mecánica de fluidos con continuidad y Bernoulli: caudal, velocidad, presión y altura paso a paso.</description>
     </item>
     <item>
       <title>Matemáticas II · PAU 2026 · Andalucía — examen resuelto</title>
@@ -715,25 +736,11 @@
       <description>Examen PAU 2026 de Matemáticas II de Madrid resuelto paso a paso: matrices, optimización, geometría, probabilidad y análisis.</description>
     </item>
     <item>
-      <title>Mecánica de fluidos: ejercicios resueltos de continuidad y Bernoulli</title>
-      <link>https://metodonebula.es/blog/mecanica-fluidos-bernoulli-continuidad-ejercicios-resueltos/</link>
-      <guid>https://metodonebula.es/blog/mecanica-fluidos-bernoulli-continuidad-ejercicios-resueltos/</guid>
+      <title>IB Mathematics AA: differential equations and modelling</title>
+      <link>https://metodonebula.es/blog/ib-mathematics-aa-differential-equations-modelling-en/</link>
+      <guid>https://metodonebula.es/blog/ib-mathematics-aa-differential-equations-modelling-en/</guid>
       <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Aprende a plantear ejercicios de mecánica de fluidos con continuidad y Bernoulli: caudal, velocidad, presión y altura paso a paso.</description>
-    </item>
-    <item>
-      <title>Termoquímica PAU: ley de Hess, entalpías y signos sin perder energía por el camino</title>
-      <link>https://metodonebula.es/blog/pau-quimica-termoquimica-hess-entalpia/</link>
-      <guid>https://metodonebula.es/blog/pau-quimica-termoquimica-hess-entalpia/</guid>
-      <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Domina termoquímica PAU: entalpía, ley de Hess, entalpías de formación, energías de enlace, calorimetría y signos.</description>
-    </item>
-    <item>
-      <title>Matemáticas CCSS PAU: probabilidad condicionada y Bayes sin confundir los sucesos</title>
-      <link>https://metodonebula.es/blog/pau-matematicas-ccss-probabilidad-bayes/</link>
-      <guid>https://metodonebula.es/blog/pau-matematicas-ccss-probabilidad-bayes/</guid>
-      <pubDate>Sat, 17 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Método para resolver probabilidad condicionada, probabilidad total y Bayes en Matemáticas CCSS PAU con árboles y un ejemplo completo.</description>
+      <description>IB Mathematics AA differential equations explained with separation of variables, initial conditions, exponential models and interpretation.</description>
     </item>
     <item>
       <title>Probabilidad y distribuciones PAU: ejercicios resueltos de binomial y normal</title>
@@ -750,18 +757,18 @@
       <description>Organiza las reacciones orgánicas de PAU por grupo funcional, enlace que cambia, reactivo y tipo de reacción con ejemplos razonados.</description>
     </item>
     <item>
+      <title>Matemáticas CCSS PAU: probabilidad condicionada y Bayes sin confundir los sucesos</title>
+      <link>https://metodonebula.es/blog/pau-matematicas-ccss-probabilidad-bayes/</link>
+      <guid>https://metodonebula.es/blog/pau-matematicas-ccss-probabilidad-bayes/</guid>
+      <pubDate>Sat, 17 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Método para resolver probabilidad condicionada, probabilidad total y Bayes en Matemáticas CCSS PAU con árboles y un ejemplo completo.</description>
+    </item>
+    <item>
       <title>Sucesiones y progresiones en Bachillerato: cómo distinguir crecimiento lineal, exponencial y sumas</title>
       <link>https://metodonebula.es/blog/bachillerato-matematicas-sucesiones-progresiones/</link>
       <guid>https://metodonebula.es/blog/bachillerato-matematicas-sucesiones-progresiones/</guid>
       <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
       <description>Domina sucesiones aritméticas y geométricas en Bachillerato: término general, sumas, crecimiento, interés y ejercicios.</description>
-    </item>
-    <item>
-      <title>IB Chemistry: equilibrium, Kc and Le Châtelier explained</title>
-      <link>https://metodonebula.es/blog/ib-chemistry-equilibrium-kc-le-chatelier-en/</link>
-      <guid>https://metodonebula.es/blog/ib-chemistry-equilibrium-kc-le-chatelier-en/</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
-      <description>IB Chemistry equilibrium explained with dynamic equilibrium, Kc expressions, reaction quotient and Le Châtelier reasoning.</description>
     </item>
     <item>
       <title>Matemáticas II · PAU 2026 · Aragón — examen resuelto</title>
@@ -771,11 +778,11 @@
       <description>Examen Matemáticas II · PAU 2026 · Aragón resuelto paso a paso con planteamientos, cálculos y comprobaciones para preparar la Selectividad.</description>
     </item>
     <item>
-      <title>GCSE Maths: histograms and cumulative frequency without confusing height and area</title>
-      <link>https://metodonebula.es/blog/gcse-maths-histograms-cumulative-frequency-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-maths-histograms-cumulative-frequency-en/</guid>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Histograms and cumulative frequency GCSE guide: frequency density, reading graphs, estimates and exam-style questions.</description>
+      <title>IB Chemistry: equilibrium, Kc and Le Châtelier explained</title>
+      <link>https://metodonebula.es/blog/ib-chemistry-equilibrium-kc-le-chatelier-en/</link>
+      <guid>https://metodonebula.es/blog/ib-chemistry-equilibrium-kc-le-chatelier-en/</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
+      <description>IB Chemistry equilibrium explained with dynamic equilibrium, Kc expressions, reaction quotient and Le Châtelier reasoning.</description>
     </item>
     <item>
       <title>Matemáticas GCSE: histogramas y frecuencia acumulada sin confundir altura y área</title>
@@ -799,11 +806,11 @@
       <description>Resuelve problemas de termodinámica universitaria: primer principio, trabajo, calor, procesos isobáricos e isocóricos y ciclos en diagramas p-V.</description>
     </item>
     <item>
-      <title>GCSE Maths: master algebra and graphs by seeing one idea three ways</title>
-      <link>https://metodonebula.es/blog/gcse-maths-algebra-graphs-revision-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-maths-algebra-graphs-revision-en/</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Algebra and graphs for GCSE Maths: equations, straight lines, quadratics, transformations, examples and exam errors.</description>
+      <title>GCSE Maths: histograms and cumulative frequency without confusing height and area</title>
+      <link>https://metodonebula.es/blog/gcse-maths-histograms-cumulative-frequency-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-maths-histograms-cumulative-frequency-en/</guid>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Histograms and cumulative frequency GCSE guide: frequency density, reading graphs, estimates and exam-style questions.</description>
     </item>
     <item>
       <title>Matemáticas GCSE: domina álgebra y gráficas viendo una idea de tres formas</title>
@@ -813,18 +820,11 @@
       <description>Guía de álgebra y gráficas para Matemáticas GCSE: ecuaciones, rectas, cuadráticas, transformaciones, ejemplos y errores de examen.</description>
     </item>
     <item>
-      <title>IB Chemistry: stoichiometry, moles and limiting reagent problems</title>
-      <link>https://metodonebula.es/blog/ib-chemistry-stoichiometry-moles-limiting-reagent-en/</link>
-      <guid>https://metodonebula.es/blog/ib-chemistry-stoichiometry-moles-limiting-reagent-en/</guid>
+      <title>GCSE Maths: master algebra and graphs by seeing one idea three ways</title>
+      <link>https://metodonebula.es/blog/gcse-maths-algebra-graphs-revision-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-maths-algebra-graphs-revision-en/</guid>
       <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-      <description>IB Chemistry stoichiometry explained through balanced equations, moles, concentrations, gases and limiting reagent calculations.</description>
-    </item>
-    <item>
-      <title>Matemáticas II · PAU 2026 · Principado de Asturias — examen resuelto</title>
-      <link>https://metodonebula.es/blog/matematicas-ii-pau-2026-asturias/</link>
-      <guid>https://metodonebula.es/blog/matematicas-ii-pau-2026-asturias/</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Examen Matemáticas II · PAU 2026 · Principado de Asturias resuelto paso a paso con planteamientos, cálculos y comprobaciones para preparar la Selectividad.</description>
+      <description>Algebra and graphs for GCSE Maths: equations, straight lines, quadratics, transformations, examples and exam errors.</description>
     </item>
     <item>
       <title>Integrales PAU: ejercicios resueltos de áreas, signos y parámetros</title>
@@ -834,11 +834,18 @@
       <description>Resuelve integrales y áreas en Matemáticas II PAU: primitivas, puntos de corte, cambios de signo, planteamiento y comprobaciones.</description>
     </item>
     <item>
-      <title>Mol y estequiometría en Bachillerato: el mapa definitivo para resolver problemas</title>
-      <link>https://metodonebula.es/blog/bachillerato-fisica-quimica-mol-estequiometria/</link>
-      <guid>https://metodonebula.es/blog/bachillerato-fisica-quimica-mol-estequiometria/</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Guía completa de mol y estequiometría en Bachillerato: conversiones, reactivo limitante, pureza, rendimiento y ejemplos resueltos.</description>
+      <title>Matemáticas II · PAU 2026 · Principado de Asturias — examen resuelto</title>
+      <link>https://metodonebula.es/blog/matematicas-ii-pau-2026-asturias/</link>
+      <guid>https://metodonebula.es/blog/matematicas-ii-pau-2026-asturias/</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Examen Matemáticas II · PAU 2026 · Principado de Asturias resuelto paso a paso con planteamientos, cálculos y comprobaciones para preparar la Selectividad.</description>
+    </item>
+    <item>
+      <title>IB Chemistry: stoichiometry, moles and limiting reagent problems</title>
+      <link>https://metodonebula.es/blog/ib-chemistry-stoichiometry-moles-limiting-reagent-en/</link>
+      <guid>https://metodonebula.es/blog/ib-chemistry-stoichiometry-moles-limiting-reagent-en/</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
+      <description>IB Chemistry stoichiometry explained through balanced equations, moles, concentrations, gases and limiting reagent calculations.</description>
     </item>
     <item>
       <title>Densidad, presión y flotación en ESO: por qué un objeto pesado también puede flotar</title>
@@ -848,25 +855,11 @@
       <description>Entiende densidad, presión hidrostática y empuje en ESO con modelos, fórmulas, un ejemplo resuelto y errores de unidades.</description>
     </item>
     <item>
-      <title>GCSE Physics: heating curves, specific heat capacity and state changes without mixing formulas</title>
-      <link>https://metodonebula.es/blog/gcse-physics-thermal-heating-curves-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-physics-thermal-heating-curves-en/</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Heating curves GCSE Physics: specific heat capacity, latent heat, changes of state, particle models and questions.</description>
-    </item>
-    <item>
       <title>Física GCSE: curvas de calentamiento, calor específico y cambios de estado sin mezclar fórmulas</title>
       <link>https://metodonebula.es/blog/gcse-physics-thermal-heating-curves/</link>
       <guid>https://metodonebula.es/blog/gcse-physics-thermal-heating-curves/</guid>
       <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
       <description>Entiende curvas de calentamiento GCSE, capacidad térmica específica, calor latente, partículas y conservación de la energía.</description>
-    </item>
-    <item>
-      <title>IB Physics Data Booklet: waves, fields and electricity explained</title>
-      <link>https://metodonebula.es/blog/ib-physics-data-booklet-waves-fields-electricity-en/</link>
-      <guid>https://metodonebula.es/blog/ib-physics-data-booklet-waves-fields-electricity-en/</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-      <description>IB Physics waves, fields and electricity formulas explained with units, vector direction and original worked applications.</description>
     </item>
     <item>
       <title>Matemáticas II PAU: cómo repartir 90 minutos y elegir los ejercicios correctos</title>
@@ -883,32 +876,25 @@
       <description>Series de Taylor y Maclaurin explicadas con ejercicios resueltos: aproximaciones, orden del error y elección del desarrollo en Cálculo universitario.</description>
     </item>
     <item>
-      <title>IB Physics Formula Booklet: mechanics, units and worked problems</title>
-      <link>https://metodonebula.es/blog/ib-physics-formula-booklet-mechanics-units-worked-problems-en/</link>
-      <guid>https://metodonebula.es/blog/ib-physics-formula-booklet-mechanics-units-worked-problems-en/</guid>
-      <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-      <description>IB Physics mechanics formulas explained with SI units, vector signs, energy, momentum and original worked problems.</description>
+      <title>Mol y estequiometría en Bachillerato: el mapa definitivo para resolver problemas</title>
+      <link>https://metodonebula.es/blog/bachillerato-fisica-quimica-mol-estequiometria/</link>
+      <guid>https://metodonebula.es/blog/bachillerato-fisica-quimica-mol-estequiometria/</guid>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Guía completa de mol y estequiometría en Bachillerato: conversiones, reactivo limitante, pureza, rendimiento y ejemplos resueltos.</description>
     </item>
     <item>
-      <title>Matemáticas II · PAU 2026 · Cataluña — examen resuelto</title>
-      <link>https://metodonebula.es/blog/matematicas-ii-pau-2026-cataluna/</link>
-      <guid>https://metodonebula.es/blog/matematicas-ii-pau-2026-cataluna/</guid>
-      <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Examen Matemáticas II · PAU 2026 · Cataluña resuelto paso a paso con planteamientos, cálculos y comprobaciones para preparar la Selectividad.</description>
+      <title>GCSE Physics: heating curves, specific heat capacity and state changes without mixing formulas</title>
+      <link>https://metodonebula.es/blog/gcse-physics-thermal-heating-curves-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-physics-thermal-heating-curves-en/</guid>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Heating curves GCSE Physics: specific heat capacity, latent heat, changes of state, particle models and questions.</description>
     </item>
     <item>
-      <title>PAU, EBAU, EvAU o Selectividad: qué significa cada nombre y cómo encontrar tu modelo oficial</title>
-      <link>https://metodonebula.es/blog/pau-ebau-evau-selectividad-modelo-oficial/</link>
-      <guid>https://metodonebula.es/blog/pau-ebau-evau-selectividad-modelo-oficial/</guid>
-      <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-      <description>PAU, EBAU, EvAU o Selectividad: diferencias entre nombres y cómo encontrar modelos, criterios y exámenes de tu comunidad.</description>
-    </item>
-    <item>
-      <title>Física cuántica PAU: efecto fotoeléctrico y fotones para entender por qué existe una frecuencia umbral</title>
-      <link>https://metodonebula.es/blog/pau-fisica-cuantica-efecto-fotoelectrico/</link>
-      <guid>https://metodonebula.es/blog/pau-fisica-cuantica-efecto-fotoelectrico/</guid>
-      <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Efecto fotoeléctrico PAU: fórmula de Einstein, fotones, frecuencia umbral, potencial de frenado, gráficas y ejercicios.</description>
+      <title>IB Physics Data Booklet: waves, fields and electricity explained</title>
+      <link>https://metodonebula.es/blog/ib-physics-data-booklet-waves-fields-electricity-en/</link>
+      <guid>https://metodonebula.es/blog/ib-physics-data-booklet-waves-fields-electricity-en/</guid>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+      <description>IB Physics waves, fields and electricity formulas explained with units, vector direction and original worked applications.</description>
     </item>
     <item>
       <title>Sistemas con parámetro PAU: ejercicios resueltos de Rouché–Frobenius y rangos</title>
@@ -918,11 +904,32 @@
       <description>Discute sistemas con parámetro en Matemáticas II PAU usando rangos, valores críticos, Rouché–Frobenius y resolución por casos.</description>
     </item>
     <item>
-      <title>Cómo representar cualquier función en Bachillerato: la guía que conecta todos los pasos</title>
-      <link>https://metodonebula.es/blog/bachillerato-matematicas-funciones-representacion/</link>
-      <guid>https://metodonebula.es/blog/bachillerato-matematicas-funciones-representacion/</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Guía completa para estudiar y representar funciones en Bachillerato: dominio, cortes, límites, derivadas, concavidad y ejemplo.</description>
+      <title>Matemáticas II · PAU 2026 · Cataluña — examen resuelto</title>
+      <link>https://metodonebula.es/blog/matematicas-ii-pau-2026-cataluna/</link>
+      <guid>https://metodonebula.es/blog/matematicas-ii-pau-2026-cataluna/</guid>
+      <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Examen Matemáticas II · PAU 2026 · Cataluña resuelto paso a paso con planteamientos, cálculos y comprobaciones para preparar la Selectividad.</description>
+    </item>
+    <item>
+      <title>Física cuántica PAU: efecto fotoeléctrico y fotones para entender por qué existe una frecuencia umbral</title>
+      <link>https://metodonebula.es/blog/pau-fisica-cuantica-efecto-fotoelectrico/</link>
+      <guid>https://metodonebula.es/blog/pau-fisica-cuantica-efecto-fotoelectrico/</guid>
+      <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Efecto fotoeléctrico PAU: fórmula de Einstein, fotones, frecuencia umbral, potencial de frenado, gráficas y ejercicios.</description>
+    </item>
+    <item>
+      <title>PAU, EBAU, EvAU o Selectividad: qué significa cada nombre y cómo encontrar tu modelo oficial</title>
+      <link>https://metodonebula.es/blog/pau-ebau-evau-selectividad-modelo-oficial/</link>
+      <guid>https://metodonebula.es/blog/pau-ebau-evau-selectividad-modelo-oficial/</guid>
+      <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
+      <description>PAU, EBAU, EvAU o Selectividad: diferencias entre nombres y cómo encontrar modelos, criterios y exámenes de tu comunidad.</description>
+    </item>
+    <item>
+      <title>IB Physics Formula Booklet: mechanics, units and worked problems</title>
+      <link>https://metodonebula.es/blog/ib-physics-formula-booklet-mechanics-units-worked-problems-en/</link>
+      <guid>https://metodonebula.es/blog/ib-physics-formula-booklet-mechanics-units-worked-problems-en/</guid>
+      <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
+      <description>IB Physics mechanics formulas explained with SI units, vector signs, energy, momentum and original worked problems.</description>
     </item>
     <item>
       <title>Valores propios y vectores propios: ejercicios resueltos de diagonalización</title>
@@ -932,11 +939,11 @@
       <description>Aprende a calcular valores y vectores propios, comprobar si una matriz es diagonalizable y usar la diagonalización con ejercicios resueltos paso a paso.</description>
     </item>
     <item>
-      <title>Sonido y ondas en ESO: frecuencia, amplitud y velocidad sin confundir tono con volumen</title>
-      <link>https://metodonebula.es/blog/eso-fisica-quimica-sonido-ondas/</link>
-      <guid>https://metodonebula.es/blog/eso-fisica-quimica-sonido-ondas/</guid>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Sonido y ondas en ESO: frecuencia, amplitud, velocidad, tono, eco, fórmulas y ejercicios resueltos.</description>
+      <title>Cómo representar cualquier función en Bachillerato: la guía que conecta todos los pasos</title>
+      <link>https://metodonebula.es/blog/bachillerato-matematicas-funciones-representacion/</link>
+      <guid>https://metodonebula.es/blog/bachillerato-matematicas-funciones-representacion/</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Guía completa para estudiar y representar funciones en Bachillerato: dominio, cortes, límites, derivadas, concavidad y ejemplo.</description>
     </item>
     <item>
       <title>Matemáticas II · PAU 2026 · Comunitat Valenciana — examen resuelto</title>
@@ -946,18 +953,18 @@
       <description>Examen Matemáticas II · PAU 2026 · Comunitat Valenciana resuelto paso a paso con planteamientos, cálculos y comprobaciones para preparar la Selectividad.</description>
     </item>
     <item>
+      <title>Sonido y ondas en ESO: frecuencia, amplitud y velocidad sin confundir tono con volumen</title>
+      <link>https://metodonebula.es/blog/eso-fisica-quimica-sonido-ondas/</link>
+      <guid>https://metodonebula.es/blog/eso-fisica-quimica-sonido-ondas/</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Sonido y ondas en ESO: frecuencia, amplitud, velocidad, tono, eco, fórmulas y ejercicios resueltos.</description>
+    </item>
+    <item>
       <title>Formulación inorgánica en ESO: aprende la lógica y deja de memorizar listas infinitas</title>
       <link>https://metodonebula.es/blog/eso-fisica-quimica-formulacion-inorganica/</link>
       <guid>https://metodonebula.es/blog/eso-fisica-quimica-formulacion-inorganica/</guid>
       <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
       <description>Formulación inorgánica en ESO explicada con cargas, números de oxidación, familias, ejemplos, nomenclatura y práctica eficaz.</description>
-    </item>
-    <item>
-      <title>GCSE Chemistry: electrolysis and electrode products without memorising lists</title>
-      <link>https://metodonebula.es/blog/gcse-chemistry-electrolysis-electrode-products-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-chemistry-electrolysis-electrode-products-en/</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Electrolysis for GCSE Chemistry: mobile ions, anode, cathode, products in melts and solutions, half-equations and common errors.</description>
     </item>
     <item>
       <title>Química GCSE: electrólisis y productos de los electrodos sin memorizar listas</title>
@@ -967,11 +974,11 @@
       <description>Electrólisis para Química GCSE: iones móviles, ánodo, cátodo, productos en fundidos y disoluciones, semiecuaciones y errores.</description>
     </item>
     <item>
-      <title>How to Use GCSE Past Papers and Mark Schemes Without Wasting Them</title>
-      <link>https://metodonebula.es/blog/gcse-past-papers-mark-schemes-method-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-past-papers-mark-schemes-method-en/</guid>
+      <title>GCSE Chemistry: electrolysis and electrode products without memorising lists</title>
+      <link>https://metodonebula.es/blog/gcse-chemistry-electrolysis-electrode-products-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-chemistry-electrolysis-electrode-products-en/</guid>
       <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description>A rigorous method for GCSE past papers and mark schemes: independent attempts, error analysis, spaced reattempts and full mock papers.</description>
+      <description>Electrolysis for GCSE Chemistry: mobile ions, anode, cathode, products in melts and solutions, half-equations and common errors.</description>
     </item>
     <item>
       <title>Cómo utilizar exámenes anteriores y criterios de corrección GCSE sin desperdiciarlos</title>
@@ -979,6 +986,13 @@
       <guid>https://metodonebula.es/blog/gcse-past-papers-mark-schemes-method/</guid>
       <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
       <description>Método para trabajar exámenes anteriores GCSE y sus criterios de corrección: intentos, análisis de errores, repetición y simulacros.</description>
+    </item>
+    <item>
+      <title>How to Use GCSE Past Papers and Mark Schemes Without Wasting Them</title>
+      <link>https://metodonebula.es/blog/gcse-past-papers-mark-schemes-method-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-past-papers-mark-schemes-method-en/</guid>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+      <description>A rigorous method for GCSE past papers and mark schemes: independent attempts, error analysis, spaced reattempts and full mock papers.</description>
     </item>
     <item>
       <title>Física nuclear PAU: defecto de masa, energía de enlace y radiactividad con unidades bajo control</title>
@@ -995,18 +1009,11 @@
       <description>Resuelve problemas de reactivo limitante, pureza y rendimiento en Química de Bachillerato con una cadena de cálculo rigurosa.</description>
     </item>
     <item>
-      <title>Ecuaciones y sistemas en ESO: el método para entenderlos y no volver a temer los signos</title>
-      <link>https://metodonebula.es/blog/eso-matematicas-ecuaciones-sistemas-estudiar/</link>
-      <guid>https://metodonebula.es/blog/eso-matematicas-ecuaciones-sistemas-estudiar/</guid>
+      <title>Estructura atómica PAU: configuraciones electrónicas, números cuánticos y periodicidad sin contradicciones</title>
+      <link>https://metodonebula.es/blog/pau-quimica-estructura-atomica-configuracion/</link>
+      <guid>https://metodonebula.es/blog/pau-quimica-estructura-atomica-configuracion/</guid>
       <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Aprende ecuaciones y sistemas en ESO con equivalencia, traducción de problemas, métodos, ejemplos, comprobación y errores frecuentes.</description>
-    </item>
-    <item>
-      <title>GCSE Mock Exams: a Six-Week Maths and Science Revision Plan</title>
-      <link>https://metodonebula.es/blog/gcse-mock-exams-six-week-revision-plan-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-mock-exams-six-week-revision-plan-en/</guid>
-      <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
-      <description>A six-week GCSE mock revision plan for Maths, Physics and Chemistry using diagnosis, spaced practice and timed exam papers.</description>
+      <description>Domina estructura atómica PAU: niveles, orbitales, configuraciones electrónicas, iones, números cuánticos y propiedades periódicas.</description>
     </item>
     <item>
       <title>Simulacros GCSE: plan de seis semanas para preparar Matemáticas y Ciencias</title>
@@ -1016,32 +1023,25 @@
       <description>Plan de seis semanas para los simulacros GCSE de Matemáticas, Física y Química con diagnóstico, práctica espaciada y exámenes cronometrados.</description>
     </item>
     <item>
+      <title>GCSE Mock Exams: a Six-Week Maths and Science Revision Plan</title>
+      <link>https://metodonebula.es/blog/gcse-mock-exams-six-week-revision-plan-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-mock-exams-six-week-revision-plan-en/</guid>
+      <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
+      <description>A six-week GCSE mock revision plan for Maths, Physics and Chemistry using diagnosis, spaced practice and timed exam papers.</description>
+    </item>
+    <item>
+      <title>Ecuaciones y sistemas en ESO: el método para entenderlos y no volver a temer los signos</title>
+      <link>https://metodonebula.es/blog/eso-matematicas-ecuaciones-sistemas-estudiar/</link>
+      <guid>https://metodonebula.es/blog/eso-matematicas-ecuaciones-sistemas-estudiar/</guid>
+      <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Aprende ecuaciones y sistemas en ESO con equivalencia, traducción de problemas, métodos, ejemplos, comprobación y errores frecuentes.</description>
+    </item>
+    <item>
       <title>Matemáticas II · PAU 2026 · Región de Murcia — examen resuelto</title>
       <link>https://metodonebula.es/blog/matematicas-ii-pau-2026-murcia/</link>
       <guid>https://metodonebula.es/blog/matematicas-ii-pau-2026-murcia/</guid>
       <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
       <description>Examen Matemáticas II · PAU 2026 · Región de Murcia resuelto paso a paso con planteamientos, cálculos y comprobaciones para preparar la Selectividad.</description>
-    </item>
-    <item>
-      <title>Estructura atómica PAU: configuraciones electrónicas, números cuánticos y periodicidad sin contradicciones</title>
-      <link>https://metodonebula.es/blog/pau-quimica-estructura-atomica-configuracion/</link>
-      <guid>https://metodonebula.es/blog/pau-quimica-estructura-atomica-configuracion/</guid>
-      <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Domina estructura atómica PAU: niveles, orbitales, configuraciones electrónicas, iones, números cuánticos y propiedades periódicas.</description>
-    </item>
-    <item>
-      <title>Inferencia estadística en Matemáticas CCSS PAU: intervalos de confianza y tamaño muestral con sentido</title>
-      <link>https://metodonebula.es/blog/pau-ccss-inferencia-intervalos-confianza/</link>
-      <guid>https://metodonebula.es/blog/pau-ccss-inferencia-intervalos-confianza/</guid>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Resuelve inferencia estadística en Matemáticas CCSS PAU: intervalos de confianza, error, nivel de confianza y tamaño muestral.</description>
-    </item>
-    <item>
-      <title>Campo gravitatorio PAU: 3 ejercicios resueltos de satélites, órbitas y energía</title>
-      <link>https://metodonebula.es/blog/pau-fisica-campo-gravitatorio-satelites/</link>
-      <guid>https://metodonebula.es/blog/pau-fisica-campo-gravitatorio-satelites/</guid>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Resuelve satélites en Física PAU: radio orbital, velocidad, periodo, energía, escape y errores de signo con deducciones paso a paso.</description>
     </item>
     <item>
       <title>Ácido-base y pH PAU: ejercicios resueltos de neutralización y equilibrio</title>
@@ -1051,11 +1051,18 @@
       <description>Ácido-base y pH para Química PAU: especies, fuertes y débiles, neutralización, valoración, ejemplo y errores frecuentes.</description>
     </item>
     <item>
-      <title>GCSE Maths Resit: a 14-Day Plan to Reach Grade 4 or 5</title>
-      <link>https://metodonebula.es/blog/gcse-maths-resit-14-day-plan-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-maths-resit-14-day-plan-en/</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
-      <description>A focused 14-day GCSE Maths resit plan using diagnosis, priority topics, timed practice, error analysis and a full mock paper.</description>
+      <title>Campo gravitatorio PAU: 3 ejercicios resueltos de satélites, órbitas y energía</title>
+      <link>https://metodonebula.es/blog/pau-fisica-campo-gravitatorio-satelites/</link>
+      <guid>https://metodonebula.es/blog/pau-fisica-campo-gravitatorio-satelites/</guid>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Resuelve satélites en Física PAU: radio orbital, velocidad, periodo, energía, escape y errores de signo con deducciones paso a paso.</description>
+    </item>
+    <item>
+      <title>Inferencia estadística en Matemáticas CCSS PAU: intervalos de confianza y tamaño muestral con sentido</title>
+      <link>https://metodonebula.es/blog/pau-ccss-inferencia-intervalos-confianza/</link>
+      <guid>https://metodonebula.es/blog/pau-ccss-inferencia-intervalos-confianza/</guid>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Resuelve inferencia estadística en Matemáticas CCSS PAU: intervalos de confianza, error, nivel de confianza y tamaño muestral.</description>
     </item>
     <item>
       <title>Recuperación de Matemáticas GCSE: un plan de 14 días para alcanzar el Grade 4 o 5</title>
@@ -1065,11 +1072,18 @@
       <description>Plan de 14 días para preparar la recuperación de Matemáticas GCSE: diagnóstico, prioridades, práctica cronometrada y revisión de errores.</description>
     </item>
     <item>
-      <title>GCSE Maths: trigonometry and bearings without impossible angles</title>
-      <link>https://metodonebula.es/blog/gcse-maths-trigonometry-bearings-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-maths-trigonometry-bearings-en/</guid>
+      <title>GCSE Maths Resit: a 14-Day Plan to Reach Grade 4 or 5</title>
+      <link>https://metodonebula.es/blog/gcse-maths-resit-14-day-plan-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-maths-resit-14-day-plan-en/</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <description>A focused 14-day GCSE Maths resit plan using diagnosis, priority topics, timed practice, error analysis and a full mock paper.</description>
+    </item>
+    <item>
+      <title>Matemáticas CCSS PAU: domina programación lineal y convierte enunciados en puntos</title>
+      <link>https://metodonebula.es/blog/pau-ccss-programacion-lineal-problemas/</link>
+      <guid>https://metodonebula.es/blog/pau-ccss-programacion-lineal-problemas/</guid>
       <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Bearings and trigonometry GCSE: north lines, SOHCAHTOA, sine and cosine rules, diagrams and exam-style questions.</description>
+      <description>Programación lineal para Matemáticas CCSS PAU: variables, restricciones, región factible, vértices, ejemplo y errores típicos.</description>
     </item>
     <item>
       <title>Matemáticas GCSE: trigonometría y rumbos con un dibujo que evita ángulos imposibles</title>
@@ -1086,18 +1100,11 @@
       <description>Examen Matemáticas II · PAU 2026 · País Vasco resuelto paso a paso con planteamientos, cálculos y comprobaciones para preparar la Selectividad.</description>
     </item>
     <item>
-      <title>Matemáticas CCSS PAU: domina programación lineal y convierte enunciados en puntos</title>
-      <link>https://metodonebula.es/blog/pau-ccss-programacion-lineal-problemas/</link>
-      <guid>https://metodonebula.es/blog/pau-ccss-programacion-lineal-problemas/</guid>
+      <title>GCSE Maths: trigonometry and bearings without impossible angles</title>
+      <link>https://metodonebula.es/blog/gcse-maths-trigonometry-bearings-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-maths-trigonometry-bearings-en/</guid>
       <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Programación lineal para Matemáticas CCSS PAU: variables, restricciones, región factible, vértices, ejemplo y errores típicos.</description>
-    </item>
-    <item>
-      <title>GCSE Physics: stellar life cycles and H–R diagrams without memorising a list</title>
-      <link>https://metodonebula.es/blog/gcse-physics-space-stars-life-cycle-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-physics-space-stars-life-cycle-en/</guid>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Understand stellar life cycles for GCSE Physics: nebulae, main sequence stars, giants, supernovae, white dwarfs and H–R diagrams.</description>
+      <description>Bearings and trigonometry GCSE: north lines, SOHCAHTOA, sine and cosine rules, diagrams and exam-style questions.</description>
     </item>
     <item>
       <title>Física GCSE: ciclo de vida de las estrellas y diagrama H–R sin memorizar una lista</title>
@@ -1107,18 +1114,11 @@
       <description>Comprende el ciclo de vida estelar en Física GCSE: nebulosas, secuencia principal, gigantes, supernovas, enanas blancas y diagrama H–R.</description>
     </item>
     <item>
-      <title>Porcentajes e interés compuesto en ESO: el factor multiplicativo que evita casi todos los errores</title>
-      <link>https://metodonebula.es/blog/eso-matematicas-porcentajes-interes-compuesto/</link>
-      <guid>https://metodonebula.es/blog/eso-matematicas-porcentajes-interes-compuesto/</guid>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Aprende porcentajes sucesivos, descuentos e interés compuesto con factores multiplicativos, ejemplos y comprobaciones para ESO.</description>
-    </item>
-    <item>
-      <title>Relatividad especial en Física PAU: dilatación temporal, contracción y energía sin paradojas</title>
-      <link>https://metodonebula.es/blog/pau-fisica-relatividad-especial/</link>
-      <guid>https://metodonebula.es/blog/pau-fisica-relatividad-especial/</guid>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Resuelve relatividad especial en Física PAU: factor de Lorentz, tiempo propio, contracción de longitud, energía y razonamiento físico.</description>
+      <title>GCSE Physics: stellar life cycles and H–R diagrams without memorising a list</title>
+      <link>https://metodonebula.es/blog/gcse-physics-space-stars-life-cycle-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-physics-space-stars-life-cycle-en/</guid>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Understand stellar life cycles for GCSE Physics: nebulae, main sequence stars, giants, supernovae, white dwarfs and H–R diagrams.</description>
     </item>
     <item>
       <title>Matemáticas II PAU: domina vectores, rectas y planos sin memorizar veinte fórmulas</title>
@@ -1128,11 +1128,18 @@
       <description>Geometría del espacio para PAU: vectores, rectas, planos, posiciones relativas, distancias, ejemplo y estrategia de examen.</description>
     </item>
     <item>
-      <title>Enlace químico PAU: geometría molecular, polaridad y fuerzas intermoleculares con una sola lógica</title>
-      <link>https://metodonebula.es/blog/pau-quimica-enlace-geometria-molecular/</link>
-      <guid>https://metodonebula.es/blog/pau-quimica-enlace-geometria-molecular/</guid>
-      <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Geometría molecular y polaridad PAU: Lewis, VSEPR, hibridación, fuerzas intermoleculares y ejercicios.</description>
+      <title>Relatividad especial en Física PAU: dilatación temporal, contracción y energía sin paradojas</title>
+      <link>https://metodonebula.es/blog/pau-fisica-relatividad-especial/</link>
+      <guid>https://metodonebula.es/blog/pau-fisica-relatividad-especial/</guid>
+      <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Resuelve relatividad especial en Física PAU: factor de Lorentz, tiempo propio, contracción de longitud, energía y razonamiento físico.</description>
+    </item>
+    <item>
+      <title>Porcentajes e interés compuesto en ESO: el factor multiplicativo que evita casi todos los errores</title>
+      <link>https://metodonebula.es/blog/eso-matematicas-porcentajes-interes-compuesto/</link>
+      <guid>https://metodonebula.es/blog/eso-matematicas-porcentajes-interes-compuesto/</guid>
+      <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Aprende porcentajes sucesivos, descuentos e interés compuesto con factores multiplicativos, ejemplos y comprobaciones para ESO.</description>
     </item>
     <item>
       <title>Equilibrio químico PAU: ejercicios resueltos con Kc, Q y Le Châtelier</title>
@@ -1149,11 +1156,11 @@
       <description>Método riguroso para pilas galvánicas en Química PAU: oxidación, reducción, potencial, notación, electrones y ejemplo resuelto.</description>
     </item>
     <item>
-      <title>GCSE Chemistry: rates of reaction and collision theory for explaining every graph</title>
-      <link>https://metodonebula.es/blog/gcse-chemistry-rates-collision-theory-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-chemistry-rates-collision-theory-en/</guid>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Master GCSE rates of reaction: collision theory, temperature, concentration, surface area, catalysts, practical methods and graphs.</description>
+      <title>Enlace químico PAU: geometría molecular, polaridad y fuerzas intermoleculares con una sola lógica</title>
+      <link>https://metodonebula.es/blog/pau-quimica-enlace-geometria-molecular/</link>
+      <guid>https://metodonebula.es/blog/pau-quimica-enlace-geometria-molecular/</guid>
+      <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Geometría molecular y polaridad PAU: Lewis, VSEPR, hibridación, fuerzas intermoleculares y ejercicios.</description>
     </item>
     <item>
       <title>Química GCSE: velocidad de reacción y teoría de colisiones para explicar cualquier gráfica</title>
@@ -1163,18 +1170,11 @@
       <description>Domina velocidad de reacción en Química GCSE: teoría de colisiones, temperatura, concentración, superficie, catalizadores y gráficas.</description>
     </item>
     <item>
-      <title>GCSE Physics: energy, work and power without confusing joules and watts</title>
-      <link>https://metodonebula.es/blog/gcse-physics-energy-work-power-efficiency-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-physics-energy-work-power-efficiency-en/</guid>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Master energy, work, power and efficiency in GCSE Physics through conservation, formulae, a worked problem and error checks.</description>
-    </item>
-    <item>
-      <title>Física GCSE: energía, trabajo y potencia sin confundir julios, vatios y eficiencia</title>
-      <link>https://metodonebula.es/blog/gcse-physics-energy-work-power-efficiency/</link>
-      <guid>https://metodonebula.es/blog/gcse-physics-energy-work-power-efficiency/</guid>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Domina energía, trabajo, potencia y eficiencia en Física GCSE con conservación, fórmulas, un problema resuelto y errores de examen.</description>
+      <title>GCSE Chemistry: rates of reaction and collision theory for explaining every graph</title>
+      <link>https://metodonebula.es/blog/gcse-chemistry-rates-collision-theory-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-chemistry-rates-collision-theory-en/</guid>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Master GCSE rates of reaction: collision theory, temperature, concentration, surface area, catalysts, practical methods and graphs.</description>
     </item>
     <item>
       <title>Física PAU: domina ondas desde cero y convierte las fórmulas en puntos de examen</title>
@@ -1184,11 +1184,18 @@
       <description>Guía completa de ondas para Física PAU: magnitudes, ecuación armónica, gráficas, fenómenos, ejemplo resuelto y errores típicos.</description>
     </item>
     <item>
-      <title>GCSE Physics: a five-step method for forces and free-body diagrams</title>
-      <link>https://metodonebula.es/blog/gcse-physics-forces-exam-questions-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-physics-forces-exam-questions-en/</guid>
-      <pubDate>Sun, 20 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Master GCSE Physics forces with diagrams, resultant force, mass, weight, pressure, a worked example and exam practice.</description>
+      <title>Física GCSE: energía, trabajo y potencia sin confundir julios, vatios y eficiencia</title>
+      <link>https://metodonebula.es/blog/gcse-physics-energy-work-power-efficiency/</link>
+      <guid>https://metodonebula.es/blog/gcse-physics-energy-work-power-efficiency/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Domina energía, trabajo, potencia y eficiencia en Física GCSE con conservación, fórmulas, un problema resuelto y errores de examen.</description>
+    </item>
+    <item>
+      <title>GCSE Physics: energy, work and power without confusing joules and watts</title>
+      <link>https://metodonebula.es/blog/gcse-physics-energy-work-power-efficiency-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-physics-energy-work-power-efficiency-en/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Master energy, work, power and efficiency in GCSE Physics through conservation, formulae, a worked problem and error checks.</description>
     </item>
     <item>
       <title>Física GCSE: el método de 5 pasos para dominar fuerzas y diagramas</title>
@@ -1196,6 +1203,13 @@
       <guid>https://metodonebula.es/blog/gcse-physics-forces-exam-questions/</guid>
       <pubDate>Sun, 20 Sep 2026 00:00:00 GMT</pubDate>
       <description>Domina fuerzas en Física GCSE con diagramas, resultante, masa, peso, presión, un ejemplo resuelto y práctica de examen.</description>
+    </item>
+    <item>
+      <title>GCSE Physics: a five-step method for forces and free-body diagrams</title>
+      <link>https://metodonebula.es/blog/gcse-physics-forces-exam-questions-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-physics-forces-exam-questions-en/</guid>
+      <pubDate>Sun, 20 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Master GCSE Physics forces with diagrams, resultant force, mass, weight, pressure, a worked example and exam practice.</description>
     </item>
     <item>
       <title>Estequiometría PAU: gases, disoluciones y reactivo limitante con un mapa que evita atajos</title>
@@ -1212,13 +1226,6 @@
       <description>Resuelve límites y asíntotas en Matemáticas II PAU: indeterminaciones, equivalencias, racionalización, laterales y representación.</description>
     </item>
     <item>
-      <title>GCSE Chemistry: understand bonding and explain any property</title>
-      <link>https://metodonebula.es/blog/gcse-chemistry-bonding-revision-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-chemistry-bonding-revision-en/</guid>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Ionic, covalent and metallic bonding for GCSE Chemistry: particles, structures, properties, comparisons and exam answers.</description>
-    </item>
-    <item>
       <title>Química GCSE: entiende los enlaces y explica cualquier propiedad</title>
       <link>https://metodonebula.es/blog/gcse-chemistry-bonding-revision/</link>
       <guid>https://metodonebula.es/blog/gcse-chemistry-bonding-revision/</guid>
@@ -1226,11 +1233,11 @@
       <description>Enlace iónico, covalente y metálico en Química GCSE: partículas, estructuras, propiedades, comparaciones y respuestas de examen.</description>
     </item>
     <item>
-      <title>GCSE Maths: probability trees and conditional probability without adding the wrong branches</title>
-      <link>https://metodonebula.es/blog/gcse-maths-probability-trees-conditional-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-maths-probability-trees-conditional-en/</guid>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Master GCSE probability trees: dependent events, sampling without replacement, conditional probability, branch products and checks.</description>
+      <title>GCSE Chemistry: understand bonding and explain any property</title>
+      <link>https://metodonebula.es/blog/gcse-chemistry-bonding-revision-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-chemistry-bonding-revision-en/</guid>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Ionic, covalent and metallic bonding for GCSE Chemistry: particles, structures, properties, comparisons and exam answers.</description>
     </item>
     <item>
       <title>Matemáticas GCSE: árboles de probabilidad y probabilidad condicionada sin sumar ramas equivocadas</title>
@@ -1240,18 +1247,18 @@
       <description>Domina árboles de probabilidad GCSE: sucesos dependientes, sin reemplazo, probabilidad condicionada, productos de ramas y comprobaciones.</description>
     </item>
     <item>
+      <title>GCSE Maths: probability trees and conditional probability without adding the wrong branches</title>
+      <link>https://metodonebula.es/blog/gcse-maths-probability-trees-conditional-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-maths-probability-trees-conditional-en/</guid>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Master GCSE probability trees: dependent events, sampling without replacement, conditional probability, branch products and checks.</description>
+    </item>
+    <item>
       <title>Estadística descriptiva en ESO II: rango, cuartiles y diagrama de caja</title>
       <link>https://metodonebula.es/blog/estadistica-descriptiva-eso-cuartiles-rango-diagrama-caja/</link>
       <guid>https://metodonebula.es/blog/estadistica-descriptiva-eso-cuartiles-rango-diagrama-caja/</guid>
       <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
       <description>Continúa Estadística de ESO con rango, cuartiles, recorrido intercuartílico y diagramas de caja, explicados con ejemplos y ejercicios resueltos.</description>
-    </item>
-    <item>
-      <title>GCSE Physics: master electricity and circuits without losing formula marks</title>
-      <link>https://metodonebula.es/blog/gcse-physics-electricity-revision-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-physics-electricity-revision-en/</guid>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
-      <description>A complete GCSE Physics electricity guide: series, parallel, V=IR, power, graphs, a worked example and exam errors.</description>
     </item>
     <item>
       <title>Física GCSE: domina electricidad y circuitos sin perder puntos por una fórmula</title>
@@ -1261,18 +1268,18 @@
       <description>Una guía completa de electricidad para Física GCSE: serie, paralelo, V=IR, potencia, gráficas, ejemplo y errores de examen.</description>
     </item>
     <item>
+      <title>GCSE Physics: master electricity and circuits without losing formula marks</title>
+      <link>https://metodonebula.es/blog/gcse-physics-electricity-revision-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-physics-electricity-revision-en/</guid>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
+      <description>A complete GCSE Physics electricity guide: series, parallel, V=IR, power, graphs, a worked example and exam errors.</description>
+    </item>
+    <item>
       <title>Derivabilidad con parámetros en PAU: continuidad, derivadas laterales y tangentes sin saltos lógicos</title>
       <link>https://metodonebula.es/blog/pau-matematicas-derivabilidad-parametros-tangentes/</link>
       <guid>https://metodonebula.es/blog/pau-matematicas-derivabilidad-parametros-tangentes/</guid>
       <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
       <description>Resuelve derivabilidad con parámetros en Matemáticas II PAU: continuidad, derivadas laterales, funciones a trozos y rectas tangentes.</description>
-    </item>
-    <item>
-      <title>GCSE Chemistry: master equations and moles without the usual mistakes</title>
-      <link>https://metodonebula.es/blog/gcse-chemistry-equations-moles-revision-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-chemistry-equations-moles-revision-en/</guid>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Connect formulae, equations and moles in GCSE Chemistry with a reliable method, a complete example and exam practice.</description>
     </item>
     <item>
       <title>Química GCSE: domina ecuaciones y moles con una ruta que evita los errores típicos</title>
@@ -1282,11 +1289,11 @@
       <description>Aprende a conectar fórmulas, ecuaciones y moles en Química GCSE con un método estable, un ejemplo completo y práctica de examen.</description>
     </item>
     <item>
-      <title>GCSE Maths: an eight-week plan to improve at Foundation or Higher</title>
-      <link>https://metodonebula.es/blog/gcse-maths-revision-plan-foundation-higher-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-maths-revision-plan-foundation-higher-en/</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
-      <description>An eight-week GCSE Maths plan using diagnosis, spaced practice and purposeful mock papers for Foundation or Higher.</description>
+      <title>GCSE Chemistry: master equations and moles without the usual mistakes</title>
+      <link>https://metodonebula.es/blog/gcse-chemistry-equations-moles-revision-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-chemistry-equations-moles-revision-en/</guid>
+      <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Connect formulae, equations and moles in GCSE Chemistry with a reliable method, a complete example and exam practice.</description>
     </item>
     <item>
       <title>Matemáticas GCSE: el plan de 8 semanas para subir nota en nivel básico o avanzado</title>
@@ -1294,6 +1301,13 @@
       <guid>https://metodonebula.es/blog/gcse-maths-revision-plan-foundation-higher/</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
       <description>Un plan de 8 semanas para preparar Matemáticas GCSE con diagnóstico, práctica espaciada y simulacros útiles en nivel básico o avanzado.</description>
+    </item>
+    <item>
+      <title>GCSE Maths: an eight-week plan to improve at Foundation or Higher</title>
+      <link>https://metodonebula.es/blog/gcse-maths-revision-plan-foundation-higher-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-maths-revision-plan-foundation-higher-en/</guid>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+      <description>An eight-week GCSE Maths plan using diagnosis, spaced practice and purposeful mock papers for Foundation or Higher.</description>
     </item>
     <item>
       <title>Geometría métrica PAU: distancias, ángulos y posiciones relativas sin memorizar fórmulas sueltas</title>
@@ -1331,18 +1345,18 @@
       <description>Entiende las derivadas parciales y el gradiente con ejemplos: derivadas direccionales, curvas de nivel, plano tangente y ejercicios.</description>
     </item>
     <item>
-      <title>Polinomios y factorización en ESO: cómo encontrar raíces y simplificar sin probar al azar</title>
-      <link>https://metodonebula.es/blog/eso-matematicas-polinomios-factorizacion/</link>
-      <guid>https://metodonebula.es/blog/eso-matematicas-polinomios-factorizacion/</guid>
-      <pubDate>Sat, 05 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Aprende polinomios y factorización en ESO: factor común, identidades notables, Ruffini, raíces, teorema del resto y fracciones algebraicas.</description>
-    </item>
-    <item>
       <title>Problemas de optimización con derivadas: ejercicios resueltos</title>
       <link>https://metodonebula.es/blog/problemas-optimizacion-derivadas-ejercicios-resueltos/</link>
       <guid>https://metodonebula.es/blog/problemas-optimizacion-derivadas-ejercicios-resueltos/</guid>
       <pubDate>Sat, 05 Sep 2026 00:00:00 GMT</pubDate>
       <description>Aprende a modelizar problemas de máximos y mínimos, definir el dominio y comprobar extremos con ejercicios geométricos y económicos resueltos.</description>
+    </item>
+    <item>
+      <title>Polinomios y factorización en ESO: cómo encontrar raíces y simplificar sin probar al azar</title>
+      <link>https://metodonebula.es/blog/eso-matematicas-polinomios-factorizacion/</link>
+      <guid>https://metodonebula.es/blog/eso-matematicas-polinomios-factorizacion/</guid>
+      <pubDate>Sat, 05 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Aprende polinomios y factorización en ESO: factor común, identidades notables, Ruffini, raíces, teorema del resto y fracciones algebraicas.</description>
     </item>
     <item>
       <title>Derivación implícita: método y ejercicios resueltos</title>
@@ -1359,18 +1373,18 @@
       <description>Aprende integrales dobles paso a paso: dominios rectangulares, regiones generales, cambio de orden, áreas, volúmenes y ejercicios.</description>
     </item>
     <item>
-      <title>Energía mecánica en ESO: trabajo, potencia y conservación sin confundir fuerza con energía</title>
-      <link>https://metodonebula.es/blog/eso-fisica-quimica-energia-mecanica/</link>
-      <guid>https://metodonebula.es/blog/eso-fisica-quimica-energia-mecanica/</guid>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Entiende energía mecánica en ESO: trabajo, energía cinética, potencial, conservación, rozamiento, potencia y ejercicios resueltos.</description>
-    </item>
-    <item>
       <title>Estudio completo de una función paso a paso</title>
       <link>https://metodonebula.es/blog/estudio-completo-funcion-paso-a-paso/</link>
       <guid>https://metodonebula.es/blog/estudio-completo-funcion-paso-a-paso/</guid>
       <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
       <description>Aprende a estudiar una función: dominio, cortes, límites, asíntotas, monotonía, extremos, concavidad y representación gráfica.</description>
+    </item>
+    <item>
+      <title>Energía mecánica en ESO: trabajo, potencia y conservación sin confundir fuerza con energía</title>
+      <link>https://metodonebula.es/blog/eso-fisica-quimica-energia-mecanica/</link>
+      <guid>https://metodonebula.es/blog/eso-fisica-quimica-energia-mecanica/</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Entiende energía mecánica en ESO: trabajo, energía cinética, potencial, conservación, rozamiento, potencia y ejercicios resueltos.</description>
     </item>
     <item>
       <title>Máximos y mínimos de varias variables: guía y ejercicios</title>
@@ -1387,18 +1401,18 @@
       <description>Distingue continuidad y derivabilidad, clasifica discontinuidades y resuelve funciones a trozos, parámetros, esquinas y tangentes paso a paso.</description>
     </item>
     <item>
-      <title>GCSE Physics: motion graphs and stopping distance without mixing up gradient and area</title>
-      <link>https://metodonebula.es/blog/gcse-physics-motion-graphs-stopping-distance-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-physics-motion-graphs-stopping-distance-en/</guid>
-      <pubDate>Sat, 29 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Master GCSE distance-time and velocity-time graphs, acceleration, stopping distance, thinking distance and braking distance.</description>
-    </item>
-    <item>
       <title>Física GCSE: gráficas de movimiento y distancia de frenado sin confundir pendiente y área</title>
       <link>https://metodonebula.es/blog/gcse-physics-motion-graphs-stopping-distance/</link>
       <guid>https://metodonebula.es/blog/gcse-physics-motion-graphs-stopping-distance/</guid>
       <pubDate>Sat, 29 Aug 2026 00:00:00 GMT</pubDate>
       <description>Domina gráficas distancia-tiempo y velocidad-tiempo en Física GCSE, aceleración, distancia de detención, reacción y frenado.</description>
+    </item>
+    <item>
+      <title>GCSE Physics: motion graphs and stopping distance without mixing up gradient and area</title>
+      <link>https://metodonebula.es/blog/gcse-physics-motion-graphs-stopping-distance-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-physics-motion-graphs-stopping-distance-en/</guid>
+      <pubDate>Sat, 29 Aug 2026 00:00:00 GMT</pubDate>
+      <description>Master GCSE distance-time and velocity-time graphs, acceleration, stopping distance, thinking distance and braking distance.</description>
     </item>
     <item>
       <title>Tiro parabólico en Bachillerato: cómo separar movimientos y acertar con tiempo, altura y alcance</title>
@@ -1422,13 +1436,6 @@
       <description>Resuelve cantidad de movimiento, impulso y choques en Bachillerato: conservación vectorial, colisiones elásticas e inelásticas.</description>
     </item>
     <item>
-      <title>GCSE Chemistry: the periodic table and Groups 1, 7 and 0 without memorising facts</title>
-      <link>https://metodonebula.es/blog/gcse-chemistry-periodic-table-groups-trends-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-chemistry-periodic-table-groups-trends-en/</guid>
-      <pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Periodic table GCSE guide: Groups 1, 7 and 0, reactivity trends, electron structure, displacement and exam questions.</description>
-    </item>
-    <item>
       <title>Química GCSE: tabla periódica y grupos 1, 7 y 0 para predecir propiedades sin memorizar datos</title>
       <link>https://metodonebula.es/blog/gcse-chemistry-periodic-table-groups-trends/</link>
       <guid>https://metodonebula.es/blog/gcse-chemistry-periodic-table-groups-trends/</guid>
@@ -1441,6 +1448,13 @@
       <guid>https://metodonebula.es/blog/regla-lhopital-cuando-usarla-ejercicios/</guid>
       <pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate>
       <description>Aprende cuándo usar la regla de L'Hôpital, sus condiciones, cómo transformar indeterminaciones y ejercicios resueltos paso a paso.</description>
+    </item>
+    <item>
+      <title>GCSE Chemistry: the periodic table and Groups 1, 7 and 0 without memorising facts</title>
+      <link>https://metodonebula.es/blog/gcse-chemistry-periodic-table-groups-trends-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-chemistry-periodic-table-groups-trends-en/</guid>
+      <pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate>
+      <description>Periodic table GCSE guide: Groups 1, 7 and 0, reactivity trends, electron structure, displacement and exam questions.</description>
     </item>
     <item>
       <title>Gases ideales en Bachillerato: presión, volumen y temperatura con unidades que no sabotean el resultado</title>
@@ -1471,18 +1485,18 @@
       <description>Aprende cómo resolver límites e indeterminaciones con sustitución, factorización, conjugados, límites notables y ejercicios resueltos.</description>
     </item>
     <item>
-      <title>GCSE Maths: similarity and length, area and volume scale factors without mixing them up</title>
-      <link>https://metodonebula.es/blog/gcse-maths-similarity-area-volume-scale-factors-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-maths-similarity-area-volume-scale-factors-en/</guid>
-      <pubDate>Sun, 16 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Similarity and scale factors for GCSE: length, area and volume calculations, similar triangles, missing lengths and inverse questions.</description>
-    </item>
-    <item>
       <title>Matemáticas GCSE: semejanza y factores de escala de longitud, área y volumen sin mezclarlos</title>
       <link>https://metodonebula.es/blog/gcse-maths-similarity-area-volume-scale-factors/</link>
       <guid>https://metodonebula.es/blog/gcse-maths-similarity-area-volume-scale-factors/</guid>
       <pubDate>Sun, 16 Aug 2026 00:00:00 GMT</pubDate>
       <description>Domina semejanza GCSE: factores de escala lineal, de área y volumen, triángulos semejantes, longitudes y problemas inversos.</description>
+    </item>
+    <item>
+      <title>GCSE Maths: similarity and length, area and volume scale factors without mixing them up</title>
+      <link>https://metodonebula.es/blog/gcse-maths-similarity-area-volume-scale-factors-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-maths-similarity-area-volume-scale-factors-en/</guid>
+      <pubDate>Sun, 16 Aug 2026 00:00:00 GMT</pubDate>
+      <description>Similarity and scale factors for GCSE: length, area and volume calculations, similar triangles, missing lengths and inverse questions.</description>
     </item>
     <item>
       <title>Integrales impropias: convergencia y ejercicios resueltos</title>
@@ -1506,18 +1520,18 @@
       <description>Teorema fundamental del cálculo explicado con fórmula, ejemplos y ejercicios. Aprende a derivar integrales y calcular integrales definidas paso a paso.</description>
     </item>
     <item>
-      <title>Integración por sustitución: cambio de variable y ejercicios</title>
-      <link>https://metodonebula.es/blog/integracion-por-sustitucion-cambio-variable-ejercicios/</link>
-      <guid>https://metodonebula.es/blog/integracion-por-sustitucion-cambio-variable-ejercicios/</guid>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Aprende integración por sustitución con cambio de variable. Identifica cuándo usarla, elige u, transforma dx y resuelve ejercicios paso a paso.</description>
-    </item>
-    <item>
       <title>MRU en ESO: movimiento rectilíneo uniforme con fórmulas y ejercicios</title>
       <link>https://metodonebula.es/blog/mru-eso-movimiento-rectilineo-uniforme-ejercicios/</link>
       <guid>https://metodonebula.es/blog/mru-eso-movimiento-rectilineo-uniforme-ejercicios/</guid>
       <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
       <description>Aprende MRU en ESO con fórmulas, posición, velocidad, tiempo, gráficas y ejercicios resueltos paso a paso.</description>
+    </item>
+    <item>
+      <title>Integración por sustitución: cambio de variable y ejercicios</title>
+      <link>https://metodonebula.es/blog/integracion-por-sustitucion-cambio-variable-ejercicios/</link>
+      <guid>https://metodonebula.es/blog/integracion-por-sustitucion-cambio-variable-ejercicios/</guid>
+      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
+      <description>Aprende integración por sustitución con cambio de variable. Identifica cuándo usarla, elige u, transforma dx y resuelve ejercicios paso a paso.</description>
     </item>
     <item>
       <title>Potencias y radicales en ESO: simplifica con exponentes sin perder signos ni condiciones</title>
@@ -1562,18 +1576,18 @@
       <description>Fórmula de integración por partes explicada paso a paso: cómo elegir u y dv, cuándo usarla, ejemplos resueltos e integrales definidas.</description>
     </item>
     <item>
-      <title>Reacciones químicas en ESO: ajusta ecuaciones y conserva átomos sin cambiar las fórmulas</title>
-      <link>https://metodonebula.es/blog/eso-fisica-quimica-reacciones-ajuste-conservacion/</link>
-      <guid>https://metodonebula.es/blog/eso-fisica-quimica-reacciones-ajuste-conservacion/</guid>
-      <pubDate>Mon, 03 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Aprende reacciones químicas en ESO: evidencias, ecuaciones, ajuste por tanteo, conservación de masa, tipos y cálculos sencillos.</description>
-    </item>
-    <item>
       <title>Integrales de funciones racionales y fracciones parciales</title>
       <link>https://metodonebula.es/blog/integrales-funciones-racionales-fracciones-parciales/</link>
       <guid>https://metodonebula.es/blog/integrales-funciones-racionales-fracciones-parciales/</guid>
       <pubDate>Mon, 03 Aug 2026 00:00:00 GMT</pubDate>
       <description>Aprende a integrar cocientes de polinomios: división, factorización, fracciones parciales y ejercicios resueltos de dificultad progresiva.</description>
+    </item>
+    <item>
+      <title>Reacciones químicas en ESO: ajusta ecuaciones y conserva átomos sin cambiar las fórmulas</title>
+      <link>https://metodonebula.es/blog/eso-fisica-quimica-reacciones-ajuste-conservacion/</link>
+      <guid>https://metodonebula.es/blog/eso-fisica-quimica-reacciones-ajuste-conservacion/</guid>
+      <pubDate>Mon, 03 Aug 2026 00:00:00 GMT</pubDate>
+      <description>Aprende reacciones químicas en ESO: evidencias, ecuaciones, ajuste por tanteo, conservación de masa, tipos y cálculos sencillos.</description>
     </item>
     <item>
       <title>Métodos de integración: cómo elegir la técnica adecuada</title>
@@ -1583,13 +1597,6 @@
       <description>Aprende a reconocer qué método de integración conviene usar, con un árbol de decisión, ejemplos resueltos y comprobaciones por derivación.</description>
     </item>
     <item>
-      <title>GCSE Magnetism: How to Understand Motors, Generators and Induction Without Memorising Diagrams</title>
-      <link>https://metodonebula.es/blog/gcse-physics-magnetism-motors-generators-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-physics-magnetism-motors-generators-en/</guid>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-      <description>Master GCSE magnetism: fields, forces on conductors, motors, induction, generators, transformers and exam questions.</description>
-    </item>
-    <item>
       <title>Magnetismo GCSE: cómo entender motores, generadores e inducción sin memorizar dibujos</title>
       <link>https://metodonebula.es/blog/gcse-physics-magnetism-motors-generators/</link>
       <guid>https://metodonebula.es/blog/gcse-physics-magnetism-motors-generators/</guid>
@@ -1597,11 +1604,11 @@
       <description>Domina magnetismo GCSE: campos, fuerza sobre conductores, motores, inducción, generadores, transformadores y preguntas de examen.</description>
     </item>
     <item>
-      <title>GCSE Energy Changes: Reaction Profiles, Bonds and Calorimetry Explained Precisely</title>
-      <link>https://metodonebula.es/blog/gcse-chemistry-energy-changes-reaction-profiles-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-chemistry-energy-changes-reaction-profiles-en/</guid>
-      <pubDate>Mon, 27 Jul 2026 00:00:00 GMT</pubDate>
-      <description>Learn GCSE energy changes: exothermic and endothermic reactions, profiles, activation energy, bond energies and calorimetry.</description>
+      <title>GCSE Magnetism: How to Understand Motors, Generators and Induction Without Memorising Diagrams</title>
+      <link>https://metodonebula.es/blog/gcse-physics-magnetism-motors-generators-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-physics-magnetism-motors-generators-en/</guid>
+      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Master GCSE magnetism: fields, forces on conductors, motors, induction, generators, transformers and exam questions.</description>
     </item>
     <item>
       <title>Cambios energéticos GCSE: perfiles de reacción, enlaces y calorimetría explicados con rigor</title>
@@ -1611,11 +1618,11 @@
       <description>Aprende cambios energéticos GCSE: reacciones exotérmicas y endotérmicas, perfiles, energía de activación, enlaces y calorimetría.</description>
     </item>
     <item>
-      <title>GCSE Circle Theorems: How to Recognise the Diagram and Justify Every Angle</title>
-      <link>https://metodonebula.es/blog/gcse-maths-circle-theorems-proof-en/</link>
-      <guid>https://metodonebula.es/blog/gcse-maths-circle-theorems-proof-en/</guid>
-      <pubDate>Sat, 25 Jul 2026 00:00:00 GMT</pubDate>
-      <description>Circle theorems GCSE explained: angle rules, proofs, tangents, cyclic quadrilaterals and exam-style questions with reasons.</description>
+      <title>GCSE Energy Changes: Reaction Profiles, Bonds and Calorimetry Explained Precisely</title>
+      <link>https://metodonebula.es/blog/gcse-chemistry-energy-changes-reaction-profiles-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-chemistry-energy-changes-reaction-profiles-en/</guid>
+      <pubDate>Mon, 27 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Learn GCSE energy changes: exothermic and endothermic reactions, profiles, activation energy, bond energies and calorimetry.</description>
     </item>
     <item>
       <title>Teoremas de la circunferencia GCSE: cómo reconocer la figura y justificar cada ángulo</title>
@@ -1623,6 +1630,13 @@
       <guid>https://metodonebula.es/blog/gcse-maths-circle-theorems-proof/</guid>
       <pubDate>Sat, 25 Jul 2026 00:00:00 GMT</pubDate>
       <description>Domina los teoremas de la circunferencia GCSE: ángulo central, mismo segmento, diámetro, tangentes, cuadriláteros cíclicos y pruebas.</description>
+    </item>
+    <item>
+      <title>GCSE Circle Theorems: How to Recognise the Diagram and Justify Every Angle</title>
+      <link>https://metodonebula.es/blog/gcse-maths-circle-theorems-proof-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-maths-circle-theorems-proof-en/</guid>
+      <pubDate>Sat, 25 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Circle theorems GCSE explained: angle rules, proofs, tangents, cyclic quadrilaterals and exam-style questions with reasons.</description>
     </item>
     <item>
       <title>Campo eléctrico en PAU: cómo dominar potencial, trabajo y condensadores sin perder los signos</title>
@@ -1709,18 +1723,18 @@
       <description>Regresión lineal o ANOVA: aprende cuándo usar cada método, qué variable necesitas y cómo interpretar coeficientes, medias y F.</description>
     </item>
     <item>
-      <title>Fracciones en ESO: el método para operar, simplificar y resolver problemas sin perder el sentido</title>
-      <link>https://metodonebula.es/blog/eso-matematicas-fracciones-operaciones-problemas/</link>
-      <guid>https://metodonebula.es/blog/eso-matematicas-fracciones-operaciones-problemas/</guid>
-      <pubDate>Fri, 10 Jul 2026 00:00:00 GMT</pubDate>
-      <description>Domina fracciones en ESO: equivalencia, suma, resta, multiplicación, división, operaciones combinadas y problemas contextualizados.</description>
-    </item>
-    <item>
       <title>p-valor, intervalo de confianza y tamaño del efecto explicados con un mismo ejemplo</title>
       <link>https://metodonebula.es/blog/p-valor-intervalo-confianza-tamano-efecto-ejemplo/</link>
       <guid>https://metodonebula.es/blog/p-valor-intervalo-confianza-tamano-efecto-ejemplo/</guid>
       <pubDate>Fri, 10 Jul 2026 00:00:00 GMT</pubDate>
       <description>Explicación clara de p-valor, intervalo de confianza y tamaño del efecto usando un mismo ejemplo aplicado a Psicología y Estadística.</description>
+    </item>
+    <item>
+      <title>Fracciones en ESO: el método para operar, simplificar y resolver problemas sin perder el sentido</title>
+      <link>https://metodonebula.es/blog/eso-matematicas-fracciones-operaciones-problemas/</link>
+      <guid>https://metodonebula.es/blog/eso-matematicas-fracciones-operaciones-problemas/</guid>
+      <pubDate>Fri, 10 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Domina fracciones en ESO: equivalencia, suma, resta, multiplicación, división, operaciones combinadas y problemas contextualizados.</description>
     </item>
     <item>
       <title>Qué prueba estadística utilizar: guía para elegir el test correcto</title>
@@ -1884,25 +1898,11 @@
       <description>Una ruta de seis meses para entrar en tecnología con fundamentos, proyecto propio, portfolio y entrevistas preparadas.</description>
     </item>
     <item>
-      <title>Física · PAU 2026 · Andalucía — examen resuelto</title>
-      <link>https://metodonebula.es/blog/fisica-pau-2026-andalucia/</link>
-      <guid>https://metodonebula.es/blog/fisica-pau-2026-andalucia/</guid>
+      <title>Python y SQL para empezar en datos: qué aprender primero</title>
+      <link>https://metodonebula.es/blog/python-y-sql-para-empezar-en-datos/</link>
+      <guid>https://metodonebula.es/blog/python-y-sql-para-empezar-en-datos/</guid>
       <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
-      <description>Examen de Física de Andalucía 2026 resuelto paso a paso para 2.º de Bachillerato.</description>
-    </item>
-    <item>
-      <title>Física · PAU 2026 · Cantabria — examen resuelto</title>
-      <link>https://metodonebula.es/blog/fisica-pau-2026-cantabria/</link>
-      <guid>https://metodonebula.es/blog/fisica-pau-2026-cantabria/</guid>
-      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
-      <description>Examen de Física de Cantabria 2026 resuelto paso a paso para 2.º de Bachillerato.</description>
-    </item>
-    <item>
-      <title>Física · PAU 2026 · Madrid — examen resuelto</title>
-      <link>https://metodonebula.es/blog/fisica-pau-2026-madrid/</link>
-      <guid>https://metodonebula.es/blog/fisica-pau-2026-madrid/</guid>
-      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
-      <description>Examen de Física de Madrid 2026 resuelto paso a paso para 2.º de Bachillerato.</description>
+      <description>Una ruta inicial para estudiar programación y datos sin saltar entre cursos: SQL, Python, fundamentos y un proyecto pequeño.</description>
     </item>
     <item>
       <title>Matemáticas Aplicadas a las CCSS II · PAU 2026 · Andalucía — examen resuelto</title>
@@ -1947,11 +1947,25 @@
       <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de Madrid 2026, con procedimientos completos.</description>
     </item>
     <item>
-      <title>Python y SQL para empezar en datos: qué aprender primero</title>
-      <link>https://metodonebula.es/blog/python-y-sql-para-empezar-en-datos/</link>
-      <guid>https://metodonebula.es/blog/python-y-sql-para-empezar-en-datos/</guid>
+      <title>Física · PAU 2026 · Andalucía — examen resuelto</title>
+      <link>https://metodonebula.es/blog/fisica-pau-2026-andalucia/</link>
+      <guid>https://metodonebula.es/blog/fisica-pau-2026-andalucia/</guid>
       <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
-      <description>Una ruta inicial para estudiar programación y datos sin saltar entre cursos: SQL, Python, fundamentos y un proyecto pequeño.</description>
+      <description>Examen de Física de Andalucía 2026 resuelto paso a paso para 2.º de Bachillerato.</description>
+    </item>
+    <item>
+      <title>Física · PAU 2026 · Cantabria — examen resuelto</title>
+      <link>https://metodonebula.es/blog/fisica-pau-2026-cantabria/</link>
+      <guid>https://metodonebula.es/blog/fisica-pau-2026-cantabria/</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
+      <description>Examen de Física de Cantabria 2026 resuelto paso a paso para 2.º de Bachillerato.</description>
+    </item>
+    <item>
+      <title>Física · PAU 2026 · Madrid — examen resuelto</title>
+      <link>https://metodonebula.es/blog/fisica-pau-2026-madrid/</link>
+      <guid>https://metodonebula.es/blog/fisica-pau-2026-madrid/</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
+      <description>Examen de Física de Madrid 2026 resuelto paso a paso para 2.º de Bachillerato.</description>
     </item>
     <item>
       <title>Estadística desde cero: cómo elegir un contraste sin aplicar recetas</title>
@@ -2024,6 +2038,27 @@
       <description>Examen de Matemáticas II de la PAU 2025 de Andalucía resuelto paso a paso, con todas las opciones desarrolladas.</description>
     </item>
     <item>
+      <title>Matemáticas Aplicadas a las CCSS II · PAU 2025 · Comunidad Valenciana · Extraordinaria — examen resuelto</title>
+      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2025-comunidad-valenciana-extraordinaria/</link>
+      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2025-comunidad-valenciana-extraordinaria/</guid>
+      <pubDate>Sun, 01 Jun 2025 00:00:00 GMT</pubDate>
+      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de Comunidad Valenciana 2025, con procedimientos completos.</description>
+    </item>
+    <item>
+      <title>Matemáticas Aplicadas a las CCSS II · PAU 2025 · Madrid — examen resuelto</title>
+      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2025-madrid/</link>
+      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2025-madrid/</guid>
+      <pubDate>Sun, 01 Jun 2025 00:00:00 GMT</pubDate>
+      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de Madrid 2025, con procedimientos completos.</description>
+    </item>
+    <item>
+      <title>Matemáticas Aplicadas a las CCSS II · PAU 2025 · Murcia — examen resuelto</title>
+      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2025-murcia/</link>
+      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2025-murcia/</guid>
+      <pubDate>Sun, 01 Jun 2025 00:00:00 GMT</pubDate>
+      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de Murcia 2025, con procedimientos completos.</description>
+    </item>
+    <item>
       <title>Física · PAU 2025 · Extraordinaria · Andalucía — examen resuelto</title>
       <link>https://metodonebula.es/blog/fisica-pau-2025-andalucia-extraordinaria/</link>
       <guid>https://metodonebula.es/blog/fisica-pau-2025-andalucia-extraordinaria/</guid>
@@ -2045,25 +2080,25 @@
       <description>Examen de Física de Madrid 2025 resuelto paso a paso para 2.º de Bachillerato.</description>
     </item>
     <item>
-      <title>Matemáticas Aplicadas a las CCSS II · PAU 2025 · Comunidad Valenciana · Extraordinaria — examen resuelto</title>
-      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2025-comunidad-valenciana-extraordinaria/</link>
-      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2025-comunidad-valenciana-extraordinaria/</guid>
-      <pubDate>Sun, 01 Jun 2025 00:00:00 GMT</pubDate>
-      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de Comunidad Valenciana 2025, con procedimientos completos.</description>
+      <title>Matemáticas Aplicadas a las CCSS II · PAU 2024 · Comunidad Valenciana — examen resuelto</title>
+      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2024-comunidad-valenciana/</link>
+      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2024-comunidad-valenciana/</guid>
+      <pubDate>Sat, 01 Jun 2024 00:00:00 GMT</pubDate>
+      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de Comunidad Valenciana 2024, con procedimientos completos.</description>
     </item>
     <item>
-      <title>Matemáticas Aplicadas a las CCSS II · PAU 2025 · Madrid — examen resuelto</title>
-      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2025-madrid/</link>
-      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2025-madrid/</guid>
-      <pubDate>Sun, 01 Jun 2025 00:00:00 GMT</pubDate>
-      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de Madrid 2025, con procedimientos completos.</description>
+      <title>Matemáticas Aplicadas a las CCSS II · PAU 2024 · Navarra — examen resuelto</title>
+      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2024-navarra/</link>
+      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2024-navarra/</guid>
+      <pubDate>Sat, 01 Jun 2024 00:00:00 GMT</pubDate>
+      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de Navarra 2024, con procedimientos completos.</description>
     </item>
     <item>
-      <title>Matemáticas Aplicadas a las CCSS II · PAU 2025 · Murcia — examen resuelto</title>
-      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2025-murcia/</link>
-      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2025-murcia/</guid>
-      <pubDate>Sun, 01 Jun 2025 00:00:00 GMT</pubDate>
-      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de Murcia 2025, con procedimientos completos.</description>
+      <title>Matemáticas Aplicadas a las CCSS II · PAU 2024 · País Vasco — examen resuelto</title>
+      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2024-pais-vasco/</link>
+      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2024-pais-vasco/</guid>
+      <pubDate>Sat, 01 Jun 2024 00:00:00 GMT</pubDate>
+      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de País Vasco 2024, con procedimientos completos.</description>
     </item>
     <item>
       <title>Física · PAU 2024 · Modelo A · Andalucía — examen resuelto</title>
@@ -2094,25 +2129,11 @@
       <description>Examen de Física de Murcia 2024 resuelto paso a paso para 2.º de Bachillerato.</description>
     </item>
     <item>
-      <title>Matemáticas Aplicadas a las CCSS II · PAU 2024 · Comunidad Valenciana — examen resuelto</title>
-      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2024-comunidad-valenciana/</link>
-      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2024-comunidad-valenciana/</guid>
-      <pubDate>Sat, 01 Jun 2024 00:00:00 GMT</pubDate>
-      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de Comunidad Valenciana 2024, con procedimientos completos.</description>
-    </item>
-    <item>
-      <title>Matemáticas Aplicadas a las CCSS II · PAU 2024 · Navarra — examen resuelto</title>
-      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2024-navarra/</link>
-      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2024-navarra/</guid>
-      <pubDate>Sat, 01 Jun 2024 00:00:00 GMT</pubDate>
-      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de Navarra 2024, con procedimientos completos.</description>
-    </item>
-    <item>
-      <title>Matemáticas Aplicadas a las CCSS II · PAU 2024 · País Vasco — examen resuelto</title>
-      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2024-pais-vasco/</link>
-      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2024-pais-vasco/</guid>
-      <pubDate>Sat, 01 Jun 2024 00:00:00 GMT</pubDate>
-      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de País Vasco 2024, con procedimientos completos.</description>
+      <title>Matemáticas Aplicadas a las CCSS II · PAU 2023 · Comunidad Valenciana — examen resuelto</title>
+      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2023-comunidad-valenciana/</link>
+      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2023-comunidad-valenciana/</guid>
+      <pubDate>Thu, 01 Jun 2023 00:00:00 GMT</pubDate>
+      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de Comunidad Valenciana 2023, con procedimientos completos.</description>
     </item>
     <item>
       <title>Física · PAU 2023 · Cantabria — examen resuelto</title>
@@ -2136,11 +2157,11 @@
       <description>Examen de Física de Madrid 2023 resuelto paso a paso para 2.º de Bachillerato.</description>
     </item>
     <item>
-      <title>Matemáticas Aplicadas a las CCSS II · PAU 2023 · Comunidad Valenciana — examen resuelto</title>
-      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2023-comunidad-valenciana/</link>
-      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2023-comunidad-valenciana/</guid>
-      <pubDate>Thu, 01 Jun 2023 00:00:00 GMT</pubDate>
-      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de Comunidad Valenciana 2023, con procedimientos completos.</description>
+      <title>Matemáticas Aplicadas a las CCSS II · PAU 2022 · País Vasco — examen resuelto</title>
+      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2022-pais-vasco/</link>
+      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2022-pais-vasco/</guid>
+      <pubDate>Wed, 01 Jun 2022 00:00:00 GMT</pubDate>
+      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de País Vasco 2022, con procedimientos completos.</description>
     </item>
     <item>
       <title>Física · PAU 2022 · Julio · Comunidad Valenciana — examen resuelto</title>
@@ -2162,12 +2183,5 @@
       <guid>https://metodonebula.es/blog/fisica-pau-2022-madrid/</guid>
       <pubDate>Wed, 01 Jun 2022 00:00:00 GMT</pubDate>
       <description>Examen de Física de Madrid 2022 resuelto paso a paso para 2.º de Bachillerato.</description>
-    </item>
-    <item>
-      <title>Matemáticas Aplicadas a las CCSS II · PAU 2022 · País Vasco — examen resuelto</title>
-      <link>https://metodonebula.es/blog/matematicas-ccss-pau-2022-pais-vasco/</link>
-      <guid>https://metodonebula.es/blog/matematicas-ccss-pau-2022-pais-vasco/</guid>
-      <pubDate>Wed, 01 Jun 2022 00:00:00 GMT</pubDate>
-      <description>Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de País Vasco 2022, con procedimientos completos.</description>
     </item>
 </channel></rss>

@@ -488,47 +488,47 @@
     },
     {
       "path": "/clases-particulares/programacion-universidad/",
-      "title": "Clases particulares de Programación desde cero | Método Nebula",
-      "description": "Clases de programación desde cero para ESO, Bachillerato, FP, Universidad, Python, SQL, fundamentos, proyectos y asignaturas de informática.",
-      "h1": "Clases particulares de Programación desde cero",
-      "audience": "Para alumnos de ESO, Bachillerato, FP o Universidad que se atascan al pasar de ver ejemplos a escribir código propio, depurar errores y explicar decisiones técnicas.",
+      "title": "Clases de Programación universitaria: C++, Python y fundamentos | Método Nebula",
+      "description": "Clases de programación para Universidad: C++, Python, algoritmos, estructuras de datos, depuración, prácticas de Ingeniería e Informática.",
+      "h1": "Clases de Programación universitaria: C++, Python y fundamentos",
+      "audience": "Para alumnos universitarios de Ingeniería, Física, Informática o asignaturas cuantitativas que necesitan pasar de ver ejemplos a escribir, depurar y justificar código propio.",
       "problems": [
-        "Copiar código sin entender el flujo.",
-        "Bloquearse ante errores de compilación o ejecución.",
-        "No saber dividir un problema en funciones.",
-        "Llegar a prácticas sin hábito de depuración."
+        "Copiar código sin entender el flujo ni las estructuras de datos.",
+        "Bloquearse ante errores de compilación, enlazado o ejecución en C++.",
+        "No saber dividir un problema físico o algorítmico en funciones y datos.",
+        "Llegar a prácticas sin hábito de depuración ni pruebas."
       ],
       "topics": [
+        "C++: funciones, referencias, `std::vector`, ficheros y compilación",
+        "Algoritmos, complejidad y estructuras de datos",
+        "Programación numérica para Física e Ingeniería",
         "Python y fundamentos",
-        "SQL",
-        "Estructuras de datos",
-        "APIs y Git",
-        "Proyectos pequeños completos",
-        "Preparación de entrevistas básicas"
+        "SQL y tratamiento de datos",
+        "Prácticas, proyectos y depuración guiada"
       ],
       "method": [
-        "Diagnóstico de nivel y lenguaje.",
-        "Problemas pequeños con feedback inmediato.",
-        "Lectura de errores y depuración guiada.",
-        "Refactorización para mejorar claridad.",
-        "Proyecto o práctica defendible por el alumno."
+        "Diagnóstico del lenguaje, compilador y enunciado de la asignatura.",
+        "Problemas pequeños antes de integrar una práctica completa.",
+        "Lectura de errores de compilación, ejecución y resultados numéricos.",
+        "Pruebas con casos límite y refactorización para mejorar claridad.",
+        "Práctica defendible y explicada por el alumno."
       ],
-      "profile": "La programación se trabaja como pensamiento estructurado, no como colección de sintaxis.",
-      "differentiator": "Se trabaja leyendo errores, separando problemas en piezas pequeñas y justificando decisiones. La línea tecnológica se presenta como itinerario propio, no mezclada con las clases académicas principales.",
-      "studentInput": "Lenguaje, entorno, enunciado de práctica, errores reproducibles y objetivo: aprobar asignatura, construir base o preparar una transición profesional.",
-      "reasonableOutcomes": "Más autonomía para escribir, depurar y explicar código sencillo. En perfiles profesionales, una ruta técnica realista y un proyecto defendible si el alcance lo permite.",
-      "nextStep": "Solicitar diagnóstico con lenguaje, nivel actual, práctica o proyecto y objetivo concreto.",
+      "profile": "La programación se trabaja como razonamiento estructurado: modelo, algoritmo, casos de prueba y explicación del resultado, no como colección de sintaxis.",
+      "differentiator": "Se trabaja leyendo errores, separando problemas en piezas pequeñas y justificando decisiones. En C++ se conecta el código con la práctica de Álgebra, Física, Métodos Numéricos o Informática del alumno.",
+      "studentInput": "Lenguaje, compilador o entorno, enunciado de práctica, errores reproducibles, código propio y objetivo: aprobar asignatura, construir base o preparar una transición profesional.",
+      "reasonableOutcomes": "Más autonomía para escribir, compilar, depurar y explicar código universitario. En prácticas de Ingeniería, una mejor conexión entre el modelo, el algoritmo y sus resultados.",
+      "nextStep": "Solicitar diagnóstico con lenguaje, grado, nivel actual, práctica o proyecto y objetivo concreto.",
       "faq": [
         {
-          "q": "¿Puedo empezar sin base?",
-          "a": "Sí. Se empieza por variables, control de flujo, funciones y lectura de errores."
+          "q": "¿Puedo empezar sin base en C++?",
+          "a": "Sí. Se empieza por variables, control de flujo, funciones, compilación y lectura de errores antes de abordar punteros, clases o prácticas largas."
         },
         {
-          "q": "¿Preparáis prácticas o proyectos?",
-          "a": "Se explica el enfoque y se revisan dudas, pero no se entrega trabajo que deba realizar el alumno."
+          "q": "¿Ayudáis con prácticas de C++ para Ingeniería?",
+          "a": "Sí: se explica el enfoque, se depura código propio y se revisan pruebas y resultados, pero no se entrega trabajo que deba realizar el alumno."
         }
       ],
-      "relatedPosts": ["python-y-sql-para-empezar-en-datos", "transicion-al-sector-it-en-6-meses"],
+      "relatedPosts": ["cpp-rk4-oscilador-amortiguado-ingenieria", "cpp-eliminacion-gauss-pivoteo-circuitos-estructuras", "cpp-integracion-numerica-trapecio-simpson-datos-experimentales", "python-y-sql-para-empezar-en-datos"],
       "priority": "0.7"
     },
     {

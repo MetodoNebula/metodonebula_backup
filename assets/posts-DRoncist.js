@@ -273,7 +273,7 @@ updated: 2026-11-30
 description: "Cómo estudiar Álgebra Lineal en la universidad: orden de temas, matrices, rango, espacios vectoriales, diagonalización y errores de examen."
 tag: Álgebra Lineal
 category: Matemáticas universitarias
-relatedService: /clases-particulares/algebra-lineal-universidad/
+relatedService: /clases-particulares/ingenieria/
 relatedPosts: matrices-determinantes-sistemas-ecuaciones-guia,como-estudiar-matematicas-sin-memorizar,como-aprobar-calculo-i-ingenieria-seis-semanas
 image: /favicon.svg
 ---
@@ -4282,7 +4282,7 @@ updated: 2026-11-05
 description: Plan de seis semanas para aprobar Cálculo I en Ingeniería: límites, derivadas, integrales, práctica y simulacros de examen.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/ingenieria/
 relatedPosts: examen-calculo-1-ingenieria-simulacro-resuelto,como-resolver-limites-indeterminaciones-ejercicios,metodos-de-integracion-como-elegir
 image: /favicon.svg
 ---
@@ -4993,14 +4993,14 @@ La señal de que avanzas no es que el examen “te suene”. Es que puedes decid
 
 Para planificar la preparación general, consulta [cómo organizar la Selectividad con un calendario](/blog/preparar-selectividad-con-calendario/). Si necesitas convertir tus modelos de PAU en un plan de trabajo y corrección adaptado a tu punto de partida, revisa las [clases particulares para Selectividad y PAU](/clases-particulares/selectividad/) o [cuéntanos tu caso](/contacto/).
 `,F=`---
-title: Cómo resolver límites: indeterminaciones y ejercicios
-seoTitle: "Cómo resolver límites: indeterminaciones y ejercicios"
+title: Indeterminaciones: tipos y cómo resolver cada una
+seoTitle: "Indeterminaciones: los 7 tipos y cómo resolver cada una (tabla)"
 date: 2026-08-17
-updated: 2026-11-09
-description: Aprende cómo resolver límites e indeterminaciones con sustitución, factorización, conjugados, límites notables y ejercicios resueltos.
+updated: 2026-11-30
+description: Identifica los siete tipos de indeterminación y elige la técnica correcta con una tabla práctica y ejercicios resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: limites-trigonometricos-ejercicios-resueltos,regla-lhopital-cuando-usarla-ejercicios,continuidad-derivabilidad-diferencias-problemas
 image: /favicon.svg
 ---
@@ -5958,11 +5958,11 @@ Un control rápido es sumar los saldos deudores y acreedores de un balance de co
 
 Practica cada operación explicando qué cambia antes de escribirla. Si quieres reforzar las asignaturas cuantitativas de ADE y Economía con ejercicios de tu universidad, consulta las [clases particulares de Economía y ADE](/clases-particulares/economia-ade/) y la guía de [cómo estudiar matemáticas con sentido económico](/blog/economia-ade-matematicas-sin-perderse/).
 `,G=`---
-title: Continuidad y derivabilidad: diferencias y problemas
-seoTitle: "Continuidad y derivabilidad: diferencias y ejercicios"
+title: Continuidad y derivabilidad: diferencias, teoremas y errores
+seoTitle: "Continuidad y derivabilidad: diferencias, teoremas y errores típicos"
 date: 2026-08-31
-updated: 2026-10-29
-description: Distingue continuidad y derivabilidad, clasifica discontinuidades y resuelve funciones a trozos, parámetros, esquinas y tangentes paso a paso.
+updated: 2026-11-30
+description: Distingue continuidad y derivabilidad, aplica sus teoremas y evita errores en funciones a trozos con problemas resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
@@ -6674,7 +6674,7 @@ updated: "2026-11-30"
 description: "Calcula integrales en C++ con trapecio y Simpson, interpreta el error y usa datos experimentales no uniformes para trabajo, carga o energía."
 tag: "C++"
 category: "Matemáticas universitarias"
-relatedService: "/clases-particulares/calculo-universitario/"
+relatedService: "/clases-particulares/ingenieria/"
 relatedPosts: "integracion-por-partes-formula-ejercicios-resueltos,integrales-impropias-convergencia-ejercicios,matlab-fzero-integral-trapz-ingenieria"
 image: "/favicon.svg"
 ---
@@ -6788,7 +6788,7 @@ updated: "2026-11-30"
 description: "Implementa Runge-Kutta de orden 4 en C++ para un oscilador masa-muelle amortiguado: estado, paso temporal, energía, CSV y comprobaciones físicas."
 tag: "C++"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedService: "/clases-particulares/ingenieria/"
 relatedPosts: "oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria,matlab-ode45-oscilador-amortiguado-ingenieria,circuitos-rlc-fasores-resonancia-ingenieria"
 image: "/favicon.svg"
 ---
@@ -8806,7 +8806,7 @@ updated: "2026-11-10"
 description: "Diagonalización de matrices explicada con autovalores, autovectores, multiplicidad, matriz P, matriz D y comprobaciones."
 tag: "Álgebra Lineal"
 category: "Matemáticas universitarias"
-relatedService: "/clases-particulares/algebra-lineal-universidad/"
+relatedService: "/clases-particulares/ingenieria/"
 relatedPosts: "algebra-lineal-nucleo-imagen-rango-ejercicios,algebra-lineal-universidad-que-estudiar-primero-errores,matrices-determinantes-sistemas-ecuaciones-guia"
 image: "/favicon.svg"
 ---
@@ -9380,7 +9380,7 @@ updated: 2026-06-17
 description: Aprende a identificar el método correcto en ecuaciones diferenciales: separables, lineales, exactas y de segundo orden con ejemplos.
 tag: Ecuaciones diferenciales
 category: Matemáticas universitarias
-relatedService: /clases-particulares/calculo-universitario/
+relatedService: /clases-particulares/ingenieria/
 relatedPosts: como-aprobar-calculo-i-ingenieria-seis-semanas,derivadas-integrales-universitarias-prueba-nivel-ejercicios-resueltos,como-estudiar-matematicas-sin-memorizar
 image: /favicon.svg
 ---
@@ -9866,7 +9866,7 @@ updated: 2026-11-24
 description: Guía para preparar Electromagnetismo universitario en Física e Ingeniería: campo eléctrico, potencial, Gauss, circuitos, campo magnético e inducción.
 tag: Electromagnetismo
 category: Física y Química
-relatedService: /clases-particulares/fisica-ingenieria/
+relatedService: /clases-particulares/ingenieria/
 relatedPosts: pau-fisica-electromagnetismo-estudiar,diagramas-cuerpo-libre-metodo-errores-frecuentes,como-aprobar-calculo-i-ingenieria-seis-semanas
 image: /favicon.svg
 ---
@@ -27017,11 +27017,11 @@ IB courses and assessment arrangements can differ by subject, level and session.
 
 For individual tuition and an explanation of the relevant Campus route, visit [GCSE and IB support](/clases-particulares/gcse-ib/) or [explore the virtual Campus](/campus/). Bring the subject, level, upcoming assessment date and one recent piece of work: that is enough to begin with a specific diagnosis.
 `,kn=`---
-title: Integración por partes: fórmula y ejercicios resueltos
-seoTitle: "Integración por partes: fórmula, elegir u y dv y ejercicios resueltos"
+title: Integración por partes: regla ALPES y ejercicios resueltos
+seoTitle: "Fórmula de integración por partes: regla ALPES y 10 ejercicios resueltos"
 date: 2026-08-06
 updated: 2026-11-30
-description: Fórmula de integración por partes explicada paso a paso: cómo elegir u y dv, cuándo usarla, ejercicios resueltos e integrales definidas.
+description: Domina la fórmula de integración por partes y la regla ALPES para elegir u y dv con diez ejercicios resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
@@ -27033,7 +27033,23 @@ La integración por partes transforma una integral \\(\\int u\\,dv\\) en \\(uv-\
 
 La fórmula no decide por sí sola qué parte será \\(u\\) y cuál \\(dv\\). Esa elección es el centro del método: la nueva integral debe ser más sencilla que la original o formar con ella una ecuación que podamos despejar.
 
-> **Respuesta directa.** La fórmula es \\(\\int u\\,dv=uv-\\int v\\,du\\). Elige como \\(u\\) el factor que se simplifica al derivarlo y como \\(dv\\) el que puede integrarse sin dificultad. Si la nueva integral no es más sencilla, cambia la elección o utiliza otra técnica.
+## Fórmula de la integración por partes
+
+La integración por partes transforma la integral de un producto en otra integral que debe ser más sencilla. Su fórmula es $\\int u\\,dv=uv-\\int v\\,du$. Se elige como $u$ el factor que mejora al derivarlo y como $dv$ el que se integra de forma directa.
+
+$$
+\\boxed{\\int u\\,dv=uv-\\int v\\,du}
+$$
+
+| Prioridad ALPES para elegir $u$ | Ejemplos | Motivo |
+| --- | --- | --- |
+| **A**rcotangente y funciones inversas | $\\arctan x$, $\\arcsin x$ | Su derivada suele ser algebraica |
+| **L**ogaritmos | $\\ln x$, $\\log x$ | No tienen una primitiva inmediata como factor aislado |
+| **P**olinomios | $x$, $x^2$, $3x-1$ | Pierden grado al derivar |
+| **E**xponenciales | $e^x$, $2^x$ | Se mantienen al derivar e integrar |
+| **S**eno y coseno | $\\sin x$, $\\cos x$ | Se alternan sin simplificarse |
+
+ALPES es una guía, no una regla automática: después de elegir, comprueba que $du$ sea más simple y que $dv$ se pueda integrar sin crear un problema peor.
 
 ## De dónde sale la fórmula
 
@@ -27702,11 +27718,11 @@ Para una pregunta de Selectividad, escribe primero qué vas a tomar como \\(u\\)
 
 Si quieres practicar integración por partes con ejercicios de Cálculo I o Análisis Matemático y recibir corrección sobre la elección de \\(u\\), los signos y la presentación, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
 `,Nn=`---
-title: Integración por sustitución: cambio de variable y ejercicios
-seoTitle: "Integral por sustitución: cambio de variable, fórmula y ejercicios"
+title: Integración por sustitución: cómo elegir el cambio de variable
+seoTitle: "Integración por sustitución paso a paso: cómo elegir el cambio (8 ejercicios)"
 date: 2026-08-12
 updated: 2026-11-30
-description: Aprende integración por sustitución con cambio de variable. Identifica cuándo usarla, elige u, transforma dx y resuelve ejercicios paso a paso.
+description: Aprende a elegir el cambio de variable, transformar dx y ajustar los límites en integración por sustitución con ocho ejercicios resueltos.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
@@ -28431,10 +28447,10 @@ Si preparas Matemáticas para PAU, no memorices un cambio de variable como una r
 Si estás trabajando sustituciones más exigentes en Cálculo y necesitas corregir la elección del cambio sobre ejercicios reales de tu asignatura, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
 `,Fn=`---
 title: Integral definida e indefinida: diferencias y ejemplos
-seoTitle: "Integral definida e indefinida: diferencias, fórmula y ejemplos"
+seoTitle: "Integral definida vs indefinida: diferencias en 1 tabla + ejemplos"
 date: 2026-08-10
-updated: 2026-11-09
-description: Diferencias entre integral definida e indefinida, su fórmula, significado y ejemplos resueltos. Aprende cuándo aparece la constante C y cómo evaluar límites.
+updated: 2026-11-30
+description: Compara integral definida e indefinida en una tabla clara y aprende cuándo usar límites o la constante C con ejemplos resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
@@ -30520,9 +30536,10 @@ El método termina cuando cada sumando encaja en una primitiva conocida. La comp
 Si necesitas aplicar estas plantillas a ejercicios de tu asignatura y corregir la factorización o el sistema de coeficientes, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
 `,Qn=`---
 title: Integrales impropias: convergencia y ejercicios resueltos
+seoTitle: "Integrales impropias: criterios de convergencia con ejercicios resueltos"
 date: 2026-08-15
-updated: 2026-08-15
-description: Aprende a clasificar integrales impropias, plantear los límites correctos y decidir su convergencia con criterios y ejercicios resueltos.
+updated: 2026-11-30
+description: Clasifica integrales impropias y decide su convergencia con límites, comparación e integrales p mediante ejercicios resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
@@ -38443,7 +38460,7 @@ updated: "2026-11-30"
 description: "Cómo usar fzero, integral y trapz en MATLAB para Ingeniería: intervalos con cambio de signo, integración de funciones, datos experimentales no uniformes y validación."
 tag: "MATLAB"
 category: "Matemáticas universitarias"
-relatedService: "/clases-particulares/calculo-universitario/"
+relatedService: "/clases-particulares/ingenieria/"
 relatedPosts: "integrales-impropias-convergencia-ejercicios,integrales-dobles-ejercicios-resueltos,matlab-sistemas-lineales-condicionamiento-ingenieria"
 image: "/favicon.svg"
 ---
@@ -41555,7 +41572,7 @@ updated: 2026-11-24
 description: Aprende a resolver problemas de momento de inercia en Física e Ingeniería: eje de giro, teorema de ejes paralelos, energía rotacional y errores típicos.
 tag: Física universitaria
 category: Física y Química
-relatedService: /clases-particulares/fisica-ingenieria/
+relatedService: /clases-particulares/ingenieria/
 relatedPosts: bachillerato-fisica-momento-choques,diagramas-cuerpo-libre-metodo-errores-frecuentes,examen-calculo-1-ingenieria-simulacro-resuelto
 image: /favicon.svg
 ---
@@ -49472,11 +49489,11 @@ El software calcula, pero no conoce tu diseño ni tu pregunta. La decisión debe
 
 Para practicar la interpretación, continúa con [p-valor, intervalo de confianza y tamaño del efecto](/blog/p-valor-intervalo-confianza-tamano-efecto-ejemplo/) o revisa las [clases de Estadística para Psicología, ADE y Ciencias Sociales](/clases-particulares/estadistica-psicologia-ade/).
 `,ar=`---
-title: Qué son las derivadas y para qué se utilizan
-seoTitle: "Qué son las derivadas: definición, ejemplos y para qué sirven"
+title: Qué son las derivadas: explicación fácil y ejemplos resueltos
+seoTitle: "Qué son las derivadas: explicación fácil + 7 ejemplos resueltos"
 date: 2026-06-19
 updated: 2026-11-30
-description: Qué son las derivadas y para qué sirven: definición, pendiente, tasa de cambio, ejemplos y aplicaciones en Cálculo I y optimización.
+description: Aprende qué es una derivada, cómo se interpreta y qué reglas usar con siete ejemplos resueltos paso a paso y aplicaciones reales.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
@@ -49490,19 +49507,28 @@ La dificultad no está solo en aplicar reglas. Está en entender qué pregunta r
 
 > **Respuesta directa.** Una derivada es el ritmo de cambio instantáneo de una función. Sirve para calcular pendientes, velocidades, tasas de crecimiento y puntos máximos o mínimos. Su valor no solo se calcula: debe interpretarse dentro del problema y con las unidades correspondientes. Es una herramienta esencial de Cálculo I, optimización y Análisis Matemático.
 
-## Elige la regla según la estructura
+## Definición de derivada
 
-Antes de derivar, identifica qué operación domina la función. Si una función está dentro de otra, consulta la [regla de la cadena con ejercicios resueltos](/blog/regla-cadena-ejercicios-resueltos/). Si aparecen dos funciones multiplicadas o divididas, utiliza la guía de [derivadas de producto y cociente](/blog/derivadas-producto-cociente-ejercicios/). Esta decisión inicial evita aplicar una fórmula correcta a una estructura equivocada.
-
-## La idea básica
-
-Si una función \\(f(x)\\) describe una relación entre dos variables, la derivada \\(f'(x)\\) mide el cambio instantáneo de \\(f\\) respecto a \\(x\\).
-
-La definición formal es:
+La derivada de una función en un punto es el límite de su tasa media de cambio cuando el incremento de la variable tiende a cero. Si existe, representa la pendiente de la recta tangente y la tasa de cambio instantánea de la magnitud estudiada.
 
 $$
 f'(x)=\\lim_{h\\to 0}\\frac{f(x+h)-f(x)}{h}
 $$
+
+| Estructura de la función | Regla que se aplica |
+| --- | --- |
+| $u(x)+v(x)$ | $(u+v)'=u'+v'$ |
+| $u(x)v(x)$ | $(uv)'=u'v+uv'$ |
+| $u(x)/v(x)$ | $(u/v)'=(u'v-uv')/v^2$ |
+| $f(g(x))$ | $(f\\circ g)'=f'(g(x))g'(x)$ |
+
+## Elige la regla según la estructura
+
+Antes de derivar, identifica qué operación domina la función. Si una función está dentro de otra, consulta la [regla de la cadena con ejercicios resueltos](/blog/regla-cadena-ejercicios-resueltos/). Si aparecen dos funciones multiplicadas o divididas, utiliza la guía de [derivadas de producto y cociente](/blog/derivadas-producto-cociente-ejercicios/). Esta decisión inicial evita aplicar una fórmula correcta a una estructura equivocada.
+
+## La idea básica y su interpretación
+
+Si una función \\(f(x)\\) describe una relación entre dos variables, la derivada \\(f'(x)\\) mide el cambio instantáneo de \\(f\\) respecto a \\(x\\).
 
 Ese cociente compara cuánto cambia la función cuando \\(x\\) aumenta una cantidad pequeña \\(h\\). El límite hace que esa cantidad sea cada vez más pequeña hasta capturar el cambio en un punto. La guía sobre [cómo resolver límites e indeterminaciones](/blog/como-resolver-limites-indeterminaciones-ejercicios/) desarrolla las técnicas algebraicas que sostienen este cálculo.
 
@@ -49591,11 +49617,11 @@ En Matemáticas II, una derivada suele ser el comienzo del razonamiento, no el f
 
 Puedes continuar con [qué son las integrales y para qué se utilizan](/blog/que-son-las-integrales-y-para-que-se-utilizan/) y entrenar la elección de método con un [simulacro de examen de Cálculo I para Ingeniería](/blog/examen-calculo-1-ingenieria-simulacro-resuelto/). Si estudias Cálculo I o Análisis Matemático y necesitas convertir reglas en resolución de problemas de examen, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
 `,nr=`---
-title: Qué son las integrales y para qué se utilizan
-seoTitle: "Qué son las integrales: significado, tipos, ejemplos y para qué sirven"
+title: Qué son las integrales: explicación fácil con ejemplos y dibujos
+seoTitle: "Qué son las integrales: explicación fácil con ejemplos y dibujos (2026)"
 date: 2026-06-21
 updated: 2026-11-30
-description: Qué son las integrales y para qué sirven: explicación con ejemplos de integral definida e indefinida, áreas, acumulación y aplicaciones de Cálculo I.
+description: Entiende qué son las integrales, qué acumulan y cómo se interpretan con dibujos, aplicaciones y ejemplos resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
@@ -49696,6 +49722,10 @@ Antes de resolver, pregúntate:
 - Si la integral representa área, distancia, probabilidad, coste u otra magnitud.
 
 Cuando entiendes la integral como acumulación, las técnicas de cálculo dejan de parecer recetas sueltas y empiezan a tener sentido.
+
+## Pregunta frecuente: ¿la cantidad acumulada es siempre posición?
+
+No. Si integras velocidad respecto del tiempo, obtienes **desplazamiento**, no necesariamente posición. Para calcular la posición hay que sumar la posición inicial: $x(t)=x(t_0)+\\int_{t_0}^{t}v(s)\\,ds$. En otros contextos, la cantidad acumulada puede ser trabajo, carga, masa, probabilidad, coste o cualquier magnitud compatible con las unidades del integrando y del diferencial.
 
 ## Integrales en Matemáticas de Selectividad
 
@@ -54218,11 +54248,11 @@ La regla de la cadena traduce una idea simple: un cambio en \\(x\\) atraviesa ca
 
 Para pasar del concepto a ejercicios de nivel universitario, puedes consultar las [clases particulares de Cálculo](/clases-particulares/calculo-universitario/).
 `,br=`---
-title: Regla de L'Hôpital: cuándo utilizarla y cuándo no
-seoTitle: "Regla de L'Hôpital: cuándo usarla y ejercicios resueltos"
+title: Regla de L'Hôpital: cuándo usarla y cuándo no
+seoTitle: "Regla de L'Hôpital: cuándo usarla y cuándo no (ejercicios resueltos)"
 date: 2026-08-23
 updated: 2026-11-30
-description: Aprende cuándo usar la regla de L'Hôpital, sus condiciones, cómo transformar indeterminaciones y ejercicios resueltos paso a paso.
+description: Aprende cuándo puedes usar la regla de L'Hôpital, cuándo no y cómo transformar cada indeterminación con ejercicios resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
@@ -55984,11 +56014,11 @@ Si los supuestos son débiles, no saltes directamente a una conclusión. Conside
 
 En el [Campus de Método Nebula](/campus/) este tema se conecta con elección de contrastes, p-valor, intervalos de confianza y ejercicios graduados, para practicar la decisión antes de memorizar el nombre de una prueba.
 `,zr=`---
-title: Teorema fundamental del cálculo: ejemplos y ejercicios
-seoTitle: "Teorema fundamental del cálculo: fórmula, ejemplos y ejercicios"
+title: Teorema fundamental del cálculo explicado fácil
+seoTitle: "Teorema fundamental del cálculo explicado fácil (con ejemplos)"
 date: 2026-08-13
-updated: 2026-11-09
-description: Teorema fundamental del cálculo explicado con fórmula, ejemplos y ejercicios. Aprende a derivar integrales y calcular integrales definidas paso a paso.
+updated: 2026-11-30
+description: Entiende las dos partes del teorema fundamental del cálculo y aprende a derivar y evaluar integrales con ejemplos resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/

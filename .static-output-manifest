@@ -61,10 +61,10 @@ assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2
 assets/KaTeX_Typewriter-Regular-C0xS9mPB.woff
 assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2
 assets/KaTeX_Typewriter-Regular-D3Ib7_Hf.ttf
-assets/blog-D6PgATCO.js
-assets/circle-check-C0uvCsWn.js
-assets/index-AUOJS1FT.js
-assets/index-aZbIoPNr.css
+assets/blog-CKhS6H1z.js
+assets/circle-check-BJB1W-ya.js
+assets/index-BdCa27tG.css
+assets/index-v6heF_bW.js
 assets/latex/area-between-curves.svg
 assets/latex/arrhenius-energy.svg
 assets/latex/atomic-energy-levels.svg
@@ -188,9 +188,9 @@ assets/latex/triangle-strategy.svg
 assets/latex/unit-circle-solutions.svg
 assets/latex/vectors-planes.svg
 assets/latex/wave-anatomy.svg
-assets/pages-Ci0Oztjm.js
-assets/posts-XSywmYiZ.js
-assets/university-coverage-BO2aryJS.js
+assets/pages-DrUVSePS.js
+assets/posts-DRoncist.js
+assets/university-coverage-DhUKd-rq.js
 blog/acidos-bases-ph-titulaciones-ejercicios-universidad/index.html
 blog/ajuste-ecuaciones-quimicas-3-eso-ejercicios/index.html
 blog/algebra-lineal-nucleo-imagen-rango-ejercicios/index.html
@@ -615,6 +615,7 @@ clases-particulares/estadistica-universidad/index.html
 clases-particulares/fisica-ingenieria/index.html
 clases-particulares/gcse-ib/index.html
 clases-particulares/index.html
+clases-particulares/ingenieria/index.html
 clases-particulares/matematicas-universidad/index.html
 clases-particulares/programacion-universidad/index.html
 clases-particulares/quimica/index.html

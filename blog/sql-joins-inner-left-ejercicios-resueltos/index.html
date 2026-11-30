@@ -10,8 +10,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/assets/index-DItmlUGp.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CYPlftDS.css">
+    <script type="module" crossorigin src="/assets/index-DzqX4Sch.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DDVhlSQp.css">
       <title>SQL JOIN: INNER JOIN y LEFT JOIN con ejemplos resueltos</title>
     <meta name="description" content="Aprende a elegir INNER JOIN o LEFT JOIN en SQL con tablas de ejemplo, consultas explicadas y errores habituales en ejercicios de universidad y datos.">
     <meta name="robots" content="index,follow">
@@ -71,22 +71,44 @@
 <div role="region" aria-label="Tabla de datos del artículo" tabindex="0" class="my-7 max-w-full overflow-x-auto rounded-2xl border border-white/10"><table class="w-full min-w-[620px] border-collapse text-left text-sm"><thead class="bg-white/[0.07]"><tr><th scope="col" class="border-b border-white/10 px-4 py-3 font-semibold">matricula_id</th><th scope="col" class="border-b border-white/10 px-4 py-3 font-semibold">alumno_id</th><th scope="col" class="border-b border-white/10 px-4 py-3 font-semibold">asignatura</th></tr></thead><tbody><tr class="border-b border-white/8 last:border-0"><td class="px-4 py-3 align-top">10</td><td class="px-4 py-3 align-top">1</td><td class="px-4 py-3 align-top">SQL</td></tr><tr class="border-b border-white/8 last:border-0"><td class="px-4 py-3 align-top">11</td><td class="px-4 py-3 align-top">1</td><td class="px-4 py-3 align-top">Python</td></tr><tr class="border-b border-white/8 last:border-0"><td class="px-4 py-3 align-top">12</td><td class="px-4 py-3 align-top">2</td><td class="px-4 py-3 align-top">Estadística</td></tr></tbody></table></div>
 <p>Carla no tiene matrícula. Esa única diferencia permite entender ambos tipos de unión.</p>
 <h2 id="inner-join-solo-coincidencias" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">INNER JOIN: solo coincidencias</h2>
-<p>~~~sql SELECT a.nombre, m.asignatura FROM alumnos AS a INNER JOIN matriculas AS m   ON a.alumno<em>id = m.alumno</em>id; ~~~</p>
+<section aria-label="SQL" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>SQL</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">SELECT a.nombre, m.asignatura
+FROM alumnos AS a
+INNER JOIN matriculas AS m
+  ON a.alumno_id = m.alumno_id;</code></pre></section>
 <p>El resultado incluye a Alba dos veces, porque tiene dos matrículas, y a Bruno una vez. Carla no aparece: no hay fila de matriculas que coincida con su identificador.</p>
 <p>Usa INNER JOIN cuando el resultado no tenga sentido sin el dato relacionado. Por ejemplo, una lista de matrículas con el nombre de su alumno.</p>
 <h2 id="left-join-conserva-la-tabla-principal" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">LEFT JOIN: conserva la tabla principal</h2>
-<p>~~~sql SELECT a.nombre, m.asignatura FROM alumnos AS a LEFT JOIN matriculas AS m   ON a.alumno<em>id = m.alumno</em>id; ~~~</p>
+<section aria-label="SQL" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>SQL</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">SELECT a.nombre, m.asignatura
+FROM alumnos AS a
+LEFT JOIN matriculas AS m
+  ON a.alumno_id = m.alumno_id;</code></pre></section>
 <p>Ahora Carla sí aparece, con NULL en asignatura. La tabla de la izquierda, alumnos, marca el conjunto que debe sobrevivir completo.</p>
 <p>Es la consulta adecuada si preguntas «¿qué alumnos no tienen matrícula?»:</p>
-<p>~~~sql SELECT a.nombre FROM alumnos AS a LEFT JOIN matriculas AS m   ON a.alumno<em>id = m.alumno</em>id WHERE m.matricula_id IS NULL; ~~~</p>
+<section aria-label="SQL" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>SQL</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">SELECT a.nombre
+FROM alumnos AS a
+LEFT JOIN matriculas AS m
+  ON a.alumno_id = m.alumno_id
+WHERE m.matricula_id IS NULL;</code></pre></section>
 <h2 id="el-error-mas-frecuente-anular-tu-left-join" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">El error más frecuente: anular tu LEFT JOIN</h2>
 <p>Esta consulta parece conservar alumnos sin matrícula, pero no lo hace:</p>
-<p>~~~sql SELECT a.nombre, m.asignatura FROM alumnos AS a LEFT JOIN matriculas AS m   ON a.alumno<em>id = m.alumno</em>id WHERE m.asignatura = 'SQL'; ~~~</p>
+<section aria-label="SQL" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>SQL</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">SELECT a.nombre, m.asignatura
+FROM alumnos AS a
+LEFT JOIN matriculas AS m
+  ON a.alumno_id = m.alumno_id
+WHERE m.asignatura = 'SQL';</code></pre></section>
 <p>La condición en WHERE elimina las filas con NULL, así que el resultado se comporta como un INNER JOIN para ese filtro. Si quieres conservar todos los alumnos y mostrar SQL cuando exista, pon la condición en ON:</p>
-<p>~~~sql SELECT a.nombre, m.asignatura FROM alumnos AS a LEFT JOIN matriculas AS m   ON a.alumno<em>id = m.alumno</em>id  AND m.asignatura = 'SQL'; ~~~</p>
+<section aria-label="SQL" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>SQL</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">SELECT a.nombre, m.asignatura
+FROM alumnos AS a
+LEFT JOIN matriculas AS m
+  ON a.alumno_id = m.alumno_id
+ AND m.asignatura = 'SQL';</code></pre></section>
 <h2 id="ejercicio-contar-sin-perder-filas" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Ejercicio: contar sin perder filas</h2>
 <p>Para contar cuántas asignaturas tiene cada alumno, incluido quien tiene cero:</p>
-<p>~~~sql SELECT a.nombre, COUNT(m.matricula<em>id) AS total</em>asignaturas FROM alumnos AS a LEFT JOIN matriculas AS m   ON a.alumno<em>id = m.alumno</em>id GROUP BY a.alumno_id, a.nombre; ~~~</p>
+<section aria-label="SQL" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>SQL</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">SELECT a.nombre, COUNT(m.matricula_id) AS total_asignaturas
+FROM alumnos AS a
+LEFT JOIN matriculas AS m
+  ON a.alumno_id = m.alumno_id
+GROUP BY a.alumno_id, a.nombre;</code></pre></section>
 <p>Utiliza COUNT(m.matricula_id), no COUNT(*). El segundo cuenta la fila de Carla que el LEFT JOIN conserva, aunque no tenga matrícula. El primero cuenta solo identificadores de matrícula reales.</p>
 <h2 id="antes-de-hacer-join-revisa-la-cardinalidad" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Antes de hacer JOIN, revisa la cardinalidad</h2>
 <p>La unión no crea errores por sí sola; revela la estructura de los datos. Pregúntate si la relación es:</p>

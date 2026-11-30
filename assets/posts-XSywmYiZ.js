@@ -6644,6 +6644,13 @@ int main() {
 }
 \`\`\`
 
+~~~output
+V1 = 5.000000
+V2 = 5.000000
+V3 = 5.000000
+Norma infinito del residuo = 0.000000
+~~~
+
 El programa devuelve $V_1=5$, $V_2=5$ y $V_3=5$. La norma infinito del residuo debe quedar cerca de cero con este sistema pequeño. “Cerca” es importante: en coma flotante no es sensato exigir igualdad binaria exacta con \`== 0.0\`.
 
 ## Residuo pequeño no siempre significa solución precisa
@@ -6742,6 +6749,11 @@ int main() {
               << " (exacta: " << 1.0 / 3.0 << ")\\n";
 }
 \`\`\`
+
+~~~output
+Trabajo por trapecios = 2.525000 J
+Integral de x^2 por Simpson = 0.333333 (exacta: 0.333333)
+~~~
 
 Con las fuerzas de ejemplo, la primera salida es un trabajo aproximado de $2.525$ J. No sustituyas ese valor por una fórmula de Simpson: las posiciones no son equiespaciadas. En cambio, en el segundo ejemplo los cinco valores de $x^2$ están separados por $h=0.25$ y hay cuatro intervalos, que es un número par; por eso Simpson compuesto es aplicable y da exactamente $1/3$ para este polinomio cuadrático.
 
@@ -6866,6 +6878,10 @@ int main() {
               << 0.5 * p.k * 0.10 * 0.10 << " J\\n";
 }
 \`\`\`
+
+~~~output
+Archivo oscilador.csv generado. Energia inicial = 0.1 J
+~~~
 
 ## Qué representan \`k1\`, \`k2\`, \`k3\` y \`k4\`
 

@@ -10,8 +10,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/assets/index-DItmlUGp.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CYPlftDS.css">
+    <script type="module" crossorigin src="/assets/index-DzqX4Sch.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DDVhlSQp.css">
       <title>Python listas, diccionarios y funciones: ejercicios resueltos</title>
     <meta name="description" content="Aprende a usar listas, diccionarios y funciones en Python con ejercicios resueltos para universidad, programación y análisis de datos.">
     <meta name="robots" content="index,follow">
@@ -65,29 +65,52 @@
 <blockquote class="my-6 border-l-2 border-action/70 bg-white/[0.02] py-2 pr-4 pl-5 text-foreground/80 italic"><strong>Respuesta directa.</strong> Usa una lista cuando el orden importa y almacenas varios valores; un diccionario cuando cada valor necesita una clave; y una función cuando una operación tiene nombre, entrada y salida reutilizables.</blockquote>
 <h2 id="listas-una-coleccion-ordenada" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Listas: una colección ordenada</h2>
 <p>Una lista guarda elementos en un orden concreto:</p>
-<p>~~~python notas = [6.5, 8.0, 7.25, 5.0] ~~~</p>
+<section aria-label="PYTHON" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>PYTHON</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">notas = [6.5, 8.0, 7.25, 5.0]</code></pre></section>
 <p>El primer elemento tiene índice 0. Para recorrerla:</p>
-<p>~~~python for nota in notas:     print(nota) ~~~</p>
+<section aria-label="PYTHON" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>PYTHON</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">for nota in notas:
+    print(nota)</code></pre></section>
 <p>Ejercicio: calcula cuántas notas son aprobados sin escribir cuatro condiciones manuales:</p>
-<p>~~~python aprobados = 0 for nota in notas:     if nota &gt;= 5:         aprobados += 1</p>
-<p>print(aprobados) ~~~</p>
+<section aria-label="PYTHON" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>PYTHON</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">aprobados = 0
+for nota in notas:
+    if nota &gt;= 5:
+        aprobados += 1
+
+print(aprobados)</code></pre></section>
 <p>El contador empieza en cero y solo aumenta cuando se cumple la condición. Es el patrón básico de muchos problemas de examen.</p>
 <h2 id="diccionarios-relaciona-una-clave-con-un-valor" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Diccionarios: relaciona una clave con un valor</h2>
 <p>Un diccionario es útil cuando quieres acceder a un dato por su nombre:</p>
-<p>~~~python alumno = {     &quot;nombre&quot;: &quot;Lucía&quot;,     &quot;grado&quot;: &quot;Ingeniería&quot;,     &quot;nota&quot;: 8.0 }</p>
-<p>print(alumno[&quot;nota&quot;]) ~~~</p>
+<section aria-label="PYTHON" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>PYTHON</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">alumno = {
+    &quot;nombre&quot;: &quot;Lucía&quot;,
+    &quot;grado&quot;: &quot;Ingeniería&quot;,
+    &quot;nota&quot;: 8.0
+}
+
+print(alumno[&quot;nota&quot;])</code></pre></section>
 <p>Las claves deben representar un campo estable. No uses una lista de listas si el problema pide datos con significado distinto y después necesitas recordar que la posición 2 era la nota.</p>
 <h2 id="funciones-encapsula-una-tarea" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Funciones: encapsula una tarea</h2>
 <p>Una función recibe parámetros, realiza una operación y devuelve un resultado:</p>
-<p>~~~python def media(valores):     return sum(valores) / len(valores) ~~~</p>
+<section aria-label="PYTHON" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>PYTHON</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">def media(valores):
+    return sum(valores) / len(valores)</code></pre></section>
 <p>Así puedes reutilizarla:</p>
-<p>~~~python notas = [6.5, 8.0, 7.25, 5.0] print(media(notas)) ~~~</p>
+<section aria-label="PYTHON" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>PYTHON</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">notas = [6.5, 8.0, 7.25, 5.0]
+print(media(notas))</code></pre></section>
 <p>El uso de return es importante. Imprimir un resultado dentro de la función sirve para verlo, pero no permite emplearlo después en otro cálculo.</p>
 <h2 id="ejercicio-integrado" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Ejercicio integrado</h2>
 <p>Guarda varias asignaturas y sus notas, y devuelve las que están aprobadas:</p>
-<p>~~~python calificaciones = {     &quot;Álgebra&quot;: 7.0,     &quot;Programación&quot;: 4.5,     &quot;Estadística&quot;: 6.0 }</p>
-<p>def asignaturas_aprobadas(datos):     resultado = []     for asignatura, nota in datos.items():         if nota &gt;= 5:             resultado.append(asignatura)     return resultado</p>
-<p>print(asignaturas_aprobadas(calificaciones)) ~~~</p>
+<section aria-label="PYTHON" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>PYTHON</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">calificaciones = {
+    &quot;Álgebra&quot;: 7.0,
+    &quot;Programación&quot;: 4.5,
+    &quot;Estadística&quot;: 6.0
+}
+
+def asignaturas_aprobadas(datos):
+    resultado = []
+    for asignatura, nota in datos.items():
+        if nota &gt;= 5:
+            resultado.append(asignatura)
+    return resultado
+
+print(asignaturas_aprobadas(calificaciones))</code></pre></section>
 <p>El diccionario modela la relación asignatura-nota; la lista resultado conserva una colección ordenada de asignaturas aprobadas; la función hace que la tarea se pueda probar y reutilizar.</p>
 <h2 id="errores-que-conviene-detectar-pronto" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Errores que conviene detectar pronto</h2>
 <ul class="my-5 space-y-2 pl-1"><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span>Usar = en una condición en lugar de ==.</span></li><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span>Intentar acceder a una clave que no existe sin comprobarla.</span></li><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span>Modificar una lista mientras la recorres sin entender el efecto.</span></li><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span>Olvidar que len de una lista puede ser cero antes de dividir.</span></li><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span>Imprimir una función en vez de devolver un valor reutilizable.</span></li></ul>

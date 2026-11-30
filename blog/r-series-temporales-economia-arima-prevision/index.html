@@ -10,8 +10,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/assets/index-DItmlUGp.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CYPlftDS.css">
+    <script type="module" crossorigin src="/assets/index-DzqX4Sch.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DDVhlSQp.css">
       <title>R para series temporales económicas: ARIMA y previsión</title>
     <meta name="description" content="Tutorial de R para series temporales económicas: objeto ts, descomposición, estacionalidad, ACF/PACF, ARIMA, diagnósticos y previsión mensual.">
     <meta name="robots" content="index,follow">
@@ -65,15 +65,15 @@
 <blockquote class="my-6 border-l-2 border-action/70 bg-white/[0.02] py-2 pr-4 pl-5 text-foreground/80 italic"><strong>Objetivo de este artículo.</strong> Analizar una serie mensual de ventas, inflación, turismo o desempleo con R: crear un objeto ts, separar tendencia y estacionalidad, estudiar autocorrelación, ajustar un ARIMA y validar una previsión sin prometer más de lo que los datos permiten.</blockquote>
 <h2 id="la-tabla-base-debe-tener-tiempo-regular" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">La tabla base debe tener tiempo regular</h2>
 <p>Supón una tabla con una observación mensual y una variable ventas reales. Antes de convertirla en serie, comprueba que no falten meses ni haya duplicados:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">datos &lt;- read.csv(&quot;ventas_mensuales.csv&quot;, stringsAsFactors = FALSE)
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">datos &lt;- read.csv(&quot;ventas_mensuales.csv&quot;, stringsAsFactors = FALSE)
 
 head(datos)
 tail(datos)
-nrow(datos)</code></pre>
+nrow(datos)</code></pre></section>
 <p>Si falta abril de un año, no construyas un objeto ts como si la siguiente fila fuera abril. Primero decide cómo tratar el hueco: recuperar el dato, marcarlo como ausente y usar un método apropiado, o limitar el periodo. La frecuencia no se inventa.</p>
 <h2 id="crear-una-serie-mensual-con-ts" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Crear una serie mensual con ts</h2>
 <p>Si los datos van de enero de 2018 a diciembre de 2025:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">ventas_ts &lt;- ts(
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">ventas_ts &lt;- ts(
   datos$ventas_reales,
   start = c(2018, 1),
   frequency = 12
@@ -82,50 +82,50 @@ nrow(datos)</code></pre>
 plot(ventas_ts,
      xlab = &quot;Año&quot;,
      ylab = &quot;Ventas reales&quot;,
-     main = &quot;Ventas mensuales&quot;)</code></pre>
+     main = &quot;Ventas mensuales&quot;)</code></pre></section>
 <p>El argumento frequency igual a 12 indica periodicidad mensual. No significa que R haya detectado estacionalidad; solo codifica la estructura temporal que tú conoces.</p>
 <p>Para localizar un periodo:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">window(ventas_ts, start = c(2022, 1), end = c(2024, 12))</code></pre>
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">window(ventas_ts, start = c(2022, 1), end = c(2024, 12))</code></pre></section>
 <p>Trabajar con índices temporales correctos evita desalinear una serie con tipos de interés, precios o campañas comerciales.</p>
 <h2 id="transformacion-y-lectura-economica" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Transformación y lectura económica</h2>
 <p>Muchas series económicas presentan una dispersión que crece con el nivel. Si los valores son positivos, el logaritmo puede facilitar una lectura en tasas aproximadas:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">log_ventas &lt;- log(ventas_ts)
-plot(log_ventas, main = &quot;Logaritmo de ventas&quot;)</code></pre>
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">log_ventas &lt;- log(ventas_ts)
+plot(log_ventas, main = &quot;Logaritmo de ventas&quot;)</code></pre></section>
 <p>No uses logaritmos si hay ceros o valores negativos sin explicar cómo los tratas. Añadir una constante solo para que el código funcione cambia la interpretación; debe estar justificado por el problema.</p>
 <p>Para estudiar variación mensual aproximada:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">crecimiento &lt;- diff(log_ventas)
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">crecimiento &lt;- diff(log_ventas)
 plot(crecimiento,
      main = &quot;Variación mensual aproximada&quot;,
      ylab = &quot;Diferencia de logaritmos&quot;)
-abline(h = 0, lty = 2)</code></pre>
+abline(h = 0, lty = 2)</code></pre></section>
 <p>La diferencia de logaritmos se interpreta aproximadamente como una tasa de crecimiento cuando las variaciones son moderadas. No la llames porcentaje exacto sin precisar la aproximación.</p>
 <h2 id="descomposicion-tendencia-estacionalidad-y-residuo" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Descomposición: tendencia, estacionalidad y residuo</h2>
 <p>La descomposición clásica requiere al menos dos ciclos completos y una frecuencia conocida:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">descomp &lt;- decompose(ventas_ts, type = &quot;multiplicative&quot;)
-plot(descomp)</code></pre>
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">descomp &lt;- decompose(ventas_ts, type = &quot;multiplicative&quot;)
+plot(descomp)</code></pre></section>
 <p>El modelo multiplicativo es razonable cuando la amplitud estacional crece con el nivel. Si la variación estacional parece de tamaño constante, examina una versión aditiva o trabaja sobre el logaritmo.</p>
 <p>Para una descomposición más flexible de una serie mensual sin valores perdidos, usa STL:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">stl_ventas &lt;- stl(log_ventas, s.window = &quot;periodic&quot;)
-plot(stl_ventas)</code></pre>
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">stl_ventas &lt;- stl(log_ventas, s.window = &quot;periodic&quot;)
+plot(stl_ventas)</code></pre></section>
 <p>STL separa componentes suavizados. No conviertas automáticamente el componente estacional en una prueba de causalidad: que las ventas tengan patrón mensual no identifica por sí solo qué mecanismo lo produce.</p>
 <h2 id="autocorrelacion-antes-de-arima" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Autocorrelación antes de ARIMA</h2>
 <p>La función acf muestra correlaciones con retardos; pacf ayuda a estudiar correlaciones parciales:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">acf(crecimiento, main = &quot;ACF de crecimiento&quot;)
-pacf(crecimiento, main = &quot;PACF de crecimiento&quot;)</code></pre>
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">acf(crecimiento, main = &quot;ACF de crecimiento&quot;)
+pacf(crecimiento, main = &quot;PACF de crecimiento&quot;)</code></pre></section>
 <p>No elijas p y q contando barras de forma mecánica. Considera el gráfico, el tamaño de la muestra, el conocimiento económico y los diagnósticos posteriores. Un salto de política, una crisis o una revisión metodológica puede crear estructuras que un ARIMA simple no representa bien.</p>
 <h2 id="ajustar-un-modelo-arima-con-r-base" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Ajustar un modelo ARIMA con R base</h2>
 <p>Un ARIMA se expresa por los órdenes no estacionales p, d, q y, si procede, una parte estacional. Para una serie diferenciada una vez y con componente autorregresivo de orden uno:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">modelo &lt;- arima(
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">modelo &lt;- arima(
   log_ventas,
   order = c(1, 1, 0),
   seasonal = list(order = c(0, 1, 1), period = 12)
 )
 
-modelo</code></pre>
+modelo</code></pre></section>
 <p>La diferenciación d igual a 1 combate una tendencia estocástica; D igual a 1 en la parte estacional aplica una diferencia a doce meses. No diferencies por rutina: una diferenciación excesiva puede introducir dependencia artificial y hacer el modelo más difícil de interpretar.</p>
 <h2 id="ejemplo-practico-stl-arima-y-prevision-a-tres-meses" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Ejemplo práctico: STL, ARIMA y previsión a tres meses</h2>
 <p>El siguiente ejemplo genera 96 meses de datos con una semilla fija. Cada bloque incorpora el resultado que produce para que puedas contrastar tu consola paso a paso.</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">set.seed(20261128)
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">set.seed(20261128)
 
 t &lt;- 1:96
 ventas &lt;- 200 + 0.75*t + 22*sin(2*pi*t/12) + rnorm(96, 0, 4)
@@ -134,51 +134,51 @@ log_ventas &lt;- log(ventas_ts)
 
 stl_ventas &lt;- stl(log_ventas, s.window = &quot;periodic&quot;)
 
-round(tail(stl_ventas$time.series, 1), 4)</code></pre>
+round(tail(stl_ventas$time.series, 1), 4)</code></pre></section>
 <p><strong>Resultado</strong></p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">         seasonal  trend remainder
-Dec 2025   0.0083 5.6176    0.0131</code></pre>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">modelo &lt;- arima(
+<section aria-label="Salida" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-emerald-400/10 text-emerald-200"><span>Salida</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">         seasonal  trend remainder
+Dec 2025   0.0083 5.6176    0.0131</code></pre></section>
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">modelo &lt;- arima(
   log_ventas,
   order = c(1, 1, 0),
   seasonal = list(order = c(0, 1, 1), period = 12)
 )
 
 round(modelo$coef, 4)
-round(modelo$aic, 4)</code></pre>
+round(modelo$aic, 4)</code></pre></section>
 <p><strong>Resultado</strong></p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">    ar1    sma1
+<section aria-label="Salida" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-emerald-400/10 text-emerald-200"><span>Salida</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">    ar1    sma1
 -0.5088 -0.8445
 
-[1] -385.688</code></pre>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">pred &lt;- predict(modelo, n.ahead = 3)
+[1] -385.688</code></pre></section>
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">pred &lt;- predict(modelo, n.ahead = 3)
 
 round(pred$pred, 4)
-round(pred$se, 4)</code></pre>
+round(pred$se, 4)</code></pre></section>
 <p><strong>Resultado</strong></p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">        Jan    Feb    Mar
+<section aria-label="Salida" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-emerald-400/10 text-emerald-200"><span>Salida</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">        Jan    Feb    Mar
 2026 5.6842 5.7042 5.7288
 
         Jan    Feb    Mar
-2026 0.0212 0.0237 0.0285</code></pre>
+2026 0.0212 0.0237 0.0285</code></pre></section>
 <p>Las tres últimas líneas de calendario son pronósticos y errores estándar en escala logarítmica. Para comunicar unidades o euros, hay que especificar la transformación inversa y el tratamiento de su sesgo; no basta con presentar exp de un pronóstico como si fuera automáticamente la media esperada original.</p>
 <h2 id="diagnostico-de-residuos-del-modelo" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Diagnóstico de residuos del modelo</h2>
 <p>Extrae los residuos y revisa si aún queda autocorrelación:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">e &lt;- residuals(modelo)
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">e &lt;- residuals(modelo)
 
 acf(e, main = &quot;ACF de residuos ARIMA&quot;)
-Box.test(e, lag = 24, type = &quot;Ljung-Box&quot;)</code></pre>
+Box.test(e, lag = 24, type = &quot;Ljung-Box&quot;)</code></pre></section>
 <p>La prueba de Ljung–Box ayuda a comprobar si permanece autocorrelación conjunta hasta el retardo elegido. Un p-valor alto no demuestra que el modelo sea verdadero; indica que no se ha detectado esa estructura lineal concreta con esa prueba y muestra.</p>
 <p>No olvides mirar también valores atípicos y cambios de varianza. Una serie con intervenciones o rupturas estructurales puede necesitar variables explicativas o un tratamiento por periodos.</p>
 <h2 id="prevision-y-escala-correcta" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Previsión y escala correcta</h2>
 <p>Para prever doce meses:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">pred &lt;- predict(modelo, n.ahead = 12)
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">pred &lt;- predict(modelo, n.ahead = 12)
 
 pronostico_log &lt;- pred$pred
-error_log &lt;- pred$se</code></pre>
+error_log &lt;- pred$se</code></pre></section>
 <p>Si ajustaste el modelo en logaritmos, los pronósticos están en escala logarítmica. Volver con exp es una transformación útil, pero debes explicar que la media en escala original no equivale en general a la exponencial de la media logarítmica. Para informes sencillos, indica claramente la escala y el método de transformación.</p>
 <p>Una visualización mínima:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">ts.plot(
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">ts.plot(
   log_ventas,
   ts(pronostico_log,
      start = c(2026, 1),
@@ -189,11 +189,11 @@ error_log &lt;- pred$se</code></pre>
 legend(&quot;topleft&quot;,
        legend = c(&quot;Histórico&quot;, &quot;Previsión&quot;),
        col = c(&quot;black&quot;, &quot;blue&quot;),
-       lty = c(1, 2))</code></pre>
+       lty = c(1, 2))</code></pre></section>
 <p>No presentes el pronóstico como una certeza puntual. Informa horizonte, modelo, intervalo y qué supuestos económicos lo sostienen.</p>
 <h2 id="validacion-temporal-nunca-mezcles-futuro-y-pasado" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Validación temporal: nunca mezcles futuro y pasado</h2>
 <p>Una prueba útil consiste en separar los últimos doce meses como periodo de validación:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">entrenamiento &lt;- window(log_ventas, end = c(2024, 12))
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">entrenamiento &lt;- window(log_ventas, end = c(2024, 12))
 prueba &lt;- window(log_ventas, start = c(2025, 1))
 
 m_train &lt;- arima(
@@ -204,7 +204,7 @@ m_train &lt;- arima(
 
 p_train &lt;- predict(m_train, n.ahead = length(prueba))$pred
 error_abs_medio &lt;- mean(abs(p_train - prueba))
-error_abs_medio</code></pre>
+error_abs_medio</code></pre></section>
 <p>Esta validación respeta el orden temporal. Dividir filas al azar, como en un conjunto de datos transversal, filtra información futura hacia el entrenamiento y da una impresión engañosa de precisión.</p>
 <h2 id="errores-frecuentes-en-series-economicas" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Errores frecuentes en series económicas</h2>
 <ul class="my-5 space-y-2 pl-1"><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span>Construir ts ignorando meses ausentes o duplicados.</span></li><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span>Usar frecuencia 12 sin comprobar que los datos sean mensuales.</span></li><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span>Confundir una tendencia visual con estacionariedad o no estacionariedad demostrada.</span></li><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span>Diferenciar de forma automática sin analizar el efecto.</span></li><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span>Ajustar ARIMA y no revisar residuos.</span></li><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span>Hacer validación aleatoria en vez de temporal.</span></li><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span>Pronosticar en logaritmos y comunicar el resultado como si estuviera en euros o unidades.</span></li><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span>Atribuir causalidad a un patrón estacional sin variables ni diseño causal.</span></li></ul>

@@ -10,8 +10,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/assets/index-DItmlUGp.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CYPlftDS.css">
+    <script type="module" crossorigin src="/assets/index-DzqX4Sch.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DDVhlSQp.css">
       <title>R para análisis de datos económicos: regresión y diagnóstico</title>
     <meta name="description" content="Tutorial de R para Economía: importar datos, limpiar valores perdidos, estimar una regresión lineal, diagnosticar residuos, interpretar coeficientes y predecir.">
     <meta name="robots" content="index,follow">
@@ -68,7 +68,7 @@
 <p>Si cada fila es un mes, no puedes interpretar el resultado como si cada observación fuese un consumidor independiente. La frecuencia y el diseño condicionan qué significan los errores estándar y la causalidad.</p>
 <h2 id="importar-y-revisar-antes-de-limpiar" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Importar y revisar antes de limpiar</h2>
 <p>Para importar un CSV estándar:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">datos &lt;- read.csv(
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">datos &lt;- read.csv(
   &quot;ventas_mensuales.csv&quot;,
   na.strings = c(&quot;&quot;, &quot;NA&quot;, &quot;.&quot;),
   stringsAsFactors = FALSE
@@ -76,38 +76,38 @@
 
 str(datos)
 summary(datos)
-colSums(is.na(datos))</code></pre>
+colSums(is.na(datos))</code></pre></section>
 <p>No elimines valores perdidos solo porque impiden ejecutar lm. Primero averigua si son errores de carga, meses sin actividad, una variable no observada o un patrón relacionado con el resultado. Las decisiones de limpieza deben poder explicarse.</p>
 <p>Comprueba intervalos imposibles y duplicados:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">subset(datos, precio &lt;= 0 | ventas &lt; 0)
-sum(duplicated(datos))</code></pre>
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">subset(datos, precio &lt;= 0 | ventas &lt; 0)
+sum(duplicated(datos))</code></pre></section>
 <p>Un precio cero puede significar promoción, dato faltante codificado como cero o un error. Cada caso requiere una respuesta distinta.</p>
 <h2 id="crear-variables-con-significado-economico" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Crear variables con significado económico</h2>
 <p>En muchos modelos de demanda interesa trabajar con logaritmos si las variables son positivas:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">datos$log_ventas &lt;- log(datos$ventas)
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">datos$log_ventas &lt;- log(datos$ventas)
 datos$log_precio &lt;- log(datos$precio)
-datos$log_renta &lt;- log(datos$renta)</code></pre>
+datos$log_renta &lt;- log(datos$renta)</code></pre></section>
 <p>En un modelo log-log, el coeficiente de log_precio se interpreta aproximadamente como elasticidad: el cambio porcentual esperado en ventas ante un cambio porcentual en precio, manteniendo constantes los otros regresores. Esa lectura requiere explicar el dominio y no usar logaritmos sobre cero o números negativos.</p>
 <p>Para conservar explícita la muestra empleada:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">vars &lt;- c(&quot;log_ventas&quot;, &quot;log_precio&quot;, &quot;log_renta&quot;, &quot;publicidad&quot;)
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">vars &lt;- c(&quot;log_ventas&quot;, &quot;log_precio&quot;, &quot;log_renta&quot;, &quot;publicidad&quot;)
 muestra &lt;- datos[complete.cases(datos[vars]), vars]
-nrow(muestra)</code></pre>
+nrow(muestra)</code></pre></section>
 <p>Anota cuántas filas has perdido y por qué. Cambiar de muestra entre modelos sin decirlo puede alterar resultados y comparaciones.</p>
 <h2 id="estimar-una-regresion-multiple" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Estimar una regresión múltiple</h2>
 <p>Un modelo lineal se ajusta con una fórmula:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">modelo &lt;- lm(
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">modelo &lt;- lm(
   log_ventas ~ log_precio + log_renta + publicidad,
   data = muestra
 )
 
 summary(modelo)
 coef(modelo)
-confint(modelo)</code></pre>
+confint(modelo)</code></pre></section>
 <p>La fórmula se lee como respuesta a la izquierda y explicativas a la derecha. El resumen presenta coeficientes, errores estándar, estadísticos t y medidas globales, pero no sustituye una interpretación.</p>
 <p>Si el coeficiente de log_precio fuese -1.2, la lectura condicional sería: dentro de este modelo y esta muestra, un aumento del 1 % en precio se asocia con una caída aproximada del 1,2 % en ventas, manteniendo renta y publicidad constantes. No afirma automáticamente que subir el precio cause ese efecto: puede haber endogeneidad, estacionalidad u otras variables omitidas.</p>
 <h2 id="ejemplo-practico-regresion-prediccion-y-error" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Ejemplo práctico: regresión, predicción y error</h2>
 <p>Para que el ejemplo no dependa de un archivo externo, se crea una muestra didáctica de 20 observaciones. Cada bloque muestra su resultado inmediatamente después.</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">datos &lt;- data.frame(
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">datos &lt;- data.frame(
   ventas = c(118,123,130,128,142,150,149,160,168,172,
              180,191,197,205,214,221,229,238,246,254),
   precio = c(10.8,10.6,10.7,10.5,10.4,10.3,10.2,10.1,10.0,9.9,
@@ -121,71 +121,71 @@ datos$log_ventas &lt;- log(datos$ventas)
 datos$log_precio &lt;- log(datos$precio)
 datos$log_renta &lt;- log(datos$renta)
 
-round(datos[1:2, c(&quot;ventas&quot;, &quot;log_ventas&quot;, &quot;log_precio&quot;, &quot;log_renta&quot;)], 4)</code></pre>
+round(datos[1:2, c(&quot;ventas&quot;, &quot;log_ventas&quot;, &quot;log_precio&quot;, &quot;log_renta&quot;)], 4)</code></pre></section>
 <p><strong>Resultado</strong></p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">  ventas log_ventas log_precio log_renta
+<section aria-label="Salida" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-emerald-400/10 text-emerald-200"><span>Salida</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">  ventas log_ventas log_precio log_renta
 1    118     4.7707     2.3795    4.6052
-2    123     4.8122     2.3609    4.6151</code></pre>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">modelo &lt;- lm(
+2    123     4.8122     2.3609    4.6151</code></pre></section>
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">modelo &lt;- lm(
   log_ventas ~ log_precio + log_renta + publicidad,
   data = datos
 )
 
-round(coef(modelo), 4)</code></pre>
+round(coef(modelo), 4)</code></pre></section>
 <p><strong>Resultado</strong></p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">(Intercept)  log_precio   log_renta  publicidad
-     4.2272     -2.3154      1.2925      0.0305</code></pre>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">nuevo &lt;- data.frame(
+<section aria-label="Salida" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-emerald-400/10 text-emerald-200"><span>Salida</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">(Intercept)  log_precio   log_renta  publicidad
+     4.2272     -2.3154      1.2925      0.0305</code></pre></section>
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">nuevo &lt;- data.frame(
   log_precio = log(9.2),
   log_renta = log(117),
   publicidad = 9
 )
 
-round(predict(modelo, nuevo, interval = &quot;prediction&quot;), 4)</code></pre>
+round(predict(modelo, nuevo, interval = &quot;prediction&quot;), 4)</code></pre></section>
 <p><strong>Resultado</strong></p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">    fit    lwr    upr
-1 5.518 5.3976 5.6385</code></pre>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">round(sqrt(mean(residuals(modelo)^2)), 4)</code></pre>
+<section aria-label="Salida" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-emerald-400/10 text-emerald-200"><span>Salida</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">    fit    lwr    upr
+1 5.518 5.3976 5.6385</code></pre></section>
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">round(sqrt(mean(residuals(modelo)^2)), 4)</code></pre></section>
 <p><strong>Resultado</strong></p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">[1] 0.0241</code></pre>
+<section aria-label="Salida" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-emerald-400/10 text-emerald-200"><span>Salida</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">[1] 0.0241</code></pre></section>
 <p>La última línea es la raíz del error cuadrático medio de los residuos en escala logarítmica. El intervalo de la segunda salida es de predicción, no de confianza. Como estos datos son didácticos y construidos, sus coeficientes verifican sintaxis y flujo de trabajo; no constituyen una estimación causal de un mercado real.</p>
 <h2 id="diagnostico-el-modelo-no-termina-en-summary" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Diagnóstico: el modelo no termina en summary</h2>
 <p>Los gráficos básicos del objeto lm muestran residuos frente a ajustados, normalidad aproximada, escala–localización e influencia:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">par(mfrow = c(2, 2))
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">par(mfrow = c(2, 2))
 plot(modelo)
-par(mfrow = c(1, 1))</code></pre>
+par(mfrow = c(1, 1))</code></pre></section>
 <p>Busca patrones, no una estética perfecta. Una curvatura en residuos frente a valores ajustados puede indicar no linealidad; una dispersión que aumenta con el ajuste puede sugerir heterocedasticidad; puntos con gran influencia requieren revisión de datos y contexto.</p>
 <p>Extrae métricas específicas:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">res &lt;- residuals(modelo)
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">res &lt;- residuals(modelo)
 ajustados &lt;- fitted(modelo)
 hatvalues(modelo)
-cooks.distance(modelo)</code></pre>
+cooks.distance(modelo)</code></pre></section>
 <p>No borres una observación solo porque tiene una distancia de Cook alta. Comprueba si es un error, un episodio económico real o un caso que exige un modelo más adecuado.</p>
 <h2 id="interacciones-y-terminos-no-lineales" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Interacciones y términos no lineales</h2>
 <p>Si sospechas que el efecto de publicidad depende de la renta, expresa la interacción:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">m_interaccion &lt;- lm(
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">m_interaccion &lt;- lm(
   log_ventas ~ log_precio + log_renta * publicidad,
   data = muestra
 )
 
-summary(m_interaccion)</code></pre>
+summary(m_interaccion)</code></pre></section>
 <p>El asterisco añade efectos principales e interacción. No interpretes un coeficiente de interacción aislado sin evaluar el efecto marginal en valores concretos de las variables implicadas.</p>
 <p>Para un término cuadrático de precio:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">m_cuadratico &lt;- lm(
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">m_cuadratico &lt;- lm(
   log_ventas ~ log_precio + I(log_precio^2) + log_renta,
   data = muestra
-)</code></pre>
+)</code></pre></section>
 <p>La función I evita que el operador tenga el significado especial de la sintaxis de fórmulas. Este detalle evita muchos errores de prácticas.</p>
 <h2 id="prediccion-media-esperada-y-observacion-futura" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Predicción: media esperada y observación futura</h2>
 <p>Para estimar ventas esperadas en un escenario:</p>
-<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">nuevo &lt;- data.frame(
+<section aria-label="R" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>R</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">nuevo &lt;- data.frame(
   log_precio = log(12),
   log_renta = log(105),
   publicidad = 8
 )
 
 predict(modelo, newdata = nuevo, interval = &quot;confidence&quot;)
-predict(modelo, newdata = nuevo, interval = &quot;prediction&quot;)</code></pre>
+predict(modelo, newdata = nuevo, interval = &quot;prediction&quot;)</code></pre></section>
 <p>El intervalo de confianza se refiere a la media esperada del modelo; el intervalo de predicción incluye además la variabilidad de una observación futura y suele ser más ancho. No intercambies ambas preguntas en un informe comercial o económico.</p>
 <p>Las etiquetas de las columnas en nuevo deben coincidir con las del modelo. Si has ajustado transformaciones, introdúcelas de la misma forma; no pases precio si el modelo se entrenó con log_precio.</p>
 <h2 id="tabla-minima-de-resultados-reproducibles" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Tabla mínima de resultados reproducibles</h2>

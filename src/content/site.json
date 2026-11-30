@@ -6,11 +6,11 @@
     "language": "es-ES",
     "logo": "/favicon.svg",
     "socialImage": "/og-nebula.png",
-    "social": ["https://instagram.com/nebula.lambda"],
+    "social": ["https://instagram.com/metodonebula"],
     "contact": {
       "whatsapp": "+34 684 73 17 62",
       "email": "admisionesnebula@gmail.com",
-      "instagram": "https://instagram.com/nebula.lambda"
+      "instagram": "https://instagram.com/metodonebula"
     },
     "author": {
       "name": "Método Nebula",
@@ -877,6 +877,87 @@
       "priority": "0.9"
     },
     {
+      "path": "/clases-particulares/ingenieria/",
+      "parentPath": "/clases-particulares/",
+      "parentLabel": "Clases particulares",
+      "title": "Clases particulares para Ingeniería online | Método Nebula",
+      "description": "Clases online para Ingeniería en Cálculo, Álgebra Lineal, Física, Ecuaciones Diferenciales, Estadística, Métodos Numéricos y programación.",
+      "h1": "Clases particulares online para Ingeniería",
+      "audience": "Para estudiantes de Ingeniería que necesitan reforzar una asignatura concreta, recuperar bases matemáticas o preparar parciales y finales con los apuntes y el formato de su universidad.",
+      "problems": [
+        "No saber qué herramienta matemática exige cada problema.",
+        "Arrastrar lagunas de Álgebra o Cálculo que bloquean Física y asignaturas posteriores.",
+        "Memorizar procedimientos sin comprender sus condiciones ni poder adaptarlos.",
+        "Llegar al examen sin una estrategia de resolución, comprobación y gestión del tiempo."
+      ],
+      "topics": [
+        "Cálculo I y II: límites, derivadas, integrales y series",
+        "Álgebra Lineal: matrices, espacios vectoriales y diagonalización",
+        "Física: mecánica, electromagnetismo, ondas y termodinámica",
+        "Ecuaciones diferenciales ordinarias",
+        "Probabilidad y Estadística",
+        "Métodos Numéricos",
+        "Programación científica con C++, MATLAB, Maxima, R o Python",
+        "Preparación de parciales, finales y recuperaciones"
+      ],
+      "method": [
+        "Revisión de la guía docente, los exámenes y la notación del profesor.",
+        "Diagnóstico de prerrequisitos y errores que más puntos cuestan.",
+        "Explicación conceptual conectada con problemas representativos.",
+        "Práctica guiada, variante autónoma y comprobación del resultado.",
+        "Simulacros ajustados al temario y al tiempo real del examen."
+      ],
+      "modality": "Sesiones online individuales con pizarra compartida, materiales de la universidad y una ruta de práctica entre clases.",
+      "sessionStructure": [
+        "Revisión breve de dudas y errores anteriores.",
+        "Concepto o técnica prioritaria del bloque.",
+        "Problema guiado y problema autónomo equivalente.",
+        "Comprobación, síntesis y siguiente tarea."
+      ],
+      "profile": "El acompañamiento conecta el lenguaje matemático, el modelo físico y la implementación computacional cuando la asignatura lo requiere.",
+      "differentiator": "No se trabaja con una colección genérica de ejercicios: el plan parte del programa, los exámenes anteriores, la notación y los criterios de evaluación de cada asignatura.",
+      "studentInput": "Grado y universidad, guía docente, apuntes, listas de problemas, exámenes anteriores, fecha del próximo examen y una muestra de errores recientes.",
+      "reasonableOutcomes": "Mejor criterio para plantear problemas, menos errores de base y una preparación alineada con la evaluación real. El alcance depende del nivel inicial, el calendario y la práctica entre sesiones.",
+      "nextStep": "Solicita un diagnóstico indicando grado, universidad, asignatura, temas y fecha. Antes de empezar se confirma si la materia está cubierta y qué plan resulta realista.",
+      "diagnosisHeading": "Comprueba si cubrimos tu asignatura",
+      "ctaLabel": "Solicitar diagnóstico",
+      "ctaPath": "/contacto/",
+      "secondaryCtaLabel": "Comprobar asignatura en el Campus",
+      "secondaryCtaPath": "/campus/universidad/",
+      "faq": [
+        {
+          "q": "¿Qué asignaturas de Ingeniería preparáis?",
+          "a": "Cálculo, Álgebra Lineal, Física, Ecuaciones Diferenciales, Probabilidad y Estadística, Métodos Numéricos y programación científica, siempre tras revisar el programa concreto."
+        },
+        {
+          "q": "¿Trabajáis con el temario de mi universidad?",
+          "a": "Sí. El plan se construye con la guía docente, los apuntes, las colecciones de problemas y los exámenes de la asignatura del alumno."
+        },
+        {
+          "q": "¿Puedo preparar una recuperación con poco tiempo?",
+          "a": "Se puede priorizar el temario y los tipos de problema con mayor peso, pero el diagnóstico inicial debe confirmar qué objetivo es realista con el tiempo disponible."
+        }
+      ],
+      "relatedPosts": [
+        "como-aprobar-calculo-i-ingenieria-seis-semanas",
+        "examen-calculo-1-ingenieria-simulacro-resuelto",
+        "algebra-lineal-universidad-que-estudiar-primero-errores",
+        "diagonalizacion-matrices-autovalores-autovectores-ejercicios",
+        "momento-inercia-eje-paralelo-ingenieria",
+        "electromagnetismo-universidad-campo-potencial-circuitos",
+        "ecuaciones-diferenciales-identificar-metodo-correcto",
+        "cpp-integracion-numerica-trapecio-simpson-datos-experimentales",
+        "cpp-rk4-oscilador-amortiguado-ingenieria",
+        "matlab-fzero-integral-trapz-ingenieria"
+      ],
+      "relatedServices": [
+        "/clases-particulares/calculo-universitario/",
+        "/clases-particulares/algebra-lineal-universidad/",
+        "/clases-particulares/fisica-ingenieria/"
+      ],
+      "priority": "0.9"
+    },
+    {
       "path": "/clases-particulares/calculo-universitario/",
       "parentPath": "/clases-particulares/",
       "parentLabel": "Clases particulares",
@@ -956,6 +1037,7 @@
         "cambio-variables-jacobiano-integrales-dobles"
       ],
       "relatedServices": [
+        "/clases-particulares/ingenieria/",
         "/clases-particulares/matematicas-universidad/",
         "/clases-particulares/algebra-lineal-universidad/",
         "/clases-particulares/fisica-ingenieria/"

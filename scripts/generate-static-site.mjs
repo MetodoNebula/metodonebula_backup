@@ -446,6 +446,16 @@ function markdownToHtml(md) {
   return out.join("\n");
 }
 
+function splitAfterSecondSection(markdown) {
+  const lines = markdown.replace(/\r\n/g, "\n").split("\n");
+  const headings = lines
+    .map((line, index) => (/^##\s+/.test(line) ? index : -1))
+    .filter((index) => index >= 0);
+  const splitAt = headings[2];
+  if (splitAt === undefined) return [markdown, ""];
+  return [lines.slice(0, splitAt).join("\n").trim(), lines.slice(splitAt).join("\n").trim()];
+}
+
 function headMarkup({
   title,
   description,
@@ -479,6 +489,7 @@ function headMarkup({
     `<meta name="twitter:title" content="${escapeHtml(title)}">`,
     `<meta name="twitter:description" content="${escapeHtml(description)}">`,
     `<meta name="twitter:image" content="${escapeHtml(imageUrl)}">`,
+    `<link rel="alternate" type="application/rss+xml" title="Método Nebula" href="${escapeHtml(absoluteUrl("/rss.xml"))}">`,
     prev ? `<link rel="prev" href="${escapeHtml(absoluteUrl(prev))}">` : "",
     next ? `<link rel="next" href="${escapeHtml(absoluteUrl(next))}">` : "",
     ...alternates.map(
@@ -527,7 +538,17 @@ function renderPage(template, page) {
   fs.writeFileSync(outFile, withRoot);
 }
 
-function shell({ label, h1, intro, children, breadcrumbs = [], theme = "nebula", h1Class }) {
+function shell({
+  label,
+  h1,
+  intro,
+  children,
+  breadcrumbs = [],
+  theme = "nebula",
+  h1Class,
+  language = "es",
+}) {
+  const isEnglish = language === "en";
   const isBlog = theme === "blog";
   const titleLineClass = isBlog ? "blog-title-line" : "nebula-title-line";
   const labelClass = "border-spark/35 bg-spark/10 text-spark";
@@ -537,7 +558,7 @@ function shell({ label, h1, intro, children, breadcrumbs = [], theme = "nebula",
     breadcrumbs === null
       ? ""
       : [
-          `<a class="${crumbLinkClass}" href="/">Inicio</a>`,
+          `<a class="${crumbLinkClass}" href="/">${isEnglish ? "Home" : "Inicio"}</a>`,
           ...breadcrumbs.map((item, index) =>
             index === breadcrumbs.length - 1
               ? `<span>${escapeHtml(item.label)}</span>`
@@ -547,7 +568,7 @@ function shell({ label, h1, intro, children, breadcrumbs = [], theme = "nebula",
   const breadcrumbMarkup =
     breadcrumbs === null
       ? ""
-      : `<nav aria-label="Migas de pan" class="text-sm text-muted-foreground">${crumbs}</nav>`;
+      : `<nav aria-label="${isEnglish ? "Breadcrumbs" : "Migas de pan"}" class="text-sm text-muted-foreground">${crumbs}</nav>`;
   return `
     <main class="min-h-screen bg-background text-foreground antialiased">
       <section class="relative overflow-hidden border-b border-white/5 px-6 py-16">
@@ -564,12 +585,12 @@ function shell({ label, h1, intro, children, breadcrumbs = [], theme = "nebula",
         <div class="mx-auto max-w-7xl [&_a]:font-medium [&_a]:text-link [&_a]:underline-offset-4 [&_a]:transition-colors [&_a:hover]:text-link">${children}</div>
       </section>
       <footer class="border-t border-white/5 px-6 py-8 text-sm text-muted-foreground">
-        <nav class="mx-auto flex max-w-7xl flex-wrap gap-x-5 gap-y-2" aria-label="Navegación secundaria">
-          <a class="text-link transition-colors hover:text-link" href="/mapa-del-sitio/">Mapa del sitio</a>
-          <a class="text-link transition-colors hover:text-link" href="/campus/">Campus virtual</a>
+        <nav class="mx-auto flex max-w-7xl flex-wrap gap-x-5 gap-y-2" aria-label="${isEnglish ? "Secondary navigation" : "Navegación secundaria"}">
+          <a class="text-link transition-colors hover:text-link" href="/mapa-del-sitio/">${isEnglish ? "Sitemap" : "Mapa del sitio"}</a>
+          <a class="text-link transition-colors hover:text-link" href="/campus/">${isEnglish ? "Virtual campus" : "Campus virtual"}</a>
           <a class="text-link transition-colors hover:text-link" href="/blog/">Blog</a>
-          <a class="text-link transition-colors hover:text-link" href="/clases-particulares/universidad/">Clases desde ESO</a>
-          <a class="text-link transition-colors hover:text-link" href="/contacto/">Contacto</a>
+          <a class="text-link transition-colors hover:text-link" href="/clases-particulares/gcse-ib/">${isEnglish ? "GCSE and IB tutoring" : "Clases desde ESO"}</a>
+          <a class="text-link transition-colors hover:text-link" href="/contacto/">${isEnglish ? "Contact" : "Contacto"}</a>
         </nav>
       </footer>
     </main>
@@ -991,6 +1012,11 @@ function postPage(post, posts) {
   const relatedService = findService(post.relatedService);
   const translation = post.translation ? findPost(posts, post.translation) : undefined;
   const isEnglish = post.language === "en";
+  const isInternationalPost =
+    post.category.toLowerCase().includes("internacional") ||
+    /(^|-)(gcse|igcse|ib)(-|$)/.test(post.slug);
+  const campusPath = isInternationalPost ? "/campus/" : "/campus/universidad/";
+  const [articleLead, articleRemainder] = splitAfterSecondSection(post.body);
   const authorCopy = isEnglish
     ? "Content reviewed by Método Nebula's lead teacher, a Mathematics graduate with a master's background in Big Data and Artificial Intelligence and experience in education and technology."
     : "Contenido revisado por el responsable docente de Método Nebula, graduado en Matemáticas, con formación de máster en Big Data e Inteligencia Artificial y experiencia docente y tecnológica.";
@@ -1013,9 +1039,12 @@ function postPage(post, posts) {
     keywords: `${post.category}, ${post.tag}`,
     wordCount: post.body.trim().split(/\s+/).filter(Boolean).length,
     author: {
-      "@type": "EducationalOrganization",
-      name: SITE_DATA.site.displayName,
-      url: absoluteUrl("/"),
+      "@type": "Person",
+      name: SITE_DATA.site.author.name,
+      jobTitle: SITE_DATA.site.author.jobTitle,
+      url: absoluteUrl(SITE_DATA.site.author.path),
+      sameAs: SITE_DATA.site.author.profileUrl ? [SITE_DATA.site.author.profileUrl] : undefined,
+      knowsAbout: SITE_DATA.site.author.knowsAbout,
     },
     datePublished: post.date,
     dateModified: post.updated,
@@ -1044,8 +1073,19 @@ function postPage(post, posts) {
           { language: translation.language, path: `/blog/${translation.slug}/` },
           {
             language: "x-default",
-            path: post.language === "es" ? route : `/blog/${translation.slug}/`,
+            path: isInternationalPost
+              ? post.language === "en"
+                ? route
+                : `/blog/${translation.slug}/`
+              : post.language === "es"
+                ? route
+                : `/blog/${translation.slug}/`,
           },
+          ...(post.language === "en"
+            ? [{ language: "en-GB", path: route }]
+            : translation.language === "en"
+              ? [{ language: "en-GB", path: `/blog/${translation.slug}/` }]
+              : []),
         ]
       : [],
     jsonLd: [
@@ -1057,6 +1097,7 @@ function postPage(post, posts) {
       ]),
     ],
     body: shell({
+      language: post.language,
       label: isEnglish ? "International exams" : post.category,
       h1: post.title,
       intro: post.description,
@@ -1069,7 +1110,14 @@ function postPage(post, posts) {
         ${blogMetaHtml(post, false)}
         ${translation ? `<p class="mt-5"><a class="inline-flex rounded-full border border-white/15 px-4 py-2 text-sm font-medium" hreflang="${translation.language}" href="/blog/${translation.slug}/">${isEnglish ? "Leer en español" : "Read in English"}</a></p>` : ""}
         ${tocHtml(post)}
-        <article>${markdownToHtml(post.body)}</article>
+        <article>${markdownToHtml(articleLead)}</article>
+        <aside class="my-10 overflow-hidden rounded-3xl border border-action/25 bg-action/[0.06] p-6 md:p-7">
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">${isEnglish ? "Guided study route" : "Ruta de estudio guiada"}</p>
+          <h2 class="mt-2 font-display text-xl font-semibold text-foreground md:text-2xl">${isEnglish ? "Practise this topic with a structured campus route" : "Practica este tema con una ruta estructurada en el Campus"}</h2>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">${isEnglish ? "Check the available syllabus coverage and combine clear theory, worked examples and graded practice." : "Comprueba si tu asignatura está cubierta y combina teoría clara, ejemplos resueltos y práctica graduada según tu temario."}</p>
+          <p class="mt-5"><a class="inline-flex items-center gap-2 rounded-full bg-action px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90" href="${campusPath}">${isEnglish ? "Explore the campus" : isInternationalPost ? "Explorar el Campus GCSE e IB" : "Comprobar mi asignatura"}</a></p>
+        </aside>
+        ${articleRemainder ? `<article>${markdownToHtml(articleRemainder)}</article>` : ""}
         <aside aria-label="${isEnglish ? "Article author" : "Autor del artículo"}" class="mt-12 rounded-3xl border border-white/10 bg-white/[0.02] p-6">
           <p class="text-xs font-medium uppercase tracking-[0.18em] text-spark">${isEnglish ? "Author" : "Autoría"}</p>
           <h2 class="mt-2 font-display text-xl font-semibold">Método Nebula</h2>
@@ -1079,7 +1127,7 @@ function postPage(post, posts) {
         <section class="mt-14 rounded-3xl border border-white/10 bg-white/[0.02] p-8 text-center">
           <h2 class="font-display text-2xl font-semibold text-foreground">${isEnglish ? "Would you like to turn this idea into exam marks?" : "¿Quieres convertir esta idea en puntos de examen?"}</h2>
           <p class="mx-auto mt-3 max-w-xl text-sm text-muted-foreground">${isEnglish ? "Método Nebula combines structured theory, graded exercises and fully worked exam questions in a study plan adapted to your level and deadline." : "El campus de Método Nebula reúne teoría estructurada, ejercicios graduados y exámenes resueltos dentro de un plan adaptado a tu nivel, tu temario y tu fecha."}</p>
-          <p class="mt-6 flex flex-col justify-center gap-3 sm:flex-row"><a class="inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90" href="/campus/">${isEnglish ? "See how the virtual campus works" : "Ver cómo funciona el Campus"}</a>${
+          <p class="mt-6 flex flex-col justify-center gap-3 sm:flex-row"><a class="inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90" href="${campusPath}">${isEnglish ? "See how the virtual campus works" : isInternationalPost ? "Ver el Campus GCSE e IB" : "Comprobar mi asignatura en el Campus"}</a>${
             relatedService
               ? `<a class="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-medium text-link transition-colors hover:border-white/30 hover:bg-white/[0.05]" href="${relatedService.path}">${isEnglish ? "View related tutoring" : "Ver clases de la asignatura"}</a>`
               : ""
@@ -1476,7 +1524,10 @@ function campusPage() {
   const levelCards = [
     ["ESO", "Construye base, corrige lagunas y aprende a razonar antes de memorizar."],
     ["Bachillerato", "Conecta teoría, problemas tipo y preparación de exámenes."],
-    ["Universidad", "Rutas para Ciencias, Ingeniería, Economía y ADE: Cálculo, Álgebra, Física, Química y Estadística con método."],
+    [
+      "Universidad",
+      "Rutas para Ciencias, Ingeniería, Economía y ADE: Cálculo, Álgebra, Física, Química y Estadística con método.",
+    ],
     ["GCSE e IB", "Materiales y práctica de examen adaptados al programa y nivel."],
   ]
     .map(
@@ -1551,26 +1602,45 @@ function universityCoveragePage() {
     .filter((university) => university.carreras.length)
     .sort((a, b) => a.universidad.localeCompare(b.universidad, "es"));
   const subjectCount = catalog.reduce(
-    (count, university) => count + university.carreras.reduce((total, degree) => total + degree.asignaturas.length, 0),
+    (count, university) =>
+      count + university.carreras.reduce((total, degree) => total + degree.asignaturas.length, 0),
     0,
   );
   const payload = JSON.stringify(catalog).replace(/</g, "\\u003c");
   return {
     route: "/campus/universidad/",
     title: "Comprueba tu asignatura universitaria | Campus Método Nebula",
-    description: "Busca tu universidad, grado y asignatura para comprobar si está cubierta por el Campus universitario de Método Nebula.",
+    description:
+      "Busca tu universidad, grado y asignatura para comprobar si está cubierta por el Campus universitario de Método Nebula.",
     h1: "Comprueba si tu asignatura está cubierta",
-    intro: "Busca por universidad, grado o asignatura. El catálogo reúne las materias universitarias disponibles en el Campus de Ciencias, Ingeniería, Economía y ADE.",
+    intro:
+      "Busca por universidad, grado o asignatura. El catálogo reúne las materias universitarias disponibles en el Campus de Ciencias, Ingeniería, Economía y ADE.",
     priority: "0.8",
     jsonLd: [
-      { "@context": "https://schema.org", "@type": "WebPage", name: "Comprobar asignatura universitaria", description: "Buscador de cobertura del Campus universitario de Método Nebula por universidad, grado y asignatura.", url: absoluteUrl("/campus/universidad/"), inLanguage: "es" },
-      breadcrumbJsonLd([["Inicio", "/"], ["Campus", "/campus/"], ["Universidad", "/campus/universidad/"]]),
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        name: "Comprobar asignatura universitaria",
+        description:
+          "Buscador de cobertura del Campus universitario de Método Nebula por universidad, grado y asignatura.",
+        url: absoluteUrl("/campus/universidad/"),
+        inLanguage: "es",
+      },
+      breadcrumbJsonLd([
+        ["Inicio", "/"],
+        ["Campus", "/campus/"],
+        ["Universidad", "/campus/universidad/"],
+      ]),
     ],
     body: shell({
       label: "Campus universitario",
       h1: "Comprueba si tu asignatura está cubierta",
-      intro: "Busca por universidad, grado o asignatura. El catálogo reúne las materias universitarias disponibles en el Campus de Ciencias, Ingeniería, Economía y ADE.",
-      breadcrumbs: [{ label: "Campus", href: "/campus/" }, { label: "Universidad", href: "/campus/universidad/" }],
+      intro:
+        "Busca por universidad, grado o asignatura. El catálogo reúne las materias universitarias disponibles en el Campus de Ciencias, Ingeniería, Economía y ADE.",
+      breadcrumbs: [
+        { label: "Campus", href: "/campus/" },
+        { label: "Universidad", href: "/campus/universidad/" },
+      ],
       children: `
         <section class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
           <div class="nebula-card rounded-3xl p-6 md:p-8">

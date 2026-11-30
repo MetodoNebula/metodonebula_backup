@@ -1,9 +1,9 @@
 ---
-title: Teorema fundamental del cálculo: ejemplos y ejercicios
-seoTitle: "Teorema fundamental del cálculo: fórmula, ejemplos y ejercicios"
+title: Teorema fundamental del cálculo explicado fácil
+seoTitle: "Teorema fundamental del cálculo explicado fácil (con ejemplos)"
 date: 2026-08-13
-updated: 2026-11-09
-description: Teorema fundamental del cálculo explicado con fórmula, ejemplos y ejercicios. Aprende a derivar integrales y calcular integrales definidas paso a paso.
+updated: 2026-11-30
+description: Entiende las dos partes del teorema fundamental del cálculo y aprende a derivar y evaluar integrales con ejemplos resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/

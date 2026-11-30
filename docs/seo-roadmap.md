@@ -7,6 +7,10 @@
 - Sitemap y RSS generados durante el build.
 - Validacion automatizada de SEO tecnico sobre `dist`.
 - Backlog de contenidos sin publicar paginas masivas ni duplicadas.
+- Hub comercial de Ingenieria conectado con Calculo, Algebra Lineal, Fisica, EDO, metodos numericos y programacion cientifica.
+- CTA contextual hacia el Campus tras la segunda seccion de los articulos y comprobador especifico para asignaturas universitarias.
+- Hreflang `en-GB` y `x-default` ingles en los pares GCSE/IB, interfaz inglesa en los articulos traducidos y autor `Person` en BlogPosting.
+- Titulos y metadescripciones optimizados para las diez guias de Calculo con mayor oportunidad de CTR.
 
 ## Backlog editorial priorizado
 

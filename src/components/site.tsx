@@ -87,6 +87,7 @@ export function NebulaLogo({ className = "" }: { className?: string }) {
 
 const NAV_LINKS = [
   { href: "/clases-particulares/", label: "Clases" },
+  { href: "/clases-particulares/ingenieria/", label: "Ingeniería" },
   { href: "/preparacion-examenes/", label: "Exámenes" },
   { href: "/formacion-it/", label: "Formación IT" },
   { href: "/metodologia/", label: "Método" },
@@ -94,22 +95,40 @@ const NAV_LINKS = [
   { href: "/blog/", label: "Blog" },
 ];
 
-export function PageShell({ children }: { children: React.ReactNode }) {
+const NAV_LINKS_EN = [
+  { href: "/clases-particulares/", label: "Tutoring" },
+  { href: "/clases-particulares/ingenieria/", label: "Engineering" },
+  { href: "/preparacion-examenes/", label: "Exams" },
+  { href: "/metodologia/", label: "Method" },
+  { href: "/campus/", label: "Campus", featured: true },
+  { href: "/blog/", label: "Blog" },
+];
+
+export function PageShell({
+  children,
+  language = "es",
+}: {
+  children: React.ReactNode;
+  language?: "es" | "en";
+}) {
   useEffect(() => trackScroll75(), []);
+  const isEnglish = language === "en";
   return (
     <div className="min-h-screen bg-background text-foreground antialiased">
       <a href="#contenido" className="skip-link">
-        Saltar al contenido
+        {isEnglish ? "Skip to content" : "Saltar al contenido"}
       </a>
-      <Navbar />
+      <Navbar language={language} />
       <main id="contenido">{children}</main>
-      <Footer />
+      <Footer language={language} />
     </div>
   );
 }
 
-export function Navbar() {
+export function Navbar({ language = "es" }: { language?: "es" | "en" }) {
   const [open, setOpen] = useState(false);
+  const isEnglish = language === "en";
+  const navLinks = isEnglish ? NAV_LINKS_EN : NAV_LINKS;
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -128,11 +147,15 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-white/5 bg-background/70 backdrop-blur-xl">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-        <Link to="/" className="flex min-h-11 items-center" aria-label="Método Nebula, inicio">
+        <Link
+          to="/"
+          className="flex min-h-11 items-center"
+          aria-label={isEnglish ? "Método Nebula, home" : "Método Nebula, inicio"}
+        >
           <NebulaLogo />
         </Link>
         <nav className="hidden items-center gap-5 lg:flex" aria-label="Navegación principal">
-          {NAV_LINKS.map((l) => (
+          {navLinks.map((l) => (
             <Link
               key={l.href}
               to={l.href}
@@ -147,13 +170,23 @@ export function Navbar() {
           ))}
         </nav>
         <div className="hidden lg:block">
-          <PrimaryCTA href="/contacto/">Solicitar diagnóstico inicial</PrimaryCTA>
+          <PrimaryCTA href="/contacto/">
+            {isEnglish ? "Request an initial assessment" : "Solicitar diagnóstico inicial"}
+          </PrimaryCTA>
         </div>
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
           className="flex min-h-11 min-w-11 flex-col items-center justify-center rounded-md border border-white/10 p-2 lg:hidden"
-          aria-label={open ? "Cerrar menú" : "Abrir menú"}
+          aria-label={
+            open
+              ? isEnglish
+                ? "Close menu"
+                : "Cerrar menú"
+              : isEnglish
+                ? "Open menu"
+                : "Abrir menú"
+          }
           aria-expanded={open}
           aria-controls="mobile-navigation"
         >
@@ -165,7 +198,7 @@ export function Navbar() {
       {open && (
         <div id="mobile-navigation" className="border-t border-white/5 bg-background/95 lg:hidden">
           <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-4">
-            {NAV_LINKS.map((l) => (
+            {navLinks.map((l) => (
               <Link
                 key={l.href}
                 to={l.href}
@@ -180,7 +213,7 @@ export function Navbar() {
               </Link>
             ))}
             <PrimaryCTA href="/contacto/" className="w-full">
-              Solicitar diagnóstico inicial
+              {isEnglish ? "Request an initial assessment" : "Solicitar diagnóstico inicial"}
             </PrimaryCTA>
           </div>
         </div>
@@ -193,7 +226,8 @@ export function Navbar() {
 /*  Footer                                                                    */
 /* -------------------------------------------------------------------------- */
 
-export function Footer() {
+export function Footer({ language = "es" }: { language?: "es" | "en" }) {
+  const isEnglish = language === "en";
   return (
     <footer className="border-t border-white/5 bg-background py-16">
       <div className="mx-auto max-w-7xl px-6">
@@ -203,28 +237,36 @@ export function Footer() {
               <NebulaLogo className="nebula-wordmark-footer" />
             </div>
             <p className="mt-4 max-w-sm text-sm text-muted-foreground">
-              Enseñanza privada con diagnóstico, planificación, materiales y seguimiento desde ESO
-              hasta Universidad.
+              {isEnglish
+                ? "Private online tutoring with assessment, planning, learning materials and progress tracking for GCSE and IB students."
+                : "Enseñanza privada con diagnóstico, planificación, materiales y seguimiento desde ESO hasta Universidad."}
             </p>
             <p className="mt-6 text-xs text-muted-foreground">
-              Rigor académico con visión tecnológica.
+              {isEnglish
+                ? "Academic rigour with a technological perspective."
+                : "Rigor académico con visión tecnológica."}
             </p>
           </div>
 
           <div>
-            <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Navegación</p>
+            <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
+              {isEnglish ? "Navigation" : "Navegación"}
+            </p>
             <ul className="mt-4 space-y-2 text-sm">
               {[
-                ["/metodologia/", "Método"],
-                ["/campus/", "Campus virtual"],
-                ["/clases-particulares/", "Clases particulares"],
-                ["/preparacion-examenes/", "Preparación de exámenes"],
-                ["/tfg-tfm/", "Acompañamiento TFG/TFM"],
-                ["/formacion-it/", "Formación IT"],
-                ["/sobre-nebula/", "Sobre Nebula"],
+                ["/metodologia/", isEnglish ? "Method" : "Método"],
+                ["/campus/", isEnglish ? "Virtual campus" : "Campus virtual"],
+                ["/clases-particulares/", isEnglish ? "Private tutoring" : "Clases particulares"],
+                [
+                  "/preparacion-examenes/",
+                  isEnglish ? "Exam preparation" : "Preparación de exámenes",
+                ],
+                ["/tfg-tfm/", isEnglish ? "Dissertation support" : "Acompañamiento TFG/TFM"],
+                ["/formacion-it/", isEnglish ? "IT training" : "Formación IT"],
+                ["/sobre-nebula/", isEnglish ? "About Nebula" : "Sobre Nebula"],
                 ["/blog/", "Blog"],
-                ["/mapa-del-sitio/", "Mapa del sitio"],
-                ["/contacto/", "Contacto"],
+                ["/mapa-del-sitio/", isEnglish ? "Sitemap" : "Mapa del sitio"],
+                ["/contacto/", isEnglish ? "Contact" : "Contacto"],
               ].map(([h, l]) => (
                 <li key={h}>
                   <Link to={h} className="text-link transition-colors hover:text-link">
@@ -236,8 +278,15 @@ export function Footer() {
           </div>
 
           <div>
-            <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Servicios</p>
+            <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
+              {isEnglish ? "Services" : "Servicios"}
+            </p>
             <ul className="mt-4 space-y-2 text-sm">
+              <li>
+                <Link to="/clases-particulares/ingenieria/" className="text-link">
+                  Clases para Ingeniería
+                </Link>
+              </li>
               <li>
                 <Link to="/clases-particulares/calculo-universitario/" className="text-link">
                   Cálculo universitario
@@ -272,7 +321,9 @@ export function Footer() {
           </div>
 
           <div>
-            <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Contacto</p>
+            <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
+              {isEnglish ? "Contact" : "Contacto"}
+            </p>
             <ul className="mt-4 space-y-2 text-sm">
               <li>
                 <a
@@ -282,7 +333,7 @@ export function Footer() {
                   className="inline-flex items-center gap-2 text-link transition-colors hover:text-link"
                 >
                   <Instagram className="h-4 w-4 text-action" />
-                  @nebula.lambda
+                  @metodonebula
                 </a>
               </li>
               <li>

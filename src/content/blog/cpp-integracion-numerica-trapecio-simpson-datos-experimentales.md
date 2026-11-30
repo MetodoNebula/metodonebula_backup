@@ -6,7 +6,7 @@ updated: "2026-11-30"
 description: "Calcula integrales en C++ con trapecio y Simpson, interpreta el error y usa datos experimentales no uniformes para trabajo, carga o energía."
 tag: "C++"
 category: "Matemáticas universitarias"
-relatedService: "/clases-particulares/calculo-universitario/"
+relatedService: "/clases-particulares/ingenieria/"
 relatedPosts: "integracion-por-partes-formula-ejercicios-resueltos,integrales-impropias-convergencia-ejercicios,matlab-fzero-integral-trapz-ingenieria"
 image: "/favicon.svg"
 ---

@@ -192,7 +192,8 @@ export default function NebulaLanding() {
           </div>
           <div className="subject-more">
             <p>
-              Clases de <a href="/clases-particulares/matematicas-universidad/">Matemáticas</a>,{" "}
+              Clases para <a href="/clases-particulares/ingenieria/">Ingeniería</a> y de{" "}
+              <a href="/clases-particulares/matematicas-universidad/">Matemáticas</a>,{" "}
               <a href="/clases-particulares/fisica-ingenieria/">Física</a>,{" "}
               <a href="/clases-particulares/estadistica-universidad/">Estadística</a>,{" "}
               <a href="/clases-particulares/quimica/">Química</a>,{" "}

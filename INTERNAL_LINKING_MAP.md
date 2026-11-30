@@ -13,6 +13,7 @@
 
 | Cluster | Categoria | Servicio relacionado | Guia pilar | Articulos satelite |
 | --- | --- | --- | --- | --- |
+| Ingenieria | `/blog/categoria/matematicas-universitarias/` y `/blog/categoria/fisica-y-quimica/` | `/clases-particulares/ingenieria/` | `/blog/como-aprobar-calculo-i-ingenieria-seis-semanas/` | Calculo, Algebra Lineal, Fisica, EDO, metodos numericos, C++ y MATLAB |
 | Matematicas universitarias | `/blog/categoria/matematicas-universitarias/` | `/clases-particulares/matematicas-universidad/` | `/blog/como-aprobar-calculo-i-ingenieria-seis-semanas/` | algebra lineal, estudiar sin memorizar, derivadas e integrales, EDO, matrices, derivadas, integrales |
 | Estadistica | `/blog/categoria/estadistica/` | `/clases-particulares/estadistica-universidad/` | `/blog/que-prueba-estadistica-utilizar-guia-test-correcto/` | estadistica psicologia, econometria, inferencia, contrastes, p-valor, Bayes, software, regresion/ANOVA |
 | Programacion y datos | `/blog/categoria/programacion-y-datos/` | `/clases-particulares/programacion-universidad/` | `/blog/python-y-sql-para-empezar-en-datos/` | ruta inicial Python/SQL |
@@ -28,16 +29,17 @@
 | --- | --- | --- |
 | `/` | Servicios, metodologia, blog, contacto | Header, footer, sitemap |
 | `/clases-particulares/universidad/` | Todos los servicios, contacto | Home, header, sitemap |
+| `/clases-particulares/ingenieria/` | Calculo, Algebra Lineal, Fisica, Campus universitario y contacto | Navegacion, footer y articulos tecnicos de Ingenieria |
 | `/blog/` | Destacados, guias pilar, categorias, recientes | Header, home, footer, sitemap |
 | `/mapa-del-sitio/` | Principales, servicios, categorias, articulos agrupados | Footer |
 | `/contacto/` | Email, telefono, WhatsApp | CTAs globales, servicios, articulos |
 
 ## Flujo recomendado de autoridad
 
-1. Home -> hub de servicios y blog.
+1. Home -> hub de servicios, hub de Ingenieria y blog.
 2. Blog -> categorias.
 3. Categorias -> guia pilar y servicio relacionado.
-4. Articulos satelite -> categoria, guia pilar y servicio.
+4. Articulos satelite -> categoria, guia pilar y servicio; los contenidos de Ingenieria enlazan al hub especializado.
 5. Servicios -> articulos relacionados y contacto.
 
 ## Pendientes de enlazado

@@ -6,7 +6,7 @@ updated: "2026-11-30"
 description: "Cómo usar fzero, integral y trapz en MATLAB para Ingeniería: intervalos con cambio de signo, integración de funciones, datos experimentales no uniformes y validación."
 tag: "MATLAB"
 category: "Matemáticas universitarias"
-relatedService: "/clases-particulares/calculo-universitario/"
+relatedService: "/clases-particulares/ingenieria/"
 relatedPosts: "integrales-impropias-convergencia-ejercicios,integrales-dobles-ejercicios-resueltos,matlab-sistemas-lineales-condicionamiento-ingenieria"
 image: "/favicon.svg"
 ---

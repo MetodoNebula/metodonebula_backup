@@ -6,7 +6,7 @@ updated: "2026-11-10"
 description: "Diagonalización de matrices explicada con autovalores, autovectores, multiplicidad, matriz P, matriz D y comprobaciones."
 tag: "Álgebra Lineal"
 category: "Matemáticas universitarias"
-relatedService: "/clases-particulares/algebra-lineal-universidad/"
+relatedService: "/clases-particulares/ingenieria/"
 relatedPosts: "algebra-lineal-nucleo-imagen-rango-ejercicios,algebra-lineal-universidad-que-estudiar-primero-errores,matrices-determinantes-sistemas-ecuaciones-guia"
 image: "/favicon.svg"
 ---

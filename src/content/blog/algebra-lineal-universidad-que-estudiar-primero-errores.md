@@ -6,7 +6,7 @@ updated: 2026-11-30
 description: "Cómo estudiar Álgebra Lineal en la universidad: orden de temas, matrices, rango, espacios vectoriales, diagonalización y errores de examen."
 tag: Álgebra Lineal
 category: Matemáticas universitarias
-relatedService: /clases-particulares/algebra-lineal-universidad/
+relatedService: /clases-particulares/ingenieria/
 relatedPosts: matrices-determinantes-sistemas-ecuaciones-guia,como-estudiar-matematicas-sin-memorizar,como-aprobar-calculo-i-ingenieria-seis-semanas
 image: /favicon.svg
 ---

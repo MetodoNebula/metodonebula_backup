@@ -5,7 +5,7 @@ updated: 2026-11-05
 description: Plan de seis semanas para aprobar Cálculo I en Ingeniería: límites, derivadas, integrales, práctica y simulacros de examen.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/ingenieria/
 relatedPosts: examen-calculo-1-ingenieria-simulacro-resuelto,como-resolver-limites-indeterminaciones-ejercicios,metodos-de-integracion-como-elegir
 image: /favicon.svg
 ---

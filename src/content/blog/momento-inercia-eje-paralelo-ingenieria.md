@@ -5,7 +5,7 @@ updated: 2026-11-24
 description: Aprende a resolver problemas de momento de inercia en Física e Ingeniería: eje de giro, teorema de ejes paralelos, energía rotacional y errores típicos.
 tag: Física universitaria
 category: Física y Química
-relatedService: /clases-particulares/fisica-ingenieria/
+relatedService: /clases-particulares/ingenieria/
 relatedPosts: bachillerato-fisica-momento-choques,diagramas-cuerpo-libre-metodo-errores-frecuentes,examen-calculo-1-ingenieria-simulacro-resuelto
 image: /favicon.svg
 ---

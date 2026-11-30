@@ -1,9 +1,9 @@
 ---
-title: Continuidad y derivabilidad: diferencias y problemas
-seoTitle: "Continuidad y derivabilidad: diferencias y ejercicios"
+title: Continuidad y derivabilidad: diferencias, teoremas y errores
+seoTitle: "Continuidad y derivabilidad: diferencias, teoremas y errores típicos"
 date: 2026-08-31
-updated: 2026-10-29
-description: Distingue continuidad y derivabilidad, clasifica discontinuidades y resuelve funciones a trozos, parámetros, esquinas y tangentes paso a paso.
+updated: 2026-11-30
+description: Distingue continuidad y derivabilidad, aplica sus teoremas y evita errores en funciones a trozos con problemas resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/

@@ -1,9 +1,9 @@
 ---
-title: Integración por partes: fórmula y ejercicios resueltos
-seoTitle: "Integración por partes: fórmula, elegir u y dv y ejercicios resueltos"
+title: Integración por partes: regla ALPES y ejercicios resueltos
+seoTitle: "Fórmula de integración por partes: regla ALPES y 10 ejercicios resueltos"
 date: 2026-08-06
 updated: 2026-11-30
-description: Fórmula de integración por partes explicada paso a paso: cómo elegir u y dv, cuándo usarla, ejercicios resueltos e integrales definidas.
+description: Domina la fórmula de integración por partes y la regla ALPES para elegir u y dv con diez ejercicios resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
@@ -15,7 +15,23 @@ La integración por partes transforma una integral \(\int u\,dv\) en \(uv-\int v
 
 La fórmula no decide por sí sola qué parte será \(u\) y cuál \(dv\). Esa elección es el centro del método: la nueva integral debe ser más sencilla que la original o formar con ella una ecuación que podamos despejar.
 
-> **Respuesta directa.** La fórmula es \(\int u\,dv=uv-\int v\,du\). Elige como \(u\) el factor que se simplifica al derivarlo y como \(dv\) el que puede integrarse sin dificultad. Si la nueva integral no es más sencilla, cambia la elección o utiliza otra técnica.
+## Fórmula de la integración por partes
+
+La integración por partes transforma la integral de un producto en otra integral que debe ser más sencilla. Su fórmula es $\int u\,dv=uv-\int v\,du$. Se elige como $u$ el factor que mejora al derivarlo y como $dv$ el que se integra de forma directa.
+
+$$
+\boxed{\int u\,dv=uv-\int v\,du}
+$$
+
+| Prioridad ALPES para elegir $u$ | Ejemplos | Motivo |
+| --- | --- | --- |
+| **A**rcotangente y funciones inversas | $\arctan x$, $\arcsin x$ | Su derivada suele ser algebraica |
+| **L**ogaritmos | $\ln x$, $\log x$ | No tienen una primitiva inmediata como factor aislado |
+| **P**olinomios | $x$, $x^2$, $3x-1$ | Pierden grado al derivar |
+| **E**xponenciales | $e^x$, $2^x$ | Se mantienen al derivar e integrar |
+| **S**eno y coseno | $\sin x$, $\cos x$ | Se alternan sin simplificarse |
+
+ALPES es una guía, no una regla automática: después de elegir, comprueba que $du$ sea más simple y que $dv$ se pueda integrar sin crear un problema peor.
 
 ## De dónde sale la fórmula
 

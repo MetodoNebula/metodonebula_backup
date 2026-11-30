@@ -5,7 +5,7 @@ updated: 2026-11-24
 description: Guía para preparar Electromagnetismo universitario en Física e Ingeniería: campo eléctrico, potencial, Gauss, circuitos, campo magnético e inducción.
 tag: Electromagnetismo
 category: Física y Química
-relatedService: /clases-particulares/fisica-ingenieria/
+relatedService: /clases-particulares/ingenieria/
 relatedPosts: pau-fisica-electromagnetismo-estudiar,diagramas-cuerpo-libre-metodo-errores-frecuentes,como-aprobar-calculo-i-ingenieria-seis-semanas
 image: /favicon.svg
 ---

@@ -3,6 +3,7 @@ type AnalyticsEvent =
   | "click_service_cta"
   | "view_service_page"
   | "view_blog_article"
+  | "click_campus_from_post"
   | "scroll_75";
 
 type SafeParams = Record<string, string | number | boolean | undefined>;

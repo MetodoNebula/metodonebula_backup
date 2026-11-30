@@ -1,9 +1,9 @@
 ---
-title: Qué son las integrales y para qué se utilizan
-seoTitle: "Qué son las integrales: significado, tipos, ejemplos y para qué sirven"
+title: Qué son las integrales: explicación fácil con ejemplos y dibujos
+seoTitle: "Qué son las integrales: explicación fácil con ejemplos y dibujos (2026)"
 date: 2026-06-21
 updated: 2026-11-30
-description: Qué son las integrales y para qué sirven: explicación con ejemplos de integral definida e indefinida, áreas, acumulación y aplicaciones de Cálculo I.
+description: Entiende qué son las integrales, qué acumulan y cómo se interpretan con dibujos, aplicaciones y ejemplos resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
@@ -104,6 +104,10 @@ Antes de resolver, pregúntate:
 - Si la integral representa área, distancia, probabilidad, coste u otra magnitud.
 
 Cuando entiendes la integral como acumulación, las técnicas de cálculo dejan de parecer recetas sueltas y empiezan a tener sentido.
+
+## Pregunta frecuente: ¿la cantidad acumulada es siempre posición?
+
+No. Si integras velocidad respecto del tiempo, obtienes **desplazamiento**, no necesariamente posición. Para calcular la posición hay que sumar la posición inicial: $x(t)=x(t_0)+\int_{t_0}^{t}v(s)\,ds$. En otros contextos, la cantidad acumulada puede ser trabajo, carga, masa, probabilidad, coste o cualquier magnitud compatible con las unidades del integrando y del diferencial.
 
 ## Integrales en Matemáticas de Selectividad
 

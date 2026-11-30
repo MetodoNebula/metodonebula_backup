@@ -122,7 +122,9 @@ for (const file of htmlFiles) {
   const expectedHtmlLang = /-en[\\/]index\.html$/i.test(relative)
     ? "en-GB"
     : SITE_DATA.site.language;
-  const hasVisibleBreadcrumbs = /<nav\s+[^>]*aria-label=["']Migas de pan["']/i.test(html);
+  const hasVisibleBreadcrumbs = /<nav\s+[^>]*aria-label=["'](?:Migas de pan|Breadcrumbs)["']/i.test(
+    html,
+  );
   const hasBreadcrumbJsonLd = /"@type":"BreadcrumbList"/.test(html);
 
   if (!title) fail(`${relative}: missing title`);

@@ -6,7 +6,7 @@ updated: "2026-11-30"
 description: "Implementa Runge-Kutta de orden 4 en C++ para un oscilador masa-muelle amortiguado: estado, paso temporal, energía, CSV y comprobaciones físicas."
 tag: "C++"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedService: "/clases-particulares/ingenieria/"
 relatedPosts: "oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria,matlab-ode45-oscilador-amortiguado-ingenieria,circuitos-rlc-fasores-resonancia-ingenieria"
 image: "/favicon.svg"
 ---

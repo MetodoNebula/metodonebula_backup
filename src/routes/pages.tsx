@@ -815,7 +815,7 @@ export function CampusPage() {
             </div>
             <aside className="nebula-card rounded-3xl p-7">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-spark">
-              Dentro de cada ruta
+                Dentro de cada ruta
               </p>
               <ul className="mt-6 space-y-5">
                 {[
@@ -937,7 +937,7 @@ export function CampusPage() {
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-semibold transition-colors hover:border-spark/50"
               >
                 <Instagram className="h-4 w-4 text-spark" />
-                @nebula.lambda
+                @metodonebula
               </a>
             </div>
           </section>

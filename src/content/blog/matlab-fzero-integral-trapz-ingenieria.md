@@ -2,11 +2,11 @@
 title: "MATLAB fzero, integral y trapz: raíces e integración numérica con datos de Ingeniería"
 seoTitle: "MATLAB fzero, integral y trapz: ejercicios de Ingeniería"
 date: "2026-11-27"
-updated: "2026-11-27"
+updated: "2026-11-30"
 description: "Cómo usar fzero, integral y trapz en MATLAB para Ingeniería: intervalos con cambio de signo, integración de funciones, datos experimentales no uniformes y validación."
 tag: "MATLAB"
 category: "Matemáticas universitarias"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/calculo-universitario/"
 relatedPosts: "integrales-impropias-convergencia-ejercicios,integrales-dobles-ejercicios-resueltos,matlab-sistemas-lineales-condicionamiento-ingenieria"
 image: "/favicon.svg"
 ---
@@ -169,6 +169,6 @@ Cuando hay una discontinuidad dentro del intervalo, divide el problema en subint
 - Integrar una velocidad y llamar al resultado energía sin revisar unidades.
 - Aumentar el número de puntos sin comprobar si domina el error de medición.
 
-Para reforzar el análisis previo, continúa con [integrales impropias y convergencia](/blog/integrales-impropias-convergencia-ejercicios/). En Métodos Numéricos, Termodinámica, Señales o Física, las [clases de Matemáticas universitarias](/clases-particulares/matematicas-universidad/) pueden trabajar los ejercicios y datos de tu asignatura.
+Para reforzar el análisis previo, continúa con [integrales impropias y convergencia](/blog/integrales-impropias-convergencia-ejercicios/). En Métodos Numéricos, Termodinámica, Señales o Física, las [clases de Cálculo I y Análisis Matemático](/clases-particulares/calculo-universitario/) pueden trabajar los ejercicios y datos de tu asignatura.
 
 Las sintaxis de fzero y trapz se apoyan en la [documentación oficial de fzero](https://www.mathworks.com/help/matlab/ref/fzero.html) y [trapz](https://www.mathworks.com/help/matlab/ref/trapz.html).

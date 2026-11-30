@@ -2,11 +2,11 @@
 title: "Maxima para Cálculo en Ingeniería: límites, derivadas, integrales y comprobación de resultados"
 seoTitle: "Maxima para Cálculo: límites, derivadas e integrales en Ingeniería"
 date: "2026-11-27"
-updated: "2026-11-28"
+updated: "2026-11-30"
 description: "Tutorial práctico de Maxima para Cálculo de Ingeniería: sintaxis de límites, derivadas, integrales definidas e impropias, simplificación y verificación de resultados."
 tag: "Maxima"
 category: "Matemáticas universitarias"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/calculo-universitario/"
 relatedPosts: "integrales-impropias-convergencia-ejercicios,integracion-por-partes-formula-ejercicios-resueltos,regla-lhopital-cuando-usarla-ejercicios"
 image: "/favicon.svg"
 ---
@@ -271,6 +271,6 @@ El gráfico sirve para detectar una escala absurda o una aproximación local que
 - Mostrar un decimal cuando se pedía la expresión exacta.
 - Copiar una salida sin indicar el dominio, la constante de integración o la convergencia.
 
-En Cálculo para Ingeniería, Maxima debe funcionar como una segunda comprobación, no como sustituto del razonamiento. Para entrenar el método manual, continúa con [integrales impropias y convergencia](/blog/integrales-impropias-convergencia-ejercicios/) o trabaja tu temario con [clases de Matemáticas universitarias](/clases-particulares/matematicas-universidad/).
+En Cálculo para Ingeniería, Maxima debe funcionar como una segunda comprobación, no como sustituto del razonamiento. Para entrenar el método manual, continúa con [integrales impropias y convergencia](/blog/integrales-impropias-convergencia-ejercicios/) o trabaja tu temario con [clases de Cálculo I y Análisis Matemático](/clases-particulares/calculo-universitario/).
 
 La sintaxis de diff, limit e integrate se apoya en la [documentación oficial de Maxima](https://maxima.sourceforge.io/docs/manual/intromax.html).

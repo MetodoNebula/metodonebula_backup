@@ -2,11 +2,11 @@
 title: "MATLAB para sistemas lineales en Ingeniería: barra inversa, rango y condicionamiento"
 seoTitle: "MATLAB para sistemas lineales: A\\b, rango y condicionamiento"
 date: "2026-11-27"
-updated: "2026-11-27"
+updated: "2026-11-30"
 description: "Guía práctica de MATLAB para sistemas lineales de Ingeniería: operador A\\b, sistemas sobredeterminados, residuo, rango, condicionamiento y errores numéricos."
 tag: "MATLAB"
 category: "Matemáticas universitarias"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/algebra-lineal-universidad/"
 relatedPosts: "matrices-determinantes-sistemas-ecuaciones-guia,minimos-cuadrados-proyeccion-ortogonal-algebra-lineal,maxima-algebra-lineal-matrices-autovalores-ingenieria"
 image: "/favicon.svg"
 ---
@@ -147,6 +147,6 @@ Sin embargo, formar $A^TA$ puede empeorar el condicionamiento. La instrucción A
 - Ignorar cond o rcond ante datos casi dependientes.
 - Usar números con unidades mezcladas sin escalar el problema.
 
-Para comprender la teoría que hay bajo los comandos, revisa [matrices, determinantes y sistemas](/blog/matrices-determinantes-sistemas-ecuaciones-guia/) y [mínimos cuadrados y proyección ortogonal](/blog/minimos-cuadrados-proyeccion-ortogonal-algebra-lineal/). Las [clases de Matemáticas universitarias](/clases-particulares/matematicas-universidad/) pueden trabajar el tipo de sistemas y tolerancias que aparecen en tu grado.
+Para comprender la teoría que hay bajo los comandos, revisa [matrices, determinantes y sistemas](/blog/matrices-determinantes-sistemas-ecuaciones-guia/) y [mínimos cuadrados y proyección ortogonal](/blog/minimos-cuadrados-proyeccion-ortogonal-algebra-lineal/). Las [clases de Álgebra Lineal para Universidad](/clases-particulares/algebra-lineal-universidad/) pueden trabajar el tipo de sistemas y tolerancias que aparecen en tu grado.
 
 La sintaxis de A barra inversa b y los casos cuadrado, sobredeterminado y subdeterminado siguen la [documentación oficial de MathWorks](https://www.mathworks.com/help/matlab/math/systems-of-linear-equations.html).

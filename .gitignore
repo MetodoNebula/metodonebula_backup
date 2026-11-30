@@ -36,3 +36,6 @@ dist-ssr
 .codex-remote-attachments/
 .tmp-quimica-exams/
 tmp/
+
+# Local output generated when running the C++ oscillation example.
+oscilador.csv

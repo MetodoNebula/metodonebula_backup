@@ -1058,7 +1058,7 @@ function postPage(post, posts) {
           <p class="mx-auto mt-3 max-w-xl text-sm text-muted-foreground">${isEnglish ? "Método Nebula combines structured theory, graded exercises and fully worked exam questions in a study plan adapted to your level and deadline." : "El campus de Método Nebula reúne teoría estructurada, ejercicios graduados y exámenes resueltos dentro de un plan adaptado a tu nivel, tu temario y tu fecha."}</p>
           <p class="mt-6 flex flex-col justify-center gap-3 sm:flex-row"><a class="inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90" href="/campus/">${isEnglish ? "See how the virtual campus works" : "Ver cómo funciona el Campus"}</a>${
             relatedService
-              ? `<a class="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-medium text-link transition-colors hover:border-white/30 hover:bg-white/[0.05]" href="${relatedService.path}">${isEnglish ? "View related support" : "Ver apoyo relacionado"}</a>`
+              ? `<a class="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-medium text-link transition-colors hover:border-white/30 hover:bg-white/[0.05]" href="${relatedService.path}">${isEnglish ? "View related tutoring" : "Ver clases de la asignatura"}</a>`
               : ""
           }</p>
         </section>

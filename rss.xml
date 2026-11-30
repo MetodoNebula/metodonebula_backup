@@ -862,11 +862,11 @@
       <description>Cinética química universitaria explicada con ejercicios resueltos: leyes de velocidad, órdenes de reacción, vida media y ecuación de Arrhenius.</description>
     </item>
     <item>
-      <title>Examen de Cálculo I para Ingeniería: simulacro resuelto</title>
+      <title>Examen de Cálculo I para Ingeniería: simulacro resuelto y criterios de corrección</title>
       <link>https://metodonebula.es/blog/examen-calculo-1-ingenieria-simulacro-resuelto/</link>
       <guid>https://metodonebula.es/blog/examen-calculo-1-ingenieria-simulacro-resuelto/</guid>
       <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Prepárate para Cálculo I en Ingeniería con un simulacro de límites, derivadas e integrales, criterios de corrección y estrategia.</description>
+      <description>Simulacro de examen de Cálculo I para Ingeniería con límites, derivadas, integrales y crecimiento: soluciones, errores y criterios de corrección.</description>
     </item>
     <item>
       <title>Trigonometría en Bachillerato: cómo elegir entre seno, coseno y tangente sin probar fórmulas</title>
@@ -1723,11 +1723,11 @@
       <description>Aprende cómo resolver límites e indeterminaciones con sustitución, factorización, conjugados, límites notables y ejercicios resueltos.</description>
     </item>
     <item>
-      <title>GCSE Maths: similarity and length, area and volume scale factors without mixing them up</title>
+      <title>GCSE Maths Similarity: length, area and volume scale factors with worked questions</title>
       <link>https://metodonebula.es/blog/gcse-maths-similarity-area-volume-scale-factors-en/</link>
       <guid>https://metodonebula.es/blog/gcse-maths-similarity-area-volume-scale-factors-en/</guid>
       <pubDate>Sun, 16 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Similarity and scale factors for GCSE: length, area and volume calculations, similar triangles, missing lengths and inverse questions.</description>
+      <description>GCSE Maths similarity and scale factors: worked questions on length, area and volume, similar triangles, missing lengths and inverse problems.</description>
     </item>
     <item>
       <title>Matemáticas GCSE: semejanza y factores de escala de longitud, área y volumen sin mezclarlos</title>
@@ -1811,7 +1811,7 @@
       <link>https://metodonebula.es/blog/integracion-por-partes-formula-ejercicios-resueltos/</link>
       <guid>https://metodonebula.es/blog/integracion-por-partes-formula-ejercicios-resueltos/</guid>
       <pubDate>Thu, 06 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Fórmula de integración por partes explicada paso a paso: cómo elegir u y dv, cuándo usarla, ejemplos resueltos e integrales definidas.</description>
+      <description>Fórmula de integración por partes explicada paso a paso: cómo elegir u y dv, cuándo usarla, ejercicios resueltos e integrales definidas.</description>
     </item>
     <item>
       <title>Reacciones químicas en ESO: ajusta ecuaciones y conserva átomos sin cambiar las fórmulas</title>
@@ -2084,14 +2084,14 @@
       <link>https://metodonebula.es/blog/que-son-las-integrales-y-para-que-se-utilizan/</link>
       <guid>https://metodonebula.es/blog/que-son-las-integrales-y-para-que-se-utilizan/</guid>
       <pubDate>Sun, 21 Jun 2026 00:00:00 GMT</pubDate>
-      <description>Aprende qué son las integrales y para qué sirven con ejemplos. Diferencia entre integral definida e indefinida, área bajo la curva y acumulación.</description>
+      <description>Qué son las integrales y para qué sirven: explicación con ejemplos de integral definida e indefinida, áreas, acumulación y aplicaciones de Cálculo I.</description>
     </item>
     <item>
       <title>Qué son las derivadas y para qué se utilizan</title>
       <link>https://metodonebula.es/blog/que-son-las-derivadas-y-para-que-se-utilizan/</link>
       <guid>https://metodonebula.es/blog/que-son-las-derivadas-y-para-que-se-utilizan/</guid>
       <pubDate>Fri, 19 Jun 2026 00:00:00 GMT</pubDate>
-      <description>Descubre qué son las derivadas, qué miden y para qué sirven. Explicación con pendiente, tasa de cambio, ejemplos y aplicaciones paso a paso.</description>
+      <description>Qué son las derivadas y para qué sirven: definición, pendiente, tasa de cambio, ejemplos y aplicaciones en Cálculo I y optimización.</description>
     </item>
     <item>
       <title>Ecuaciones diferenciales: cómo identificar el método correcto paso a paso</title>
@@ -2105,7 +2105,7 @@
       <link>https://metodonebula.es/blog/algebra-lineal-universidad-que-estudiar-primero-errores/</link>
       <guid>https://metodonebula.es/blog/algebra-lineal-universidad-que-estudiar-primero-errores/</guid>
       <pubDate>Mon, 15 Jun 2026 00:00:00 GMT</pubDate>
-      <description>Guía para estudiar Álgebra Lineal en la universidad: orden de temas, matrices, espacios vectoriales, diagonalización y errores frecuentes.</description>
+      <description>Cómo estudiar Álgebra Lineal en la universidad: orden de temas, matrices, rango, espacios vectoriales, diagonalización y errores de examen.</description>
     </item>
     <item>
       <title>Cómo aprobar Cálculo I en primero de Ingeniería: plan de estudio de seis semanas</title>

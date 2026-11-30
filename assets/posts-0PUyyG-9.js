@@ -267,9 +267,10 @@ $$
 Si no se cumple, revisa los parámetros libres o el número de pivotes. Para consolidar la base, continúa con la [guía de Álgebra Lineal en la universidad](/blog/algebra-lineal-universidad-que-estudiar-primero-errores/) o trabaja tus ejercicios de asignatura en las [clases de Álgebra Lineal](/clases-particulares/algebra-lineal-universidad/).
 `,u=`---
 title: Álgebra Lineal en la universidad: qué estudiar primero y qué errores penalizan más
+seoTitle: "Álgebra Lineal universidad: orden de temas, errores y ejercicios"
 date: 2026-06-15
-updated: 2026-06-15
-description: Guía para estudiar Álgebra Lineal en la universidad: orden de temas, matrices, espacios vectoriales, diagonalización y errores frecuentes.
+updated: 2026-11-30
+description: "Cómo estudiar Álgebra Lineal en la universidad: orden de temas, matrices, rango, espacios vectoriales, diagonalización y errores de examen."
 tag: Álgebra Lineal
 category: Matemáticas universitarias
 relatedService: /clases-particulares/algebra-lineal-universidad/
@@ -378,7 +379,7 @@ Antes del examen deberías poder responder sin mirar apuntes:
 
 Si alguno de estos puntos solo lo reconoces cuando ves una solución, todavía no está consolidado.
 
-Para trabajar Álgebra Lineal con problemas guiados y corrección de errores, puedes revisar la página de [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
+Para trabajar Álgebra Lineal con problemas guiados, reducción de Gauss, bases y diagonalización, puedes revisar las [clases particulares de Álgebra Lineal universitaria](/clases-particulares/algebra-lineal-universidad/).
 `,m=`---
 title: "ANOVA de un factor y pruebas post hoc: ejercicios resueltos para universidad"
 seoTitle: "ANOVA de un factor y post hoc: ejercicios e interpretación"
@@ -13558,15 +13559,15 @@ Si tienes poco tiempo, usa esta lista de control:
 
 Para aprender a enlazar estos pasos en problemas reales, en las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/) trabajamos el razonamiento, la presentación y la comprobación de cada resultado, no una plantilla memorizada sin contexto.
 `,Re=`---
-title: "Examen de Cálculo I para Ingeniería: simulacro resuelto"
-seoTitle: "Examen Cálculo I Ingeniería: simulacro resuelto"
+title: "Examen de Cálculo I para Ingeniería: simulacro resuelto y criterios de corrección"
+seoTitle: "Examen Cálculo I Ingeniería: simulacro resuelto y corrección"
 date: 2026-10-21
-updated: 2026-11-05
-description: "Prepárate para Cálculo I en Ingeniería con un simulacro de límites, derivadas e integrales, criterios de corrección y estrategia."
+updated: 2026-11-30
+description: "Simulacro de examen de Cálculo I para Ingeniería con límites, derivadas, integrales y crecimiento: soluciones, errores y criterios de corrección."
 tag: "Cálculo"
 category: "Matemáticas universitarias"
-relatedService: "/campus/"
-relatedPosts: "como-aprobar-calculo-i-ingenieria-seis-semanas,derivadas-2-bachillerato-ejercicios-examen,integrales-trigonometricas-ejercicios-resueltos"
+relatedService: "/clases-particulares/calculo-universitario/"
+relatedPosts: "como-aprobar-calculo-i-ingenieria-seis-semanas,que-son-las-derivadas-y-para-que-se-utilizan,que-son-las-integrales-y-para-que-se-utilizan,integracion-por-sustitucion-cambio-variable-ejercicios"
 image: "/favicon.svg"
 ---
 
@@ -13574,28 +13575,79 @@ Un simulacro útil mide si eliges el método, justificas pasos y distribuyes el 
 
 > **Respuesta directa.** Divide el examen en límites, derivadas e integrales; resuelve primero los ejercicios reconocibles y reserva minutos para comprobar dominio, signos y constantes.
 
-## Propuesta
+## Simulacro de 45 minutos
+
+Trabaja sin apuntes durante 35 minutos y reserva los 10 últimos para revisar. El objetivo no es repetir una colección de fórmulas: cada apartado exige reconocer una estructura y justificar el paso que permite avanzar.
 
 1. \\(\\lim_{x\\to0}\\frac{\\sin(3x)}x\\).
 2. Deriva \\(y=x^2e^x\\).
 3. Calcula \\(\\int 2x\\cos(x^2)\\,dx\\).
 4. Estudia dónde crece \\(f(x)=x^3-3x\\).
 
-## Soluciones
+## Soluciones explicadas
 
-1. \\(3\\), tras formar \\(\\sin(3x)/(3x)\\).
-2. \\(y'=e^x(x^2+2x)\\).
-3. Con \\(u=x^2\\), \\(\\sin(x^2)+C\\).
-4. \\(f'(x)=3x^2-3\\); crece si \\(x<-1\\) o \\(x>1\\).
+### 1. Límite trigonométrico
 
-## Cómo corregirte
+\\[
+\\lim_{x\\to0}\\frac{\\sin(3x)}x
+=3\\lim_{x\\to0}\\frac{\\sin(3x)}{3x}=3.
+\\]
+
+El paso importante es introducir el factor 3 para obtener el límite notable. Escribir directamente que el límite vale 1 confunde \\(\\sin(3x)/x\\) con \\(\\sin(3x)/(3x)\\).
+
+### 2. Derivada de un producto
+
+\\[
+y=x^2e^x,\\qquad y'=2xe^x+x^2e^x=e^x(x^2+2x).
+\\]
+
+Factorizar \\(e^x\\) no es obligatorio, pero deja la expresión preparada para estudiar signos o extremos después.
+
+### 3. Integral con cambio de variable
+
+\\[
+\\int 2x\\cos(x^2)\\,dx.
+\\]
+
+Tomamos \\(u=x^2\\), por lo que \\(du=2x\\,dx\\). Entonces:
+
+\\[
+\\int \\cos(u)\\,du=\\sin(u)+C=\\sin(x^2)+C.
+\\]
+
+La comprobación rápida es derivar \\(\\sin(x^2)\\): recupera exactamente \\(2x\\cos(x^2)\\).
+
+### 4. Crecimiento de una función
+
+\\[
+f(x)=x^3-3x,\\qquad f'(x)=3x^2-3=3(x-1)(x+1).
+\\]
+
+Los puntos críticos son \\(x=-1\\) y \\(x=1\\). El signo de \\(f'\\) es positivo en \\(( -\\infty,-1)\\) y \\((1,\\infty)\\), y negativo en \\((-1,1)\\). Por tanto, la función crece si \\(x<-1\\) o \\(x>1\\), y decrece entre ambos puntos.
+
+## Cómo se puntuaría
+
+Una corrección razonable para este simulacro separa método y resultado:
+
+| Bloque | Qué se valora | Puntos orientativos |
+| --- | --- | --- |
+| Límite | Formar correctamente el límite notable y conservar el factor 3 | 2 |
+| Derivada | Aplicar producto y simplificar sin perder términos | 2 |
+| Integral | Elegir el cambio, transformar el diferencial y añadir constante | 3 |
+| Crecimiento | Factorizar la derivada, construir el signo e interpretar intervalos | 3 |
+
+Si llegas al resultado correcto sin dejar visible el método, un examen puede penalizarte. Si el método es correcto pero hay un error aritmético aislado, todavía conservas una parte importante de la puntuación.
+
+## Cómo corregirte después
 
 - Comprueba las hipótesis del método.
 - Separa un error conceptual de uno aritmético.
 - Anota el primer paso que no sabías decidir.
 - Repite ejercicios del mismo patrón con números distintos.
 
-En el [Campus de Método Nebula](/campus/) Cálculo I se organiza por decisiones de método, ejercicios graduados y simulacros para transformar cada fallo en práctica concreta.
+Después de corregirte, clasifica cada fallo: reconocimiento de método, álgebra, derivada o integral, lectura del enunciado, o revisión final. Repite al día siguiente un ejercicio del mismo patrón con números distintos; repetir exactamente la misma solución memoriza el recorrido, pero no entrena la decisión.
+
+Para preparar Cálculo I o Análisis Matemático con tu formato real de examen, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/). Puedes completar el bloque de integrales con la guía de [sustitución y cambio de variable](/blog/integracion-por-sustitucion-cambio-variable-ejercicios/) y el plan de [seis semanas para aprobar Cálculo I](/blog/como-aprobar-calculo-i-ingenieria-seis-semanas/).
 `,De=`---
 title: "Examen de Matemáticas de 2º ESO: modelo resuelto"
 seoTitle: "Examen Matemáticas 2º ESO: modelo resuelto"
@@ -21175,11 +21227,11 @@ El campus virtual de Método Nebula permite recorrer Matemáticas GCSE por unida
 
 Si quieres saber por dónde empezar, qué nivel encaja con la situación y cómo convertir la fecha del examen en un calendario real, utiliza el botón de contacto. La primera conversación sirve para diagnosticar, no para vender horas al azar.
 `,Oa=`---
-title: "GCSE Maths: similarity and length, area and volume scale factors without mixing them up"
-seoTitle: "Similarity and Scale Factors GCSE: Length, Area and Volume"
+title: "GCSE Maths Similarity: length, area and volume scale factors with worked questions"
+seoTitle: "Similarity and Scale Factors GCSE: Worked Questions and Answers"
 date: "2026-08-16"
-updated: "2026-11-09"
-description: "Similarity and scale factors for GCSE: length, area and volume calculations, similar triangles, missing lengths and inverse questions."
+updated: "2026-11-30"
+description: "GCSE Maths similarity and scale factors: worked questions on length, area and volume, similar triangles, missing lengths and inverse problems."
 tag: "GCSE"
 category: "Exámenes internacionales"
 relatedService: "/clases-particulares/gcse-ib/"
@@ -21288,6 +21340,30 @@ k^3=\\frac{125}{64}.
 $$
 
 If the small container holds 640 mL, the large one holds 1250 mL.
+
+## GCSE worked question: use the area ratio first
+
+Two similar triangles have areas of $18\\ \\mathrm{cm^2}$ and $98\\ \\mathrm{cm^2}$. A side on the smaller triangle measures $9\\ \\mathrm{cm}$. Find the corresponding side on the larger triangle.
+
+The area ratio from small to large is:
+
+$$
+\\frac{98}{18}=\\frac{49}{9}.
+$$
+
+Area uses the square of the length factor, so recover the linear factor before scaling the side:
+
+$$
+k=\\sqrt{\\frac{49}{9}}=\\frac73.
+$$
+
+Therefore the required side is:
+
+$$
+9\\times\\frac73=21\\ \\mathrm{cm}.
+$$
+
+In an exam, show the square root step. Writing $9\\times49/9$ would use an area factor as if it were a length factor and loses the method marks.
 
 ## Common mistakes
 
@@ -26552,13 +26628,13 @@ IB courses and assessment arrangements can differ by subject, level and session.
 For individual tuition and an explanation of the relevant Campus route, visit [GCSE and IB support](/clases-particulares/gcse-ib/) or [explore the virtual Campus](/campus/). Bring the subject, level, upcoming assessment date and one recent piece of work: that is enough to begin with a specific diagnosis.
 `,Un=`---
 title: Integración por partes: fórmula y ejercicios resueltos
-seoTitle: "Fórmula de integración por partes: elegir u y dv + ejercicios"
+seoTitle: "Integración por partes: fórmula, elegir u y dv y ejercicios resueltos"
 date: 2026-08-06
-updated: 2026-11-09
-description: Fórmula de integración por partes explicada paso a paso: cómo elegir u y dv, cuándo usarla, ejemplos resueltos e integrales definidas.
+updated: 2026-11-30
+description: Fórmula de integración por partes explicada paso a paso: cómo elegir u y dv, cuándo usarla, ejercicios resueltos e integrales definidas.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: metodos-de-integracion-como-elegir,integracion-por-sustitucion-cambio-variable-ejercicios,que-son-las-integrales-y-para-que-se-utilizan
 image: /favicon.svg
 ---
@@ -27234,16 +27310,16 @@ Después de aplicar la fórmula, pueden ocurrir tres cosas útiles: la nueva int
 
 Para una pregunta de Selectividad, escribe primero qué vas a tomar como \\(u\\) y qué parte integrarás como \\(dv\\). Esa línea hace visible tu decisión y ayuda a detectar un mal planteamiento antes de arrastrar signos. Alterna ejercicios cortos con problemas de modelo y revisa siempre derivando el resultado. El [Campus](/campus/) y la [preparación de Matemáticas para Selectividad](/preparacion-examenes/matematicas-selectividad/) ofrecen una ruta de práctica y corrección para convertir ese método en autonomía.
 
-Si quieres practicar el método con ejercicios de tu grado y recibir corrección sobre la elección de \\(u\\), los signos y la presentación, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
+Si quieres practicar integración por partes con ejercicios de Cálculo I o Análisis Matemático y recibir corrección sobre la elección de \\(u\\), los signos y la presentación, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
 `,Bn=`---
 title: Integración por sustitución: cambio de variable y ejercicios
 seoTitle: "Integral por sustitución: cambio de variable, fórmula y ejercicios"
 date: 2026-08-12
-updated: 2026-11-09
+updated: 2026-11-30
 description: Aprende integración por sustitución con cambio de variable. Identifica cuándo usarla, elige u, transforma dx y resuelve ejercicios paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: integrales-inmediatas-ejercicios-resueltos,metodos-de-integracion-como-elegir,integracion-por-partes-formula-ejercicios-resueltos
 image: /favicon.svg
 ---
@@ -49007,13 +49083,13 @@ El software calcula, pero no conoce tu diseño ni tu pregunta. La decisión debe
 Para practicar la interpretación, continúa con [p-valor, intervalo de confianza y tamaño del efecto](/blog/p-valor-intervalo-confianza-tamano-efecto-ejemplo/) o revisa las [clases de Estadística para Psicología, ADE y Ciencias Sociales](/clases-particulares/estadistica-psicologia-ade/).
 `,Zo=`---
 title: Qué son las derivadas y para qué se utilizan
-seoTitle: "Qué son las derivadas: definición, para qué sirven y ejemplos"
+seoTitle: "Qué son las derivadas: definición, ejemplos y para qué sirven"
 date: 2026-06-19
-updated: 2026-11-09
-description: Descubre qué son las derivadas, qué miden y para qué sirven. Explicación con pendiente, tasa de cambio, ejemplos y aplicaciones paso a paso.
+updated: 2026-11-30
+description: Qué son las derivadas y para qué sirven: definición, pendiente, tasa de cambio, ejemplos y aplicaciones en Cálculo I y optimización.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: derivadas-2-bachillerato-ejercicios-examen,regla-cadena-ejercicios-resueltos,derivadas-producto-cociente-ejercicios
 image: /favicon.svg
 ---
@@ -49022,7 +49098,7 @@ Una derivada mide **cómo cambia una magnitud cuando cambia otra**. En una gráf
 
 La dificultad no está solo en aplicar reglas. Está en entender qué pregunta responde la derivada.
 
-> **Respuesta directa.** Una derivada es el ritmo de cambio instantáneo de una función. Sirve para calcular pendientes, velocidades, tasas de crecimiento y puntos máximos o mínimos. Su valor no solo se calcula: debe interpretarse dentro del problema y con las unidades correspondientes.
+> **Respuesta directa.** Una derivada es el ritmo de cambio instantáneo de una función. Sirve para calcular pendientes, velocidades, tasas de crecimiento y puntos máximos o mínimos. Su valor no solo se calcula: debe interpretarse dentro del problema y con las unidades correspondientes. Es una herramienta esencial de Cálculo I, optimización y Análisis Matemático.
 
 ## Elige la regla según la estructura
 
@@ -49123,16 +49199,16 @@ Si solo practicas reglas, cualquier enunciado nuevo parece distinto. Si entiende
 
 En Matemáticas II, una derivada suele ser el comienzo del razonamiento, no el final: hay que usarla para estudiar crecimiento, extremos, curvatura o una situación de optimización y justificar cada decisión. Cuando la técnica básica ya es segura, practica preguntas de modelo con tiempo y corrige el primer paso que te hizo desviarte. El [itinerario de Matemáticas para Selectividad 2027](/preparacion-examenes/matematicas-selectividad/) reúne esa práctica por bloques, simulacros y exámenes resueltos.
 
-Puedes continuar con [qué son las integrales y para qué se utilizan](/blog/que-son-las-integrales-y-para-que-se-utilizan/) o revisar [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
+Puedes continuar con [qué son las integrales y para qué se utilizan](/blog/que-son-las-integrales-y-para-que-se-utilizan/). Si estudias Cálculo I o Análisis Matemático y necesitas convertir reglas en resolución de problemas de examen, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
 `,Yo=`---
 title: Qué son las integrales y para qué se utilizan
-seoTitle: "Qué son las integrales: para qué sirven, tipos y ejemplos"
+seoTitle: "Qué son las integrales: significado, tipos, ejemplos y para qué sirven"
 date: 2026-06-21
-updated: 2026-11-09
-description: Aprende qué son las integrales y para qué sirven con ejemplos. Diferencia entre integral definida e indefinida, área bajo la curva y acumulación.
+updated: 2026-11-30
+description: Qué son las integrales y para qué sirven: explicación con ejemplos de integral definida e indefinida, áreas, acumulación y aplicaciones de Cálculo I.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: integrales-trigonometricas-ejercicios-resueltos,teorema-fundamental-calculo-ejemplos-ejercicios,integral-definida-e-indefinida-diferencias-ejemplos
 image: /favicon.svg
 ---
@@ -49141,7 +49217,7 @@ Una integral mide **acumulación**. Si la derivada responde a "a qué ritmo camb
 
 Por eso las integrales aparecen cuando queremos calcular áreas, distancias recorridas, trabajo, masa, probabilidad acumulada, consumo total o cualquier cantidad que se obtiene sumando pequeñas contribuciones.
 
-> **Respuesta directa.** Una integral suma contribuciones infinitesimales para obtener una cantidad total. Sirve para calcular áreas, desplazamientos, trabajo, masa o probabilidad acumulada. La integral indefinida busca primitivas; la definida evalúa una acumulación entre dos límites.
+> **Respuesta directa.** Una integral suma contribuciones infinitesimales para obtener una cantidad total. Sirve para calcular áreas, desplazamientos, trabajo, masa o probabilidad acumulada. La integral indefinida busca primitivas; la definida evalúa una acumulación entre dos límites. Es una idea central en Cálculo I y Análisis Matemático.
 
 ## La idea geométrica
 
@@ -49237,7 +49313,7 @@ En PAU, una integral puede pedir una primitiva, un área o la interpretación de
 
 El paso siguiente es distinguir con claridad la [integral definida de la indefinida](/blog/integral-definida-e-indefinida-diferencias-ejemplos/) y aprender a reconocer la estructura del integrando. La guía de [métodos de integración y elección de técnica](/blog/metodos-de-integracion-como-elegir/) organiza ese diagnóstico; después puedes profundizar en [fracciones parciales](/blog/integrales-funciones-racionales-fracciones-parciales/) y aplicar la integral definida al [área entre dos curvas](/blog/area-entre-dos-curvas-ejercicios-resueltos/).
 
-Puedes leer también [qué son las derivadas y para qué se utilizan](/blog/que-son-las-derivadas-y-para-que-se-utilizan/) o revisar [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
+Puedes leer también [qué son las derivadas y para qué se utilizan](/blog/que-son-las-derivadas-y-para-que-se-utilizan/). Si preparas Cálculo I o Análisis Matemático y necesitas practicar integrales con el formato de tu examen, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
 `,er=`---
 title: "Examen resuelto de Química: junio de 2023 · modelo 1"
 seoTitle: "Examen resuelto de Química: junio de 2023"
@@ -53755,11 +53831,11 @@ Para pasar del concepto a ejercicios de nivel universitario, puedes consultar la
 title: Regla de L'Hôpital: cuándo utilizarla y cuándo no
 seoTitle: "Regla de L'Hôpital: cuándo usarla y ejercicios resueltos"
 date: 2026-08-23
-updated: 2026-11-05
+updated: 2026-11-30
 description: Aprende cuándo usar la regla de L'Hôpital, sus condiciones, cómo transformar indeterminaciones y ejercicios resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: como-resolver-limites-indeterminaciones-ejercicios,que-son-las-derivadas-y-para-que-se-utilizan,como-aprobar-calculo-i-ingenieria-seis-semanas
 image: /favicon.svg
 ---

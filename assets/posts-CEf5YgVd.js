@@ -6658,7 +6658,7 @@ Separa estas tres ideas en tu memoria:
 
 Para una práctica grande, usa una biblioteca contrastada como Eigen y conserva este código para entender el procedimiento. En un examen o una entrega docente, además, debes explicar qué representan las filas y qué unidades tienen las incógnitas.
 
-Refuerza la base con [matrices, determinantes y sistemas de ecuaciones](/blog/matrices-determinantes-sistemas-ecuaciones-guia/) y [mínimos cuadrados y proyección ortogonal](/blog/minimos-cuadrados-proyeccion-ortogonal-algebra-lineal/). Las [clases de Álgebra Lineal para Universidad](/clases-particulares/algebra-lineal-universidad/) pueden trabajar el sistema concreto de circuitos, estructuras o datos que aparece en tu grado.
+Refuerza la base con [matrices, determinantes y sistemas de ecuaciones](/blog/matrices-determinantes-sistemas-ecuaciones-guia/) y [mínimos cuadrados y proyección ortogonal](/blog/minimos-cuadrados-proyeccion-ortogonal-algebra-lineal/). Para implementar y depurar C++ con tu compilador, consulta las [clases de Programación universitaria](/clases-particulares/programacion-universidad/). Las [clases de Álgebra Lineal para Universidad](/clases-particulares/algebra-lineal-universidad/) pueden trabajar el sistema concreto de circuitos, estructuras o datos que aparece en tu grado.
 `,K=`---
 title: "C++ para integración numérica: trapecio, Simpson y datos experimentales de Física"
 seoTitle: "C++ integración numérica: trapecio y Simpson en Física"
@@ -6767,7 +6767,7 @@ Si tienes una expresión analítica suave o una malla uniforme que tú controlas
 
 Antes de automatizar, resuelve una versión pequeña a mano y comprueba dimensiones. Después compara el resultado de C++ con el de una hoja de cálculo o con una estimación de orden de magnitud.
 
-Para dominar las técnicas analíticas que hay detrás de una integración numérica, revisa [integración por partes con ejercicios](/blog/integracion-por-partes-formula-ejercicios-resueltos/) y [convergencia de integrales impropias](/blog/integrales-impropias-convergencia-ejercicios/). Las [clases de Cálculo I y Análisis Matemático](/clases-particulares/calculo-universitario/) pueden ayudarte a decidir el método, justificar el error y adaptar el código a la práctica de tu asignatura.
+Para dominar las técnicas analíticas que hay detrás de una integración numérica, revisa [integración por partes con ejercicios](/blog/integracion-por-partes-formula-ejercicios-resueltos/) y [convergencia de integrales impropias](/blog/integrales-impropias-convergencia-ejercicios/). Para trabajar C++, lectura de ficheros o pruebas del programa, consulta las [clases de Programación universitaria](/clases-particulares/programacion-universidad/). Las [clases de Cálculo I y Análisis Matemático](/clases-particulares/calculo-universitario/) pueden ayudarte a decidir el método, justificar el error y adaptar el código a la práctica de tu asignatura.
 `,W=`---
 title: "C++ y RK4 para un oscilador amortiguado: simulación de vibraciones paso a paso"
 seoTitle: "C++ RK4: oscilador amortiguado y vibraciones en Ingeniería"
@@ -6902,7 +6902,7 @@ El archivo contiene cabecera y una fila por instante. Puedes representarlo en Py
 
 No afirmes que el resultado es “exacto porque RK4 es bueno”. Repite la simulación con \`dt = 0.0005\` y compara una magnitud concreta, por ejemplo el primer máximo o $x(5)$, antes de declarar que el paso es adecuado.
 
-Para entender el modelo analítico y plantear ejercicios de Vibraciones, consulta [el oscilador armónico amortiguado](/blog/oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria/). Si necesitas programar y razonar el modelo de tu asignatura, las [clases de Física e Ingeniería](/clases-particulares/fisica-ingenieria/) pueden trabajar desde las ecuaciones hasta la validación numérica.
+Para entender el modelo analítico y plantear ejercicios de Vibraciones, consulta [el oscilador armónico amortiguado](/blog/oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria/). Si el bloqueo está en compilar, estructurar el estado o depurar C++, revisa las [clases de Programación universitaria](/clases-particulares/programacion-universidad/). Para conectar el código con el modelo y los ejercicios de la asignatura, las [clases de Física e Ingeniería](/clases-particulares/fisica-ingenieria/) pueden trabajar desde las ecuaciones hasta la validación numérica.
 `,J=`---
 title: "Derivación implícita: método y ejercicios resueltos"
 date: "2026-09-04"

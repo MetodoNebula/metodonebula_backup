@@ -87,7 +87,6 @@ export function NebulaLogo({ className = "" }: { className?: string }) {
 
 const NAV_LINKS = [
   { href: "/clases-particulares/", label: "Clases" },
-  { href: "/clases-particulares/ingenieria/", label: "Ingeniería" },
   { href: "/preparacion-examenes/", label: "Exámenes" },
   { href: "/formacion-it/", label: "Formación IT" },
   { href: "/metodologia/", label: "Método" },
@@ -97,7 +96,6 @@ const NAV_LINKS = [
 
 const NAV_LINKS_EN = [
   { href: "/clases-particulares/", label: "Tutoring" },
-  { href: "/clases-particulares/ingenieria/", label: "Engineering" },
   { href: "/preparacion-examenes/", label: "Exams" },
   { href: "/metodologia/", label: "Method" },
   { href: "/campus/", label: "Campus", featured: true },

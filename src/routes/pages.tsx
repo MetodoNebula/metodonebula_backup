@@ -782,22 +782,9 @@ export function CampusPage() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="grid gap-8 lg:grid-cols-[1.08fr_0.92fr]">
             <div>
-              <AccentHeading>Estudia con un recorrido, no con recursos sueltos</AccentHeading>
+              <AccentHeading>Una ruta clara para avanzar</AccentHeading>
               <p className="mt-5 max-w-2xl leading-relaxed text-muted-foreground">
-                El campus reúne explicaciones directas, ejercicios resueltos paso a paso y
-                materiales para preparar exámenes. Está pensado para que puedas entender el
-                procedimiento, practicarlo con orden y comprobar qué idea hay detrás de cada
-                resultado.
-              </p>
-              <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-                También está disponible para Universidad: Ciencias, Ingeniería, Economía y ADE.
-                Puedes trabajar Cálculo, Álgebra, Física, Química, Estadística y materias
-                cuantitativas con una secuencia ajustada a tu asignatura y a tus exámenes.
-              </p>
-              <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-                Para GCSE, IGCSE e IB, las rutas se organizan por asignatura, programa, nivel y
-                fecha de examen. Puedes trabajar Maths, Physics o Chemistry y añadir clases
-                individuales cuando necesites diagnóstico y feedback.
+                Teoría esencial, ejemplos resueltos y práctica graduada. Elige tu etapa.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <Link
@@ -817,14 +804,14 @@ export function CampusPage() {
             </div>
             <aside className="nebula-card rounded-3xl p-7">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-spark">
-                Dentro de cada ruta
+                El enfoque
               </p>
               <ul className="mt-6 space-y-5">
                 {[
-                  "Teoría y vocabulario organizados por programa, tema y nivel.",
-                  "Ejemplos resueltos con razonamiento, unidades y comunicación visibles.",
-                  "Práctica graduada antes de pasar a preguntas de examen.",
-                  "Revisión de errores para decidir el siguiente paso de estudio.",
+                  "Conceptos esenciales",
+                  "Ejemplos resueltos",
+                  "Práctica graduada",
+                  "Revisión de errores",
                 ].map((item) => (
                   <li key={item} className="flex gap-3 text-sm leading-relaxed text-foreground/90">
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-spark" />
@@ -870,59 +857,15 @@ export function CampusPage() {
             </div>
           </section>
 
-          <section className="mt-16 rounded-3xl border border-spark/25 bg-spark/[0.06] p-8 md:p-10">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-spark">
-              Campus internacional
-            </p>
-            <h2 className="mt-4 max-w-3xl font-display text-3xl font-semibold md:text-4xl">
-              GCSE, IGCSE e IB: empieza desde tu programa, no desde un temario genérico
-            </h2>
-            <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
-              La ruta específica diferencia GCSE e IGCSE por asignatura y nivel cuando corresponda,
-              y en IB confirma AA o AI y SL o HL antes de recomendar contenidos. Incluye qué enviar
-              para recibir una orientación útil.
-            </p>
-            <Link
-              to="/campus/gcse-ib/"
-              className="mt-7 inline-flex items-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90"
-            >
-              Explorar el Campus GCSE e IB
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-          </section>
-
-          <section className="mt-16 rounded-3xl border border-white/10 bg-white/[0.02] p-8 md:p-10">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-spark">
-              Campus universitario
-            </p>
-            <h2 className="mt-4 max-w-3xl font-display text-3xl font-semibold md:text-4xl">
-              También disponible para Ciencias, Ingeniería, Economía y ADE
-            </h2>
-            <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
-              El Campus se amplía para acompañar asignaturas universitarias cuantitativas. La ruta
-              parte de tu grado, asignatura y convocatoria para ordenar teoría, problemas y práctica
-              de Cálculo, Álgebra, Física, Química, Estadística, Economía y ADE.
-            </p>
-            <Link
-              to="/campus/universidad/"
-              className="mt-7 inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-link transition-colors hover:border-spark/50 hover:bg-spark/10"
-            >
-              Comprobar mi asignatura
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-          </section>
-
           <section className="mt-16 rounded-3xl border border-spark/25 bg-spark/[0.06] p-8 text-center md:p-11">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-spark">
-              Acceso e información
+              Orientación
             </p>
             <h2 className="mx-auto mt-4 max-w-2xl font-display text-3xl font-semibold md:text-4xl">
-              Cuéntanos programa, nivel y la asignatura que quieres trabajar
+              ¿No sabes qué ruta elegir?
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground">
-              Si estudias GCSE, IGCSE o IB, indica asignatura, nivel, exam board y fecha del próximo
-              mock o examen. Si estudias en la Universidad, indica grado, asignatura y convocatoria;
-              así podemos orientarte hacia la ruta más útil.
+              Cuéntanos qué estudias y la fecha de tu próximo examen.
             </p>
             <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
               <a

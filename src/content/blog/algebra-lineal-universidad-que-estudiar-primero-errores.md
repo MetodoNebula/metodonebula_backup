@@ -1,8 +1,9 @@
 ---
 title: Álgebra Lineal en la universidad: qué estudiar primero y qué errores penalizan más
+seoTitle: "Álgebra Lineal universidad: orden de temas, errores y ejercicios"
 date: 2026-06-15
-updated: 2026-06-15
-description: Guía para estudiar Álgebra Lineal en la universidad: orden de temas, matrices, espacios vectoriales, diagonalización y errores frecuentes.
+updated: 2026-11-30
+description: "Cómo estudiar Álgebra Lineal en la universidad: orden de temas, matrices, rango, espacios vectoriales, diagonalización y errores de examen."
 tag: Álgebra Lineal
 category: Matemáticas universitarias
 relatedService: /clases-particulares/algebra-lineal-universidad/
@@ -111,4 +112,4 @@ Antes del examen deberías poder responder sin mirar apuntes:
 
 Si alguno de estos puntos solo lo reconoces cuando ves una solución, todavía no está consolidado.
 
-Para trabajar Álgebra Lineal con problemas guiados y corrección de errores, puedes revisar la página de [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
+Para trabajar Álgebra Lineal con problemas guiados, reducción de Gauss, bases y diagonalización, puedes revisar las [clases particulares de Álgebra Lineal universitaria](/clases-particulares/algebra-lineal-universidad/).

@@ -2,11 +2,11 @@
 title: Integración por sustitución: cambio de variable y ejercicios
 seoTitle: "Integral por sustitución: cambio de variable, fórmula y ejercicios"
 date: 2026-08-12
-updated: 2026-11-09
+updated: 2026-11-30
 description: Aprende integración por sustitución con cambio de variable. Identifica cuándo usarla, elige u, transforma dx y resuelve ejercicios paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: integrales-inmediatas-ejercicios-resueltos,metodos-de-integracion-como-elegir,integracion-por-partes-formula-ejercicios-resueltos
 image: /favicon.svg
 ---

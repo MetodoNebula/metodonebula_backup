@@ -880,9 +880,9 @@
       "path": "/clases-particulares/calculo-universitario/",
       "parentPath": "/clases-particulares/",
       "parentLabel": "Clases particulares",
-      "title": "Clases particulares de Cálculo universitario online | Método Nebula",
-      "description": "Clases online de Cálculo universitario: límites, derivadas, integrales, series, cálculo multivariable y preparación de exámenes.",
-      "h1": "Clases particulares de Cálculo universitario online",
+      "title": "Clases de Cálculo I y Análisis Matemático online | Método Nebula",
+      "description": "Clases online de Cálculo I y Análisis Matemático: límites, derivadas, integrales, series, cálculo multivariable y preparación de exámenes.",
+      "h1": "Clases particulares de Cálculo I y Análisis Matemático online",
       "audience": "Para estudiantes de Ingeniería, Ciencias, Economía y grados cuantitativos que necesitan ordenar el temario de Cálculo y resolver problemas sin depender de recetas.",
       "problems": [
         "No reconocer qué técnica aplicar ante un límite o una integral.",
@@ -934,6 +934,8 @@
         }
       ],
       "relatedPosts": [
+        "que-son-las-derivadas-y-para-que-se-utilizan",
+        "que-son-las-integrales-y-para-que-se-utilizan",
         "metodos-de-integracion-como-elegir",
         "integracion-por-sustitucion-cambio-variable-ejercicios",
         "integracion-por-partes-formula-ejercicios-resueltos",

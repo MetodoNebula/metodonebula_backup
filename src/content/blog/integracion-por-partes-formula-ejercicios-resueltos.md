@@ -1,12 +1,12 @@
 ---
 title: Integración por partes: fórmula y ejercicios resueltos
-seoTitle: "Fórmula de integración por partes: elegir u y dv + ejercicios"
+seoTitle: "Integración por partes: fórmula, elegir u y dv y ejercicios resueltos"
 date: 2026-08-06
-updated: 2026-11-09
-description: Fórmula de integración por partes explicada paso a paso: cómo elegir u y dv, cuándo usarla, ejemplos resueltos e integrales definidas.
+updated: 2026-11-30
+description: Fórmula de integración por partes explicada paso a paso: cómo elegir u y dv, cuándo usarla, ejercicios resueltos e integrales definidas.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: metodos-de-integracion-como-elegir,integracion-por-sustitucion-cambio-variable-ejercicios,que-son-las-integrales-y-para-que-se-utilizan
 image: /favicon.svg
 ---
@@ -682,4 +682,4 @@ Después de aplicar la fórmula, pueden ocurrir tres cosas útiles: la nueva int
 
 Para una pregunta de Selectividad, escribe primero qué vas a tomar como \(u\) y qué parte integrarás como \(dv\). Esa línea hace visible tu decisión y ayuda a detectar un mal planteamiento antes de arrastrar signos. Alterna ejercicios cortos con problemas de modelo y revisa siempre derivando el resultado. El [Campus](/campus/) y la [preparación de Matemáticas para Selectividad](/preparacion-examenes/matematicas-selectividad/) ofrecen una ruta de práctica y corrección para convertir ese método en autonomía.
 
-Si quieres practicar el método con ejercicios de tu grado y recibir corrección sobre la elección de \(u\), los signos y la presentación, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
+Si quieres practicar integración por partes con ejercicios de Cálculo I o Análisis Matemático y recibir corrección sobre la elección de \(u\), los signos y la presentación, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).

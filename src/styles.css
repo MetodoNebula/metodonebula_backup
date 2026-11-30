@@ -322,23 +322,10 @@ article li .katex {
   scrollbar-width: none;
 }
 
-/* A line containing a long inline formula must scroll locally, never widen the
-   page. This also covers the generated contents navigation on compact screens. */
-article p,
-article li,
-article nav {
-  max-width: 100%;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
 .nebula-math .katex-display::-webkit-scrollbar,
 article .katex::-webkit-scrollbar,
 article p .katex::-webkit-scrollbar,
-article li .katex::-webkit-scrollbar,
-article p::-webkit-scrollbar,
-article li::-webkit-scrollbar,
-article nav::-webkit-scrollbar {
+article li .katex::-webkit-scrollbar {
   display: none;
   width: 0;
   height: 0;

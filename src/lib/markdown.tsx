@@ -11,8 +11,9 @@ import "katex/dist/katex.min.css";
  */
 
 const INLINE_PATTERN_SOURCE =
-  String.raw`(\\\([\s\S]+?\\\))|(\$[^$\n]+\$)|(!\[[^\]]*\]\([^)]+\))|(\[[^\]]+\]\([^)]+\))|(` +
-  String.raw`[^` + "`" + String.raw`]+` + "`" + String.raw`)|(\*\*[^*]+\*\*)|(__[^_]+__)|(\*[^*]+\*)|(_[^_]+_)`;
+String.raw`(\\\([\s\S]+?\\\))|(\$[^$\n]+\$)|(!\[[^\]]*\]\([^)]+\))|(\[[^\]]+\]\([^)]+\))|` +
+  "(`[^`]+`)" +
+  String.raw`|(\*\*[^*]+\*\*)|(__[^_]+__)|(\*[^*]+\*)|(_[^_]+_)`;
 
 function renderKatex(tex: string, displayMode = false): string {
   return katex.renderToString(tex, {

@@ -196,12 +196,9 @@ function findHub(route) {
 }
 
 const INLINE_PATTERN_SOURCE =
-  String.raw`(\\\([\s\S]+?\\\))|(\$[^$\n]+\$)|(!\[[^\]]*\]\([^)]+\))|(\[[^\]]+\]\([^)]+\))|(` +
-  String.raw`[^` +
-  "`" +
-  String.raw`]+` +
-  "`" +
-  String.raw`)|(\*\*[^*]+\*\*)|(__[^_]+__)|(\*[^*]+\*)|(_[^_]+_)`;
+  String.raw`(\\\([\s\S]+?\\\))|(\$[^$\n]+\$)|(!\[[^\]]*\]\([^)]+\))|(\[[^\]]+\]\([^)]+\))|` +
+  "(`[^`]+`)" +
+  String.raw`|(\*\*[^*]+\*\*)|(__[^_]+__)|(\*[^*]+\*)|(_[^_]+_)`;
 
 function renderKatex(tex, displayMode = false) {
   return katex.renderToString(tex, {

@@ -61,10 +61,10 @@ assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2
 assets/KaTeX_Typewriter-Regular-C0xS9mPB.woff
 assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2
 assets/KaTeX_Typewriter-Regular-D3Ib7_Hf.ttf
-assets/blog-BNw96BDU.js
-assets/circle-check-BCVgTjXJ.js
-assets/index-Bwbyv0UO.js
+assets/blog-CCTwFi6K.js
+assets/circle-check-CByXoc4s.js
 assets/index-CYPlftDS.css
+assets/index-DNGYIR4A.js
 assets/latex/area-between-curves.svg
 assets/latex/arrhenius-energy.svg
 assets/latex/atomic-energy-levels.svg
@@ -188,9 +188,9 @@ assets/latex/triangle-strategy.svg
 assets/latex/unit-circle-solutions.svg
 assets/latex/vectors-planes.svg
 assets/latex/wave-anatomy.svg
-assets/pages-DJBfKx4f.js
-assets/posts-DworjVQQ.js
-assets/university-coverage-qENE-uDy.js
+assets/pages-BKfwdfy3.js
+assets/posts-C43yFLkJ.js
+assets/university-coverage-BdHuZe4b.js
 blog/acidos-bases-ph-titulaciones-ejercicios-universidad/index.html
 blog/ajuste-ecuaciones-quimicas-3-eso-ejercicios/index.html
 blog/algebra-lineal-nucleo-imagen-rango-ejercicios/index.html
@@ -232,6 +232,7 @@ blog/categoria/matematicas-universitarias/index.html
 blog/categoria/matematicas-universitarias/pagina/2/index.html
 blog/categoria/matematicas-universitarias/pagina/3/index.html
 blog/categoria/matematicas-universitarias/pagina/4/index.html
+blog/categoria/matematicas-universitarias/pagina/5/index.html
 blog/categoria/programacion-y-datos/index.html
 blog/categoria/quimica/index.html
 blog/categoria/quimica/pagina/2/index.html
@@ -263,6 +264,9 @@ blog/como-preparar-pau-matematicas-ii/index.html
 blog/como-resolver-limites-indeterminaciones-ejercicios/index.html
 blog/contabilidad-financiera-ade-asientos-libro-diario-balance/index.html
 blog/continuidad-derivabilidad-diferencias-problemas/index.html
+blog/cpp-eliminacion-gauss-pivoteo-circuitos-estructuras/index.html
+blog/cpp-integracion-numerica-trapecio-simpson-datos-experimentales/index.html
+blog/cpp-rk4-oscilador-amortiguado-ingenieria/index.html
 blog/derivacion-implicita-ejercicios-resueltos/index.html
 blog/derivadas-2-bachillerato-ejercicios-examen/index.html
 blog/derivadas-integrales-universitarias-prueba-nivel-ejercicios-resueltos/index.html
@@ -505,6 +509,7 @@ blog/pagina/27/index.html
 blog/pagina/28/index.html
 blog/pagina/29/index.html
 blog/pagina/3/index.html
+blog/pagina/30/index.html
 blog/pagina/4/index.html
 blog/pagina/5/index.html
 blog/pagina/6/index.html

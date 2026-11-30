@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Blog de Método Nebula</title><link>https://metodonebula.es/blog/</link><description>Guías académicas y de carrera de Método Nebula.</description>
     <item>
+      <title>C++ para resolver sistemas lineales: eliminación de Gauss con pivoteo en circuitos y estructuras</title>
+      <link>https://metodonebula.es/blog/cpp-eliminacion-gauss-pivoteo-circuitos-estructuras/</link>
+      <guid>https://metodonebula.es/blog/cpp-eliminacion-gauss-pivoteo-circuitos-estructuras/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Implementa eliminación de Gauss con pivoteo parcial en C++ y úsala para sistemas de circuitos, equilibrio y estructuras: residuos, singularidad y condicionamiento.</description>
+    </item>
+    <item>
+      <title>C++ para integración numérica: trapecio, Simpson y datos experimentales de Física</title>
+      <link>https://metodonebula.es/blog/cpp-integracion-numerica-trapecio-simpson-datos-experimentales/</link>
+      <guid>https://metodonebula.es/blog/cpp-integracion-numerica-trapecio-simpson-datos-experimentales/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Calcula integrales en C++ con trapecio y Simpson, interpreta el error y usa datos experimentales no uniformes para trabajo, carga o energía.</description>
+    </item>
+    <item>
+      <title>C++ y RK4 para un oscilador amortiguado: simulación de vibraciones paso a paso</title>
+      <link>https://metodonebula.es/blog/cpp-rk4-oscilador-amortiguado-ingenieria/</link>
+      <guid>https://metodonebula.es/blog/cpp-rk4-oscilador-amortiguado-ingenieria/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Implementa Runge-Kutta de orden 4 en C++ para un oscilador masa-muelle amortiguado: estado, paso temporal, energía, CSV y comprobaciones físicas.</description>
+    </item>
+    <item>
       <title>R para análisis de datos en Economía: regresión, diagnóstico y predicción reproducible</title>
       <link>https://metodonebula.es/blog/r-analisis-datos-economia-regresion-diagnostico/</link>
       <guid>https://metodonebula.es/blog/r-analisis-datos-economia-regresion-diagnostico/</guid>

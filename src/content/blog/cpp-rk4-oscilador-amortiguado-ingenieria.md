@@ -97,6 +97,10 @@ int main() {
 }
 ```
 
+~~~output
+Archivo oscilador.csv generado. Energia inicial = 0.1 J
+~~~
+
 ## Qué representan `k1`, `k2`, `k3` y `k4`
 
 No son cuatro estados distintos en el mismo instante. Son estimaciones de la pendiente dentro del intervalo $[t,t+\Delta t]$. RK4 pondera la pendiente al principio, dos pendientes intermedias y la pendiente al final. Por eso, para un mismo paso, suele ser mucho más preciso que Euler explícito.

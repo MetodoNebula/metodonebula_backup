@@ -113,6 +113,13 @@ int main() {
 }
 ```
 
+~~~output
+V1 = 5.000000
+V2 = 5.000000
+V3 = 5.000000
+Norma infinito del residuo = 0.000000
+~~~
+
 El programa devuelve $V_1=5$, $V_2=5$ y $V_3=5$. La norma infinito del residuo debe quedar cerca de cero con este sistema pequeño. “Cerca” es importante: en coma flotante no es sensato exigir igualdad binaria exacta con `== 0.0`.
 
 ## Residuo pequeño no siempre significa solución precisa

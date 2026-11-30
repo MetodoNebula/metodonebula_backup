@@ -37,6 +37,29 @@ function escapeHtml(value = "") {
     .replace(/"/g, "&quot;");
 }
 
+function isFence(line = "") {
+  return /^(\`\`\`|~~~)/.test(line.trim());
+}
+
+function getFenceLanguage(line = "") {
+  return /^(\`\`\`|~~~)\s*([A-Za-z0-9+_.#-]*)/.exec(line.trim())?.[2].toLowerCase() ?? "";
+}
+
+function getCodeLabel(language) {
+  const labels = {
+    c: "C",
+    cpp: "C++",
+    cxx: "C++",
+    matlab: "MATLAB",
+    maxima: "Maxima",
+    output: "Salida comprobada",
+    r: "R",
+    sql: "SQL",
+    text: "Salida",
+  };
+  return labels[language] ?? (language ? language.toUpperCase() : "Código");
+}
+
 function stripTags(html = "") {
   return html.replace(/<[^>]+>/g, "");
 }
@@ -288,16 +311,19 @@ function markdownToHtml(md) {
       i++;
       continue;
     }
-    if (line.trim().startsWith("```")) {
+    if (isFence(line)) {
+      const language = getFenceLanguage(line);
+      const label = getCodeLabel(language);
+      const isOutput = language === "output" || language === "text";
       const code = [];
       i++;
-      while (i < lines.length && !lines[i].trim().startsWith("```")) {
+      while (i < lines.length && !isFence(lines[i])) {
         code.push(lines[i]);
         i++;
       }
       i++;
       out.push(
-        `<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">${escapeHtml(code.join("\n"))}</code></pre>`,
+        `<section aria-label="${escapeHtml(label)}" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase ${isOutput ? "bg-emerald-400/10 text-emerald-200" : "bg-white/[0.035] text-link"}"><span>${escapeHtml(label)}</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">${escapeHtml(code.join("\n"))}</code></pre></section>`,
       );
       continue;
     }
@@ -404,7 +430,7 @@ function markdownToHtml(md) {
       i < lines.length &&
       lines[i].trim() &&
       !/^#{1,6}\s+/.test(lines[i]) &&
-      !lines[i].trim().startsWith("```") &&
+      !isFence(lines[i]) &&
       !lines[i].trim().startsWith("$$") &&
       !lines[i].trim().startsWith("\\[") &&
       !/^\s*[-*]\s+/.test(lines[i]) &&

@@ -195,7 +195,23 @@ function renderInline(text: string): ReactNode[] {
 
 const isBlank = (line: string) => line.trim() === "";
 const isHeading = (line: string) => /^#{1,6}\s+/.test(line);
-const isFence = (line: string) => line.trim().startsWith("```");
+const isFence = (line: string) => /^(\`\`\`|~~~)/.test(line.trim());
+const getFenceLanguage = (line: string) =>
+  /^(\`\`\`|~~~)\s*([A-Za-z0-9+_.#-]*)/.exec(line.trim())?.[2].toLowerCase() ?? "";
+const getCodeLabel = (language: string) => {
+  const labels: Record<string, string> = {
+    c: "C",
+    cpp: "C++",
+    cxx: "C++",
+    matlab: "MATLAB",
+    maxima: "Maxima",
+    output: "Salida comprobada",
+    r: "R",
+    sql: "SQL",
+    text: "Salida",
+  };
+  return labels[language] ?? (language ? language.toUpperCase() : "Código");
+};
 const isQuote = (line: string) => line.trim().startsWith(">");
 const isUl = (line: string) => /^\s*[-*]\s+/.test(line);
 const isOl = (line: string) => /^\s*\d+\.\s+/.test(line);
@@ -293,6 +309,9 @@ function parseBlocks(md: string): ReactNode[] {
     }
 
     if (isFence(line)) {
+      const language = getFenceLanguage(line);
+      const label = getCodeLabel(language);
+      const isOutput = language === "output" || language === "text";
       const code: string[] = [];
       i++;
       while (i < lines.length && !isFence(lines[i])) {
@@ -301,14 +320,30 @@ function parseBlocks(md: string): ReactNode[] {
       }
       i++; // skip closing fence
       out.push(
-        <pre
+        <section
           key={key++}
-          className="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"
+          aria-label={label}
+          className="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"
         >
-          <code className="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">
-            {code.join("\n")}
-          </code>
-        </pre>,
+          <div
+            className={`flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase ${
+              isOutput ? "bg-emerald-400/10 text-emerald-200" : "bg-white/[0.035] text-link"
+            }`}
+          >
+            <span>{label}</span>
+            <span className="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">
+              Desplaza para leer
+            </span>
+          </div>
+          <pre
+            tabIndex={0}
+            className="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"
+          >
+            <code className="block w-max min-w-full whitespace-pre font-mono text-foreground/90">
+              {code.join("\n")}
+            </code>
+          </pre>
+        </section>,
       );
       continue;
     }

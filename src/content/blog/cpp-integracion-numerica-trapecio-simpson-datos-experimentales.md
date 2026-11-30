@@ -82,6 +82,11 @@ int main() {
 }
 ```
 
+~~~output
+Trabajo por trapecios = 2.525000 J
+Integral de x^2 por Simpson = 0.333333 (exacta: 0.333333)
+~~~
+
 Con las fuerzas de ejemplo, la primera salida es un trabajo aproximado de $2.525$ J. No sustituyas ese valor por una fórmula de Simpson: las posiciones no son equiespaciadas. En cambio, en el segundo ejemplo los cinco valores de $x^2$ están separados por $h=0.25$ y hay cuatro intervalos, que es un número par; por eso Simpson compuesto es aplicable y da exactamente $1/3$ para este polinomio cuadrático.
 
 ## Cuándo Simpson no es una mejora automática

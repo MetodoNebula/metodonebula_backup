@@ -739,6 +739,9 @@ function homePage() {
       href: "/clases-particulares/",
       text: "Matemáticas, Física, Estadística, Química, Economía y Programación con diagnóstico y seguimiento.",
       links: [
+        "/clases-particulares/ingenieria/",
+        "/clases-particulares/ciencias/",
+        "/clases-particulares/economicas/",
         "/clases-particulares/matematicas-universidad/",
         "/clases-particulares/fisica-ingenieria/",
         "/clases-particulares/estadistica-universidad/",
@@ -1152,6 +1155,14 @@ function postPage(post, posts) {
 function serviceOverviewPage() {
   const page = SITE_DATA.serviceOverview;
   const groups = [
+    [
+      "Ramas universitarias",
+      [
+        "/clases-particulares/ingenieria/",
+        "/clases-particulares/ciencias/",
+        "/clases-particulares/economicas/",
+      ],
+    ],
     [
       "Clases particulares",
       [
@@ -1661,6 +1672,7 @@ function universityCoveragePage() {
             <div class="mt-8 border-t border-spark/20 pt-6"><p class="text-sm text-muted-foreground">¿No aparece tu asignatura o tienes dudas sobre el encaje? Indica grado, materia y convocatoria para revisarlo contigo.</p><p class="mt-5"><a class="inline-flex rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground no-underline" href="/contacto/">Solicitar revisión</a></p></div>
           </aside>
         </section>
+        <section class="mt-16"><h2>Explora el apoyo por rama universitaria</h2><p>Cada hub reúne asignaturas, problemas habituales y recursos relacionados para valorar el encaje antes de solicitar un diagnóstico.</p><div class="mt-7 grid gap-5 md:grid-cols-3"><a class="rounded-3xl border border-white/10 bg-white/[0.02] p-6" href="/clases-particulares/ingenieria/"><h3>Ingeniería</h3><p>Cálculo, Álgebra, Física, EDO, métodos numéricos y programación científica.</p></a><a class="rounded-3xl border border-white/10 bg-white/[0.02] p-6" href="/clases-particulares/ciencias/"><h3>Ciencias</h3><p>Física, Matemáticas, Química y materias cuantitativas de Biología, Bioquímica y Biotecnología.</p></a><a class="rounded-3xl border border-white/10 bg-white/[0.02] p-6" href="/clases-particulares/economicas/"><h3>Económicas</h3><p>ADE, Economía, Finanzas, Estadística, Econometría, Contabilidad y Microeconomía.</p></a></div></section>
         <script>(() => {
           const catalog = ${payload}; const universitySelect = document.getElementById("coverage-university"); const degreeSelect = document.getElementById("coverage-degree"); const queryInput = document.getElementById("coverage-query"); const results = document.getElementById("coverage-results"); const status = document.getElementById("coverage-status");
           const normalise = (value) => String(value).normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase(); const escapeHtml = (value) => String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\"/g, "&quot;");

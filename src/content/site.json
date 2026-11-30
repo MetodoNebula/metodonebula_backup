@@ -877,6 +877,179 @@
       "priority": "0.9"
     },
     {
+      "path": "/clases-particulares/ciencias/",
+      "parentPath": "/clases-particulares/",
+      "parentLabel": "Clases particulares",
+      "heroLabel": "Ciencias universitarias",
+      "title": "Clases particulares de Ciencias online | Método Nebula",
+      "description": "Clases online para grados de Física, Matemáticas, Química, Biología, Bioquímica y Biotecnología con preparación adaptada a cada asignatura.",
+      "h1": "Clases particulares online para grados de Ciencias",
+      "quickAnswer": "Apoyo universitario para asignaturas de Física, Matemáticas, Química, Biología, Bioquímica y Biotecnología. Antes de proponer un plan se revisan la guía docente, el temario, los problemas y el tipo de evaluación de la asignatura concreta.",
+      "audience": "Para estudiantes de grados científicos que necesitan reforzar bases cuantitativas, comprender modelos y procesos, preparar prácticas de problemas o llegar con un plan claro a parciales, finales y recuperaciones.",
+      "problems": [
+        "Arrastrar lagunas matemáticas que bloquean Física, Química o análisis de datos.",
+        "Memorizar procesos y fórmulas sin conectar variables, unidades y mecanismos.",
+        "No saber traducir un enunciado científico a un modelo o procedimiento comprobable.",
+        "Estudiar con materiales dispersos que no siguen el programa ni la evaluación real."
+      ],
+      "topics": [
+        "Matemáticas y Cálculo para grados científicos",
+        "Física general, mecánica, campos, ondas y termodinámica",
+        "Química general, orgánica, equilibrio, cinética y electroquímica",
+        "Estadística, probabilidad y análisis de datos científicos",
+        "Fundamentos cuantitativos para Biología y Bioquímica",
+        "Modelización y tratamiento de datos en Biotecnología",
+        "Programación científica con R, Python, MATLAB o Maxima",
+        "Preparación de parciales, finales y recuperaciones"
+      ],
+      "method": [
+        "Revisión de la guía docente, los apuntes y los exámenes anteriores.",
+        "Diagnóstico de prerrequisitos matemáticos y científicos.",
+        "Explicación del modelo, proceso o mecanismo antes del cálculo.",
+        "Problema guiado, variante autónoma y comprobación con unidades o datos.",
+        "Plan de práctica priorizado según la fecha y el peso de cada bloque."
+      ],
+      "modality": "Sesiones online individuales con pizarra compartida, representaciones gráficas, datos y ejercicios del programa real del alumno.",
+      "sessionStructure": [
+        "Revisión del bloqueo y de los errores anteriores.",
+        "Conexión entre concepto, representación y procedimiento.",
+        "Resolución guiada de un problema representativo.",
+        "Variante autónoma, comprobación y siguiente tarea."
+      ],
+      "profile": "El enfoque combina formación matemática, razonamiento científico y herramientas de datos para que el alumno pueda justificar el procedimiento y no limitarse a reproducir una solución.",
+      "differentiator": "La cobertura no se presupone por el nombre del grado: se comprueba la asignatura concreta y se trabaja con su notación, profundidad, prácticas y criterios de evaluación.",
+      "studentInput": "Grado y universidad, guía docente, apuntes, listas de problemas, prácticas no evaluables cuando proceda, exámenes anteriores y fecha del próximo examen.",
+      "reasonableOutcomes": "Mejor conexión entre teoría y problemas, menos errores de base y una preparación alineada con la asignatura. La mejora depende del nivel inicial, el calendario y la práctica entre sesiones.",
+      "nextStep": "Consulta el buscador del Campus y, si aparece tu asignatura o necesitas confirmar el alcance, solicita un diagnóstico con el temario y la fecha.",
+      "diagnosisHeading": "Comprueba tu asignatura de Ciencias",
+      "ctaLabel": "Solicitar diagnóstico",
+      "ctaPath": "/contacto/",
+      "secondaryCtaLabel": "Consultar asignaturas disponibles",
+      "secondaryCtaPath": "/campus/universidad/",
+      "faq": [
+        {
+          "q": "¿Qué grados de Ciencias cubrís?",
+          "a": "Trabajamos asignaturas de Física, Matemáticas, Química y materias cuantitativas de Biología, Bioquímica y Biotecnología, siempre tras revisar el programa concreto."
+        },
+        {
+          "q": "¿También ayudáis con Estadística y análisis de datos?",
+          "a": "Sí, cuando forman parte del grado: probabilidad, inferencia, regresión, diseño de análisis e interpretación con R, Python u otro software requerido."
+        },
+        {
+          "q": "¿Trabajáis con las prácticas de mi universidad?",
+          "a": "Se pueden explicar conceptos, métodos, cálculos y resultados para que el alumno realice y defienda su propio trabajo; no se sustituyen prácticas evaluables."
+        },
+        {
+          "q": "¿Cómo sé si mi asignatura está disponible?",
+          "a": "El buscador del Campus permite consultar universidad, grado y asignatura. Si no aparece, se puede enviar la guía docente para revisar la cobertura."
+        }
+      ],
+      "relatedPosts": [
+        "fisica-y-quimica-como-plantear-problemas",
+        "clases-calculo-analisis-matematico-universidad",
+        "electromagnetismo-universidad-campo-potencial-circuitos",
+        "acidos-bases-ph-titulaciones-ejercicios-universidad",
+        "equilibrio-quimico-kc-kp-le-chatelier-ejercicios-universidad",
+        "cinetica-quimica-orden-reaccion-arrhenius-ejercicios-resueltos",
+        "que-prueba-estadistica-utilizar-guia-test-correcto",
+        "potencia-estadistica-tamano-muestral-como-interpretar"
+      ],
+      "relatedServices": [
+        "/clases-particulares/matematicas-universidad/",
+        "/clases-particulares/fisica-ingenieria/",
+        "/clases-particulares/quimica/",
+        "/clases-particulares/estadistica-universidad/"
+      ],
+      "priority": "0.9"
+    },
+    {
+      "path": "/clases-particulares/economicas/",
+      "parentPath": "/clases-particulares/",
+      "parentLabel": "Clases particulares",
+      "heroLabel": "Economía y empresa",
+      "title": "Clases particulares de ADE, Economía y Finanzas | Método Nebula",
+      "description": "Clases online para ADE, Economía y Finanzas: matemáticas, estadística, econometría, microeconomía, contabilidad y valoración de inversiones.",
+      "h1": "Clases particulares online para ADE, Economía y Finanzas",
+      "quickAnswer": "Apoyo universitario en las asignaturas cuantitativas de ADE, Economía y Finanzas: Matemáticas, Estadística, Econometría, Microeconomía, Contabilidad y Finanzas. El plan se adapta al programa, al software y al examen de cada universidad.",
+      "audience": "Para estudiantes de ADE, Economía, Finanzas, dobles grados y titulaciones de empresa que necesitan comprender los modelos, ordenar los cálculos y preparar exámenes con interpretación económica.",
+      "problems": [
+        "Aplicar fórmulas sin entender qué representa cada variable.",
+        "Perderse en derivadas, optimización, probabilidad o álgebra matricial.",
+        "Interpretar una regresión o una salida de software sin revisar supuestos.",
+        "Confundir criterios de inversión, rentabilidad, costes y resultados contables."
+      ],
+      "topics": [
+        "Matemáticas para ADE y Economía",
+        "Estadística, probabilidad e inferencia",
+        "Econometría y regresión con R",
+        "Microeconomía, elasticidad y optimización",
+        "Contabilidad financiera y análisis de estados",
+        "Matemática financiera, VAN y TIR",
+        "Rentabilidad TWR y MWR",
+        "Series temporales y previsión económica"
+      ],
+      "method": [
+        "Revisión de la guía docente, el formulario y los modelos de examen.",
+        "Diagnóstico de la base matemática, estadística o contable.",
+        "Conexión entre fórmula, gráfica, tabla e interpretación económica.",
+        "Resolución guiada y variante autónoma con comprobaciones.",
+        "Simulacro o práctica final ajustada al tiempo de examen."
+      ],
+      "modality": "Sesiones online individuales con pizarra, hojas de cálculo o el software exigido por la asignatura, como R, SPSS, Jamovi o Excel.",
+      "sessionStructure": [
+        "Planteamiento de la pregunta económica o empresarial.",
+        "Elección razonada del modelo o procedimiento.",
+        "Cálculo ordenado e interpretación del resultado.",
+        "Comprobación, errores típicos y siguiente práctica."
+      ],
+      "profile": "El enfoque une Matemáticas, Estadística y herramientas de datos con la interpretación económica, para que cada resultado pueda explicarse y defenderse.",
+      "differentiator": "No se separa el cálculo del significado: cada derivada, contraste, asiento o indicador financiero se conecta con la decisión y las unidades que representa.",
+      "studentInput": "Grado y universidad, guía docente, apuntes, ejercicios, exámenes anteriores, software requerido, fecha y una muestra de los errores recientes.",
+      "reasonableOutcomes": "Más criterio para elegir procedimientos, cálculos más claros y mejores interpretaciones. El alcance real depende de la base, la fecha y la práctica entre sesiones.",
+      "nextStep": "Consulta el buscador del Campus o solicita un diagnóstico indicando grado, asignatura, temas, software y fecha del próximo examen.",
+      "diagnosisHeading": "Comprueba tu asignatura de Económicas",
+      "ctaLabel": "Solicitar diagnóstico",
+      "ctaPath": "/contacto/",
+      "secondaryCtaLabel": "Consultar asignaturas disponibles",
+      "secondaryCtaPath": "/campus/universidad/",
+      "faq": [
+        {
+          "q": "¿Qué asignaturas de ADE y Economía preparáis?",
+          "a": "Matemáticas, Estadística, Econometría, Microeconomía, Contabilidad, Matemática Financiera y Finanzas, según el programa concreto de la universidad."
+        },
+        {
+          "q": "¿También trabajáis Finanzas y valoración de inversiones?",
+          "a": "Sí: interés, rentas, préstamos, VAN, TIR, flujos de caja y medidas de rentabilidad como TWR y MWR cuando formen parte de la asignatura."
+        },
+        {
+          "q": "¿Podemos usar R, Excel, SPSS o Jamovi?",
+          "a": "Sí. Se trabaja con el entorno exigido por la asignatura y se interpreta cada salida en lugar de limitarse a ejecutar comandos o clics."
+        },
+        {
+          "q": "¿Cómo sé si mi asignatura está cubierta?",
+          "a": "Puedes buscarla por universidad y grado en el Campus. Si no aparece, envía la guía docente para revisar el encaje."
+        }
+      ],
+      "relatedPosts": [
+        "economia-ade-matematicas-sin-perderse",
+        "como-aprobar-matematicas-i-ade-economia",
+        "microeconomia-i-tipos-problemas-examen",
+        "elasticidad-demanda-ingreso-total-ejercicios-microeconomia",
+        "van-tir-ejercicio-inversion-finanzas-ade",
+        "twr-mwr-rentabilidad-ponderada-tiempo-dinero",
+        "contabilidad-financiera-ade-asientos-libro-diario-balance",
+        "econometria-desde-cero-interpretar-regresion",
+        "r-analisis-datos-economia-regresion-diagnostico",
+        "r-series-temporales-economia-arima-prevision"
+      ],
+      "relatedServices": [
+        "/clases-particulares/economia-ade/",
+        "/clases-particulares/estadistica-psicologia-ade/",
+        "/clases-particulares/calculo-universitario/"
+      ],
+      "priority": "0.9"
+    },
+    {
       "path": "/clases-particulares/ingenieria/",
       "parentPath": "/clases-particulares/",
       "parentLabel": "Clases particulares",

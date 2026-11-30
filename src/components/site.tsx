@@ -291,6 +291,16 @@ export function Footer({ language = "es" }: { language?: "es" | "en" }) {
                 </Link>
               </li>
               <li>
+                <Link to="/clases-particulares/ciencias/" className="text-link">
+                  Clases para Ciencias
+                </Link>
+              </li>
+              <li>
+                <Link to="/clases-particulares/economicas/" className="text-link">
+                  ADE, Economía y Finanzas
+                </Link>
+              </li>
+              <li>
                 <Link to="/clases-particulares/calculo-universitario/" className="text-link">
                   Cálculo universitario
                 </Link>

@@ -80,7 +80,7 @@ export default function UniversityCoveragePage() {
     return source
       .filter((subject) => !terms || normalise(subject.asignatura).includes(terms))
       .slice(0, 8);
-  }, [degree, query, scopedSubjects]);
+  }, [query, scopedSubjects]);
 
   const choose = (subject: CourseMatch) => {
     setSelected(subject);
@@ -93,9 +93,13 @@ export default function UniversityCoveragePage() {
         <div className="nebula-aurora pointer-events-none absolute inset-0 opacity-60" />
         <div className="relative mx-auto max-w-7xl px-6 py-14 md:py-20">
           <nav aria-label="Migas de pan" className="text-xs text-muted-foreground">
-            <Link to="/" className="text-link hover:text-link">Inicio</Link>
+            <Link to="/" className="text-link hover:text-link">
+              Inicio
+            </Link>
             <span className="mx-2">/</span>
-            <Link to="/campus/" className="text-link hover:text-link">Campus</Link>
+            <Link to="/campus/" className="text-link hover:text-link">
+              Campus
+            </Link>
             <span className="mx-2">/</span>
             <span>Universidad</span>
           </nav>
@@ -132,7 +136,9 @@ export default function UniversityCoveragePage() {
                   className="mt-2 w-full rounded-xl border border-white/15 bg-background px-3 py-3 text-sm text-foreground"
                 >
                   <option value="">Selecciona una universidad</option>
-                  {catalog.map((item) => <option key={item.universidad}>{item.universidad}</option>)}
+                  {catalog.map((item) => (
+                    <option key={item.universidad}>{item.universidad}</option>
+                  ))}
                 </select>
               </label>
               <label className="text-sm font-medium text-foreground">
@@ -146,8 +152,12 @@ export default function UniversityCoveragePage() {
                   }}
                   className="mt-2 w-full rounded-xl border border-white/15 bg-background px-3 py-3 text-sm text-foreground disabled:cursor-not-allowed disabled:opacity-50"
                 >
-                  <option value="">{university ? "Selecciona un grado" : "Elige antes universidad"}</option>
-                  {university?.carreras.map((item) => <option key={item.nombre}>{item.nombre}</option>)}
+                  <option value="">
+                    {university ? "Selecciona un grado" : "Elige antes universidad"}
+                  </option>
+                  {university?.carreras.map((item) => (
+                    <option key={item.nombre}>{item.nombre}</option>
+                  ))}
                 </select>
               </label>
             </div>
@@ -170,19 +180,25 @@ export default function UniversityCoveragePage() {
             <div className="mt-6" aria-live="polite">
               {query.trim().length < 2 ? (
                 <p className="text-sm text-muted-foreground">
-                  {degree ? "Ahora escribe al menos dos letras de la asignatura." : "Escribe al menos dos letras de la asignatura para buscar."}
+                  {degree
+                    ? "Ahora escribe al menos dos letras de la asignatura."
+                    : "Escribe al menos dos letras de la asignatura para buscar."}
                 </p>
               ) : matches.length ? (
                 <div className="max-h-80 overflow-y-auto rounded-2xl border border-white/8">
                   <ul className="divide-y divide-white/8">
                     {matches.map((subject) => (
-                      <li key={`${subject.university}-${subject.degree}-${subject.codigo}-${subject.asignatura}`}>
+                      <li
+                        key={`${subject.university}-${subject.degree}-${subject.codigo}-${subject.asignatura}`}
+                      >
                         <button
                           type="button"
                           onClick={() => choose(subject)}
                           className="w-full px-4 py-4 text-left transition-colors hover:bg-spark/10"
                         >
-                          <span className="block font-medium text-foreground">{subject.asignatura}</span>
+                          <span className="block font-medium text-foreground">
+                            {subject.asignatura}
+                          </span>
                           <span className="mt-1 block text-xs text-muted-foreground">
                             {subject.degree} · {subject.university}
                           </span>
@@ -192,7 +208,9 @@ export default function UniversityCoveragePage() {
                   </ul>
                 </div>
               ) : (
-                <p className="text-sm text-muted-foreground">No hay coincidencias en el catálogo con esos filtros.</p>
+                <p className="text-sm text-muted-foreground">
+                  No hay coincidencias en el catálogo con esos filtros.
+                </p>
               )}
             </div>
           </section>
@@ -201,30 +219,52 @@ export default function UniversityCoveragePage() {
             {selected ? (
               <>
                 <CheckCircle2 className="h-8 w-8 text-spark" />
-                <p className="mt-5 text-xs font-semibold uppercase tracking-[0.18em] text-spark">Asignatura cubierta</p>
+                <p className="mt-5 text-xs font-semibold uppercase tracking-[0.18em] text-spark">
+                  Asignatura cubierta
+                </p>
                 <h2 className="mt-3 font-display text-2xl font-semibold">{selected.asignatura}</h2>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                   Esta asignatura figura en el catálogo actual del Campus universitario.
                 </p>
                 <dl className="mt-6 space-y-3 text-sm">
-                  <div><dt className="text-muted-foreground">Universidad</dt><dd className="mt-1 font-medium">{selected.university}</dd></div>
-                  <div><dt className="text-muted-foreground">Grado</dt><dd className="mt-1 font-medium">{selected.degree}</dd></div>
-                  {selected.codigo ? <div><dt className="text-muted-foreground">Código</dt><dd className="mt-1 font-medium">{selected.codigo}</dd></div> : null}
-                  {selected.ects ? <div><dt className="text-muted-foreground">Créditos</dt><dd className="mt-1 font-medium">{selected.ects} ECTS</dd></div> : null}
+                  <div>
+                    <dt className="text-muted-foreground">Universidad</dt>
+                    <dd className="mt-1 font-medium">{selected.university}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-muted-foreground">Grado</dt>
+                    <dd className="mt-1 font-medium">{selected.degree}</dd>
+                  </div>
+                  {selected.codigo ? (
+                    <div>
+                      <dt className="text-muted-foreground">Código</dt>
+                      <dd className="mt-1 font-medium">{selected.codigo}</dd>
+                    </div>
+                  ) : null}
+                  {selected.ects ? (
+                    <div>
+                      <dt className="text-muted-foreground">Créditos</dt>
+                      <dd className="mt-1 font-medium">{selected.ects} ECTS</dd>
+                    </div>
+                  ) : null}
                 </dl>
               </>
             ) : (
               <>
                 <CheckCircle2 className="h-8 w-8 text-spark" />
-                <h2 className="mt-5 font-display text-2xl font-semibold">Tu búsqueda, en un clic</h2>
+                <h2 className="mt-5 font-display text-2xl font-semibold">
+                  Tu búsqueda, en un clic
+                </h2>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                  Al elegir una asignatura verás si figura en la cobertura actual del Campus y sus datos de referencia.
+                  Al elegir una asignatura verás si figura en la cobertura actual del Campus y sus
+                  datos de referencia.
                 </p>
               </>
             )}
             <div className="mt-8 border-t border-spark/20 pt-6">
               <p className="text-sm leading-relaxed text-muted-foreground">
-                ¿No aparece tu asignatura o tienes dudas sobre el encaje? Indica grado, materia y convocatoria para revisarlo contigo.
+                ¿No aparece tu asignatura o tienes dudas sobre el encaje? Indica grado, materia y
+                convocatoria para revisarlo contigo.
               </p>
               <PrimaryCTA href="/contacto/" className="mt-5 w-full">
                 Solicitar revisión <Send className="h-4 w-4" />
@@ -232,6 +272,47 @@ export default function UniversityCoveragePage() {
             </div>
           </aside>
         </div>
+
+        <section className="mt-16">
+          <h2 className="font-display text-3xl font-semibold nebula-heading-text">
+            Explora el apoyo por rama universitaria
+          </h2>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+            Cada hub reúne asignaturas, problemas habituales y recursos relacionados para que puedas
+            valorar el encaje antes de solicitar un diagnóstico.
+          </p>
+          <div className="mt-7 grid gap-5 md:grid-cols-3">
+            {[
+              [
+                "/clases-particulares/ingenieria/",
+                "Ingeniería",
+                "Cálculo, Álgebra, Física, EDO, métodos numéricos y programación científica.",
+              ],
+              [
+                "/clases-particulares/ciencias/",
+                "Ciencias",
+                "Física, Matemáticas, Química y materias cuantitativas de Biología, Bioquímica y Biotecnología.",
+              ],
+              [
+                "/clases-particulares/economicas/",
+                "Económicas",
+                "ADE, Economía, Finanzas, Estadística, Econometría, Contabilidad y Microeconomía.",
+              ],
+            ].map(([href, title, text]) => (
+              <Link
+                key={href}
+                to={href}
+                className="rounded-3xl border border-white/10 bg-white/[0.02] p-6 transition-colors hover:border-action/35 hover:bg-action/5"
+              >
+                <h3 className="font-display text-xl font-semibold text-link">{title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{text}</p>
+                <span className="mt-5 inline-flex text-sm font-semibold text-link">
+                  Ver apoyo por rama →
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
       </main>
     </PageShell>
   );

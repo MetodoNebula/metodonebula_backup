@@ -125,6 +125,7 @@ export function ServiceOverviewPage() {
       title: "Matemáticas universitarias",
       text: "Cálculo, Álgebra Lineal y asignaturas matemáticas con problemas del programa real.",
       paths: [
+        "/clases-particulares/ingenieria/",
         "/clases-particulares/matematicas-universidad/",
         "/clases-particulares/calculo-universitario/",
         "/clases-particulares/algebra-lineal-universidad/",
@@ -134,6 +135,7 @@ export function ServiceOverviewPage() {
       title: "Ciencias y Estadística",
       text: "Preparación cuantitativa para Ingeniería, Psicología, ADE y Ciencias Sociales.",
       paths: [
+        "/clases-particulares/ciencias/",
         "/clases-particulares/fisica-ingenieria/",
         "/clases-particulares/estadistica-universidad/",
         "/clases-particulares/estadistica-psicologia-ade/",
@@ -144,6 +146,7 @@ export function ServiceOverviewPage() {
       title: "Economía y Programación académica",
       text: "Apoyo para asignaturas universitarias aplicadas, prácticas y exámenes.",
       paths: [
+        "/clases-particulares/economicas/",
         "/clases-particulares/economia-ade/",
         "/clases-particulares/programacion-universidad/",
       ],

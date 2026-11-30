@@ -49199,7 +49199,7 @@ Si solo practicas reglas, cualquier enunciado nuevo parece distinto. Si entiende
 
 En Matemáticas II, una derivada suele ser el comienzo del razonamiento, no el final: hay que usarla para estudiar crecimiento, extremos, curvatura o una situación de optimización y justificar cada decisión. Cuando la técnica básica ya es segura, practica preguntas de modelo con tiempo y corrige el primer paso que te hizo desviarte. El [itinerario de Matemáticas para Selectividad 2027](/preparacion-examenes/matematicas-selectividad/) reúne esa práctica por bloques, simulacros y exámenes resueltos.
 
-Puedes continuar con [qué son las integrales y para qué se utilizan](/blog/que-son-las-integrales-y-para-que-se-utilizan/). Si estudias Cálculo I o Análisis Matemático y necesitas convertir reglas en resolución de problemas de examen, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
+Puedes continuar con [qué son las integrales y para qué se utilizan](/blog/que-son-las-integrales-y-para-que-se-utilizan/) y entrenar la elección de método con un [simulacro de examen de Cálculo I para Ingeniería](/blog/examen-calculo-1-ingenieria-simulacro-resuelto/). Si estudias Cálculo I o Análisis Matemático y necesitas convertir reglas en resolución de problemas de examen, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
 `,Yo=`---
 title: Qué son las integrales y para qué se utilizan
 seoTitle: "Qué son las integrales: significado, tipos, ejemplos y para qué sirven"
@@ -49313,7 +49313,7 @@ En PAU, una integral puede pedir una primitiva, un área o la interpretación de
 
 El paso siguiente es distinguir con claridad la [integral definida de la indefinida](/blog/integral-definida-e-indefinida-diferencias-ejemplos/) y aprender a reconocer la estructura del integrando. La guía de [métodos de integración y elección de técnica](/blog/metodos-de-integracion-como-elegir/) organiza ese diagnóstico; después puedes profundizar en [fracciones parciales](/blog/integrales-funciones-racionales-fracciones-parciales/) y aplicar la integral definida al [área entre dos curvas](/blog/area-entre-dos-curvas-ejercicios-resueltos/).
 
-Puedes leer también [qué son las derivadas y para qué se utilizan](/blog/que-son-las-derivadas-y-para-que-se-utilizan/). Si preparas Cálculo I o Análisis Matemático y necesitas practicar integrales con el formato de tu examen, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
+Puedes leer también [qué son las derivadas y para qué se utilizan](/blog/que-son-las-derivadas-y-para-que-se-utilizan/) y comprobar cómo se combinan límites, derivadas e integrales en un [simulacro de examen de Cálculo I para Ingeniería](/blog/examen-calculo-1-ingenieria-simulacro-resuelto/). Si preparas Cálculo I o Análisis Matemático y necesitas practicar integrales con el formato de tu examen, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
 `,er=`---
 title: "Examen resuelto de Química: junio de 2023 · modelo 1"
 seoTitle: "Examen resuelto de Química: junio de 2023"

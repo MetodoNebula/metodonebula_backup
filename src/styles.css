@@ -1635,9 +1635,19 @@ article .katex {
   line-height: 1.8;
   margin-top: 9px;
 }
-.resource-band > a {
+.resource-actions {
   margin-left: auto;
   flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+}
+.resource-secondary-link {
+  color: var(--landing-muted);
+  font-size: 11px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 .faq-list details {
   border-bottom: 1px solid #ffffff15;
@@ -1798,7 +1808,7 @@ article .katex {
   .resource-band {
     flex-wrap: wrap;
   }
-  .resource-band > a {
+  .resource-actions {
     margin-left: 86px;
   }
 }
@@ -1936,7 +1946,7 @@ article .katex {
   .resource-icon {
     display: none;
   }
-  .resource-band > a {
+  .resource-actions {
     margin-left: 0;
   }
   .resource-band h2 {

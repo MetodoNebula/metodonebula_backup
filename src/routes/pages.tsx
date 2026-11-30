@@ -798,19 +798,18 @@ export function CampusPage() {
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <Link
-                  to="/campus/gcse-ib/"
+                  to="/campus/universidad/"
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground shadow-[0_10px_40px_-10px_oklch(0.62_0.22_265/0.7)] transition-all hover:-translate-y-0.5 hover:bg-action/90"
                 >
-                  Ver rutas GCSE e IB
+                  Consultar asignaturas disponibles
                   <ArrowRight className="h-4 w-4" />
                 </Link>
-                <a
-                  href="tel:+34684731762"
+                <Link
+                  to="/campus/gcse-ib/"
                   className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.03] px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:border-spark/50 hover:bg-spark/10"
                 >
-                  <MessageCircle className="h-4 w-4" />
-                  Llamar al {WHATSAPP_NUMBER}
-                </a>
+                  Ver rutas GCSE e IB
+                </Link>
               </div>
             </div>
             <aside className="nebula-card rounded-3xl p-7">

@@ -588,6 +588,7 @@ function shell({
         <nav class="mx-auto flex max-w-7xl flex-wrap gap-x-5 gap-y-2" aria-label="${isEnglish ? "Secondary navigation" : "Navegación secundaria"}">
           <a class="text-link transition-colors hover:text-link" href="/mapa-del-sitio/">${isEnglish ? "Sitemap" : "Mapa del sitio"}</a>
           <a class="text-link transition-colors hover:text-link" href="/campus/">${isEnglish ? "Virtual campus" : "Campus virtual"}</a>
+          ${isEnglish ? "" : '<a class="text-link transition-colors hover:text-link" href="/campus/universidad/">Consultar asignaturas</a>'}
           <a class="text-link transition-colors hover:text-link" href="/blog/">Blog</a>
           <a class="text-link transition-colors hover:text-link" href="/clases-particulares/gcse-ib/">${isEnglish ? "GCSE and IB tutoring" : "Clases desde ESO"}</a>
           <a class="text-link transition-colors hover:text-link" href="/contacto/">${isEnglish ? "Contact" : "Contacto"}</a>
@@ -823,7 +824,7 @@ function homePage() {
           <article class="rounded-2xl border border-white/8 p-5"><h3>Seguimiento continuo</h3><p>Revisamos el progreso y ajustamos el plan.</p></article>
         </div>
         ${styledHeading("Un campus para seguir practicando.", 2)}
-        <p>Rutas de Maths, Physics y Chemistry para GCSE, IGCSE e IB, y recorridos universitarios de Ciencias, Ingeniería, Economía y ADE. <a href="/campus/">Explorar el Campus</a>.</p>
+        <p>Rutas de Maths, Physics y Chemistry para GCSE, IGCSE e IB, y recorridos universitarios de Ciencias, Ingeniería, Economía y ADE. <a href="/campus/universidad/">Consultar las asignaturas disponibles</a> o <a href="/campus/">explorar el Campus</a>.</p>
         ${styledHeading("Siguiente paso", 2)}
         <p><a href="/contacto/">Solicitar diagnóstico</a> · <a href="/clases-particulares/">Explorar los programas</a> · <a href="/metodologia/">Ver el método</a></p>
       `,
@@ -1547,9 +1548,11 @@ function campusPage() {
     '</a><a class="rounded-full border border-white/15 px-6 py-3 text-sm font-semibold no-underline" href="' +
     escapeHtml(instagram) +
     '" target="_blank" rel="noopener noreferrer">Escribir por Instagram</a></p>';
+  const campusEntryButtons =
+    '<p class="mt-7 flex flex-wrap gap-3"><a class="rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground no-underline" href="/campus/universidad/">Consultar asignaturas disponibles</a><a class="rounded-full border border-white/15 px-6 py-3 text-sm font-semibold no-underline" href="/campus/gcse-ib/">Ver rutas GCSE e IB</a></p>';
   const children = [
     '<div class="grid gap-8 lg:grid-cols-[1.08fr_0.92fr]"><section><h2>Estudia con un recorrido, no con recursos sueltos</h2><p>El campus reúne explicaciones directas, ejercicios resueltos paso a paso y materiales para preparar exámenes. Está pensado para entender el procedimiento, practicarlo con orden y comprobar qué idea hay detrás de cada resultado.</p><p>También está disponible para Universidad: Ciencias, Ingeniería, Economía y ADE. Puedes trabajar Cálculo, Álgebra, Física, Química, Estadística y materias cuantitativas con una secuencia ajustada a tu asignatura y a tus exámenes.</p><p>Para GCSE, IGCSE e IB, las rutas se organizan por asignatura, programa, nivel y fecha de examen. Puedes trabajar Maths, Physics o Chemistry y añadir clases individuales cuando necesites diagnóstico y feedback.</p><p><a href="/campus/gcse-ib/">Ver rutas GCSE e IB</a></p>',
-    contactButtons,
+    campusEntryButtons,
     '</section><aside class="nebula-card rounded-3xl p-7"><p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">Dentro del campus</p><ul class="mt-6 space-y-4"><li>Teoría clara organizada por temas y niveles.</li><li>Ejercicios resueltos con desarrollo matemático riguroso.</li><li>Problemas de examen para practicar con contexto.</li><li>Una ruta útil para repasar, recuperar base o avanzar.</li></ul></aside></div>',
     '<h2>Tres áreas, una forma de estudiar</h2><div class="grid gap-5 md:grid-cols-3">',
     subjectCards,

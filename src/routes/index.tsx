@@ -199,6 +199,9 @@ export default function NebulaLanding() {
               <a href="/clases-particulares/quimica/">Química</a>,{" "}
               <a href="/clases-particulares/economia-ade/">Economía</a> y{" "}
               <a href="/clases-particulares/programacion-universidad/">Programación</a>.
+              <br />
+              ¿Quieres saber si cubrimos la tuya?{" "}
+              <a href="/campus/universidad/">Consulta las asignaturas disponibles en el Campus</a>.
             </p>
             <a className="editorial-link" href="/clases-particulares/">
               Ver todos los niveles <ArrowRight size={16} />
@@ -493,9 +496,14 @@ export default function NebulaLanding() {
               para GCSE, IB y Universidad: Ciencias, Ingeniería, Economía y ADE.
             </p>
           </div>
-          <a className="editorial-link" href="/campus/">
-            Explorar el campus <ArrowRight size={16} />
-          </a>
+          <div className="resource-actions">
+            <a className="editorial-link" href="/campus/universidad/">
+              Consultar asignaturas <ArrowRight size={16} />
+            </a>
+            <a className="resource-secondary-link" href="/campus/">
+              Explorar el campus
+            </a>
+          </div>
         </section>
 
         <section className="landing-section landing-wrap faq-layout">

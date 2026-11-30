@@ -91,7 +91,7 @@ const NAV_LINKS = [
   { href: "/preparacion-examenes/", label: "Exámenes" },
   { href: "/formacion-it/", label: "Formación IT" },
   { href: "/metodologia/", label: "Método" },
-  { href: "/campus/", label: "Campus", featured: true },
+  { href: "/campus/universidad/", label: "Asignaturas", featured: true },
   { href: "/blog/", label: "Blog" },
 ];
 
@@ -256,6 +256,9 @@ export function Footer({ language = "es" }: { language?: "es" | "en" }) {
               {[
                 ["/metodologia/", isEnglish ? "Method" : "Método"],
                 ["/campus/", isEnglish ? "Virtual campus" : "Campus virtual"],
+                ...(!isEnglish
+                  ? [["/campus/universidad/", "Consultar asignaturas disponibles"]]
+                  : []),
                 ["/clases-particulares/", isEnglish ? "Private tutoring" : "Clases particulares"],
                 [
                   "/preparacion-examenes/",

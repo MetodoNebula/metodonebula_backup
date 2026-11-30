@@ -499,11 +499,14 @@ export default function NebulaLanding() {
             </p>
           </div>
           <div className="resource-actions">
-            <a className="editorial-link" href="/campus/universidad/">
-              Consultar asignaturas <ArrowRight size={16} />
+            <a className="editorial-link" href="/campus/">
+              Explorar el Campus <ArrowRight size={16} />
             </a>
-            <a className="resource-secondary-link" href="/campus/">
-              Explorar el campus
+            <a className="resource-secondary-link" href="/campus/gcse-ib/">
+              Campus GCSE e IB
+            </a>
+            <a className="resource-secondary-link" href="/campus/universidad/">
+              Campus Universidad · consultar asignaturas
             </a>
           </div>
         </section>

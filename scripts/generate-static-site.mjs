@@ -588,7 +588,7 @@ function shell({
         <nav class="mx-auto flex max-w-7xl flex-wrap gap-x-5 gap-y-2" aria-label="${isEnglish ? "Secondary navigation" : "Navegación secundaria"}">
           <a class="text-link transition-colors hover:text-link" href="/mapa-del-sitio/">${isEnglish ? "Sitemap" : "Mapa del sitio"}</a>
           <a class="text-link transition-colors hover:text-link" href="/campus/">${isEnglish ? "Virtual campus" : "Campus virtual"}</a>
-          ${isEnglish ? "" : '<a class="text-link transition-colors hover:text-link" href="/campus/universidad/">Consultar asignaturas</a>'}
+          ${isEnglish ? "" : '<a class="text-link transition-colors hover:text-link" href="/campus/gcse-ib/">Campus GCSE e IB</a><a class="text-link transition-colors hover:text-link" href="/campus/universidad/">Campus Universidad · consultar asignaturas</a>'}
           <a class="text-link transition-colors hover:text-link" href="/blog/">Blog</a>
           <a class="text-link transition-colors hover:text-link" href="/clases-particulares/gcse-ib/">${isEnglish ? "GCSE and IB tutoring" : "Clases desde ESO"}</a>
           <a class="text-link transition-colors hover:text-link" href="/contacto/">${isEnglish ? "Contact" : "Contacto"}</a>
@@ -827,7 +827,7 @@ function homePage() {
           <article class="rounded-2xl border border-white/8 p-5"><h3>Seguimiento continuo</h3><p>Revisamos el progreso y ajustamos el plan.</p></article>
         </div>
         ${styledHeading("Un campus para seguir practicando.", 2)}
-        <p>Rutas de Maths, Physics y Chemistry para GCSE, IGCSE e IB, y recorridos universitarios de Ciencias, Ingeniería, Economía y ADE. <a href="/campus/universidad/">Consultar las asignaturas disponibles</a> o <a href="/campus/">explorar el Campus</a>.</p>
+        <p>Rutas de Maths, Physics y Chemistry para GCSE, IGCSE e IB, y recorridos universitarios de Ciencias, Ingeniería, Economía y ADE. <a href="/campus/">Explorar el Campus</a>, <a href="/campus/gcse-ib/">ver GCSE e IB</a> o <a href="/campus/universidad/">consultar asignaturas universitarias</a>.</p>
         ${styledHeading("Siguiente paso", 2)}
         <p><a href="/contacto/">Solicitar diagnóstico</a> · <a href="/clases-particulares/">Explorar los programas</a> · <a href="/metodologia/">Ver el método</a></p>
       `,
@@ -1019,7 +1019,7 @@ function postPage(post, posts) {
   const isInternationalPost =
     post.category.toLowerCase().includes("internacional") ||
     /(^|-)(gcse|igcse|ib)(-|$)/.test(post.slug);
-  const campusPath = isInternationalPost ? "/campus/" : "/campus/universidad/";
+  const campusPath = isInternationalPost ? "/campus/gcse-ib/" : "/campus/universidad/";
   const [articleLead, articleRemainder] = splitAfterSecondSection(post.body);
   const authorCopy = isEnglish
     ? "Content reviewed by Método Nebula's lead teacher, a Mathematics graduate with a master's background in Big Data and Artificial Intelligence and experience in education and technology."
@@ -1345,6 +1345,7 @@ function htmlSitemapPage(posts) {
   const mainLinks = [
     ["/", "Inicio"],
     ["/campus/", "Campus virtual"],
+    ["/campus/gcse-ib/", "Campus GCSE e IB"],
     ["/campus/universidad/", "Comprobar asignatura universitaria"],
     ...SITE_DATA.commercialHubs.map((hub) => [hub.path, hub.label]),
     [SITE_DATA.serviceOverview.path, "Preparación universitaria"],
@@ -1560,7 +1561,7 @@ function campusPage() {
     escapeHtml(instagram) +
     '" target="_blank" rel="noopener noreferrer">Escribir por Instagram</a></p>';
   const campusEntryButtons =
-    '<p class="mt-7 flex flex-wrap gap-3"><a class="rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground no-underline" href="/campus/universidad/">Consultar asignaturas disponibles</a><a class="rounded-full border border-white/15 px-6 py-3 text-sm font-semibold no-underline" href="/campus/gcse-ib/">Ver rutas GCSE e IB</a></p>';
+    '<p class="mt-7 flex flex-wrap gap-3"><a class="rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground no-underline" href="/campus/gcse-ib/">Ver rutas GCSE e IB</a><a class="rounded-full border border-white/15 px-6 py-3 text-sm font-semibold no-underline" href="/campus/universidad/">Consultar asignaturas universitarias</a></p>';
   const children = [
     '<div class="grid gap-8 lg:grid-cols-[1.08fr_0.92fr]"><section><h2>Estudia con un recorrido, no con recursos sueltos</h2><p>El campus reúne explicaciones directas, ejercicios resueltos paso a paso y materiales para preparar exámenes. Está pensado para entender el procedimiento, practicarlo con orden y comprobar qué idea hay detrás de cada resultado.</p><p>También está disponible para Universidad: Ciencias, Ingeniería, Economía y ADE. Puedes trabajar Cálculo, Álgebra, Física, Química, Estadística y materias cuantitativas con una secuencia ajustada a tu asignatura y a tus exámenes.</p><p>Para GCSE, IGCSE e IB, las rutas se organizan por asignatura, programa, nivel y fecha de examen. Puedes trabajar Maths, Physics o Chemistry y añadir clases individuales cuando necesites diagnóstico y feedback.</p><p><a href="/campus/gcse-ib/">Ver rutas GCSE e IB</a></p>',
     campusEntryButtons,

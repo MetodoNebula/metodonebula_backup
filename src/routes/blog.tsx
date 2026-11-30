@@ -502,7 +502,7 @@ function PostView({ post }: { post: Post }) {
   const isInternationalPost =
     post.category.toLowerCase().includes("internacional") ||
     /(^|-)(gcse|igcse|ib)(-|$)/.test(post.slug);
-  const campusPath = isInternationalPost ? "/campus/" : "/campus/universidad/";
+  const campusPath = isInternationalPost ? "/campus/gcse-ib/" : "/campus/universidad/";
   const [articleLead, articleRemainder] = splitAfterSecondSection(post.body);
   const blogPosting = {
     "@context": "https://schema.org",

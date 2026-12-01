@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="es-ES" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    />
+    <script type="module" crossorigin src="/assets/index-FUz4aQQL.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CAq32U6X.css">
+      <title>C++ eliminación de Gauss con pivoteo para Ingeniería</title>
+    <meta name="description" content="Implementa eliminación de Gauss con pivoteo parcial en C++ y úsala para sistemas de circuitos, equilibrio y estructuras: residuos, singularidad y condicionamiento.">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://metodonebula.es/blog/cpp-eliminacion-gauss-pivoteo-circuitos-estructuras/">
+    <meta property="og:title" content="C++ eliminación de Gauss con pivoteo para Ingeniería">
+    <meta property="og:description" content="Implementa eliminación de Gauss con pivoteo parcial en C++ y úsala para sistemas de circuitos, equilibrio y estructuras: residuos, singularidad y condicionamiento.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://metodonebula.es/blog/cpp-eliminacion-gauss-pivoteo-circuitos-estructuras/">
+    <meta property="og:image" content="https://metodonebula.es/og-nebula.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="C++ eliminación de Gauss con pivoteo para Ingeniería">
+    <meta name="twitter:description" content="Implementa eliminación de Gauss con pivoteo parcial en C++ y úsala para sistemas de circuitos, equilibrio y estructuras: residuos, singularidad y condicionamiento.">
+    <meta name="twitter:image" content="https://metodonebula.es/og-nebula.png">
+    <link rel="alternate" type="application/rss+xml" title="Método Nebula" href="https://metodonebula.es/rss.xml">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"C++ para resolver sistemas lineales: eliminación de Gauss con pivoteo en circuitos y estructuras","description":"Implementa eliminación de Gauss con pivoteo parcial en C++ y úsala para sistemas de circuitos, equilibrio y estructuras: residuos, singularidad y condicionamiento.","articleSection":"Matemáticas universitarias","keywords":"Matemáticas universitarias, C++","wordCount":794,"author":{"@type":"Person","name":"Método Nebula","jobTitle":"Responsable docente","url":"https://metodonebula.es/sobre-nebula/","sameAs":["https://www.tusclasesparticulares.com/profesores/nebula-lambda.htm"],"knowsAbout":["Matemáticas","Física","Química","ESO","Bachillerato","Estadística","Programación","Economía","Inteligencia Artificial"]},"datePublished":"2026-11-30","dateModified":"2026-11-30","mainEntityOfPage":"https://metodonebula.es/blog/cpp-eliminacion-gauss-pivoteo-circuitos-estructuras/","inLanguage":"es-ES","publisher":{"@type":"EducationalOrganization","name":"Método Nebula","logo":{"@type":"ImageObject","url":"https://metodonebula.es/favicon.svg"}},"image":"https://metodonebula.es/og-nebula.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://metodonebula.es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://metodonebula.es/blog/"},{"@type":"ListItem","position":3,"name":"C++ para resolver sistemas lineales: eliminación de Gauss con pivoteo en circuitos y estructuras","item":"https://metodonebula.es/blog/cpp-eliminacion-gauss-pivoteo-circuitos-estructuras/"}]}</script>
+  </head>
+  <body>
+    <div id="root">
+    <main class="min-h-screen bg-background text-foreground antialiased">
+      <section class="relative overflow-hidden border-b border-white/5 px-6 py-16">
+        <div class="nebula-aurora pointer-events-none absolute inset-0 opacity-60"></div>
+        <div class="pointer-events-none absolute inset-x-0 bottom-0 h-px blog-title-line opacity-70"></div>
+        <div class="relative mx-auto max-w-7xl">
+          <nav aria-label="Migas de pan" class="text-sm text-muted-foreground"><a class="text-link transition-colors hover:text-link" href="/">Inicio</a> / <a class="text-link transition-colors hover:text-link" href="/blog/">Blog</a> / <span>C++ para resolver sistemas lineales: eliminación de Gauss con pivoteo en circuitos y estructuras</span></nav>
+          <p class="mt-8 inline-flex rounded-full border px-3 py-1 text-sm uppercase tracking-[0.18em] border-spark/35 bg-spark/10 text-spark">Matemáticas universitarias</p>
+          <h1 class="mt-5 max-w-4xl font-display text-4xl font-bold text-foreground">C++ para resolver sistemas lineales: eliminación de Gauss con pivoteo en circuitos y estructuras</h1>
+          <p class="mt-5 max-w-2xl text-lg text-muted-foreground">Implementa eliminación de Gauss con pivoteo parcial en C++ y úsala para sistemas de circuitos, equilibrio y estructuras: residuos, singularidad y condicionamiento.</p>
+        </div>
+      </section>
+      <section class="px-6 py-14">
+        <div class="mx-auto max-w-7xl [&_a]:font-medium [&_a]:text-link [&_a]:underline-offset-4 [&_a]:transition-colors [&_a:hover]:text-link">
+        
+    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
+      
+      <span>2026-11-30</span>
+      <span>4 min de lectura</span>
+    </div>
+  
+        
+        
+    <nav aria-label="Índice del artículo" class="mb-10 rounded-3xl border border-white/8 bg-white/[0.02] p-6 text-sm">
+      <p class="font-display font-semibold text-foreground">Índice</p>
+      <ol class="mt-4 space-y-2">
+        <li><a class="break-words text-link underline-offset-4 hover:underline" href="#un-sistema-de-nodos-como-ejemplo-de-ingenieria">Un sistema de nodos como ejemplo de Ingeniería</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#por-que-hace-falta-pivoteo-parcial">Por qué hace falta pivoteo parcial</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#implementacion-c-17-gauss-sustitucion-y-residuo">Implementación C++17: Gauss, sustitución y residuo</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#residuo-pequeno-no-siempre-significa-solucion-precisa">Residuo pequeño no siempre significa solución precisa</a></li>
+      </ol>
+    </nav>
+  
+        <article><p>En un circuito con nodos desconocidos, en un problema de equilibrio o en una discretización sencilla, el programa termina resolviendo un sistema <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>x</mi><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">Ax=b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span>. En C++ no conviene empezar calculando la inversa de <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span>: es menos eficiente, amplifica el error y oculta el método que te pedirán justificar en Álgebra Lineal o Métodos Numéricos.</p>
+<blockquote class="my-6 border-l-2 border-action/70 bg-white/[0.02] py-2 pr-4 pl-5 text-foreground/80 italic"><strong>Objetivo.</strong> Resolver <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>x</mi><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">Ax=b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span> con eliminación de Gauss y pivoteo parcial, y comprobar el residuo para saber si la solución calculada es defendible.</blockquote>
+<h2 id="un-sistema-de-nodos-como-ejemplo-de-ingenieria" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Un sistema de nodos como ejemplo de Ingeniería</h2>
+<p>Supón que el análisis nodal de un circuito conduce a:</p>
+<div role="group" aria-label="Fórmula matemática: \begin{pmatrix}
+4 &amp; -1 &amp; 0\\
+-1 &amp; 4 &amp; -1\\
+0 &amp; -1 &amp; 3
+\end{pmatrix}
+\begin{pmatrix}V_1\\V_2\\V_3\end{pmatrix}
+=
+\begin{pmatrix}15\\10\\10\end{pmatrix}." class="nebula-math my-7 overflow-x-auto rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-5 text-center"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mrow><mo fence="true">(</mo><mtable rowspacing="0.16em" columnalign="center center center" columnspacing="1em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>4</mn></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mrow><mo>−</mo><mn>1</mn></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>0</mn></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mrow><mo>−</mo><mn>1</mn></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>4</mn></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mrow><mo>−</mo><mn>1</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>0</mn></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mrow><mo>−</mo><mn>1</mn></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>3</mn></mstyle></mtd></mtr></mtable><mo fence="true">)</mo></mrow><mrow><mo fence="true">(</mo><mtable rowspacing="0.16em" columnalign="center" columnspacing="1em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><msub><mi>V</mi><mn>1</mn></msub></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><msub><mi>V</mi><mn>2</mn></msub></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><msub><mi>V</mi><mn>3</mn></msub></mstyle></mtd></mtr></mtable><mo fence="true">)</mo></mrow><mo>=</mo><mrow><mo fence="true">(</mo><mtable rowspacing="0.16em" columnalign="center" columnspacing="1em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>15</mn></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>10</mn></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>10</mn></mstyle></mtd></mtr></mtable><mo fence="true">)</mo></mrow><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\begin{pmatrix}
+4 &amp; -1 &amp; 0\\
+-1 &amp; 4 &amp; -1\\
+0 &amp; -1 &amp; 3
+\end{pmatrix}
+\begin{pmatrix}V_1\\V_2\\V_3\end{pmatrix}
+=
+\begin{pmatrix}15\\10\\10\end{pmatrix}.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:3.6em;vertical-align:-1.55em;"></span><span class="minner"><span class="mopen"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.05em;"><span class="pstrut" style="height:5.6em;"></span><span style="width:0.875em;height:3.6em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.875em" height="3.6em" viewBox="0 0 875 3600"><path d="M863,9c0,-2,-2,-5,-6,-9c0,0,-17,0,-17,0c-12.7,0,-19.3,0.3,-20,1
+c-5.3,5.3,-10.3,11,-15,17c-242.7,294.7,-395.3,682,-458,1162c-21.3,163.3,-33.3,349,
+-36,557 l0,84c0.2,6,0,26,0,60c2,159.3,10,310.7,24,454c53.3,528,210,
+949.7,470,1265c4.7,6,9.7,11.7,15,17c0.7,0.7,7,1,19,1c0,0,18,0,18,0c4,-4,6,-7,6,-9
+c0,-2.7,-3.3,-8.7,-10,-18c-135.3,-192.7,-235.5,-414.3,-300.5,-665c-65,-250.7,-102.5,
+-544.7,-112.5,-882c-2,-104,-3,-167,-3,-189
+l0,-92c0,-162.7,5.7,-314,17,-454c20.7,-272,63.7,-513,129,-723c65.3,
+-210,155.3,-396.3,270,-559c6.7,-9.3,10,-15.3,10,-18z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span></span><span class="mord"><span class="mtable"><span class="col-align-c"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.21em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">4</span></span></span><span style="top:-3.01em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">−</span><span class="mord">1</span></span></span><span style="top:-1.81em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span><span class="arraycolsep" style="width:0.5em;"></span><span class="arraycolsep" style="width:0.5em;"></span><span class="col-align-c"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.21em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">−</span><span class="mord">1</span></span></span><span style="top:-3.01em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">4</span></span></span><span style="top:-1.81em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">−</span><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span><span class="arraycolsep" style="width:0.5em;"></span><span class="arraycolsep" style="width:0.5em;"></span><span class="col-align-c"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.21em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">0</span></span></span><span style="top:-3.01em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">−</span><span class="mord">1</span></span></span><span style="top:-1.81em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span></span></span><span class="mclose"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.05em;"><span class="pstrut" style="height:5.6em;"></span><span style="width:0.875em;height:3.6em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.875em" height="3.6em" viewBox="0 0 875 3600"><path d="M76,0c-16.7,0,-25,3,-25,9c0,2,2,6.3,6,13c21.3,28.7,42.3,60.3,
+63,95c96.7,156.7,172.8,332.5,228.5,527.5c55.7,195,92.8,416.5,111.5,664.5
+c11.3,139.3,17,290.7,17,454c0,28,1.7,43,3.3,45l0,9
+c-3,4,-3.3,16.7,-3.3,38c0,162,-5.7,313.7,-17,455c-18.7,248,-55.8,469.3,-111.5,664
+c-55.7,194.7,-131.8,370.3,-228.5,527c-20.7,34.7,-41.7,66.3,-63,95c-2,3.3,-4,7,-6,11
+c0,7.3,5.7,11,17,11c0,0,11,0,11,0c9.3,0,14.3,-0.3,15,-1c5.3,-5.3,10.3,-11,15,-17
+c242.7,-294.7,395.3,-681.7,458,-1161c21.3,-164.7,33.3,-350.7,36,-558
+l0,-144c-2,-159.3,-10,-310.7,-24,-454c-53.3,-528,-210,-949.7,
+-470,-1265c-4.7,-6,-9.7,-11.7,-15,-17c-0.7,-0.7,-6.7,-1,-18,-1z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="mopen"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.05em;"><span class="pstrut" style="height:5.6em;"></span><span style="width:0.875em;height:3.6em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.875em" height="3.6em" viewBox="0 0 875 3600"><path d="M863,9c0,-2,-2,-5,-6,-9c0,0,-17,0,-17,0c-12.7,0,-19.3,0.3,-20,1
+c-5.3,5.3,-10.3,11,-15,17c-242.7,294.7,-395.3,682,-458,1162c-21.3,163.3,-33.3,349,
+-36,557 l0,84c0.2,6,0,26,0,60c2,159.3,10,310.7,24,454c53.3,528,210,
+949.7,470,1265c4.7,6,9.7,11.7,15,17c0.7,0.7,7,1,19,1c0,0,18,0,18,0c4,-4,6,-7,6,-9
+c0,-2.7,-3.3,-8.7,-10,-18c-135.3,-192.7,-235.5,-414.3,-300.5,-665c-65,-250.7,-102.5,
+-544.7,-112.5,-882c-2,-104,-3,-167,-3,-189
+l0,-92c0,-162.7,5.7,-314,17,-454c20.7,-272,63.7,-513,129,-723c65.3,
+-210,155.3,-396.3,270,-559c6.7,-9.3,10,-15.3,10,-18z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span></span><span class="mord"><span class="mtable"><span class="col-align-c"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.21em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.01em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-1.81em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span></span></span><span class="mclose"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.05em;"><span class="pstrut" style="height:5.6em;"></span><span style="width:0.875em;height:3.6em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.875em" height="3.6em" viewBox="0 0 875 3600"><path d="M76,0c-16.7,0,-25,3,-25,9c0,2,2,6.3,6,13c21.3,28.7,42.3,60.3,
+63,95c96.7,156.7,172.8,332.5,228.5,527.5c55.7,195,92.8,416.5,111.5,664.5
+c11.3,139.3,17,290.7,17,454c0,28,1.7,43,3.3,45l0,9
+c-3,4,-3.3,16.7,-3.3,38c0,162,-5.7,313.7,-17,455c-18.7,248,-55.8,469.3,-111.5,664
+c-55.7,194.7,-131.8,370.3,-228.5,527c-20.7,34.7,-41.7,66.3,-63,95c-2,3.3,-4,7,-6,11
+c0,7.3,5.7,11,17,11c0,0,11,0,11,0c9.3,0,14.3,-0.3,15,-1c5.3,-5.3,10.3,-11,15,-17
+c242.7,-294.7,395.3,-681.7,458,-1161c21.3,-164.7,33.3,-350.7,36,-558
+l0,-144c-2,-159.3,-10,-310.7,-24,-454c-53.3,-528,-210,-949.7,
+-470,-1265c-4.7,-6,-9.7,-11.7,-15,-17c-0.7,-0.7,-6.7,-1,-18,-1z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:3.6em;vertical-align:-1.55em;"></span><span class="minner"><span class="mopen"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.05em;"><span class="pstrut" style="height:5.6em;"></span><span style="width:0.875em;height:3.6em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.875em" height="3.6em" viewBox="0 0 875 3600"><path d="M863,9c0,-2,-2,-5,-6,-9c0,0,-17,0,-17,0c-12.7,0,-19.3,0.3,-20,1
+c-5.3,5.3,-10.3,11,-15,17c-242.7,294.7,-395.3,682,-458,1162c-21.3,163.3,-33.3,349,
+-36,557 l0,84c0.2,6,0,26,0,60c2,159.3,10,310.7,24,454c53.3,528,210,
+949.7,470,1265c4.7,6,9.7,11.7,15,17c0.7,0.7,7,1,19,1c0,0,18,0,18,0c4,-4,6,-7,6,-9
+c0,-2.7,-3.3,-8.7,-10,-18c-135.3,-192.7,-235.5,-414.3,-300.5,-665c-65,-250.7,-102.5,
+-544.7,-112.5,-882c-2,-104,-3,-167,-3,-189
+l0,-92c0,-162.7,5.7,-314,17,-454c20.7,-272,63.7,-513,129,-723c65.3,
+-210,155.3,-396.3,270,-559c6.7,-9.3,10,-15.3,10,-18z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span></span><span class="mord"><span class="mtable"><span class="col-align-c"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.21em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">15</span></span></span><span style="top:-3.01em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">10</span></span></span><span style="top:-1.81em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">10</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span></span></span><span class="mclose"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.05em;"><span style="top:-4.05em;"><span class="pstrut" style="height:5.6em;"></span><span style="width:0.875em;height:3.6em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.875em" height="3.6em" viewBox="0 0 875 3600"><path d="M76,0c-16.7,0,-25,3,-25,9c0,2,2,6.3,6,13c21.3,28.7,42.3,60.3,
+63,95c96.7,156.7,172.8,332.5,228.5,527.5c55.7,195,92.8,416.5,111.5,664.5
+c11.3,139.3,17,290.7,17,454c0,28,1.7,43,3.3,45l0,9
+c-3,4,-3.3,16.7,-3.3,38c0,162,-5.7,313.7,-17,455c-18.7,248,-55.8,469.3,-111.5,664
+c-55.7,194.7,-131.8,370.3,-228.5,527c-20.7,34.7,-41.7,66.3,-63,95c-2,3.3,-4,7,-6,11
+c0,7.3,5.7,11,17,11c0,0,11,0,11,0c9.3,0,14.3,-0.3,15,-1c5.3,-5.3,10.3,-11,15,-17
+c242.7,-294.7,395.3,-681.7,458,-1161c21.3,-164.7,33.3,-350.7,36,-558
+l0,-144c-2,-159.3,-10,-310.7,-24,-454c-53.3,-528,-210,-949.7,
+-470,-1265c-4.7,-6,-9.7,-11.7,-15,-17c-0.7,-0.7,-6.7,-1,-18,-1z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.55em;"><span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">.</span></span></span></span></span></div>
+<p>Las unidades pueden ser voltios si los coeficientes se han construido con conductancias. El algoritmo no conoce las unidades: tú debes mantenerlas coherentes desde el modelo.</p>
+<h2 id="por-que-hace-falta-pivoteo-parcial" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Por qué hace falta pivoteo parcial</h2>
+<p>En cada columna hay que dividir por el pivote. Si el pivote es cero, el paso no se puede hacer; si es muy pequeño respecto a otros números de la columna, el redondeo puede dominar. El pivoteo parcial intercambia la fila actual por la que contiene el mayor valor absoluto en esa columna.</p>
+<p>No convierte una matriz mal condicionada en una matriz estable, pero evita muchos fallos elementales y es la opción mínima razonable para una implementación docente.</p></article>
+        <aside class="my-10 overflow-hidden rounded-3xl border border-action/25 bg-action/[0.06] p-6 md:p-7">
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">Ruta de estudio guiada</p>
+          <h2 class="mt-2 font-display text-xl font-semibold text-foreground md:text-2xl">Practica este tema con una ruta estructurada en el Campus</h2>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">Comprueba si tu asignatura está cubierta y combina teoría clara, ejemplos resueltos y práctica graduada según tu temario.</p>
+          <p class="mt-5"><a class="inline-flex items-center gap-2 rounded-full bg-action px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90" href="/campus/universidad/">Comprobar mi asignatura</a></p>
+        </aside>
+        <article><h2 id="implementacion-c-17-gauss-sustitucion-y-residuo" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Implementación C++17: Gauss, sustitución y residuo</h2>
+<section aria-label="C++" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-white/[0.035] text-link"><span>C++</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">#include &lt;algorithm&gt;
+#include &lt;cmath&gt;
+#include &lt;iomanip&gt;
+#include &lt;iostream&gt;
+#include &lt;stdexcept&gt;
+#include &lt;vector&gt;
+
+using Matrix = std::vector&lt;std::vector&lt;double&gt;&gt;;
+
+std::vector&lt;double&gt; solveGauss(Matrix A, std::vector&lt;double&gt; b) {
+    const int n = static_cast&lt;int&gt;(b.size());
+    const double eps = 1e-12;
+
+    for (int col = 0; col &lt; n; ++col) {
+        int pivot = col;
+        for (int row = col + 1; row &lt; n; ++row) {
+            if (std::abs(A[row][col]) &gt; std::abs(A[pivot][col])) {
+                pivot = row;
+            }
+        }
+        if (std::abs(A[pivot][col]) &lt; eps) {
+            throw std::runtime_error(&quot;Matriz singular o pivote demasiado pequeno&quot;);
+        }
+        std::swap(A[col], A[pivot]);
+        std::swap(b[col], b[pivot]);
+
+        for (int row = col + 1; row &lt; n; ++row) {
+            const double factor = A[row][col] / A[col][col];
+            A[row][col] = 0.0;
+            for (int j = col + 1; j &lt; n; ++j) {
+                A[row][j] -= factor * A[col][j];
+            }
+            b[row] -= factor * b[col];
+        }
+    }
+
+    std::vector&lt;double&gt; x(n);
+    for (int row = n - 1; row &gt;= 0; --row) {
+        double sum = b[row];
+        for (int j = row + 1; j &lt; n; ++j) {
+            sum -= A[row][j] * x[j];
+        }
+        x[row] = sum / A[row][row];
+    }
+    return x;
+}
+
+double residualInfinityNorm(const Matrix&amp; A, const std::vector&lt;double&gt;&amp; x,
+                            const std::vector&lt;double&gt;&amp; b) {
+    double maxResidual = 0.0;
+    for (std::size_t i = 0; i &lt; A.size(); ++i) {
+        double ax = 0.0;
+        for (std::size_t j = 0; j &lt; x.size(); ++j) ax += A[i][j] * x[j];
+        maxResidual = std::max(maxResidual, std::abs(ax - b[i]));
+    }
+    return maxResidual;
+}
+
+int main() {
+    const Matrix A{{4.0, -1.0, 0.0}, {-1.0, 4.0, -1.0}, {0.0, -1.0, 3.0}};
+    const std::vector&lt;double&gt; b{15.0, 10.0, 10.0};
+
+    const std::vector&lt;double&gt; x = solveGauss(A, b);
+    std::cout &lt;&lt; std::fixed &lt;&lt; std::setprecision(6);
+    for (std::size_t i = 0; i &lt; x.size(); ++i) {
+        std::cout &lt;&lt; &quot;V&quot; &lt;&lt; i + 1 &lt;&lt; &quot; = &quot; &lt;&lt; x[i] &lt;&lt; &quot;\n&quot;;
+    }
+    std::cout &lt;&lt; &quot;Norma infinito del residuo = &quot;
+              &lt;&lt; residualInfinityNorm(A, x, b) &lt;&lt; &quot;\n&quot;;
+}</code></pre></section>
+<section aria-label="Salida comprobada" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase bg-emerald-400/10 text-emerald-200"><span>Salida comprobada</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">V1 = 5.000000
+V2 = 5.000000
+V3 = 5.000000
+Norma infinito del residuo = 0.000000</code></pre></section>
+<p>El programa devuelve <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mn>1</mn></msub><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">V_1=5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span>, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mn>2</mn></msub><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">V_2=5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span> y <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mn>3</mn></msub><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">V_3=5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span>. La norma infinito del residuo debe quedar cerca de cero con este sistema pequeño. “Cerca” es importante: en coma flotante no es sensato exigir igualdad binaria exacta con <code class="rounded bg-white/10 px-1.5 py-0.5 font-mono text-[0.85em] text-foreground">== 0.0</code>.</p>
+<h2 id="residuo-pequeno-no-siempre-significa-solucion-precisa" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Residuo pequeño no siempre significa solución precisa</h2>
+<p>El residuo es <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>A</mi><mi>x</mi><mo>−</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">r=Ax-b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span>. Si <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∥</mi><mi>r</mi><mi mathvariant="normal">∥</mi></mrow><annotation encoding="application/x-tex">\|r\|</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∥</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord">∥</span></span></span></span> es grande, hay un problema claro en el código o en el modelo. Si es pequeño, el sistema se ha resuelto de forma consistente con los datos almacenados; aun así, una matriz mal condicionada puede hacer que un cambio minúsculo en <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span> altere mucho <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span>.</p>
+<p>Separa estas tres ideas en tu memoria:</p>
+<ul class="my-5 space-y-2 pl-1"><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span><strong>Matriz singular:</strong> no tiene solución única; el programa debe detenerse, no dividir por un número casi nulo sin avisar.</span></li><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span><strong>Condicionamiento:</strong> mide sensibilidad del problema; no se arregla solo cambiando el lenguaje.</span></li><li class="flex items-start gap-3 text-foreground/85"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-action"></span><span><strong>Estabilidad del algoritmo:</strong> pivoteo parcial reduce una fuente concreta de error numérico.</span></li></ul>
+<p>Para una práctica grande, usa una biblioteca contrastada como Eigen y conserva este código para entender el procedimiento. En un examen o una entrega docente, además, debes explicar qué representan las filas y qué unidades tienen las incógnitas.</p>
+<p>Refuerza la base con <a class="font-medium text-link underline underline-offset-4 transition-colors hover:text-link" href="/blog/matrices-determinantes-sistemas-ecuaciones-guia/">matrices, determinantes y sistemas de ecuaciones</a> y <a class="font-medium text-link underline underline-offset-4 transition-colors hover:text-link" href="/blog/minimos-cuadrados-proyeccion-ortogonal-algebra-lineal/">mínimos cuadrados y proyección ortogonal</a>. Para implementar y depurar C++ con tu compilador, consulta las <a class="font-medium text-link underline underline-offset-4 transition-colors hover:text-link" href="/clases-particulares/programacion-universidad/">clases de Programación universitaria</a>. Las <a class="font-medium text-link underline underline-offset-4 transition-colors hover:text-link" href="/clases-particulares/algebra-lineal-universidad/">clases de Álgebra Lineal para Universidad</a> pueden trabajar el sistema concreto de circuitos, estructuras o datos que aparece en tu grado.</p></article>
+        <aside aria-label="Autor del artículo" class="mt-12 rounded-3xl border border-white/10 bg-white/[0.02] p-6">
+          <p class="text-xs font-medium uppercase tracking-[0.18em] text-spark">Autoría</p>
+          <h2 class="mt-2 font-display text-xl font-semibold">Método Nebula</h2>
+          <p class="mt-2 text-sm text-muted-foreground">Contenido revisado por el responsable docente de Método Nebula, graduado en Matemáticas, con formación de máster en Big Data e Inteligencia Artificial y experiencia docente y tecnológica.</p>
+          <p class="mt-4"><a href="/sobre-nebula/">Conocer el método y el perfil docente</a> · <a href="https://www.tusclasesparticulares.com/profesores/nebula-lambda.htm">Ver perfil profesional</a></p>
+        </aside>
+        <section class="mt-14 rounded-3xl border border-white/10 bg-white/[0.02] p-8 text-center">
+          <h2 class="font-display text-2xl font-semibold text-foreground">¿Quieres convertir esta idea en puntos de examen?</h2>
+          <p class="mx-auto mt-3 max-w-xl text-sm text-muted-foreground">El campus de Método Nebula reúne teoría estructurada, ejercicios graduados y exámenes resueltos dentro de un plan adaptado a tu nivel, tu temario y tu fecha.</p>
+          <p class="mt-6 flex flex-col justify-center gap-3 sm:flex-row"><a class="inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90" href="/campus/universidad/">Comprobar mi asignatura en el Campus</a><a class="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-medium text-link transition-colors hover:border-white/30 hover:bg-white/[0.05]" href="/clases-particulares/algebra-lineal-universidad/">Ver clases de la asignatura</a></p>
+        </section>
+        <section class="mt-12 border-t border-white/5 pt-8 text-sm text-muted-foreground">Este artículo forma parte del clúster de <a href="/blog/categoria/matematicas-universitarias/">Matemáticas universitarias</a>. Servicio relacionado: <a href="/clases-particulares/algebra-lineal-universidad/">Clases particulares de Álgebra Lineal universitaria</a>.</section>
+        <h2 id="lecturas-relacionadas" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Lecturas relacionadas</h2><div class="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+    <a href="/blog/matrices-determinantes-sistemas-ecuaciones-guia/" class="nebula-card group flex h-full flex-col rounded-3xl p-7 transition-transform hover:-translate-y-1">
+      
+    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
+      <span class="rounded-full border border-spark/40 bg-spark/10 px-3 py-1 font-medium uppercase tracking-[0.18em] text-spark">Matemáticas universitarias</span>
+      <span>2026-06-25</span>
+      <span>3 min de lectura</span>
+    </div>
+  
+      <h3 class="mt-5 font-display font-semibold leading-snug text-foreground text-lg transition-colors group-hover:text-spark">Matrices, determinantes y sistemas de ecuaciones: guía completa para primero de carrera</h3>
+      <p class="mt-3 grow text-sm leading-relaxed text-muted-foreground">Guía de matrices, determinantes y sistemas de ecuaciones para primero de carrera: rango, Gauss, inversa y discusión de soluciones.</p>
+      <span class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-link">Leer entrada</span>
+    </a>
+  
+    <a href="/blog/matlab-sistemas-lineales-condicionamiento-ingenieria/" class="nebula-card group flex h-full flex-col rounded-3xl p-7 transition-transform hover:-translate-y-1">
+      
+    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
+      <span class="rounded-full border border-spark/40 bg-spark/10 px-3 py-1 font-medium uppercase tracking-[0.18em] text-spark">Matemáticas universitarias</span>
+      <span>2026-11-27</span>
+      <span>4 min de lectura</span>
+    </div>
+  
+      <h3 class="mt-5 font-display font-semibold leading-snug text-foreground text-lg transition-colors group-hover:text-spark">MATLAB para sistemas lineales en Ingeniería: barra inversa, rango y condicionamiento</h3>
+      <p class="mt-3 grow text-sm leading-relaxed text-muted-foreground">Guía práctica de MATLAB para sistemas lineales de Ingeniería: operador A\\b, sistemas sobredeterminados, residuo, rango, condicionamiento y errores numéricos.</p>
+      <span class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-link">Leer entrada</span>
+    </a>
+  
+    <a href="/blog/maxima-algebra-lineal-matrices-autovalores-ingenieria/" class="nebula-card group flex h-full flex-col rounded-3xl p-7 transition-transform hover:-translate-y-1">
+      
+    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
+      <span class="rounded-full border border-spark/40 bg-spark/10 px-3 py-1 font-medium uppercase tracking-[0.18em] text-spark">Matemáticas universitarias</span>
+      <span>2026-11-27</span>
+      <span>5 min de lectura</span>
+    </div>
+  
+      <h3 class="mt-5 font-display font-semibold leading-snug text-foreground text-lg transition-colors group-hover:text-spark">Maxima para Álgebra Lineal en Ingeniería: matrices, sistemas, autovalores y verificación</h3>
+      <p class="mt-3 grow text-sm leading-relaxed text-muted-foreground">Guía técnica de Maxima para Álgebra Lineal: creación de matrices, resolución de sistemas, rango, determinante, autovalores, autovectores y comprobaciones.</p>
+      <span class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-link">Leer entrada</span>
+    </a>
+  </div>
+      </div>
+      </section>
+      <footer class="border-t border-white/5 px-6 py-8 text-sm text-muted-foreground">
+        <nav class="mx-auto flex max-w-7xl flex-wrap gap-x-5 gap-y-2" aria-label="Navegación secundaria">
+          <a class="text-link transition-colors hover:text-link" href="/mapa-del-sitio/">Mapa del sitio</a>
+          <a class="text-link transition-colors hover:text-link" href="/campus/">Campus virtual</a>
+          <a class="text-link transition-colors hover:text-link" href="/campus/gcse-ib/">Campus GCSE e IB</a><a class="text-link transition-colors hover:text-link" href="/campus/universidad/">Campus Universidad · consultar asignaturas</a>
+          <a class="text-link transition-colors hover:text-link" href="/blog/">Blog</a>
+          <a class="text-link transition-colors hover:text-link" href="/clases-particulares/gcse-ib/">Clases desde ESO</a>
+          <a class="text-link transition-colors hover:text-link" href="/contacto/">Contacto</a>
+        </nav>
+      </footer>
+    </main>
+  </div>
+  </body>
+</html>

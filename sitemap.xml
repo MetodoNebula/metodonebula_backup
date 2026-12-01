@@ -402,7 +402,7 @@
   </url>
   <url>
     <loc>https://metodonebula.es/blog/examen-calculo-1-ingenieria-simulacro-resuelto/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://metodonebula.es/blog/bachillerato-quimica-periodicidad-configuracion/</loc>
@@ -846,7 +846,7 @@
   </url>
   <url>
     <loc>https://metodonebula.es/blog/continuidad-derivabilidad-diferencias-problemas/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://metodonebula.es/blog/gcse-physics-motion-graphs-stopping-distance/</loc>
@@ -874,7 +874,7 @@
   </url>
   <url>
     <loc>https://metodonebula.es/blog/regla-lhopital-cuando-usarla-ejercicios/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://metodonebula.es/blog/gcse-chemistry-periodic-table-groups-trends-en/</loc>
@@ -894,7 +894,7 @@
   </url>
   <url>
     <loc>https://metodonebula.es/blog/como-resolver-limites-indeterminaciones-ejercicios/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://metodonebula.es/blog/gcse-maths-similarity-area-volume-scale-factors/</loc>
@@ -906,7 +906,7 @@
   </url>
   <url>
     <loc>https://metodonebula.es/blog/integrales-impropias-convergencia-ejercicios/</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://metodonebula.es/blog/pau-ccss-integrales-area-acumulacion/</loc>
@@ -914,7 +914,7 @@
   </url>
   <url>
     <loc>https://metodonebula.es/blog/teorema-fundamental-calculo-ejemplos-ejercicios/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://metodonebula.es/blog/mru-eso-movimiento-rectilineo-uniforme-ejercicios/</loc>
@@ -930,7 +930,7 @@
   </url>
   <url>
     <loc>https://metodonebula.es/blog/integral-definida-e-indefinida-diferencias-ejemplos/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://metodonebula.es/blog/eso-matematicas-inecuaciones-sistemas-regiones/</loc>
@@ -946,7 +946,7 @@
   </url>
   <url>
     <loc>https://metodonebula.es/blog/integracion-por-partes-formula-ejercicios-resueltos/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://metodonebula.es/blog/integrales-funciones-racionales-fracciones-parciales/</loc>
@@ -1102,11 +1102,11 @@
   </url>
   <url>
     <loc>https://metodonebula.es/blog/que-son-las-integrales-y-para-que-se-utilizan/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://metodonebula.es/blog/que-son-las-derivadas-y-para-que-se-utilizan/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://metodonebula.es/blog/ecuaciones-diferenciales-identificar-metodo-correcto/</loc>
@@ -1114,7 +1114,7 @@
   </url>
   <url>
     <loc>https://metodonebula.es/blog/algebra-lineal-universidad-que-estudiar-primero-errores/</loc>
-    <lastmod>2026-06-15</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://metodonebula.es/blog/como-aprobar-calculo-i-ingenieria-seis-semanas/</loc>
@@ -1378,6 +1378,10 @@
   </url>
   <url>
     <loc>https://metodonebula.es/campus/</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/campus/universidad/</loc>
     <priority>0.8</priority>
   </url>
   <url>

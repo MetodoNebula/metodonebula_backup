@@ -1,4 +1,110 @@
 const c=`---
+title: "Ácidos, bases, pH y titulaciones: ejercicios resueltos de Química universitaria"
+seoTitle: "Ácidos, bases, pH y titulaciones: ejercicios universitarios"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "Ácidos, bases, pH y valoraciones ácido-base explicados con ejercicios de Química General: Ka, Kb, neutralización y punto de equivalencia."
+tag: "Química universitaria"
+category: "Química"
+relatedService: "/clases-particulares/quimica/"
+relatedPosts: "disoluciones-tampon-henderson-hasselbalch-ejercicios-resueltos,equilibrio-quimico-kc-kp-le-chatelier-ejercicios-universidad,estequiometria-universitaria-ejercicios-resueltos"
+image: "/favicon.svg"
+---
+
+Los ejercicios de ácido-base se resuelven mejor cuando separas la estequiometría de la reacción y el equilibrio que queda después. Esa distinción evita aplicar la misma fórmula de pH a un ácido fuerte, un ácido débil y una disolución tampón.
+
+> **Respuesta directa.** Antes de calcular el pH, identifica si la especie es fuerte o débil y si ha ocurrido una neutralización. En una titulación, compara moles, no volúmenes, para saber qué reactivo sobra.
+
+## Ácidos y bases fuertes
+
+Para un ácido fuerte monoprotónico de concentración $C$, la disociación es prácticamente completa:
+
+$$
+[H_3O^+]\\approx C.
+$$
+
+Por tanto:
+
+$$
+pH=-\\log[H_3O^+].
+$$
+
+Si $C=1{,}0\\times10^{-3}$ M, el pH es aproximadamente 3. Esta aproximación debe revisarse en disoluciones muy diluidas, donde la autoionización del agua deja de ser despreciable.
+
+## Ácidos débiles: usa Ka
+
+Para un ácido débil $HA$:
+
+$$
+HA+H_2O\\rightleftharpoons H_3O^++A^-,
+$$
+
+$$
+K_a=\\frac{[H_3O^+][A^-]}{[HA]}.
+$$
+
+Si la concentración inicial es $C_0$ y se ioniza una cantidad $x$, la tabla de equilibrio lleva a:
+
+$$
+K_a=\\frac{x^2}{C_0-x}.
+$$
+
+No sustituyas directamente $x$ por la concentración inicial. Primero decide si la aproximación $C_0-x\\approx C_0$ es razonable y comprueba después el porcentaje de ionización.
+
+## Ejercicio: neutralización antes del pH
+
+Se mezclan 25,0 mL de HCl 0,100 M con 20,0 mL de NaOH 0,100 M.
+
+Los moles iniciales son:
+
+$$
+n(HCl)=0{,}0250\\cdot0{,}100=2{,}50\\times10^{-3},
+$$
+
+$$
+n(NaOH)=0{,}0200\\cdot0{,}100=2{,}00\\times10^{-3}.
+$$
+
+La reacción es 1:1, así que sobran $0{,}50\\times10^{-3}$ moles de ácido. El volumen final es 45,0 mL:
+
+$$
+[H_3O^+]=\\frac{0{,}50\\times10^{-3}}{0{,}0450}=1{,}11\\times10^{-2}\\,\\text{M}.
+$$
+
+Finalmente, $pH\\approx1{,}95$. El orden correcto ha sido moles, reactivo limitante, concentración del exceso y pH.
+
+## Titulación y punto de equivalencia
+
+En una valoración ácido fuerte–base fuerte, el punto de equivalencia aparece cuando los moles reaccionan en la proporción de la ecuación. Para:
+
+$$
+HCl+NaOH\\rightarrow NaCl+H_2O,
+$$
+
+la proporción es 1:1. Si el ácido o la base tiene más de un protón o grupo hidroxilo disponible, la estequiometría puede cambiar.
+
+El indicador debe cambiar de color cerca del salto de pH de la curva. No se elige porque tenga un color atractivo: se selecciona por su intervalo de viraje y la valoración concreta.
+
+## Qué cambia con ácido débil y base fuerte
+
+Al titular un ácido débil con una base fuerte, antes de equivalencia suele existir una mezcla de ácido y base conjugada: una disolución tampón. En la semiequivalencia:
+
+$$
+pH=pK_a.
+$$
+
+En equivalencia, la base conjugada puede hidrolizarse y el pH no tiene por qué ser 7. Es uno de los motivos por los que copiar el método de ácido fuerte–base fuerte falla.
+
+## Errores frecuentes
+
+- Calcular pH antes de completar la neutralización.
+- Restar volúmenes en lugar de comparar moles.
+- Tratar todo ácido como si fuese fuerte.
+- Usar Henderson–Hasselbalch sin una pareja ácido-base conjugada presente.
+- Igualar punto final de indicador y equivalencia sin justificar la elección.
+
+Para reforzar los equilibrios implicados, continúa con [equilibrio químico: Kc, Kp y Le Châtelier](/blog/equilibrio-quimico-kc-kp-le-chatelier-ejercicios-universidad/). Puedes preparar Química General, Bioquímica o Ingeniería con [clases particulares de Química](/clases-particulares/quimica/) ajustadas a tu temario.
+`,l=`---
 title: "Ajuste de ecuaciones químicas en 3 ESO: método y ejercicios resueltos"
 seoTitle: "Ajuste de ecuaciones químicas 3 ESO: ejercicios resueltos"
 date: "2026-11-09"
@@ -92,7 +198,7 @@ Una ecuación ajustada muestra proporciones de partículas o de moles; no dice a
 - Confundir la flecha de reacción con un signo igual: representa una transformación química.
 
 En el [Campus de Método Nebula](/campus/), formulación, reacciones, cantidades químicas y problemas se trabajan como una misma secuencia: comprender la fórmula, ajustar con sentido y aplicar las proporciones. Así los alumnos pueden revisar el procedimiento y practicarlo antes de enfrentarse a ejercicios más largos.
-`,l=`---
+`,d=`---
 title: "Núcleo, imagen y rango de una aplicación lineal: ejercicios resueltos paso a paso"
 seoTitle: "Núcleo, imagen y rango: cómo resolver ejercicios de Álgebra Lineal"
 date: "2026-11-10"
@@ -159,14 +265,15 @@ $$
 $$
 
 Si no se cumple, revisa los parámetros libres o el número de pivotes. Para consolidar la base, continúa con la [guía de Álgebra Lineal en la universidad](/blog/algebra-lineal-universidad-que-estudiar-primero-errores/) o trabaja tus ejercicios de asignatura en las [clases de Álgebra Lineal](/clases-particulares/algebra-lineal-universidad/).
-`,d=`---
+`,u=`---
 title: Álgebra Lineal en la universidad: qué estudiar primero y qué errores penalizan más
+seoTitle: "Álgebra Lineal universidad: orden de temas, errores y ejercicios"
 date: 2026-06-15
-updated: 2026-06-15
-description: Guía para estudiar Álgebra Lineal en la universidad: orden de temas, matrices, espacios vectoriales, diagonalización y errores frecuentes.
+updated: 2026-11-30
+description: "Cómo estudiar Álgebra Lineal en la universidad: orden de temas, matrices, rango, espacios vectoriales, diagonalización y errores de examen."
 tag: Álgebra Lineal
 category: Matemáticas universitarias
-relatedService: /clases-particulares/algebra-lineal-universidad/
+relatedService: /clases-particulares/ingenieria/
 relatedPosts: matrices-determinantes-sistemas-ecuaciones-guia,como-estudiar-matematicas-sin-memorizar,como-aprobar-calculo-i-ingenieria-seis-semanas
 image: /favicon.svg
 ---
@@ -272,8 +379,103 @@ Antes del examen deberías poder responder sin mirar apuntes:
 
 Si alguno de estos puntos solo lo reconoces cuando ves una solución, todavía no está consolidado.
 
-Para trabajar Álgebra Lineal con problemas guiados y corrección de errores, puedes revisar la página de [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
-`,u=`---
+Para trabajar Álgebra Lineal con problemas guiados, reducción de Gauss, bases y diagonalización, puedes revisar las [clases particulares de Álgebra Lineal universitaria](/clases-particulares/algebra-lineal-universidad/).
+`,m=`---
+title: "ANOVA de un factor y pruebas post hoc: ejercicios resueltos para universidad"
+seoTitle: "ANOVA de un factor y post hoc: ejercicios e interpretación"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "Aprende a interpretar un ANOVA de un factor, comprobar supuestos y elegir pruebas post hoc con un ejemplo paso a paso de nivel universitario."
+tag: "Inferencia estadística"
+category: "Estadística"
+relatedService: "/clases-particulares/estadistica-universidad/"
+relatedPosts: "regresion-lineal-anova-cuando-utilizar-interpretar-resultados,t-student-psicologia-ejercicios-resueltos,que-prueba-estadistica-utilizar-guia-test-correcto"
+image: "/favicon.svg"
+---
+
+Un ANOVA de un factor responde a una pregunta concreta: ¿hay evidencia de que las medias de tres o más grupos no sean todas iguales? No indica por sí solo qué grupos difieren ni sustituye la interpretación del tamaño del efecto.
+
+> **Respuesta directa.** Si el ANOVA es significativo, rechazas que todas las medias poblacionales sean iguales. Después necesitas comparaciones post hoc para localizar las diferencias, con un método que controle el error de realizar varias pruebas.
+
+## Cuándo usar un ANOVA de un factor
+
+Úsalo cuando tienes:
+
+- Una variable respuesta cuantitativa.
+- Un factor categórico con tres o más grupos independientes.
+- Una pregunta de comparación de medias.
+
+Por ejemplo, comparar la nota media obtenida con tres métodos de estudio. Las hipótesis son:
+
+$$
+H_0:\\mu_1=\\mu_2=\\mu_3,
+$$
+
+frente a la alternativa de que al menos una media es distinta.
+
+## Qué compara el estadístico F
+
+ANOVA descompone la variabilidad total en variabilidad entre grupos y dentro de los grupos:
+
+$$
+F=\\frac{MS_{\\text{entre}}}{MS_{\\text{dentro}}}.
+$$
+
+Si los grupos tienen medias muy separadas respecto a la dispersión interna, $F$ será grande. No interpretes el valor de $F$ aislado: acompáñalo de grados de libertad, p-valor y tamaño del efecto.
+
+## Ejemplo de lectura de resultados
+
+Supón tres métodos A, B y C, con una salida:
+
+| Fuente | gl | F | p |
+| --- | ---: | ---: | ---: |
+| Método | 2 | 5,84 | 0,006 |
+| Error | 57 |  |  |
+
+Como $p<0{,}05$, hay evidencia de diferencias entre las medias. La frase correcta no es «los tres métodos son diferentes»: podría ocurrir que solo B difiera de A y C.
+
+## Pruebas post hoc: la pregunta que sigue
+
+Si las varianzas son similares y los tamaños de grupo no son muy desiguales, Tukey HSD es una opción habitual para comparaciones por pares. Un resultado podría ser:
+
+| Comparación | Diferencia estimada | p ajustado |
+| --- | ---: | ---: |
+| A – B | -1,1 | 0,004 |
+| A – C | -0,2 | 0,74 |
+| B – C | 0,9 | 0,011 |
+
+Aquí B se diferencia de A y C, mientras que A y C no muestran una diferencia detectable. Los p-valores ya están ajustados: no debes volver a tratarlos como si fueran tres t de Student independientes.
+
+## Supuestos que conviene comprobar
+
+El ANOVA clásico trabaja mejor con independencia de observaciones, residuos aproximadamente normales y varianzas homogéneas. En ejercicios, explica qué revisas:
+
+1. La independencia depende sobre todo del diseño y de cómo se recogieron los datos.
+2. Los gráficos de residuos ayudan a valorar normalidad y valores atípicos.
+3. Levene o Brown–Forsythe permiten estudiar homogeneidad de varianzas.
+
+Una desviación pequeña de normalidad no invalida automáticamente el análisis. Si hay varianzas muy distintas, considera ANOVA de Welch. Si el diseño usa las mismas personas en varias condiciones, no es un ANOVA independiente: puede requerir medidas repetidas.
+
+## Tamaño del efecto
+
+La significación no dice cuánto importa una diferencia. Una medida frecuente es eta cuadrado:
+
+$$
+\\eta^2=\\frac{SS_{\\text{entre}}}{SS_{\\text{total}}}.
+$$
+
+Informa qué proporción de variabilidad de la respuesta se asocia al factor dentro de la muestra. Completa siempre la interpretación con las medias, sus intervalos y el contexto académico o profesional.
+
+## Errores habituales
+
+- Hacer tres t de Student sin ajuste antes de plantear ANOVA.
+- Decir que todos los grupos son distintos porque el ANOVA es significativo.
+- Aplicar post hoc sin comprobar si las muestras son independientes.
+- Ignorar tamaño del efecto y medias descriptivas.
+- Usar ANOVA de un factor cuando hay dos factores o medidas repetidas.
+
+Para elegir la técnica desde el tipo de variable, revisa [regresión lineal y ANOVA](/blog/regresion-lineal-anova-cuando-utilizar-interpretar-resultados/). Si necesitas practicar salidas de SPSS, Jamovi, R o ejercicios de tu grado, puedes trabajar con [clases particulares de Estadística](/clases-particulares/estadistica-universidad/).
+`,p=`---
 title: Área entre dos curvas: planteamiento y ejercicios resueltos
 seoTitle: "Área entre dos curvas: ejercicios resueltos paso a paso"
 date: 2026-08-08
@@ -854,7 +1056,7 @@ $$
 El área entre curvas es la integral de una distancia: superior menos inferior con tiras verticales, o derecha menos izquierda con tiras horizontales. Las intersecciones determinan los límites y los posibles cambios de orden. Si una función cruza el eje o las curvas se cruzan varias veces, se divide la región antes de integrar.
 
 La mejor comprobación combina álgebra y geometría: integrandos no negativos, extremos correctos, estimación visual y unidades coherentes. Si necesitas practicar el planteamiento sobre gráficas de examen, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
-`,m=`---
+`,$=`---
 title: "Cantidad de movimiento y choques en Bachillerato: conserva el vector, no solo los números"
 seoTitle: "Cantidad de movimiento y choques en Bachillerato"
 date: "2026-08-25"
@@ -976,7 +1178,7 @@ Un diagrama con ángulos y sentidos evita asignar signos por intuición. Si el s
 ## Del balance a una preparación sólida
 
 El campus virtual de Método Nebula conecta Newton, impulso, choques y energía con teoría visual, ejercicios por dificultad y problemas de Bachillerato resueltos. El botón de contacto permite acceder a la ruta y practicar la elección del sistema y de los signos con corrección detallada.
-`,$=`---
+`,g=`---
 title: "Mol y estequiometría en Bachillerato: el mapa definitivo para resolver problemas"
 date: "2026-10-12"
 updated: "2026-11-05"
@@ -1081,7 +1283,7 @@ En disoluciones, $n=cV$ con volumen en litros. En gases, utiliza la relación in
 Respuestas: 0,25 mol; 2 mol; 40 g; 75%.
 
 El campus virtual de Método Nebula une fundamentos, mol, gases, disoluciones y estequiometría aplicada con ejemplos, ejercicios y preguntas de examen. Si quieres sustituir fórmulas aisladas por una ruta que puedas reutilizar, utiliza el botón de contacto.
-`,p=`---
+`,f=`---
 title: "Tiro parabólico en Bachillerato: cómo separar movimientos y acertar con tiempo, altura y alcance"
 seoTitle: "Tiro parabólico en Bachillerato: método completo"
 date: "2026-08-27"
@@ -1215,7 +1417,7 @@ Es una parábola porque aparece un término cuadrático negativo. Esta ecuación
 ## Entrenar la separación de movimientos
 
 El campus virtual de Método Nebula enlaza cinemática, vectores, dinámica y energía mediante teoría, ejercicios graduados y problemas de Bachillerato resueltos. El botón de contacto permite acceder a una ruta donde cada diagrama se traduce en ecuaciones antes de calcular.
-`,g=`---
+`,b=`---
 title: "Ecuaciones trigonométricas en Bachillerato: soluciones generales, identidades y círculo unitario"
 seoTitle: "Ecuaciones trigonométricas en Bachillerato"
 date: "2026-07-13"
@@ -1366,7 +1568,7 @@ Esta lectura gráfica detecta soluciones perdidas al dividir por una razón trig
 ## Entrenar periodicidad con método
 
 El campus virtual de Método Nebula conecta trigonometría, funciones, identidades y derivadas mediante teoría visual, ejercicios escalonados y problemas de Bachillerato resueltos. El botón de contacto permite acceder a una ruta donde cada solución se justifica en el círculo antes de expresarse algebraicamente.
-`,f=`---
+`,x=`---
 title: "Cómo representar cualquier función en Bachillerato: la guía que conecta todos los pasos"
 date: "2026-10-09"
 updated: "2026-11-05"
@@ -1476,7 +1678,7 @@ por lo que cambia la concavidad en $x=0$ y el origen es punto de inflexión.
 Trabaja primero polinomios, después racionales y finalmente funciones con raíces, logaritmos o exponenciales. Alterna estudios parciales con ejercicios completos. Una vez por semana, representa una función con tiempo limitado y explica oralmente cada decisión.
 
 El campus virtual de Método Nebula recorre funciones, límites, derivadas y aplicaciones con teoría, ejemplos y ejercicios graduados. Si quieres detectar si el bloqueo es algebraico, gráfico o de cálculo, utiliza el botón de contacto y convertimos el diagnóstico en una ruta concreta.
-`,x=`---
+`,v=`---
 title: "Logaritmos y exponenciales en Bachillerato: cómo resolver ecuaciones controlando el dominio"
 seoTitle: "Logaritmos y exponenciales en Bachillerato: ecuaciones y ejercicios"
 date: "2026-07-15"
@@ -1633,7 +1835,7 @@ En modelos, además, se revisa el contexto. Un tiempo negativo puede ser algebra
 ## Conectar álgebra, funciones y aplicaciones
 
 El campus virtual de Método Nebula une potencias, logaritmos, funciones, sucesiones y modelos de crecimiento mediante teoría, ejercicios graduados y problemas de Bachillerato resueltos. El botón de contacto permite acceder a una ruta que entrena dominio, transformación y comprobación en cada ecuación.
-`,b=`---
+`,y=`---
 title: "Sucesiones y progresiones en Bachillerato: cómo distinguir crecimiento lineal, exponencial y sumas"
 seoTitle: "Sucesiones y progresiones en Bachillerato"
 date: "2026-10-16"
@@ -1792,7 +1994,7 @@ La suma infinita solo existe para $|r|<1$ porque los términos deben acercarse a
 Construye una tabla con $n$, $a_n$, diferencia y cociente. El patrón correcto suele hacerse visible antes de elegir fórmula.
 
 El campus de Método Nebula desarrolla sucesiones, funciones e interés compuesto con teoría y ejercicios graduados. Contacta para conectar fórmulas, gráficas y problemas contextualizados.
-`,v=`---
+`,h=`---
 title: "Trigonometría en Bachillerato: cómo elegir entre seno, coseno y tangente sin probar fórmulas"
 date: "2026-10-20"
 updated: "2026-10-20"
@@ -1923,7 +2125,7 @@ La suma de ángulos, la desigualdad triangular y la correspondencia entre el may
 - Redondear antes del resultado final.
 
 El campus virtual de Método Nebula desarrolla trigonometría desde triángulos rectángulos hasta leyes de senos y cosenos, identidades y ecuaciones, con ejemplos y práctica gradual. El botón de contacto permite solicitar una ruta basada en la estructura de cada problema.
-`,y=`---
+`,q=`---
 title: "Gases ideales en Bachillerato: presión, volumen y temperatura con unidades que no sabotean el resultado"
 seoTitle: "Gases ideales en Bachillerato: leyes y ejercicios"
 date: "2026-08-20"
@@ -2057,7 +2259,7 @@ El modelo falla más a presión alta y temperatura baja: el volumen molecular y 
 ## Integrar gases con el resto de química
 
 El campus virtual de Método Nebula conecta gases, moles, estequiometría, disoluciones y termoquímica con teoría y ejercicios graduados. El botón de contacto permite acceder a una ruta donde unidades, modelo y reacción se trabajan juntos mediante problemas de Bachillerato y PAU resueltos.
-`,h=`---
+`,_=`---
 title: "Configuración electrónica y tabla periódica en Bachillerato: cómo justificar tendencias sin memorizar flechas"
 seoTitle: "Configuración electrónica y tabla periódica en Bachillerato"
 date: "2026-10-21"
@@ -2141,7 +2343,7 @@ Las irregularidades en energía de ionización pueden explicarse por subniveles 
 - Memorizar flechas sin nombrar distancia y apantallamiento.
 
 El campus de Método Nebula enlaza estructura electrónica, periodicidad, enlace y reactividad mediante teoría y problemas. Contacta para convertir las tendencias en explicaciones evaluables.
-`,q=`---
+`,E=`---
 title: "Reactivo limitante, pureza y rendimiento: el problema de estequiometría que resume Bachillerato"
 date: "2026-10-05"
 updated: "2026-10-05"
@@ -2274,7 +2476,7 @@ La masa de producto puede superar la masa del limitante porque incorpora átomos
 - Confundir masa teórica con masa real.
 
 El campus virtual de Método Nebula desarrolla mol, masas molares, limitante, pureza, rendimiento, gases y disoluciones mediante ejemplos guiados y problemas acumulativos. El botón de contacto permite solicitar una ruta que entrena la cadena completa hasta dar sentido a cada paso.
-`,_=`---
+`,C=`---
 title: "Caída libre y lanzamiento vertical: problemas de 4º ESO"
 seoTitle: "Caída libre y lanzamiento vertical 4º ESO: problemas"
 date: 2026-10-28
@@ -2329,7 +2531,7 @@ La aceleración no se anula en la altura máxima: sigue siendo \\(g\\) hacia aba
 2. \\(t=14{,}7/9{,}8=1{,}5\\text{ s}\\).
 
 En el [Campus de Método Nebula](/campus/) el MRUA se conecta con gráficas, caída libre y problemas de dinámica para que los signos y las unidades formen un único método.
-`,E=`---
+`,j=`---
 title: "Cambio de variables y jacobiano en integrales dobles"
 date: "2026-09-06"
 updated: "2026-09-06"
@@ -3087,7 +3289,110 @@ Cada punto del disco, salvo excepciones de área cero, se representa dos veces. 
 Un cambio de variables útil convierte las fronteras en límites simples y reduce el integrando. Después hay que transformar también el área mediante el valor absoluto del jacobiano. En polares, recuerda $dA=r\\,dr\\,d\\theta$; en transformaciones definidas como $u(x,y)$ y $v(x,y)$, revisa si necesitas el determinante inverso.
 
 Conviene dominar antes el planteamiento de [integrales dobles y cambios de orden](/blog/integrales-dobles-ejercicios-resueltos/). Para practicar transformaciones sobre regiones de examen, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
-`,C=`---
+`,S=`---
+title: "Cerchas en estática: método de los nudos y de las secciones con ejercicios"
+seoTitle: "Cerchas: método de los nudos y secciones para Ingeniería"
+date: "2026-11-27"
+updated: "2026-11-27"
+description: "Cómo resolver cerchas planas en Estática mediante el método de los nudos y de las secciones: reacciones, tracción, compresión y errores de examen."
+tag: "Estática"
+category: "Física y Química"
+relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedPosts: "diagramas-cuerpo-libre-metodo-errores-frecuentes,momento-inercia-eje-paralelo-ingenieria,como-aprobar-fisica-i-ingenieria-sin-memorizar-formulas"
+image: "/favicon.svg"
+---
+
+En una cercha plana no se empieza aislando el nudo más vistoso. Primero hay que calcular las reacciones exteriores y decidir qué incógnitas puede resolver cada diagrama de cuerpo libre. El método es repetitivo, pero los signos y las direcciones exigen orden.
+
+> **Respuesta directa.** Calcula primero las reacciones de apoyo de toda la cercha. Después usa el método de los nudos en un nudo con como máximo dos incógnitas, o corta con el método de las secciones atravesando hasta tres barras desconocidas.
+
+## Hipótesis del modelo de cercha
+
+El modelo clásico supone barras unidas mediante articulaciones ideales, cargas aplicadas en los nudos y fuerzas axiales en las barras. Por eso cada barra trabaja a tracción o a compresión, no con un momento flector propio dentro del modelo.
+
+No apliques este método sin revisar el dibujo: si hay cargas distribuidas sobre las barras o uniones rígidas, el modelo puede ser otro.
+
+## Paso 1: reacciones exteriores
+
+Aísla la cercha completa. En dos dimensiones tienes:
+
+$$
+\\sum F_x=0,\\qquad
+\\sum F_y=0,\\qquad
+\\sum M=0.
+$$
+
+Empieza tomando momentos respecto a un apoyo para eliminar las reacciones que pasan por él. Si las reacciones exteriores no cuadran, ningún nudo interior podrá cuadrar después.
+
+## Método de los nudos
+
+En cada nudo escribe:
+
+$$
+\\sum F_x=0,\\qquad\\sum F_y=0.
+$$
+
+Supón inicialmente que todas las barras tiran del nudo. Si el resultado de una fuerza sale positivo, la hipótesis de tracción era coherente; si sale negativo, la barra está a compresión.
+
+Esta convención evita dibujar dos versiones de cada fuerza. Lo importante es mantenerla en todos los nudos.
+
+## Ejemplo de un nudo con dos barras
+
+Supón un nudo con una carga vertical de 10 kN hacia abajo, una barra horizontal AB y una barra AC inclinada 30° respecto a la horizontal. Con la hipótesis de tracción:
+
+$$
+\\sum F_y=0:
+\\qquad
+F_{AC}\\sin30^\\circ-10=0.
+$$
+
+Así:
+
+$$
+F_{AC}=20\\text{ kN}.
+$$
+
+En horizontal:
+
+$$
+\\sum F_x=0:
+\\qquad
+F_{AB}+F_{AC}\\cos30^\\circ=0.
+$$
+
+Por tanto:
+
+$$
+F_{AB}=-17{,}32\\text{ kN}.
+$$
+
+AC está a tracción y AB a compresión. El signo tiene significado físico: no lo borres al dar el resultado.
+
+## Método de las secciones
+
+Si te piden directamente una barra lejos de los apoyos, no resuelvas todos los nudos. Traza una sección que corte como máximo tres barras con fuerza desconocida y aísla uno de los dos lados.
+
+Elige momentos respecto al punto de intersección de dos barras cortadas: sus fuerzas no generan momento y puedes despejar la tercera más rápidamente.
+
+## Barras de fuerza nula
+
+En una articulación sin carga externa ni reacción:
+
+- Dos barras no colineales implican que ambas son de fuerza nula.
+- Tres barras, dos colineales, implican que la tercera no colineal tiene fuerza nula.
+
+Estas reglas ahorran trabajo, pero solo se aplican bajo esas condiciones geométricas y de carga.
+
+## Errores que cambian todo el ejercicio
+
+- No calcular reacciones antes de empezar nudos.
+- Cortar cuatro o más barras desconocidas en una sección plana.
+- Cambiar la orientación de una fuerza de barra entre nudos.
+- Llamar compresión o tracción sin interpretar el signo.
+- Usar longitudes del dibujo en vez de obtener senos y cosenos de la geometría dada.
+
+Para ordenar los dibujos de fuerzas que requiere cada paso, repasa [diagramas de cuerpo libre](/blog/diagramas-cuerpo-libre-metodo-errores-frecuentes/). Las [clases de Física e Ingeniería](/clases-particulares/fisica-ingenieria/) pueden centrarse en Estática, Resistencia de Materiales o Mecánica según tu grado.
+`,A=`---
 title: "Chi-cuadrado en Psicología: tablas de contingencia paso a paso"
 seoTitle: "Chi-cuadrado en Psicología: tablas de contingencia"
 date: 2026-11-04
@@ -3214,7 +3519,7 @@ No uses porcentajes como datos de entrada: construye la prueba con los recuentos
 4. No. Muestra asociación; para causalidad hacen falta un diseño y controles adecuados.
 
 En el [Campus de Método Nebula](/campus/) la elección de contrastes se practica como una secuencia: pregunta, tipo de variables, diseño, supuestos, cálculo e interpretación. Así chi-cuadrado no queda como una fórmula aislada.
-`,j=`---
+`,z=`---
 title: "Cinética química: ejercicios resueltos de orden de reacción y Arrhenius"
 seoTitle: "Cinética química: orden y Arrhenius | Ejercicios resueltos"
 date: "2026-10-21"
@@ -3322,7 +3627,7 @@ Un aumento de solo $20\\,\\mathrm{K}$ multiplica la constante por aproximadament
 - En Arrhenius, las temperaturas se expresan siempre en kelvin.
 
 En el [campus virtual de Método Nebula](/contacto/) puedes repasar Química con ejercicios que separan datos, modelo y unidades antes de hacer cuentas. Es especialmente útil en Cinética, donde un planteamiento correcto vale más que memorizar una ecuación integrada.
-`,S=`---
+`,P=`---
 title: Circuitos eléctricos de corriente continua: problemas resueltos de nivel universitario
 date: 2026-07-03
 updated: 2026-07-03
@@ -3471,7 +3776,339 @@ Un signo negativo en una corriente no significa que el problema esté mal: signi
 - Confundir potencia con energía.
 
 Si estás preparando circuitos dentro de Física I o Electricidad, puedes revisar [clases particulares de Física para Bachillerato e Ingeniería](/clases-particulares/fisica-ingenieria/) y practicar primero la guía de [cómo plantear problemas de Física y Química](/blog/fisica-y-quimica-como-plantear-problemas/).
-`,P=`---
+`,L=`---
+title: "Circuitos RLC en corriente alterna: fasores, impedancia y resonancia"
+seoTitle: "Circuitos RLC: fasores, impedancia y resonancia"
+date: "2026-11-27"
+updated: "2026-11-27"
+description: "Circuitos RLC de corriente alterna para Ingeniería: cómo usar fasores, impedancia compleja, desfase, potencia y frecuencia de resonancia."
+tag: "Electrotecnia"
+category: "Física y Química"
+relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedPosts: "circuitos-corriente-continua-problemas-resueltos-universidad,electromagnetismo-universidad-campo-potencial-circuitos,mecanica-fluidos-bernoulli-continuidad-ejercicios-resueltos"
+image: "/favicon.svg"
+---
+
+Un circuito RLC no se resuelve con la ley de Ohm de corriente continua usando solo números reales. En régimen sinusoidal, resistencia, bobina y condensador responden de forma distinta a la frecuencia; los fasores permiten conservar la estructura de Kirchhoff sin perder el desfase.
+
+> **Respuesta directa.** En un RLC serie, usa la impedancia $Z=R+j(\\omega L-1/\\omega C)$. La corriente fasorial es $\\underline I=\\underline V/Z$ y la resonancia ocurre cuando las reactancias inductiva y capacitiva se cancelan.
+
+## De una señal sinusoidal a un fasor
+
+Para una tensión:
+
+$$
+v(t)=V_m\\cos(\\omega t+\\phi),
+$$
+
+se trabaja normalmente con su valor eficaz y representación compleja. Si todos los elementos operan a la misma frecuencia, derivar e integrar se traduce en multiplicar o dividir por $j\\omega$.
+
+No mezcles valor máximo $V_m$ y valor eficaz $V_{\\text{rms}}$ en un mismo cálculo:
+
+$$
+V_{\\text{rms}}=\\frac{V_m}{\\sqrt2}.
+$$
+
+## Impedancias básicas
+
+En régimen sinusoidal:
+
+$$
+Z_R=R,
+\\qquad
+Z_L=j\\omega L,
+\\qquad
+Z_C=\\frac{1}{j\\omega C}=-\\frac{j}{\\omega C}.
+$$
+
+La parte imaginaria indica almacenamiento y devolución de energía, no una “resistencia negativa”.
+
+Para un RLC serie:
+
+$$
+Z=R+j\\left(\\omega L-\\frac{1}{\\omega C}\\right).
+$$
+
+## Ejemplo: calcular la corriente
+
+Un circuito serie tiene $R=20\\,\\Omega$, $L=0{,}10$ H, $C=100\\,\\mu$F y frecuencia $f=50$ Hz. Entonces:
+
+$$
+\\omega=2\\pi f\\approx314\\text{ rad/s}.
+$$
+
+Las reactancias son aproximadamente:
+
+$$
+X_L=\\omega L\\approx31{,}4\\,\\Omega,
+\\qquad
+X_C=\\frac{1}{\\omega C}\\approx31{,}8\\,\\Omega.
+$$
+
+La parte reactiva es muy pequeña, de modo que $Z$ es casi puramente resistiva. Si la tensión eficaz es 100 V, la corriente eficaz queda cerca de:
+
+$$
+I\\approx\\frac{100}{20}=5\\text{ A}.
+$$
+
+La aproximación tiene sentido porque el circuito está próximo a la resonancia.
+
+## Resonancia en serie
+
+La resonancia ocurre cuando:
+
+$$
+\\omega_0L=\\frac{1}{\\omega_0C}.
+$$
+
+Por tanto:
+
+$$
+\\omega_0=\\frac{1}{\\sqrt{LC}},
+\\qquad
+f_0=\\frac{1}{2\\pi\\sqrt{LC}}.
+$$
+
+En un RLC serie ideal, en resonancia la impedancia vale $R$ y la corriente es máxima. Eso no significa que las tensiones en L y C sean pequeñas: pueden ser grandes y estar en oposición de fase.
+
+## Potencia activa, reactiva y aparente
+
+Con valores eficaces:
+
+$$
+S=VI^*,
+$$
+
+donde la potencia compleja se escribe:
+
+$$
+S=P+jQ.
+$$
+
+La potencia activa es $P=VI\\cos\\varphi$ y la reactiva es $Q=VI\\sin\\varphi$. Un factor de potencia bajo no siempre significa un error de cálculo: refleja un desfase que debe interpretarse en el circuito.
+
+## Errores típicos
+
+- Usar $X_L=\\omega/L$ en vez de $\\omega L$.
+- Olvidar el signo negativo de la reactancia capacitiva.
+- Sumar módulos de impedancia en vez de cantidades complejas.
+- Mezclar hercios con radianes por segundo.
+- Concluir que resonancia equivale a potencia infinita: la resistencia limita la corriente.
+
+Para consolidar primero las leyes de Kirchhoff y los signos en circuitos, repasa [circuitos de corriente continua](/blog/circuitos-corriente-continua-problemas-resueltos-universidad/). Las [clases de Física e Ingeniería](/clases-particulares/fisica-ingenieria/) pueden preparar Electrotecnia, Teoría de Circuitos o Física II con el nivel de tu grado.
+`,w=`---
+title: Clases de Cálculo y Análisis Matemático para Universidad: integrales, funciones y Taylor
+date: 2026-11-24
+updated: 2026-11-24
+description: Clases de Cálculo y Análisis Matemático para Universidad e Ingeniería: funciones, límites, derivadas, integrales, series de Taylor y preparación de exámenes.
+tag: Cálculo universitario
+category: Matemáticas universitarias
+relatedService: /clases-particulares/calculo-universitario/
+relatedPosts: como-aprobar-calculo-i-ingenieria-seis-semanas,series-taylor-maclaurin-ejercicios-resueltos,examen-calculo-1-ingenieria-simulacro-resuelto
+image: /favicon.svg
+---
+
+Las **clases de Cálculo y Análisis Matemático para Universidad** no consisten en repetir una colección de derivadas o integrales. El reto real aparece cuando el examen mezcla límites, estudio de funciones, técnicas de integración y aproximaciones, y hay que decidir qué método encaja antes de empezar a operar.
+
+En Ingeniería, Matemáticas, Física, Economía o grados científicos, el nombre de la asignatura cambia —Cálculo I, Análisis Matemático, Fundamentos de Análisis o Matemáticas I—, pero los bloqueos suelen ser los mismos: base algebraica frágil, falta de interpretación y práctica desordenada.
+
+## Qué se trabaja en Cálculo y Análisis Matemático
+
+Un plan de apoyo se adapta al programa de tu universidad, pero normalmente agrupa:
+
+- Límites, continuidad, asíntotas y derivabilidad.
+- Funciones de una variable: dominio, crecimiento, extremos y representación.
+- Integrales indefinidas y definidas, áreas y aplicaciones.
+- Sucesiones y series numéricas.
+- Series de Taylor y Maclaurin, aproximación y control del error.
+- Derivadas parciales e introducción al cálculo de varias variables cuando corresponde.
+
+La clave es no estudiar los capítulos aislados. El límite explica continuidad; la derivada permite describir el cambio; la integral acumula una magnitud; Taylor aproxima una función con un polinomio local. Cuando se entiende esa relación, los ejercicios dejan de parecer una lista de recetas.
+
+## Cómo preparar integrales sin probar técnicas al azar
+
+Ante una integral, el primer paso no es calcular: es clasificar. Pregúntate si es inmediata, si aparece una función con su derivada, si conviene usar partes, si hay una fracción racional o si una identidad trigonométrica simplifica la expresión.
+
+Por ejemplo:
+
+$$
+\\int 2x\\,e^{x^2}\\,dx
+$$
+
+contiene una función interior, $x^2$, y su derivada, $2x$. Con $u=x^2$, queda
+
+$$
+\\int e^u\\,du=e^u+C=e^{x^2}+C.
+$$
+
+La habilidad no es memorizar el resultado; es reconocer la estructura antes de escribir una línea de cálculo. Para profundizar, revisa la guía de [métodos de integración](/blog/metodos-de-integracion-como-elegir/) y las [integrales de funciones racionales](/blog/integrales-funciones-racionales-fracciones-parciales/).
+
+## Funciones: qué suele restar puntos en el examen
+
+En un estudio de función, muchos errores no están en derivar sino en el orden del razonamiento. Una secuencia segura es:
+
+1. Dominio y restricciones.
+2. Cortes y signos relevantes.
+3. Límites y asíntotas.
+4. Derivada primera: crecimiento y extremos.
+5. Derivada segunda: concavidad e inflexión.
+6. Representación coherente con todo lo anterior.
+
+No dibujes antes de justificar. La gráfica debe resumir los datos obtenidos, no sustituirlos. Puedes practicar el procedimiento en el [estudio completo de una función](/blog/estudio-completo-funcion-paso-a-paso/).
+
+## Series de Taylor y Maclaurin: cuándo usarlas
+
+Taylor y Maclaurin aparecen cuando una función complicada puede aproximarse cerca de un punto. Para $e^x$ alrededor de cero:
+
+$$
+e^x=1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots
+$$
+
+No se trata de desarrollar por desarrollar. Hay que elegir un centro cercano al valor que buscas, decidir un orden razonable y explicar qué limita la precisión. La guía de [series de Taylor y Maclaurin](/blog/series-taylor-maclaurin-ejercicios-resueltos/) desarrolla esos tres pasos con ejemplos.
+
+## Cómo pueden ayudar las clases particulares de Cálculo universitario
+
+El apoyo individual es útil para identificar si el bloqueo está en conceptos, álgebra, elección de técnica o gestión del examen. Las sesiones pueden combinar diagnóstico, explicación breve, práctica graduada y corrección de un simulacro de tu asignatura.
+
+No hacemos exámenes ni entregas evaluables por el alumno. Sí trabajamos el método para que puedas justificar tus decisiones y resolver problemas nuevos con autonomía. Consulta las [clases de Cálculo universitario](/clases-particulares/calculo-universitario/) o [cuéntanos tu grado, asignatura y convocatoria](/contacto/) para plantear un plan realista.
+`,H=`---
+title: Clases de Didáctica de las Matemáticas para Magisterio: cómo preparar la asignatura
+date: 2026-11-23
+updated: 2026-11-23
+description: Guía para preparar Didáctica de las Matemáticas en Magisterio: análisis de tareas, resolución de problemas, errores habituales, unidades y examen.
+tag: Magisterio
+category: Matemáticas universitarias
+relatedService: /clases-particulares/matematicas-universidad/
+relatedPosts: como-aprobar-calculo-i-ingenieria-seis-semanas,que-prueba-estadistica-utilizar-guia-test-correcto
+image: /favicon.svg
+---
+
+Buscar **clases de Didáctica de las Matemáticas para Magisterio** suele empezar por una dificultad concreta: entiendes una operación o una definición, pero no sabes justificar cómo la aprendería un niño, qué errores puede cometer, qué actividad conviene proponer o cómo evaluarla.
+
+Esa es la diferencia central de la asignatura. No consiste solo en volver a estudiar matemáticas escolares. Consiste en analizar el contenido desde el punto de vista de quien va a enseñar: objetivos, conocimientos previos, estrategias posibles, dificultades, materiales, intervención docente y evidencias de aprendizaje.
+
+El nombre cambia entre universidades —Didáctica de las Matemáticas, Didáctica de la Aritmética y Resolución de Problemas, Matemáticas para Maestros o Enseñanza y Aprendizaje de las Matemáticas—, por lo que la guía docente de tu grupo manda. Como referencia, las guías oficiales de Magisterio vinculan estas materias con el análisis del currículo, las dificultades del alumnado, el diseño de actividades y la evaluación; no con repetir mecánicamente un tema de ESO. [La Universitat de València lo plantea así en Matemáticas para Maestros](https://webges.uv.es/uvGuiaDocenteWeb/guia?ACTION=MOSTRARGUIA.M&APP=uvGuiaDocenteWeb&CURSOACAD=2022&IDIOMA=C&MODULO=33619) y la [Universidad de Alicante explicita esos objetivos en Didáctica de la Matemática: Sentido Numérico](https://cvnet.cpd.ua.es/Guia-Docente/?scaca=2025-26&wcodasi=17518&wlengua=es).
+
+## Qué suele entrar en Didáctica de las Matemáticas en Magisterio
+
+No hay un temario único para todas las facultades. Antes de organizar el estudio, descarga la guía vigente, localiza los criterios de evaluación y separa teoría, seminarios, prácticas y trabajo final. Aun así, es habitual encontrar estos bloques:
+
+- Sentido numérico, cálculo, magnitudes y proporcionalidad.
+- Resolución de problemas y comunicación matemática.
+- Geometría, medida, visualización y razonamiento espacial.
+- Probabilidad, estadística y lectura de datos.
+- Desarrollo del pensamiento matemático en Infantil o Primaria.
+- Errores y dificultades previsibles del alumnado.
+- Diseño, análisis y evaluación de tareas, secuencias o propuestas de aula.
+
+Por ejemplo, en Educación Primaria la guía de la Universitat de València de *Didáctica de la Aritmética y la Resolución de Problemas* sitúa la asignatura dentro de la materia de didáctica de las matemáticas y relaciona el análisis curricular con procesos cognitivos, dificultades y uso de TIC. [Consulta la ficha oficial](https://webges.uv.es/uvGuiaDocenteWeb/guia?ACTION=MOSTRARGUIA.M&APP=uvGuiaDocenteWeb&CURSOACAD=2024&IDIOMA=C&MODULO=33654). En Infantil, una asignatura puede aparecer expresamente como obligatoria y de 6 ECTS, como [Didáctica de las Matemáticas de la Educación Infantil](https://www.uv.es/uvweb/transparencia-uv/es/docencia-investigacion/informacion-academica/estudios-grado/oferta-grados/grado-maestro/educacion-infantil-1285924665453/Titulacio.html?id=1285847460706&p2=2&plantilla=TransparenciaUV%2FPage%2FTPGDetaill).
+
+La conclusión práctica es sencilla: no prepares una lista genérica de conceptos. Prepara cada bloque con los términos y el tipo de tarea que utiliza tu guía.
+
+## La pregunta que cambia el enfoque: “¿cómo lo aprende el alumnado?”
+
+En un examen de matemáticas tradicional, una pregunta puede pedirte resolver un problema. En Didáctica de las Matemáticas, además, puede pedirte interpretar el procedimiento de un alumno, comparar dos estrategias, anticipar un error o justificar una intervención del docente.
+
+Para cada contenido, contesta estas seis preguntas:
+
+1. ¿Cuál es el objetivo matemático preciso?
+2. ¿Qué conocimientos previos necesita el alumno?
+3. ¿Qué estrategias correctas podrían aparecer?
+4. ¿Qué errores o respuestas parciales son previsibles?
+5. ¿Qué pregunta, material o representación puede ayudar sin dar la respuesta?
+6. ¿Qué evidencia mostraría que el objetivo se ha alcanzado?
+
+Ese esquema sirve para estudiar teoría, preparar prácticas y ordenar una respuesta escrita. También evita uno de los fallos más frecuentes: describir una actividad vistosa sin explicar qué aprendizaje matemático se pretende construir.
+
+## Cómo analizar una actividad de aula sin quedarte en lo superficial
+
+Una buena propuesta no se justifica diciendo solo “es manipulativa”, “es lúdica” o “motiva”. Hay que conectar el recurso con una decisión didáctica.
+
+Imagina una tarea de reparto equitativo con fichas. Un análisis útil podría incluir:
+
+- **Contenido:** división como reparto y relación con la multiplicación.
+- **Objetivo:** que el alumnado represente y explique un reparto, no solo escriba un cociente.
+- **Material:** fichas, recipientes o una representación dibujada que haga visible cada grupo.
+- **Estrategias esperables:** reparto uno a uno, conteo, sumas repetidas o uso de una tabla.
+- **Dificultades:** repartir sin comprobar igualdad, confundir el número de grupos con la cantidad de cada grupo o ignorar el resto.
+- **Intervención docente:** preguntar “¿cómo sabes que todos reciben lo mismo?” y pedir que comparen dos procedimientos.
+- **Evaluación:** recoger la explicación oral, el dibujo y la verificación, no únicamente el resultado final.
+
+No necesitas inventar una actividad espectacular para demostrar que entiendes didáctica. Necesitas hacer visible la relación entre contenido, acción del alumnado y observación docente.
+
+## Errores habituales al preparar el examen o las prácticas
+
+### Estudiar solo definiciones
+
+Memorizar términos como aprendizaje significativo, resolución de problemas o evaluación formativa no basta si no puedes aplicarlos a una tarea concreta. Después de cada definición, añade un ejemplo de aula y un contraejemplo.
+
+### Confundir “saber hacerlo” con “saber enseñarlo”
+
+Resolver una fracción, un problema de medida o una media aritmética es necesario, pero no suficiente. Entrena la explicación: qué representación usarías primero, qué preguntas harías y qué error esperas encontrar.
+
+### Proponer materiales sin objetivo
+
+Un recurso funciona cuando tiene una función matemática clara. Antes de hablar de regletas, geoplano, dados, bloques o una app, escribe qué idea permite observar y en qué momento dejará de ser necesaria.
+
+### Hacer un trabajo final sin criterios de revisión
+
+Si la asignatura pide una unidad, secuencia o análisis de una actividad, crea una lista de comprobación antes de redactar:
+
+- Objetivos observables y ligados al contenido.
+- Tareas que permiten producir evidencia.
+- Anticipación de estrategias y errores.
+- Preguntas de intervención docente.
+- Criterios de evaluación coherentes con la tarea.
+- Referencias y formato exigidos por la asignatura.
+
+## Plan de estudio de dos semanas para Didáctica de las Matemáticas
+
+Adáptalo al calendario y a la guía de tu universidad, pero conserva la lógica: entender, aplicar, revisar y comunicar.
+
+### Días 1 a 3: mapa de la asignatura
+
+Reúne guía docente, diapositivas, lecturas, rúbricas y prácticas. Haz una tabla con bloque, conceptos, tipo de evidencia que pide el profesor y duda principal. Así separas lo que hay que comprender de lo que hay que entregar.
+
+### Días 4 a 7: fichas de análisis didáctico
+
+Elige un contenido por bloque y aplícale las seis preguntas anteriores. Por ejemplo: numeración decimal, suma con llevadas, fracciones, área, gráficos de barras o azar. Una ficha breve y bien razonada es más útil que diez páginas subrayadas.
+
+### Días 8 a 10: casos y respuestas escritas
+
+Practica con actividades reales de clase, ejercicios de años anteriores o casos que plantee tu docente. Cronometra respuestas de una cara: objetivo, análisis de estrategia, posible dificultad, intervención y evaluación.
+
+### Días 11 a 14: revisión y simulacro
+
+Haz un simulacro con el formato de tu asignatura. Después corrige con la rúbrica o guía: ¿has nombrado el contenido exacto?, ¿has justificado la propuesta?, ¿se entiende qué observarías?, ¿has respondido a lo que preguntaba el enunciado?
+
+## ¿Cómo pueden ayudar las clases de Didáctica de las Matemáticas para Magisterio?
+
+Las clases particulares son útiles cuando el bloqueo está entre la teoría y la aplicación. El trabajo puede centrarse en:
+
+- Leer la guía docente y convertirla en un plan de estudio realista.
+- Repasar el contenido matemático que sostiene cada tema.
+- Analizar tareas, producciones ficticias o preguntas de examen.
+- Practicar respuestas argumentadas y mejorar su estructura.
+- Revisar tu propio borrador con una rúbrica, sin sustituir tu trabajo.
+
+No realizamos por ti actividades evaluables, unidades didácticas, prácticas o TFG. Sí podemos ayudarte a entender los criterios, detectar incoherencias, preparar una defensa y mejorar el razonamiento de una propuesta que tú has elaborado.
+
+Si tu universidad aparece en el catálogo, puedes [comprobar la cobertura de tu asignatura](/campus/universidad/). Para organizar un plan de apoyo, consulta las [clases de Matemáticas universitarias](/clases-particulares/matematicas-universidad/) o [cuéntanos tu asignatura y convocatoria](/contacto/).
+
+## Preguntas frecuentes sobre Didáctica de las Matemáticas en Magisterio
+
+### ¿Qué diferencia hay entre Matemáticas para Maestros y Didáctica de las Matemáticas?
+
+Depende del plan de estudios. En general, Matemáticas para Maestros refuerza y analiza el conocimiento matemático necesario para enseñar; Didáctica de las Matemáticas se centra especialmente en cómo se aprende, se enseña y se evalúa ese contenido. Consulta siempre la guía de tu asignatura, porque las denominaciones y el reparto de créditos varían.
+
+### ¿Qué se valora en una propuesta didáctica de matemáticas?
+
+Normalmente se valora la coherencia entre objetivo, tarea, intervención y evaluación. No basta con describir un juego o una ficha: hay que justificar qué contenido se trabaja, qué hará el alumnado y cómo se observará el aprendizaje.
+
+### ¿Podéis hacerme el trabajo de Didáctica de las Matemáticas?
+
+No. El apoyo consiste en explicar conceptos, practicar análisis de tareas y revisar una propuesta propia frente a los criterios de la asignatura. La autoría y la entrega son siempre del estudiante.
+`,M=`---
 title: "Clases de Física y Química para Selectividad 2027: cómo preparar problemas de PAU"
 seoTitle: "Clases de Física y Química Selectividad 2027: preparación PAU"
 date: "2026-11-10"
@@ -3521,7 +4158,7 @@ Después de corregir, guarda una frase de control: “antes de usar energía, fi
 El [Campus de Método Nebula](/campus/) organiza teoría y ejercicios para estudiar Física y Química con continuidad. Puedes complementar el trabajo con las guías de [Física PAU](/blog/pau-fisica-formulario-unidades-comprobaciones/) y [Química PAU](/blog/pau-quimica-estequiometria-gases-disoluciones/), y usar exámenes resueltos como práctica después de dominar el método.
 
 Cuando se publiquen los modelos y criterios de la convocatoria 2027, revísalos para adaptar la selección de problemas a tu comunidad. El razonamiento, las unidades y la corrección de errores se pueden empezar a entrenar mucho antes.
-`,z=`---
+`,R=`---
 title: "Clases de Matemáticas II para Selectividad 2027: qué practicar para mejorar en PAU"
 seoTitle: "Clases de Matemáticas II Selectividad 2027: plan para PAU"
 date: "2026-11-10"
@@ -3572,7 +4209,7 @@ Mantén una lista de errores personales. Puede incluir “no compruebo el domini
 Los modelos, opciones y criterios oficiales de 2027 deben consultarse en los canales de tu comunidad cuando se publiquen. Hasta entonces, es útil dominar las herramientas que se repiten y practicar con modelos recientes correctamente identificados por comunidad y convocatoria.
 
 El [Campus](/campus/) y el [itinerario de Matemáticas para Selectividad](/preparacion-examenes/matematicas-selectividad/) reúnen teoría, ejercicios graduados y exámenes resueltos para organizar ese trabajo. Si necesitas recuperar un bloque concreto, empieza por un diagnóstico corto: es la forma más rápida de decidir qué practicar primero.
-`,A=`---
+`,D=`---
 title: "Clases de Selectividad 2027 online: cómo elegir apoyo y preparar la PAU con un plan"
 seoTitle: "Clases de Selectividad 2027 online: plan para preparar la PAU"
 date: "2026-11-10"
@@ -3638,14 +4275,14 @@ El [Campus de Método Nebula](/campus/) reúne teoría organizada, ejercicios ra
 - ¿Has corregido ya algún modelo completo con criterios de tu comunidad?
 
 Si respondes a esas preguntas antes de empezar, las clases de Selectividad dejan de ser un repaso genérico y se convierten en un plan de preparación para 2027.
-`,L=`---
+`,I=`---
 title: Cómo aprobar Cálculo I en primero de Ingeniería: plan de estudio de seis semanas
 date: 2026-06-13
 updated: 2026-11-05
 description: Plan de seis semanas para aprobar Cálculo I en Ingeniería: límites, derivadas, integrales, práctica y simulacros de examen.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/ingenieria/
 relatedPosts: examen-calculo-1-ingenieria-simulacro-resuelto,como-resolver-limites-indeterminaciones-ejercicios,metodos-de-integracion-como-elegir
 image: /favicon.svg
 ---
@@ -3784,7 +4421,7 @@ La corrección profunda es la parte que más alumnos evitan. También es la que 
 Vas bien cuando puedes explicar qué método usar antes de empezar a operar, cuando detectas dominios y restricciones sin que te lo recuerden, y cuando tus soluciones tienen una línea narrativa clara: planteamiento, método, cálculo e interpretación.
 
 Si necesitas convertir este plan en un calendario adaptado a tu asignatura concreta, revisa la página de [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/) o [cuéntanos tu caso](/contacto/).
-`,w=`---
+`,O=`---
 title: Cómo aprobar Estadística en Psicología sin tener una buena base matemática
 date: 2026-07-08
 updated: 2026-07-08
@@ -3894,7 +4531,7 @@ Vas bien cuando puedes mirar un enunciado y decir:
 5. Cómo escribirías la conclusión.
 
 Para seguir con el mapa de decisión, lee [qué prueba estadística utilizar](/blog/que-prueba-estadistica-utilizar-guia-test-correcto/) o revisa [clases particulares de Estadística y Probabilidad](/clases-particulares/estadistica-universidad/).
-`,H=`---
+`,U=`---
 title: Cómo aprobar Física I en Ingeniería sin memorizar todas las fórmulas
 date: 2026-06-29
 updated: 2026-06-29
@@ -4027,7 +4664,7 @@ Si tienes un examen cerca, usa esta distribución:
 La clave está en mezclar temas en la última fase. En examen no te dicen "este problema es de energía"; tienes que reconocerlo.
 
 Si necesitas convertir tu temario en un plan de estudio concreto, revisa [clases particulares de Física para Bachillerato e Ingeniería](/clases-particulares/fisica-ingenieria/) o la guía de [cómo plantear problemas de Física y Química](/blog/fisica-y-quimica-como-plantear-problemas/).
-`,M=`---
+`,B=`---
 title: Cómo aprobar Matemáticas I en ADE y Economía
 date: 2026-07-04
 updated: 2026-07-04
@@ -4167,7 +4804,7 @@ Si tienes poco tiempo:
 6. Días 13-14: simulacro y corrección de errores.
 
 Para reforzar este bloque con ejercicios adaptados a tu grado, revisa [clases particulares de Economía y ADE](/clases-particulares/economia-ade/) y la guía de [Economía y ADE sin perder el sentido económico](/blog/economia-ade-matematicas-sin-perderse/).
-`,D=`---
+`,T=`---
 title: Cómo estudiar matemáticas sin memorizar fórmulas
 date: 2026-05-20
 updated: 2026-05-20
@@ -4238,7 +4875,7 @@ La gráfica resume la idea: primero se construye la función, después se estudi
 Elige un ejercicio que te salió mal y aplícale las cuatro fases. No busques hacer veinte problemas. Haz uno solo, pero de verdad: explica cada paso, cambia un dato y revisa si el método sigue funcionando.
 
 Si el bloqueo aparece en matemáticas de ESO, Bachillerato, Cálculo, Álgebra, Ecuaciones Diferenciales u otra asignatura cuantitativa, revisa la página de [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/) o [cuéntanos tu caso](/contacto/) para plantear un diagnóstico.
-`,R=`---
+`,k=`---
 title: Cómo preparar IB Mathematics AA y AI: estrategia para estudiar y practicar
 date: 2026-07-21
 updated: 2026-07-21
@@ -4289,7 +4926,7 @@ No dejes los past papers para el final. Empieza separando preguntas por tema, co
 Si el tiempo es el problema, no aceleres a ciegas. Observa en qué te detienes: leer, decidir el método, operar o redactar. Cada atasco se entrena de manera distinta.
 
 Para organizar el trabajo de varias asignaturas, consulta la guía sobre [IB y GCSE con rúbrica y calendario](/blog/ib-gcse-como-preparar-examenes-internacionales/). Si quieres transformar tu programa y tus preguntas de práctica en un plan concreto, puedes ver las [clases particulares para IB y GCSE](/clases-particulares/gcse-ib/) o [contactar con Nebula](/contacto/).
-`,B=`---
+`,N=`---
 title: Cómo preparar Matemáticas II para la PAU: qué practicar y cómo corregir
 date: 2026-07-21
 updated: 2026-07-21
@@ -4355,15 +4992,15 @@ En las tres semanas previas, alterna tres días de bloques débiles, dos días d
 La señal de que avanzas no es que el examen “te suene”. Es que puedes decidir el método, ejecutar los pasos sin depender de una solución y explicar dónde comprobarías un resultado.
 
 Para planificar la preparación general, consulta [cómo organizar la Selectividad con un calendario](/blog/preparar-selectividad-con-calendario/). Si necesitas convertir tus modelos de PAU en un plan de trabajo y corrección adaptado a tu punto de partida, revisa las [clases particulares para Selectividad y PAU](/clases-particulares/selectividad/) o [cuéntanos tu caso](/contacto/).
-`,O=`---
-title: Cómo resolver límites: indeterminaciones y ejercicios
-seoTitle: "Cómo resolver límites: indeterminaciones y ejercicios"
+`,F=`---
+title: Indeterminaciones: tipos y cómo resolver cada una
+seoTitle: "Indeterminaciones: los 7 tipos y cómo resolver cada una (tabla)"
 date: 2026-08-17
-updated: 2026-11-09
-description: Aprende cómo resolver límites e indeterminaciones con sustitución, factorización, conjugados, límites notables y ejercicios resueltos.
+updated: 2026-11-30
+description: Identifica los siete tipos de indeterminación y elige la técnica correcta con una tabla práctica y ejercicios resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: limites-trigonometricos-ejercicios-resueltos,regla-lhopital-cuando-usarla-ejercicios,continuidad-derivabilidad-diferencias-problemas
 image: /favicon.svg
 ---
@@ -5237,12 +5874,95 @@ Al terminar, sustituye de nuevo en la expresión transformada, revisa el signo d
 En una pregunta de PAU, el procedimiento puntúa porque muestra qué indeterminación has reconocido y por qué la transformación elegida es válida. Entrena la secuencia “sustituir, nombrar la forma, transformar y comprobar” antes de pasar a ejercicios completos. La [preparación de Matemáticas para Selectividad 2027](/preparacion-examenes/matematicas-selectividad/) conecta límites con continuidad, derivadas y simulacros para practicar esos pasos con contexto.
 
 Los límites sostienen continuidad, derivadas e integrales, por lo que conviene dominarlos antes de avanzar en un plan de [Cálculo I para Ingeniería](/blog/como-aprobar-calculo-i-ingenieria-seis-semanas/). Si necesitas practicar con ejercicios de tu temario y recibir corrección del razonamiento, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
-`,U=`---
-title: Continuidad y derivabilidad: diferencias y problemas
-seoTitle: "Continuidad y derivabilidad: diferencias y ejercicios"
+`,V=`---
+title: "Contabilidad financiera en ADE: asientos, libro diario y balance paso a paso"
+seoTitle: "Contabilidad financiera en ADE: asientos y balance paso a paso"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "Guía de contabilidad financiera para ADE: cómo razonar asientos, registrar compras y ventas y comprobar el balance sin aprender apuntes de memoria."
+tag: "Contabilidad"
+category: "Economía y ADE"
+relatedService: "/clases-particulares/economia-ade/"
+relatedPosts: "como-aprobar-matematicas-i-ade-economia,economia-ade-matematicas-sin-perderse,microeconomia-i-tipos-problemas-examen"
+image: "/favicon.svg"
+---
+
+En Contabilidad Financiera no necesitas memorizar una lista interminable de asientos si primero decides qué hecho económico ha ocurrido y qué elementos del patrimonio cambian. Cada asiento es una traducción ordenada de esa historia.
+
+> **Respuesta directa.** Identifica las cuentas que aumentan o disminuyen, clasifícalas como activo, pasivo, patrimonio neto, ingreso o gasto, y comprueba siempre que debe y haber coinciden.
+
+## El mapa mínimo antes de registrar
+
+La ecuación contable es:
+
+$$
+\\text{Activo}=\\text{Patrimonio neto}+\\text{Pasivo}.
+$$
+
+El activo reúne bienes y derechos; el pasivo, obligaciones; el patrimonio neto, financiación propia. Ingresos y gastos terminan afectando al resultado y, con ello, al patrimonio neto.
+
+En un examen, no empieces por buscar el número de cuenta. Primero escribe en palabras qué entra, qué sale, qué se genera y qué se debe.
+
+## Regla práctica de debe y haber
+
+En el esquema habitual:
+
+| Tipo de cuenta | Aumenta en | Disminuye en |
+| --- | --- | --- |
+| Activo | Debe | Haber |
+| Pasivo y patrimonio neto | Haber | Debe |
+| Gasto | Debe | Haber |
+| Ingreso | Haber | Debe |
+
+Es una regla de registro, no una explicación económica completa. La explicación llega antes: el asiento debe representar correctamente la operación.
+
+## Ejercicio: compra de mercaderías a crédito
+
+Una empresa compra mercaderías por 1.000 euros más IVA del 21 %, pendiente de pago.
+
+El coste de compras es 1.000 euros y el IVA soportado es 210 euros. Nace una deuda total de 1.210 euros:
+
+| Debe | Haber |
+| ---: | ---: |
+| Compras: 1.000 |  |
+| Hacienda Pública, IVA soportado: 210 |  |
+|  | Proveedores: 1.210 |
+
+El proveedor aumenta en el haber porque es un pasivo: la empresa debe más dinero.
+
+## Ejercicio: venta cobrada por banco
+
+Se vende por 2.000 euros más IVA y se cobra por banco. Entran 2.420 euros en bancos; se reconoce un ingreso de 2.000 y una deuda por IVA repercutido de 420:
+
+| Debe | Haber |
+| ---: | ---: |
+| Bancos: 2.420 |  |
+|  | Ventas: 2.000 |
+|  | Hacienda Pública, IVA repercutido: 420 |
+
+No confundas IVA soportado con gasto ni IVA repercutido con ingreso. En este tipo de ejercicio ambos se registran por separado porque se liquidan frente a Hacienda.
+
+## Del libro diario al balance
+
+El libro diario registra operaciones cronológicamente. Después, el libro mayor agrupa movimientos por cuenta. El balance muestra la posición a una fecha concreta, no la lista de operaciones.
+
+Un control rápido es sumar los saldos deudores y acreedores de un balance de comprobación. Deben cuadrar, aunque que cuadren no garantiza por sí solo que la operación se haya clasificado bien.
+
+## Errores frecuentes en ADE
+
+- Registrar el IVA dentro de compras o ventas cuando debe ir separado.
+- Anotar un pago a proveedores como gasto: puede ser solo una reducción de una deuda existente.
+- Confundir cobro con ingreso y pago con gasto.
+- Olvidar que una operación a crédito crea un derecho o una obligación.
+- Comprobar el asiento visualmente sin sumar debe y haber.
+
+Practica cada operación explicando qué cambia antes de escribirla. Si quieres reforzar las asignaturas cuantitativas de ADE y Economía con ejercicios de tu universidad, consulta las [clases particulares de Economía y ADE](/clases-particulares/economia-ade/) y la guía de [cómo estudiar matemáticas con sentido económico](/blog/economia-ade-matematicas-sin-perderse/).
+`,G=`---
+title: Continuidad y derivabilidad: diferencias, teoremas y errores
+seoTitle: "Continuidad y derivabilidad: diferencias, teoremas y errores típicos"
 date: 2026-08-31
-updated: 2026-10-29
-description: Distingue continuidad y derivabilidad, clasifica discontinuidades y resuelve funciones a trozos, parámetros, esquinas y tangentes paso a paso.
+updated: 2026-11-30
+description: Distingue continuidad y derivabilidad, aplica sus teoremas y evita errores en funciones a trozos con problemas resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
@@ -5809,7 +6529,397 @@ En un [estudio completo de una función](/blog/estudio-completo-funcion-paso-a-p
 Para funciones a trozos, redacta las conclusiones punto por punto: dónde es continua, dónde es derivable y qué tipo de fallo aparece en cada excepción. Una única afirmación global puede ocultar condiciones laterales diferentes.
 
 Si necesitas practicar funciones a trozos, parámetros y justificaciones con el nivel de detalle de tu asignatura, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
-`,I=`---
+`,Q=`---
+title: "C++ para resolver sistemas lineales: eliminación de Gauss con pivoteo en circuitos y estructuras"
+seoTitle: "C++ eliminación de Gauss con pivoteo para Ingeniería"
+date: "2026-11-30"
+updated: "2026-11-30"
+description: "Implementa eliminación de Gauss con pivoteo parcial en C++ y úsala para sistemas de circuitos, equilibrio y estructuras: residuos, singularidad y condicionamiento."
+tag: "C++"
+category: "Matemáticas universitarias"
+relatedService: "/clases-particulares/algebra-lineal-universidad/"
+relatedPosts: "matrices-determinantes-sistemas-ecuaciones-guia,matlab-sistemas-lineales-condicionamiento-ingenieria,maxima-algebra-lineal-matrices-autovalores-ingenieria"
+image: "/favicon.svg"
+---
+
+En un circuito con nodos desconocidos, en un problema de equilibrio o en una discretización sencilla, el programa termina resolviendo un sistema $Ax=b$. En C++ no conviene empezar calculando la inversa de $A$: es menos eficiente, amplifica el error y oculta el método que te pedirán justificar en Álgebra Lineal o Métodos Numéricos.
+
+> **Objetivo.** Resolver $Ax=b$ con eliminación de Gauss y pivoteo parcial, y comprobar el residuo para saber si la solución calculada es defendible.
+
+## Un sistema de nodos como ejemplo de Ingeniería
+
+Supón que el análisis nodal de un circuito conduce a:
+
+$$
+\\begin{pmatrix}
+4 & -1 & 0\\\\
+-1 & 4 & -1\\\\
+0 & -1 & 3
+\\end{pmatrix}
+\\begin{pmatrix}V_1\\\\V_2\\\\V_3\\end{pmatrix}
+=
+\\begin{pmatrix}15\\\\10\\\\10\\end{pmatrix}.
+$$
+
+Las unidades pueden ser voltios si los coeficientes se han construido con conductancias. El algoritmo no conoce las unidades: tú debes mantenerlas coherentes desde el modelo.
+
+## Por qué hace falta pivoteo parcial
+
+En cada columna hay que dividir por el pivote. Si el pivote es cero, el paso no se puede hacer; si es muy pequeño respecto a otros números de la columna, el redondeo puede dominar. El pivoteo parcial intercambia la fila actual por la que contiene el mayor valor absoluto en esa columna.
+
+No convierte una matriz mal condicionada en una matriz estable, pero evita muchos fallos elementales y es la opción mínima razonable para una implementación docente.
+
+## Implementación C++17: Gauss, sustitución y residuo
+
+\`\`\`cpp
+#include <algorithm>
+#include <cmath>
+#include <iomanip>
+#include <iostream>
+#include <stdexcept>
+#include <vector>
+
+using Matrix = std::vector<std::vector<double>>;
+
+std::vector<double> solveGauss(Matrix A, std::vector<double> b) {
+    const int n = static_cast<int>(b.size());
+    const double eps = 1e-12;
+
+    for (int col = 0; col < n; ++col) {
+        int pivot = col;
+        for (int row = col + 1; row < n; ++row) {
+            if (std::abs(A[row][col]) > std::abs(A[pivot][col])) {
+                pivot = row;
+            }
+        }
+        if (std::abs(A[pivot][col]) < eps) {
+            throw std::runtime_error("Matriz singular o pivote demasiado pequeno");
+        }
+        std::swap(A[col], A[pivot]);
+        std::swap(b[col], b[pivot]);
+
+        for (int row = col + 1; row < n; ++row) {
+            const double factor = A[row][col] / A[col][col];
+            A[row][col] = 0.0;
+            for (int j = col + 1; j < n; ++j) {
+                A[row][j] -= factor * A[col][j];
+            }
+            b[row] -= factor * b[col];
+        }
+    }
+
+    std::vector<double> x(n);
+    for (int row = n - 1; row >= 0; --row) {
+        double sum = b[row];
+        for (int j = row + 1; j < n; ++j) {
+            sum -= A[row][j] * x[j];
+        }
+        x[row] = sum / A[row][row];
+    }
+    return x;
+}
+
+double residualInfinityNorm(const Matrix& A, const std::vector<double>& x,
+                            const std::vector<double>& b) {
+    double maxResidual = 0.0;
+    for (std::size_t i = 0; i < A.size(); ++i) {
+        double ax = 0.0;
+        for (std::size_t j = 0; j < x.size(); ++j) ax += A[i][j] * x[j];
+        maxResidual = std::max(maxResidual, std::abs(ax - b[i]));
+    }
+    return maxResidual;
+}
+
+int main() {
+    const Matrix A{{4.0, -1.0, 0.0}, {-1.0, 4.0, -1.0}, {0.0, -1.0, 3.0}};
+    const std::vector<double> b{15.0, 10.0, 10.0};
+
+    const std::vector<double> x = solveGauss(A, b);
+    std::cout << std::fixed << std::setprecision(6);
+    for (std::size_t i = 0; i < x.size(); ++i) {
+        std::cout << "V" << i + 1 << " = " << x[i] << "\\n";
+    }
+    std::cout << "Norma infinito del residuo = "
+              << residualInfinityNorm(A, x, b) << "\\n";
+}
+\`\`\`
+
+~~~output
+V1 = 5.000000
+V2 = 5.000000
+V3 = 5.000000
+Norma infinito del residuo = 0.000000
+~~~
+
+El programa devuelve $V_1=5$, $V_2=5$ y $V_3=5$. La norma infinito del residuo debe quedar cerca de cero con este sistema pequeño. “Cerca” es importante: en coma flotante no es sensato exigir igualdad binaria exacta con \`== 0.0\`.
+
+## Residuo pequeño no siempre significa solución precisa
+
+El residuo es $r=Ax-b$. Si $\\|r\\|$ es grande, hay un problema claro en el código o en el modelo. Si es pequeño, el sistema se ha resuelto de forma consistente con los datos almacenados; aun así, una matriz mal condicionada puede hacer que un cambio minúsculo en $b$ altere mucho $x$.
+
+Separa estas tres ideas en tu memoria:
+
+- **Matriz singular:** no tiene solución única; el programa debe detenerse, no dividir por un número casi nulo sin avisar.
+- **Condicionamiento:** mide sensibilidad del problema; no se arregla solo cambiando el lenguaje.
+- **Estabilidad del algoritmo:** pivoteo parcial reduce una fuente concreta de error numérico.
+
+Para una práctica grande, usa una biblioteca contrastada como Eigen y conserva este código para entender el procedimiento. En un examen o una entrega docente, además, debes explicar qué representan las filas y qué unidades tienen las incógnitas.
+
+Refuerza la base con [matrices, determinantes y sistemas de ecuaciones](/blog/matrices-determinantes-sistemas-ecuaciones-guia/) y [mínimos cuadrados y proyección ortogonal](/blog/minimos-cuadrados-proyeccion-ortogonal-algebra-lineal/). Para implementar y depurar C++ con tu compilador, consulta las [clases de Programación universitaria](/clases-particulares/programacion-universidad/). Las [clases de Álgebra Lineal para Universidad](/clases-particulares/algebra-lineal-universidad/) pueden trabajar el sistema concreto de circuitos, estructuras o datos que aparece en tu grado.
+`,K=`---
+title: "C++ para integración numérica: trapecio, Simpson y datos experimentales de Física"
+seoTitle: "C++ integración numérica: trapecio y Simpson en Física"
+date: "2026-11-30"
+updated: "2026-11-30"
+description: "Calcula integrales en C++ con trapecio y Simpson, interpreta el error y usa datos experimentales no uniformes para trabajo, carga o energía."
+tag: "C++"
+category: "Matemáticas universitarias"
+relatedService: "/clases-particulares/ingenieria/"
+relatedPosts: "integracion-por-partes-formula-ejercicios-resueltos,integrales-impropias-convergencia-ejercicios,matlab-fzero-integral-trapz-ingenieria"
+image: "/favicon.svg"
+---
+
+En una práctica de Física o Ingeniería es frecuente tener una tabla de fuerza frente a desplazamiento, corriente frente a tiempo o una señal muestreada. Ahí la integral deja de ser una primitiva que se busca a mano: sirve para estimar trabajo, carga, masa o energía a partir de datos. C++ es útil si necesitas repetir el cálculo con muchos ficheros, pero el método elegido debe respetar cómo se tomaron las medidas.
+
+> **Objetivo.** Implementar regla del trapecio y Simpson compuesto en C++, distinguir cuándo cada una es válida y no aplicar Simpson a datos que no cumplen sus hipótesis.
+
+## Del área al significado físico
+
+Si $F(x)$ es una fuerza colineal con el desplazamiento, el trabajo entre $a$ y $b$ es:
+
+$$
+W=\\int_a^bF(x)\\,dx.
+$$
+
+Para $F(t)$, integrar respecto a tiempo no da trabajo automáticamente: hay que saber qué magnitud se mide. Por ejemplo, $\\int I(t)\\,dt$ es carga eléctrica. Escribe las unidades antes de ejecutar el programa; es la manera más rápida de detectar una variable equivocada.
+
+## Regla del trapecio: también funciona con pasos desiguales
+
+Entre dos medidas consecutivas $(x_i,y_i)$ y $(x_{i+1},y_{i+1})$, el área aproximada es:
+
+$$
+\\frac{x_{i+1}-x_i}{2}(y_i+y_{i+1}).
+$$
+
+Al sumar todos los intervalos puedes trabajar con una malla no uniforme, exactamente la situación habitual de un sensor o una toma manual de datos:
+
+\`\`\`cpp
+#include <cmath>
+#include <iomanip>
+#include <iostream>
+#include <stdexcept>
+#include <vector>
+
+double trapezoid(const std::vector<double>& x, const std::vector<double>& y) {
+    if (x.size() != y.size() || x.size() < 2) {
+        throw std::invalid_argument("Se necesitan al menos dos pares x,y");
+    }
+    double area = 0.0;
+    for (std::size_t i = 0; i + 1 < x.size(); ++i) {
+        const double h = x[i + 1] - x[i];
+        if (h <= 0.0) throw std::invalid_argument("x debe estar ordenada");
+        area += h * (y[i] + y[i + 1]) / 2.0;
+    }
+    return area;
+}
+
+double simpsonUniform(const std::vector<double>& y, double h) {
+    const std::size_t intervals = y.size() - 1;
+    if (y.size() < 3 || intervals % 2 != 0) {
+        throw std::invalid_argument("Simpson requiere un numero par de intervalos");
+    }
+    double sum = y.front() + y.back();
+    for (std::size_t i = 1; i < intervals; ++i) {
+        sum += (i % 2 == 0 ? 2.0 : 4.0) * y[i];
+    }
+    return h * sum / 3.0;
+}
+
+int main() {
+    // Fuerza (N) medida frente a desplazamiento (m), con pasos no uniformes.
+    const std::vector<double> x{0.0, 0.10, 0.25, 0.40, 0.50};
+    const std::vector<double> force{0.0, 2.1, 5.0, 8.1, 10.0};
+
+    std::cout << std::fixed << std::setprecision(6);
+    std::cout << "Trabajo por trapecios = " << trapezoid(x, force) << " J\\n";
+
+    // Para Simpson se usa una malla uniforme distinta: f(x)=x^2 en [0, 1].
+    const std::vector<double> y{0.0, 0.0625, 0.25, 0.5625, 1.0};
+    std::cout << "Integral de x^2 por Simpson = " << simpsonUniform(y, 0.25)
+              << " (exacta: " << 1.0 / 3.0 << ")\\n";
+}
+\`\`\`
+
+~~~output
+Trabajo por trapecios = 2.525000 J
+Integral de x^2 por Simpson = 0.333333 (exacta: 0.333333)
+~~~
+
+Con las fuerzas de ejemplo, la primera salida es un trabajo aproximado de $2.525$ J. No sustituyas ese valor por una fórmula de Simpson: las posiciones no son equiespaciadas. En cambio, en el segundo ejemplo los cinco valores de $x^2$ están separados por $h=0.25$ y hay cuatro intervalos, que es un número par; por eso Simpson compuesto es aplicable y da exactamente $1/3$ para este polinomio cuadrático.
+
+## Cuándo Simpson no es una mejora automática
+
+La regla de Simpson compuesto requiere puntos igualmente espaciados y un número par de subintervalos. Tener un vector de longitud impar no basta si la malla es irregular. Interpolar datos experimentales solo para poder usar Simpson puede introducir más suposiciones que las que elimina.
+
+El trapecio suele ser la opción honesta cuando:
+
+- los instantes o posiciones medidos no son regulares;
+- los datos contienen ruido y no justifican una curva suave de orden alto;
+- quieres integrar directamente una tabla recibida del laboratorio.
+
+Si tienes una expresión analítica suave o una malla uniforme que tú controlas, compara ambos métodos al refinar $h$. La diferencia entre dos pasos es una señal de convergencia, no una garantía absoluta de exactitud.
+
+## Errores que cambian el resultado sin dar un error de compilación
+
+- Ordenar la columna \`x\` sin reordenar a la vez la columna de medidas \`y\`.
+- Integrar una fuerza respecto al tiempo y llamar al resultado “trabajo”.
+- Pasar a Simpson un número impar de intervalos o un paso \`h\` que no es constante.
+- Ignorar el signo: fuerza y desplazamiento opuestos producen trabajo negativo.
+- Presentar demasiados decimales cuando la precisión del sensor no los justifica.
+
+Antes de automatizar, resuelve una versión pequeña a mano y comprueba dimensiones. Después compara el resultado de C++ con el de una hoja de cálculo o con una estimación de orden de magnitud.
+
+Para dominar las técnicas analíticas que hay detrás de una integración numérica, revisa [integración por partes con ejercicios](/blog/integracion-por-partes-formula-ejercicios-resueltos/) y [convergencia de integrales impropias](/blog/integrales-impropias-convergencia-ejercicios/). Para trabajar C++, lectura de ficheros o pruebas del programa, consulta las [clases de Programación universitaria](/clases-particulares/programacion-universidad/). Las [clases de Cálculo I y Análisis Matemático](/clases-particulares/calculo-universitario/) pueden ayudarte a decidir el método, justificar el error y adaptar el código a la práctica de tu asignatura.
+`,W=`---
+title: "C++ y RK4 para un oscilador amortiguado: simulación de vibraciones paso a paso"
+seoTitle: "C++ RK4: oscilador amortiguado y vibraciones en Ingeniería"
+date: "2026-11-30"
+updated: "2026-11-30"
+description: "Implementa Runge-Kutta de orden 4 en C++ para un oscilador masa-muelle amortiguado: estado, paso temporal, energía, CSV y comprobaciones físicas."
+tag: "C++"
+category: "Física y Química"
+relatedService: "/clases-particulares/ingenieria/"
+relatedPosts: "oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria,matlab-ode45-oscilador-amortiguado-ingenieria,circuitos-rlc-fasores-resonancia-ingenieria"
+image: "/favicon.svg"
+---
+
+Programar un oscilador amortiguado en C++ es un ejercicio muy habitual en Física, Vibraciones y Métodos Numéricos. El interés no está en obtener una curva bonita: está en traducir correctamente la ecuación de segundo orden a un estado, elegir un paso temporal y detectar cuándo un resultado numérico contradice la física.
+
+> **Objetivo.** Construir un integrador RK4 para $m x''+c x'+kx=0$, guardar la solución en CSV y usar la energía como comprobación de que el programa tiene sentido.
+
+## El modelo que debe entrar en el programa
+
+Para una masa $m$, un amortiguador viscoso $c$ y un muelle $k$:
+
+$$
+m x''+c x'+kx=0.
+$$
+
+RK4 no recibe una ecuación de segundo orden. Define posición y velocidad:
+
+$$
+y=\\begin{pmatrix}x\\\\v\\end{pmatrix},\\qquad
+\\frac{dy}{dt}=\\begin{pmatrix}v\\\\-(c/m)v-(k/m)x\\end{pmatrix}.
+$$
+
+El primer componente de la derivada es la velocidad, no la posición. Confundir ambos compila sin error y produce una simulación físicamente absurda.
+
+## Código C++17 completo con Runge-Kutta de orden 4
+
+El siguiente programa usa \`std::array\` para que las dos componentes del estado estén siempre juntas. Compila con \`g++ -std=c++17 -O2 oscilador.cpp -o oscilador\`.
+
+\`\`\`cpp
+#include <array>
+#include <cmath>
+#include <fstream>
+#include <iomanip>
+#include <iostream>
+
+using State = std::array<double, 2>; // {x, v}
+
+struct Params {
+    double m;
+    double c;
+    double k;
+};
+
+State derivative(const State& y, const Params& p) {
+    const double x = y[0];
+    const double v = y[1];
+    return {v, -(p.c / p.m) * v - (p.k / p.m) * x};
+}
+
+State addScaled(const State& y, const State& slope, double scale) {
+    return {y[0] + scale * slope[0], y[1] + scale * slope[1]};
+}
+
+State rk4Step(const State& y, double dt, const Params& p) {
+    const State k1 = derivative(y, p);
+    const State k2 = derivative(addScaled(y, k1, dt / 2.0), p);
+    const State k3 = derivative(addScaled(y, k2, dt / 2.0), p);
+    const State k4 = derivative(addScaled(y, k3, dt), p);
+
+    return {
+        y[0] + dt * (k1[0] + 2.0*k2[0] + 2.0*k3[0] + k4[0]) / 6.0,
+        y[1] + dt * (k1[1] + 2.0*k2[1] + 2.0*k3[1] + k4[1]) / 6.0
+    };
+}
+
+double energy(const State& y, const Params& p) {
+    return 0.5 * p.m * y[1] * y[1] + 0.5 * p.k * y[0] * y[0];
+}
+
+int main() {
+    const Params p{1.0, 0.8, 20.0};
+    const double dt = 0.001;
+    const double tEnd = 10.0;
+    State y{0.10, 0.0};
+
+    std::ofstream out("oscilador.csv");
+    out << "t,x,v,E\\n";
+    out << std::setprecision(12);
+
+    for (double t = 0.0; t <= tEnd + 0.5 * dt; t += dt) {
+        out << t << ',' << y[0] << ',' << y[1] << ',' << energy(y, p) << '\\n';
+        y = rk4Step(y, dt, p);
+    }
+
+    std::cout << "Archivo oscilador.csv generado. Energia inicial = "
+              << 0.5 * p.k * 0.10 * 0.10 << " J\\n";
+}
+\`\`\`
+
+~~~output
+Archivo oscilador.csv generado. Energia inicial = 0.1 J
+~~~
+
+## Qué representan \`k1\`, \`k2\`, \`k3\` y \`k4\`
+
+No son cuatro estados distintos en el mismo instante. Son estimaciones de la pendiente dentro del intervalo $[t,t+\\Delta t]$. RK4 pondera la pendiente al principio, dos pendientes intermedias y la pendiente al final. Por eso, para un mismo paso, suele ser mucho más preciso que Euler explícito.
+
+No uses esa frase como sustituto de una comprobación: RK4 también falla si \`dt\` es demasiado grande para la frecuencia del sistema. Con los valores del programa,
+
+$$
+\\omega_n=\\sqrt{k/m}=\\sqrt{20}\\approx4.47\\ \\mathrm{rad/s}.
+$$
+
+El periodo sin amortiguamiento es aproximadamente $1.40$ s. Un paso de $0.001$ s ofrece muchos puntos por periodo; un paso de $0.5$ s no describe bien la oscilación aunque el código sea el mismo.
+
+## La prueba física: la energía debe decrecer
+
+La energía mecánica es
+
+$$
+E(t)=\\frac12mv^2+\\frac12kx^2.
+$$
+
+Al no haber fuerza externa, su derivada es $dE/dt=-cv^2\\leq0$. Por tanto, en el CSV la columna \`E\` debe disminuir en conjunto. Pequeñísimas oscilaciones de redondeo pueden aparecer, pero si la energía crece sostenidamente revisa, en este orden:
+
+1. El signo del término de amortiguamiento: debe ser \`-(c/m)*v\`.
+2. Que el estado sea \`{x, v}\`, no \`{v, x}\`.
+3. Que \`m\`, \`c\` y \`k\` estén en unidades compatibles.
+4. Que el paso sea suficientemente pequeño.
+
+Esta comprobación es más útil que comparar solo una cifra con la salida de un compañero: verifica una propiedad de toda la solución.
+
+## Cómo abrir el CSV sin falsear el análisis
+
+El archivo contiene cabecera y una fila por instante. Puedes representarlo en Python, Excel, GNUplot o MATLAB. Para una entrega, muestra al menos $x(t)$ y $E(t)$, indica \`dt\` y explica el régimen de amortiguamiento. Aquí $c^2-4mk=0.64-80<0$, así que la respuesta debe ser subamortiguada: cruza el equilibrio varias veces y su amplitud disminuye.
+
+No afirmes que el resultado es “exacto porque RK4 es bueno”. Repite la simulación con \`dt = 0.0005\` y compara una magnitud concreta, por ejemplo el primer máximo o $x(5)$, antes de declarar que el paso es adecuado.
+
+Para entender el modelo analítico y plantear ejercicios de Vibraciones, consulta [el oscilador armónico amortiguado](/blog/oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria/). Si el bloqueo está en compilar, estructurar el estado o depurar C++, revisa las [clases de Programación universitaria](/clases-particulares/programacion-universidad/). Para conectar el código con el modelo y los ejercicios de la asignatura, las [clases de Física e Ingeniería](/clases-particulares/fisica-ingenieria/) pueden trabajar desde las ecuaciones hasta la validación numérica.
+`,J=`---
 title: "Derivación implícita: método y ejercicios resueltos"
 date: "2026-09-04"
 updated: "2026-09-04"
@@ -6570,7 +7680,7 @@ La fórmula $-F_x/F_y$ no decide la pendiente porque produce $0/0$ si ambas parc
 La derivación implícita se reduce a tres hábitos: recordar que $y$ depende de $x$, aplicar la regla de la cadena y no dividir sin revisar el denominador. Con eso puedes obtener pendientes, tangentes, curvatura y razones de cambio incluso cuando despejar la variable es inviable.
 
 Si las reglas de derivación todavía no están automatizadas, repasa primero [qué son las derivadas y para qué se utilizan](/blog/que-son-las-derivadas-y-para-que-se-utilizan/). Para practicar relaciones implícitas con corrección individual, las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/) permiten detectar exactamente en qué paso se rompe el razonamiento.
-`,T=`---
+`,X=`---
 title: "Derivadas de 2º Bachillerato: ejercicios tipo examen resueltos"
 seoTitle: "Derivadas 2º Bachillerato: ejercicios de examen"
 date: 2026-10-22
@@ -6648,7 +7758,7 @@ No olvides que la función original no está definida en \\(x=1\\).
 3. \\((1-\\ln x)/x^2\\).
 
 En el [Campus de Método Nebula](/campus/) las derivadas se organizan desde reglas básicas hasta problemas de optimización y modelos de examen, con práctica graduada y corrección de errores.
-`,k=`---
+`,Z=`---
 title: Derivadas e integrales universitarias: prueba de nivel con ejercicios resueltos
 date: 2026-06-23
 updated: 2026-08-12
@@ -6816,7 +7926,7 @@ Antes de enfrentarte a problemas de Cálculo I deberías poder:
 - Revisar si un resultado tiene sentido por signo, unidades o gráfica.
 
 Para profundizar, puedes leer las guías sobre [qué son las derivadas](/blog/que-son-las-derivadas-y-para-que-se-utilizan/) y [qué son las integrales](/blog/que-son-las-integrales-y-para-que-se-utilizan/). Si quieres un diagnóstico más completo, revisa [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
-`,N=`---
+`,Y=`---
 title: "Derivadas parciales y gradiente: teoría y ejercicios"
 date: "2026-09-06"
 updated: "2026-09-06"
@@ -7505,7 +8615,7 @@ Quédate con esta secuencia:
 7. No confundas existencia de parciales con diferenciabilidad.
 
 Si quieres consolidar el salto desde derivadas de una variable a cálculo multivariable, en las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/) adaptamos los ejercicios a tu temario y trabajamos tanto el cálculo como la interpretación geométrica.
-`,F=`---
+`,ee=`---
 title: Derivadas de producto y cociente: ejercicios resueltos
 seoTitle: "Derivadas de producto y cociente: ejercicios resueltos"
 date: 2026-11-05
@@ -7688,7 +8798,7 @@ Es preferible conservar los paréntesis hasta el final: evitan perder el signo m
 Usa producto cuando hay dos funciones que se multiplican y cociente cuando una función se divide entre otra que no se puede simplificar. Escribe primero \\(u\\), \\(v\\), \\(u'\\) y \\(v'\\); esa preparación reduce más errores que memorizar una frase rápida. Si alguno de los factores es una función compuesta, añade la regla de la cadena dentro de ese paso.
 
 Para practicar estas reglas con ejercicios de tu asignatura, consulta las [clases particulares de Cálculo](/clases-particulares/calculo-universitario/).
-`,V=`---
+`,ae=`---
 title: "Diagonalización de matrices: autovalores, autovectores y ejercicios resueltos"
 seoTitle: "Diagonalización de matrices: autovalores y autovectores paso a paso"
 date: "2026-11-10"
@@ -7696,7 +8806,7 @@ updated: "2026-11-10"
 description: "Diagonalización de matrices explicada con autovalores, autovectores, multiplicidad, matriz P, matriz D y comprobaciones."
 tag: "Álgebra Lineal"
 category: "Matemáticas universitarias"
-relatedService: "/clases-particulares/algebra-lineal-universidad/"
+relatedService: "/clases-particulares/ingenieria/"
 relatedPosts: "algebra-lineal-nucleo-imagen-rango-ejercicios,algebra-lineal-universidad-que-estudiar-primero-errores,matrices-determinantes-sistemas-ecuaciones-guia"
 image: "/favicon.svg"
 ---
@@ -7752,7 +8862,7 @@ Por ejemplo, una matriz $2\\times2$ con un único autovalor repetido no es diago
 - El orden de columnas de $P$ debe coincidir con el orden de la diagonal de $D$.
 
 La diagonalización conecta matrices, aplicaciones lineales y potencias de matrices. Antes de practicar ejercicios largos, refuerza [núcleo, imagen y rango](/blog/algebra-lineal-nucleo-imagen-rango-ejercicios/) o trabaja los casos de tu asignatura en [Álgebra Lineal universitaria](/clases-particulares/algebra-lineal-universidad/).
-`,G=`---
+`,ne=`---
 title: Diagramas de cuerpo libre: método paso a paso con errores frecuentes
 date: 2026-07-01
 updated: 2026-07-01
@@ -7903,7 +9013,7 @@ Antes de resolver, revisa:
 - La normal y el rozamiento están justificados.
 
 Si este paso te cuesta, vuelve a la guía de [Física I sin memorizar fórmulas](/blog/como-aprobar-fisica-i-ingenieria-sin-memorizar-formulas/) o revisa [clases particulares de Física para Bachillerato e Ingeniería](/clases-particulares/fisica-ingenieria/).
-`,Q=`---
+`,ie=`---
 title: "Disoluciones tampón: ejercicios resueltos de Henderson–Hasselbalch"
 seoTitle: "Disoluciones tampón: Henderson-Hasselbalch | Ejercicios resueltos"
 date: "2026-10-24"
@@ -8007,7 +9117,7 @@ También conviene recordar:
 - expresa el resultado con sentido químico: añadir ácido debe disminuir el pH.
 
 El [campus virtual de Método Nebula](/contacto/) incluye rutas de Química con teoría clara, ejercicios resueltos y problemas de examen que separan la reacción previa del equilibrio. Esa estructura ayuda a construir soluciones rigurosas y no solo a acertar una fórmula.
-`,K=`---
+`,oe=`---
 title: Econometría desde cero: cómo interpretar una regresión correctamente
 date: 2026-07-06
 updated: 2026-07-06
@@ -8126,7 +9236,7 @@ Una buena respuesta incluye:
 6. Cautela sobre causalidad y supuestos.
 
 Para reforzar la base estadística, revisa [Estadística desde cero para elegir contrastes](/blog/estadistica-desde-cero-para-elegir-contrastes/) y [clases particulares de Estadística y Probabilidad](/clases-particulares/estadistica-universidad/).
-`,W=`---
+`,re=`---
 title: Economía y ADE: cómo estudiar matemáticas sin perder el sentido económico
 date: 2026-05-26
 updated: 2026-05-26
@@ -8194,7 +9304,7 @@ Una buena sesión de repaso debería mezclar:
 Si solo practicas la parte mecánica, el examen puede penalizarte en la explicación. Si solo estudias teoría, el cálculo llega inseguro. La clave está en unir ambas cosas.
 
 Si ese es tu caso, puedes revisar [clases particulares de Economía y ADE](/clases-particulares/economia-ade/) o escribirnos desde [contacto](/contacto/).
-`,J=`---
+`,se=`---
 title: "Ecuaciones bicuadradas de 4º ESO: guía y ejercicios resueltos"
 seoTitle: "Ecuaciones bicuadradas 4º ESO: ejercicios resueltos"
 date: 2026-10-29
@@ -8263,14 +9373,14 @@ Con \\(u=x^2\\), queda \\(u^2+u-6=0\\), es decir \\((u+3)(u-2)=0\\). El valor \\
 3. No tiene soluciones reales.
 
 En el [Campus de Método Nebula](/campus/) las ecuaciones se organizan desde segundo grado hasta bicuadradas, con ejercicios graduados y comprobaciones para elegir el método correcto.
-`,X=`---
+`,te=`---
 title: Ecuaciones diferenciales: cómo identificar el método correcto paso a paso
 date: 2026-06-17
 updated: 2026-06-17
 description: Aprende a identificar el método correcto en ecuaciones diferenciales: separables, lineales, exactas y de segundo orden con ejemplos.
 tag: Ecuaciones diferenciales
 category: Matemáticas universitarias
-relatedService: /clases-particulares/calculo-universitario/
+relatedService: /clases-particulares/ingenieria/
 relatedPosts: como-aprobar-calculo-i-ingenieria-seis-semanas,derivadas-integrales-universitarias-prueba-nivel-ejercicios-resueltos,como-estudiar-matematicas-sin-memorizar
 image: /favicon.svg
 ---
@@ -8476,7 +9586,7 @@ La condición inicial se aplica al final, no al principio. Primero se encuentra 
 - Sustituir condiciones iniciales antes de terminar la solución general.
 
 Si necesitas practicar con una colección ordenada de problemas, puedes empezar por la guía de [cómo estudiar matemáticas sin memorizar fórmulas](/blog/como-estudiar-matematicas-sin-memorizar/) o pedir un diagnóstico en [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
-`,Z=`---
+`,ce=`---
 title: Ecuaciones de segundo grado en 3.º ESO: ejercicios resueltos
 seoTitle: "Ecuaciones de segundo grado 3.º ESO: ejercicios resueltos"
 date: 2026-11-05
@@ -8631,7 +9741,210 @@ Como no existe raíz cuadrada real de un número negativo, la ecuación no tiene
 Primero ordena la ecuación igualándola a cero. Factoriza cuando sea claro y usa la fórmula general cuando no lo sea. El discriminante te dice cuántas soluciones reales esperar y la comprobación final confirma el resultado.
 
 Para reforzar álgebra y sistemas con ejercicios adaptados a tu nivel, consulta las [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
-`,Y=`---
+`,le=`---
+title: "Elasticidad precio de la demanda e ingreso total: ejercicios resueltos de Microeconomía"
+seoTitle: "Elasticidad de la demanda e ingreso total: ejercicios de Microeconomía"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "Elasticidad precio de la demanda explicada con ejercicios de Microeconomía: cálculo, interpretación e ingreso total para alumnos de ADE y Economía."
+tag: "Microeconomía"
+category: "Economía y ADE"
+relatedService: "/clases-particulares/economia-ade/"
+relatedPosts: "microeconomia-i-tipos-problemas-examen,como-aprobar-matematicas-i-ade-economia,economia-ade-matematicas-sin-perderse"
+image: "/favicon.svg"
+---
+
+La elasticidad precio de la demanda aparece en exámenes de Microeconomía I porque obliga a conectar tres cosas: un cálculo, una gráfica y una decisión. El objetivo no es decir que un número es «alto» o «bajo», sino explicar qué ocurrirá con la cantidad y con el ingreso cuando cambie el precio.
+
+> **Respuesta directa.** La elasticidad precio mide el cambio porcentual de la cantidad demandada ante un cambio porcentual del precio. Si su valor absoluto es mayor que 1, la demanda es elástica; si es menor que 1, es inelástica.
+
+## La fórmula y el signo
+
+Para una función de demanda $Q(P)$, la elasticidad puntual es:
+
+$$
+E_p=\\frac{dQ}{dP}\\cdot\\frac{P}{Q}.
+$$
+
+Como la demanda ordinaria suele tener pendiente negativa, $E_p$ normalmente sale negativa. En la interpretación se utiliza el valor absoluto $|E_p|$:
+
+- $|E_p|>1$: demanda elástica.
+- $|E_p|=1$: elasticidad unitaria.
+- $|E_p|<1$: demanda inelástica.
+
+No omitas el signo al calcular; indica la relación inversa entre precio y cantidad. Solo se pasa al valor absoluto para clasificar la sensibilidad.
+
+## Ejercicio resuelto con una demanda lineal
+
+Supón que:
+
+$$
+Q=120-3P.
+$$
+
+Queremos calcular la elasticidad en $P=20$. Primero obtenemos la cantidad:
+
+$$
+Q=120-3(20)=60.
+$$
+
+La derivada es $dQ/dP=-3$. Por tanto:
+
+$$
+E_p=-3\\cdot\\frac{20}{60}=-1.
+$$
+
+En ese punto la demanda tiene elasticidad unitaria. Una variación porcentual pequeña del precio genera una variación porcentual de igual magnitud, en sentido contrario, de la cantidad.
+
+## Elasticidad e ingreso total
+
+El ingreso total es:
+
+$$
+IT=P\\cdot Q.
+$$
+
+Esta relación permite comprobar si el razonamiento económico tiene sentido:
+
+| Tipo de demanda | Si el precio sube | Efecto habitual sobre el ingreso total |
+| --- | --- | --- |
+| Elástica | La cantidad cae proporcionalmente más | El ingreso total baja |
+| Inelástica | La cantidad cae proporcionalmente menos | El ingreso total sube |
+| Unitaria | Compensa exactamente | El ingreso total no cambia |
+
+No memorices la tabla sin pensarla. Si los compradores reaccionan mucho al precio, una subida puede hacer perder tantas ventas que la recaudación final disminuya.
+
+## Otro ejercicio: ¿conviene subir el precio?
+
+Una empresa vende 100 unidades a 10 euros. Al elevar el precio un 5 %, las ventas bajan un 2 %.
+
+La elasticidad aproximada es:
+
+$$
+E_p\\approx\\frac{-2\\%}{5\\%}=-0{,}4.
+$$
+
+La demanda es inelástica. El nuevo ingreso aproximado es:
+
+$$
+IT_0=10\\cdot100=1\\,000,
+$$
+
+$$
+IT_1=10{,}5\\cdot98=1\\,029.
+$$
+
+El ingreso aumenta. Eso no implica que el beneficio aumente automáticamente: para decidir sobre beneficio faltaría incorporar costes.
+
+## Elasticidad arco: cuando tienes dos observaciones
+
+En muchos ejercicios no se entrega una función, sino dos precios y dos cantidades. En ese caso usa la elasticidad arco con el método del punto medio:
+
+$$
+E_{arco}=\\frac{\\frac{Q_2-Q_1}{(Q_1+Q_2)/2}}{\\frac{P_2-P_1}{(P_1+P_2)/2}}.
+$$
+
+El punto medio evita que el resultado cambie solo por escoger como base el precio inicial o el final. Es una buena señal de examen si indicas qué método estás usando y por qué.
+
+## Qué desplaza la elasticidad
+
+La elasticidad no depende solo de una fórmula. Suele ser mayor cuando hay sustitutos cercanos, cuando el bien ocupa una parte relevante del presupuesto o cuando el consumidor tiene tiempo para ajustarse. Puede ser menor cuando el bien se percibe como necesario o hay pocas alternativas.
+
+## Errores frecuentes
+
+- Confundir pendiente con elasticidad: una recta tiene la misma pendiente, pero no la misma elasticidad en todos los puntos.
+- Olvidar sustituir el precio y la cantidad del punto estudiado.
+- Concluir sobre beneficio cuando solo se ha calculado ingreso total.
+- Usar porcentajes con bases diferentes en una elasticidad arco.
+- Escribir «elástica» sin conectar el resultado con una decisión económica.
+
+Para practicar la conexión entre cálculos y gráficas, continúa con [los problemas esenciales de Microeconomía I](/blog/microeconomia-i-tipos-problemas-examen/) o revisa las [clases particulares de Economía y ADE](/clases-particulares/economia-ade/) para trabajar ejercicios de tu universidad.
+`,de=`---
+title: Electromagnetismo universitario: campo, potencial, circuitos e inducción
+date: 2026-11-24
+updated: 2026-11-24
+description: Guía para preparar Electromagnetismo universitario en Física e Ingeniería: campo eléctrico, potencial, Gauss, circuitos, campo magnético e inducción.
+tag: Electromagnetismo
+category: Física y Química
+relatedService: /clases-particulares/ingenieria/
+relatedPosts: pau-fisica-electromagnetismo-estudiar,diagramas-cuerpo-libre-metodo-errores-frecuentes,como-aprobar-calculo-i-ingenieria-seis-semanas
+image: /favicon.svg
+---
+
+**Electromagnetismo universitario** parece difícil cuando se estudia como una lista de fórmulas. La manera más estable de resolver problemas es distinguir siempre cuatro elementos: fuente, campo, interacción y geometría.
+
+Antes de calcular, escribe qué genera el campo, dónde se pide evaluarlo, qué simetría existe y qué magnitud se busca. Ese mapa evita mezclar campo eléctrico con potencial, flujo con fuerza, o inducción con una corriente constante.
+
+## Campo eléctrico y potencial: no son la misma cosa
+
+El campo eléctrico indica fuerza por unidad de carga:
+
+$$
+\\vec E=\\frac{\\vec F}{q}.
+$$
+
+El potencial eléctrico es energía potencial por unidad de carga. En un campo conservativo,
+
+$$
+\\Delta V=-\\int_A^B \\vec E\\cdot d\\vec l.
+$$
+
+El campo es vectorial y el potencial es escalar. En problemas sencillos, el potencial puede facilitar el cálculo de energía; en otros, la dirección del campo es esencial. No elijas una herramienta por costumbre: elige la que responde a la incógnita.
+
+## Ley de Gauss: cuándo simplifica el problema
+
+La ley de Gauss es
+
+$$
+\\oint \\vec E\\cdot d\\vec A=\\frac{Q_{int}}{\\varepsilon_0}.
+$$
+
+No sirve para cualquier distribución solo porque aparezca una carga. Funciona especialmente bien cuando la simetría hace que $E$ sea constante sobre una superficie cerrada adecuada: esfera, cilindro infinito o plano ideal. Antes de usarla, nombra la simetría y la superficie gaussiana; después, separa claramente carga encerrada y carga total.
+
+## Circuitos: plantea nodos, sentidos y signos
+
+En circuitos de corriente continua, las leyes de Kirchhoff organizan el razonamiento:
+
+$$
+\\sum I_{entrada}=\\sum I_{salida},
+$$
+
+y, en una malla cerrada,
+
+$$
+\\sum \\Delta V=0.
+$$
+
+Puedes elegir libremente el sentido de cada corriente. Si el resultado sale negativo, no has “fallado”: significa que la corriente real va en el sentido opuesto al supuesto. El error es cambiar signos a mitad del sistema sin explicarlo.
+
+## Campo magnético e inducción
+
+Una carga en movimiento experimenta la fuerza de Lorentz:
+
+$$
+\\vec F=q(\\vec E+\\vec v\\times\\vec B).
+$$
+
+La parte magnética es perpendicular a velocidad y campo, por lo que no cambia directamente la energía cinética de una carga puntual. En cambio, puede curvar su trayectoria.
+
+Para inducción, la idea es el cambio de flujo magnético:
+
+$$
+\\mathcal E=-\\frac{d\\Phi_B}{dt}.
+$$
+
+La señal menos expresa la ley de Lenz: la corriente inducida se opone al cambio de flujo que la produce. No memorices una regla de dirección sin dibujar primero el sentido de $\\vec B$, la normal de la superficie y si el flujo aumenta o disminuye.
+
+## Método de resolución para problemas de examen
+
+1. Dibuja fuentes, punto de estudio, ejes y sentidos.
+2. Escribe la ley física antes de sustituir valores.
+3. Declara qué simetría, conservación o condición de contorno usas.
+4. Comprueba unidades y orden de magnitud.
+5. Interpreta el signo o dirección final con una frase.
+
+En las [clases de Física para Ingeniería](/clases-particulares/fisica-ingenieria/) practicamos este planteamiento con problemas de tu temario y exámenes anteriores. Si necesitas preparar una convocatoria, envía asignatura, grado, contenidos y fecha mediante [contacto](/contacto/).
+`,ue=`---
 title: "Energía mecánica con rozamiento: problemas resueltos de 4º ESO"
 seoTitle: "Energía mecánica con rozamiento 4º ESO: problemas"
 date: 2026-10-26
@@ -8683,7 +9996,111 @@ La disminución es coherente: el rozamiento se opone al movimiento.
 2. \\(40\\text{ J}\\).
 
 En el [Campus de Método Nebula](/campus/) energía, fuerzas y movimiento se trabajan como un mismo sistema de modelos y ejercicios.
-`,ee=`---
+`,me=`---
+title: "Equilibrio químico: Kc, Kp y Le Châtelier con ejercicios universitarios"
+seoTitle: "Equilibrio químico: Kc, Kp y Le Châtelier con ejercicios resueltos"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "Guía de equilibrio químico para universidad: cómo calcular Kc y Kp, usar el cociente de reacción y predecir desplazamientos con Le Châtelier."
+tag: "Química universitaria"
+category: "Química"
+relatedService: "/clases-particulares/quimica/"
+relatedPosts: "estequiometria-universitaria-ejercicios-resueltos,cinetica-quimica-orden-reaccion-arrhenius-ejercicios-resueltos,disoluciones-tampon-henderson-hasselbalch-ejercicios-resueltos"
+image: "/favicon.svg"
+---
+
+Los problemas de equilibrio químico dejan de parecer una colección de casos cuando separas tres preguntas: cómo se escribe la constante, hacia dónde evolucionará una mezcla y qué cambio externo estás aplicando. Kc, Kp, Q y el principio de Le Châtelier responden a preguntas relacionadas, pero no intercambiables.
+
+> **Respuesta directa.** Kc describe la composición de equilibrio en concentraciones; Q describe la composición de la mezcla en este instante. Compara ambos: si $Q<K$, la reacción avanza hacia productos; si $Q>K$, evoluciona hacia reactivos.
+
+## Escribe la reacción antes de usar una fórmula
+
+Para:
+
+$$
+aA+bB\\rightleftharpoons cC+dD,
+$$
+
+la constante de equilibrio en concentración es:
+
+$$
+K_c=\\frac{[C]^c[D]^d}{[A]^a[B]^b}.
+$$
+
+Los exponentes salen de los coeficientes estequiométricos, no de las cargas ni de una regla de memoria. Las sustancias sólidas puras y los líquidos puros no aparecen en esta expresión: su actividad se toma como constante.
+
+## Ejercicio 1: calcular Kc a partir de concentraciones
+
+Considera:
+
+$$
+N_2O_4(g)\\rightleftharpoons 2NO_2(g).
+$$
+
+Si en equilibrio $[N_2O_4]=0{,}20\\,\\text{M}$ y $[NO_2]=0{,}60\\,\\text{M}$, entonces:
+
+$$
+K_c=\\frac{[NO_2]^2}{[N_2O_4]}=\\frac{(0{,}60)^2}{0{,}20}=1{,}8.
+$$
+
+El resultado no exige decir que «hay más productos» en cualquier situación. La interpretación correcta depende de la reacción tal como está escrita y de las condiciones de temperatura.
+
+## Cociente de reacción: decidir el sentido de evolución
+
+La misma expresión se usa para $Q_c$, pero se sustituyen las concentraciones actuales, que todavía pueden no ser de equilibrio.
+
+Para la reacción anterior, si una mezcla tiene $[N_2O_4]=0{,}40$ M y $[NO_2]=0{,}20$ M:
+
+$$
+Q_c=\\frac{(0{,}20)^2}{0{,}40}=0{,}10.
+$$
+
+Como $Q_c<K_c$, faltan productos respecto al equilibrio: la reacción neta avanza hacia la derecha hasta que $Q_c=K_c$.
+
+## Tabla ICE: una herramienta, no un ritual
+
+Cuando el problema da concentraciones iniciales y pide las de equilibrio, organiza los datos como Inicial–Cambio–Equilibrio. Para:
+
+$$
+H_2(g)+I_2(g)\\rightleftharpoons 2HI(g),
+$$
+
+si reaccionan $x$ moles por litro de $H_2$ e $I_2$, los cambios son $-x$, $-x$ y $+2x$. Después se sustituyen las expresiones de equilibrio en $K_c$.
+
+La parte decisiva es que los signos y los coeficientes respeten la ecuación ajustada. No rellenes una tabla ICE si $Q$ ya permite responder lo que pregunta el enunciado.
+
+## Kp y su relación con Kc
+
+En equilibrios gaseosos también puedes trabajar con presiones parciales:
+
+$$
+K_p=K_c(RT)^{\\Delta n},
+$$
+
+donde $\\Delta n$ es el número de moles gaseosos de productos menos el de reactivos. Solo cuentan especies gaseosas. Si $\\Delta n=0$, $K_p=K_c$ en unidades coherentes.
+
+## Le Châtelier: predice el cambio con precisión
+
+El principio de Le Châtelier ayuda a anticipar la respuesta de un equilibrio a una perturbación.
+
+- Añadir un reactivo: la reacción neta tiende a consumirlo.
+- Retirar un producto: la reacción neta tiende a reponerlo.
+- Aumentar presión en gases: favorece el lado con menos moles gaseosos, si hay diferencia.
+- Cambiar temperatura: modifica el valor de $K$; trátala como calor reactivo o producto según la reacción.
+- Añadir catalizador: acelera la llegada al equilibrio, pero no desplaza su composición ni cambia $K$.
+
+El último punto es un clásico de examen: velocidad de reacción y posición de equilibrio no son la misma pregunta.
+
+## Errores habituales
+
+- Invertir numerador y denominador al copiar la reacción.
+- Usar concentraciones iniciales para calcular $K$.
+- Incluir sólidos puros en la expresión.
+- Afirmar que un catalizador «favorece productos».
+- Aplicar Le Châtelier a la temperatura sin considerar si la reacción es exotérmica o endotérmica.
+
+Para consolidar los balances de materia que aparecen en estas tablas, repasa [estequiometría universitaria con ejercicios resueltos](/blog/estequiometria-universitaria-ejercicios-resueltos/). Si necesitas preparar Química General, Ingeniería Química o Ciencias de la Salud, tienes [clases particulares de Química](/clases-particulares/quimica/) adaptadas a la asignatura y al tipo de examen.
+`,pe=`---
 title: Errores más comunes en Inferencia Estadística
 seoTitle: "Errores comunes en inferencia estadística y cómo evitarlos"
 date: 2026-07-12
@@ -8788,7 +10205,7 @@ Una conclusión estadística completa debería incluir:
 La última frase importa: no prometas más de lo que el diseño permite.
 
 Para reforzar este bloque, revisa [p-valor, intervalo de confianza y tamaño del efecto](/blog/p-valor-intervalo-confianza-tamano-efecto-ejemplo/) o [clases particulares de Estadística y Probabilidad](/clases-particulares/estadistica-universidad/).
-`,ae=`---
+`,$e=`---
 title: "Calor y temperatura en ESO: cómo interpretar cambios de estado y curvas de calentamiento"
 seoTitle: "Calor, temperatura y cambios de estado en ESO"
 date: "2026-07-06"
@@ -8899,7 +10316,7 @@ Un termo reduce conducción y convección con aislamiento y radiación con super
 ## Conectar partículas, energía y cálculo
 
 El campus virtual de Método Nebula enlaza modelo de partículas, calor, cambios de estado, potencia y eficiencia mediante teoría visual y ejercicios de ESO graduados. El botón de contacto permite acceder a una ruta con problemas resueltos donde cada tramo de la curva se convierte en una ecuación justificada.
-`,ne=`---
+`,ge=`---
 title: "Densidad, presión y flotación en ESO: por qué un objeto pesado también puede flotar"
 date: "2026-10-12"
 updated: "2026-10-12"
@@ -9033,7 +10450,7 @@ La misma comparación explica por qué un submarino modifica su flotabilidad lle
 - Olvidar que equilibrio exige igualdad de fuerzas, no ausencia de fuerzas.
 
 El campus virtual de Método Nebula desarrolla masa, volumen, densidad, presión, empuje y flotación con experimentos razonados, ejemplos y problemas progresivos. El botón de contacto permite solicitar una ruta que conecta cada fórmula con el modelo físico que la justifica.
-`,oe=`---
+`,fe=`---
 title: "Electricidad y circuitos en ESO: entiende qué ocurre antes de usar la ley de Ohm"
 seoTitle: "Electricidad y circuitos en ESO: ley de Ohm y ejercicios"
 date: "2026-10-19"
@@ -9132,7 +10549,7 @@ Un fusible o interruptor automático interrumpe el circuito cuando la corriente 
 ¿Qué ocurre con la corriente si duplicas la resistencia manteniendo $V$? Se reduce a la mitad en un componente óhmico. ¿Por qué dos ramas en paralelo tienen el mismo voltaje? Porque sus extremos están conectados a los mismos nodos. ¿Qué se conserva en una unión? La corriente total que entra es la que sale.
 
 El campus virtual de Método Nebula desarrolla electricidad con conceptos, circuitos, ejemplos guiados, ejercicios y preguntas de examen. Si quieres saber si el bloqueo está en el dibujo, la fórmula o la interpretación, utiliza el botón de contacto.
-`,ie=`---
+`,be=`---
 title: "Energía mecánica en ESO: trabajo, potencia y conservación sin confundir fuerza con energía"
 seoTitle: "Energía mecánica en ESO: trabajo y conservación"
 date: "2026-09-02"
@@ -9267,7 +10684,7 @@ Usa Newton cuando necesites aceleración, tensión o normal. Usa energía cuando
 ## Del ejercicio a un campus organizado
 
 El campus virtual de Método Nebula conecta energía con movimiento, fuerzas, gravitación y calor. Incluye teoría visual, ejercicios por dificultad y problemas resueltos para aprender cuándo usar cada enfoque. El botón de contacto permite acceder a esta ruta desde ESO y continuar con el nivel de Bachillerato.
-`,re=`---
+`,xe=`---
 title: "Formulación inorgánica en ESO: aprende la lógica y deja de memorizar listas infinitas"
 date: "2026-10-07"
 updated: "2026-10-28"
@@ -9368,7 +10785,7 @@ Formula: cloruro de magnesio, óxido de cobre(I), hidróxido de aluminio y sulfa
 Las fórmulas son $MgCl_2$, $Cu_2O$, $Al(OH)_3$ y $Na_2SO_4$. En Stock: cloruro de hierro(III), pentóxido de dinitrógeno en sistemática, hidróxido de calcio y sulfato de potasio.
 
 El campus virtual de Método Nebula conecta estructura atómica, tabla periódica, enlace y formulación para que los nombres no aparezcan aislados. Si necesitas una secuencia que combine comprensión, tarjetas y ejercicios hasta automatizar sin memorizar a ciegas, utiliza el botón de contacto.
-`,se=`---
+`,ve=`---
 title: "Leyes de Newton en ESO: el diagrama que convierte fuerzas en una ecuación con sentido"
 seoTitle: "Leyes de Newton en ESO: fuerzas y diagramas"
 date: "2026-10-26"
@@ -9498,7 +10915,7 @@ Una respuesta rigurosa distingue siempre datos, modelo y conclusión: primero id
 6. Comprueba unidad, signo y sentido.
 
 El campus de Método Nebula trabaja fuerzas y dinámica desde diagramas hasta problemas graduados de ESO y Bachillerato. Contacta para detectar si el bloqueo está en el dibujo, el álgebra o la interpretación.
-`,te=`---
+`,ye=`---
 title: "Mezclas y disoluciones en ESO: cómo elegir filtración, destilación o cromatografía con criterio"
 seoTitle: "Mezclas y disoluciones en ESO: métodos de separación"
 date: "2026-10-27"
@@ -9594,7 +11011,7 @@ Cada etapa elimina un componente aprovechando una propiedad distinta. El orden i
 - Elegir un método sin nombrar la propiedad física que lo hace funcionar.
 
 El campus virtual de Método Nebula desarrolla materia, mezclas, disoluciones, concentración y técnicas de separación con teoría, experimentos razonados, ejercicios y preguntas competenciales. El botón de contacto permite solicitar una ruta centrada en el diseño y la justificación del procedimiento.
-`,ce=`---
+`,he=`---
 title: "Modelos atómicos y tabla periódica en ESO: del experimento a protones, isótopos e iones"
 seoTitle: "Modelos atómicos y tabla periódica en ESO"
 date: "2026-08-06"
@@ -9690,7 +11107,7 @@ La posición en grupo ayuda a predecir electrones externos e iones habituales. L
 ## Del modelo a todo el campus de química
 
 El campus virtual de Método Nebula conecta estructura atómica con tabla periódica, enlace, formulación y reacciones. Incluye teoría visual, ejercicios graduados y preguntas razonadas. El botón de contacto permite acceder a la ruta desde ESO y continuar con Bachillerato y PAU sin reconstruir la base cada curso.
-`,le=`---
+`,qe=`---
 title: "Reacciones químicas en ESO: ajusta ecuaciones y conserva átomos sin cambiar las fórmulas"
 seoTitle: "Reacciones químicas en ESO: ajuste y conservación"
 date: "2026-08-03"
@@ -9810,7 +11227,7 @@ La masa aumenta porque se incorpora oxígeno del aire, no porque aparezca materi
 ## Del ajuste a la química completa
 
 El campus virtual de Método Nebula conecta ecuaciones con formulación, moles, estequiometría, energía y equilibrio. Incluye teoría, ejercicios graduados y reacciones resueltas paso a paso. El botón de contacto permite acceder a la ruta desde ESO y construir una base que siga siendo útil en Bachillerato.
-`,de=`---
+`,_e=`---
 title: "Sonido y ondas en ESO: frecuencia, amplitud y velocidad sin confundir tono con volumen"
 seoTitle: "Sonido y ondas en ESO: fórmulas, frecuencia y ejercicios"
 date: "2026-10-08"
@@ -9923,7 +11340,7 @@ Comparar el resultado con 340 m/s solo tiene sentido indicando la temperatura, p
 Revisa unidades: Hz para frecuencia, s para período, m para longitud y m/s para velocidad. Además, una frecuencia alta debe corresponder a un período pequeño.
 
 El campus de Método Nebula reúne ondas, sonido y óptica con teoría, simulaciones conceptuales y ejercicios de ESO. Contacta para organizar el tema desde lectura de gráficas hasta problemas.
-`,ue=`---
+`,Ee=`---
 title: "Trabajo, potencia y rendimiento en ESO: cómo seguir la energía sin confundir fórmulas"
 seoTitle: "Trabajo, potencia y rendimiento en ESO: fórmulas y ejercicios"
 date: "2026-07-03"
@@ -10058,7 +11475,7 @@ Mejorar lubricación, aislamiento o diseño puede reducir determinadas transfere
 ## Seguir la energía en todo el tema
 
 El campus virtual de Método Nebula conecta fuerzas, trabajo, energía, potencia y máquinas mediante teoría visual, ejercicios graduados y problemas de ESO resueltos. El botón de contacto permite acceder a una ruta que enseña a representar cada transferencia antes de calcularla y a comprobar unidades y rendimiento al final.
-`,me=`---
+`,Ce=`---
 title: "Ecuaciones y sistemas en ESO: el método para entenderlos y no volver a temer los signos"
 date: "2026-10-04"
 updated: "2026-11-05"
@@ -10204,7 +11621,7 @@ Gráficamente, las rectas se cortan en $(7,4)$. Si fueran paralelas no habría s
 Resultados: $x=5$; $x=6$; $x=20$; $(x,y)=(5,4)$; y precios de 15 € y 11 €.
 
 El campus virtual de Método Nebula organiza números, álgebra, ecuaciones, sistemas e inecuaciones con teoría, ejemplos y práctica gradual. Si el problema no es “hacer cuentas” sino saber qué paso dar y por qué, utiliza el botón de contacto para construir una ruta desde la base real.
-`,$e=`---
+`,je=`---
 title: "Fracciones en ESO: el método para operar, simplificar y resolver problemas sin perder el sentido"
 seoTitle: "Fracciones en ESO: operaciones y problemas"
 date: "2026-07-10"
@@ -10337,7 +11754,7 @@ La expresión “de lo que contiene” indica multiplicación, no resta directa 
 ## Construir una base que no se rompa
 
 El campus virtual de Método Nebula conecta fracciones con porcentajes, proporcionalidad, ecuaciones y álgebra mediante teoría visual, ejercicios graduados y problemas resueltos. El botón de contacto permite acceder a una ruta desde ESO que prioriza significado, estimación y comprobación antes de mecanizar operaciones.
-`,pe=`---
+`,Se=`---
 title: "Inecuaciones y sistemas en ESO: intervalos, rectas y regiones sin cambiar signos por intuición"
 seoTitle: "Inecuaciones en ESO: intervalos y sistemas"
 date: "2026-08-09"
@@ -10475,7 +11892,7 @@ porque cantidades de productos, tiempo o personas no son negativas. Estas restri
 ## Preparar el salto a modelos reales
 
 El campus virtual de Método Nebula conecta inecuaciones con sistemas, funciones y programación lineal mediante teoría visual y ejercicios graduados. El botón de contacto permite acceder a una ruta que empieza con intervalos de ESO y llega a regiones factibles y optimización de Bachillerato.
-`,ge=`---
+`,Ae=`---
 title: "Pitágoras y Tales en ESO: cómo elegir el teorema correcto y resolver longitudes indirectas"
 seoTitle: "Pitágoras y Tales en ESO: problemas de geometría"
 date: "2026-07-08"
@@ -10590,7 +12007,7 @@ Las paralelas producen ángulos correspondientes o alternos iguales, que suelen 
 ## Convertir el dibujo en una estrategia
 
 El campus virtual de Método Nebula conecta proporcionalidad, semejanza, Pitágoras, trigonometría y geometría analítica mediante teoría visual y problemas graduados. El botón de contacto permite acceder a una ruta desde ESO con ejercicios resueltos que entrenan la elección del teorema antes del cálculo.
-`,fe=`---
+`,ze=`---
 title: "Polinomios y factorización en ESO: cómo encontrar raíces y simplificar sin probar al azar"
 seoTitle: "Polinomios en ESO: raíces y factorización paso a paso"
 date: "2026-09-05"
@@ -10708,7 +12125,7 @@ Cancelar un factor no hace que el valor prohibido reaparezca en el dominio.
 ## Construir una base que siga sirviendo
 
 El campus virtual de Método Nebula enlaza polinomios con ecuaciones, funciones, límites y derivadas. La teoría se acompaña de ejercicios graduados y comprobaciones gráficas para que factorizar no sea una colección de trucos. El botón de contacto permite acceder a esta ruta y trabajar desde fundamentos de ESO hasta problemas de Bachillerato.
-`,xe=`---
+`,Pe=`---
 title: "Porcentajes e interés compuesto en ESO: el factor multiplicativo que evita casi todos los errores"
 date: "2026-09-27"
 updated: "2026-11-05"
@@ -10843,7 +12260,7 @@ La comparación cualitativa entre valor inicial y final sirve de control: un fac
 4. Un valor sube 10 % y baja 10 %. Factor total: $1,10\\cdot0,90=0,99$.
 
 El campus virtual de Método Nebula conecta proporcionalidad, porcentajes y matemática financiera con ejemplos resueltos, ejercicios graduados y corrección de errores típicos. El botón de contacto permite definir una ruta desde el nivel real de cada estudiante.
-`,be=`---
+`,Le=`---
 title: "Potencias y radicales en ESO: simplifica con exponentes sin perder signos ni condiciones"
 seoTitle: "Potencias y radicales en ESO: reglas y ejercicios"
 date: "2026-08-11"
@@ -10986,7 +12403,7 @@ Multiplica coeficientes y aplica las leyes a las potencias de 10. El coeficiente
 ## Una base para todo el campus matemático
 
 El campus virtual de Método Nebula conecta potencias y radicales con polinomios, ecuaciones, funciones y ciencias. Incluye teoría, ejercicios graduados y comprobaciones para que las reglas no sean trucos aislados. El botón de contacto permite acceder a la ruta desde ESO y continuar hacia Bachillerato.
-`,ve=`---
+`,we=`---
 title: "Probabilidad en ESO: aprende a contar bien y evita los errores que cambian todo"
 date: "2026-10-22"
 updated: "2026-10-28"
@@ -11091,7 +12508,7 @@ La probabilidad no predice cada resultado individual; describe comportamiento a 
 Resultados: $1/3$; $3/4$; $3/5$; y la última compara modelo ideal con datos observados.
 
 El campus virtual de Método Nebula recorre fundamentos, estadística y probabilidad con teoría, árboles, ejercicios y autoevaluación. Si quieres detectar exactamente dónde se rompe el recuento y practicar en dificultad creciente, utiliza el botón de contacto.
-`,ye=`---
+`,He=`---
 title: "Estadística descriptiva en ESO II: rango, cuartiles y diagrama de caja"
 date: "2026-09-15"
 updated: "2026-09-15"
@@ -11416,7 +12833,7 @@ Ordena antes de localizar posiciones. El rango es máximo menos mínimo; los cua
 Si aún no dominas las medidas básicas, empieza por la guía de [media, mediana, moda y frecuencias](/blog/estadistica-descriptiva-eso-media-mediana-moda/) y vuelve después a estos ejercicios. Para crear una rutina de práctica que no dependa de memorizar pasos, puede ayudarte la guía de [cómo estudiar matemáticas sin memorizar](/blog/como-estudiar-matematicas-sin-memorizar/).
 
 Si necesitas practicar Estadística o Matemáticas de ESO con ejercicios de tu temario, puedes consultar las [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
-`,he=`---
+`,Me=`---
 title: "Estadística descriptiva en ESO: media, mediana, moda y frecuencias"
 date: "2026-09-08"
 updated: "2026-09-08"
@@ -11832,7 +13249,7 @@ Cuando domines estas medidas, continúa con [rango, cuartiles y diagrama de caja
 Para afianzar este método, no memorices una tabla modelo: cambia los datos de un ejercicio, vuelve a ordenar y explica en voz alta qué representa cada resultado. La guía sobre [cómo estudiar matemáticas sin memorizar fórmulas](/blog/como-estudiar-matematicas-sin-memorizar/) puede ayudarte a convertir esa práctica en rutina.
 
 Si necesitas reforzar Estadística o Matemáticas de ESO con ejercicios de tu propio temario, puedes consultar las [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
-`,qe=`---
+`,Re=`---
 title: Estadística desde cero: cómo elegir un contraste sin aplicar recetas
 date: 2026-05-29
 updated: 2026-11-05
@@ -11915,7 +13332,7 @@ Hay algunos avisos claros:
 La estadística universitaria se vuelve mucho más manejable cuando separas decisión, cálculo e interpretación. Cada parte tiene su dificultad, pero también su método de estudio.
 
 Si estás preparando probabilidad, inferencia, regresión o estadística para Bachillerato, Universidad, TFG o TFM, revisa [clases particulares de Estadística y Probabilidad](/clases-particulares/estadistica-universidad/) o [cuéntanos tu caso](/contacto/).
-`,_e=`---
+`,De=`---
 title: Estequiometría universitaria: ejercicios resueltos de dificultad progresiva
 date: 2026-07-07
 updated: 2026-07-07
@@ -12070,7 +13487,7 @@ Antes de entregar, revisa:
 - La unidad final es correcta.
 
 Para seguir practicando, revisa la guía de [Física y Química: cómo plantear problemas antes de calcular](/blog/fisica-y-quimica-como-plantear-problemas/) o la página de [clases particulares de Química](/clases-particulares/quimica/).
-`,Ee=`---
+`,Ie=`---
 title: "Estudio completo de una función paso a paso"
 date: "2026-09-02"
 updated: "2026-09-02"
@@ -12531,16 +13948,16 @@ Si tienes poco tiempo, usa esta lista de control:
 8. Dibuja al final y comprueba que respeta todos los datos.
 
 Para aprender a enlazar estos pasos en problemas reales, en las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/) trabajamos el razonamiento, la presentación y la comprobación de cada resultado, no una plantilla memorizada sin contexto.
-`,Ce=`---
-title: "Examen de Cálculo I para Ingeniería: simulacro resuelto"
-seoTitle: "Examen Cálculo I Ingeniería: simulacro resuelto"
+`,Oe=`---
+title: "Examen de Cálculo I para Ingeniería: simulacro resuelto y criterios de corrección"
+seoTitle: "Examen Cálculo I Ingeniería: simulacro resuelto y corrección"
 date: 2026-10-21
-updated: 2026-11-05
-description: "Prepárate para Cálculo I en Ingeniería con un simulacro de límites, derivadas e integrales, criterios de corrección y estrategia."
+updated: 2026-11-30
+description: "Simulacro de examen de Cálculo I para Ingeniería con límites, derivadas, integrales y crecimiento: soluciones, errores y criterios de corrección."
 tag: "Cálculo"
 category: "Matemáticas universitarias"
-relatedService: "/campus/"
-relatedPosts: "como-aprobar-calculo-i-ingenieria-seis-semanas,derivadas-2-bachillerato-ejercicios-examen,integrales-trigonometricas-ejercicios-resueltos"
+relatedService: "/clases-particulares/calculo-universitario/"
+relatedPosts: "como-aprobar-calculo-i-ingenieria-seis-semanas,que-son-las-derivadas-y-para-que-se-utilizan,que-son-las-integrales-y-para-que-se-utilizan,integracion-por-sustitucion-cambio-variable-ejercicios"
 image: "/favicon.svg"
 ---
 
@@ -12548,29 +13965,80 @@ Un simulacro útil mide si eliges el método, justificas pasos y distribuyes el 
 
 > **Respuesta directa.** Divide el examen en límites, derivadas e integrales; resuelve primero los ejercicios reconocibles y reserva minutos para comprobar dominio, signos y constantes.
 
-## Propuesta
+## Simulacro de 45 minutos
+
+Trabaja sin apuntes durante 35 minutos y reserva los 10 últimos para revisar. El objetivo no es repetir una colección de fórmulas: cada apartado exige reconocer una estructura y justificar el paso que permite avanzar.
 
 1. \\(\\lim_{x\\to0}\\frac{\\sin(3x)}x\\).
 2. Deriva \\(y=x^2e^x\\).
 3. Calcula \\(\\int 2x\\cos(x^2)\\,dx\\).
 4. Estudia dónde crece \\(f(x)=x^3-3x\\).
 
-## Soluciones
+## Soluciones explicadas
 
-1. \\(3\\), tras formar \\(\\sin(3x)/(3x)\\).
-2. \\(y'=e^x(x^2+2x)\\).
-3. Con \\(u=x^2\\), \\(\\sin(x^2)+C\\).
-4. \\(f'(x)=3x^2-3\\); crece si \\(x<-1\\) o \\(x>1\\).
+### 1. Límite trigonométrico
 
-## Cómo corregirte
+\\[
+\\lim_{x\\to0}\\frac{\\sin(3x)}x
+=3\\lim_{x\\to0}\\frac{\\sin(3x)}{3x}=3.
+\\]
+
+El paso importante es introducir el factor 3 para obtener el límite notable. Escribir directamente que el límite vale 1 confunde \\(\\sin(3x)/x\\) con \\(\\sin(3x)/(3x)\\).
+
+### 2. Derivada de un producto
+
+\\[
+y=x^2e^x,\\qquad y'=2xe^x+x^2e^x=e^x(x^2+2x).
+\\]
+
+Factorizar \\(e^x\\) no es obligatorio, pero deja la expresión preparada para estudiar signos o extremos después.
+
+### 3. Integral con cambio de variable
+
+\\[
+\\int 2x\\cos(x^2)\\,dx.
+\\]
+
+Tomamos \\(u=x^2\\), por lo que \\(du=2x\\,dx\\). Entonces:
+
+\\[
+\\int \\cos(u)\\,du=\\sin(u)+C=\\sin(x^2)+C.
+\\]
+
+La comprobación rápida es derivar \\(\\sin(x^2)\\): recupera exactamente \\(2x\\cos(x^2)\\).
+
+### 4. Crecimiento de una función
+
+\\[
+f(x)=x^3-3x,\\qquad f'(x)=3x^2-3=3(x-1)(x+1).
+\\]
+
+Los puntos críticos son \\(x=-1\\) y \\(x=1\\). El signo de \\(f'\\) es positivo en \\(( -\\infty,-1)\\) y \\((1,\\infty)\\), y negativo en \\((-1,1)\\). Por tanto, la función crece si \\(x<-1\\) o \\(x>1\\), y decrece entre ambos puntos.
+
+## Cómo se puntuaría
+
+Una corrección razonable para este simulacro separa método y resultado:
+
+| Bloque | Qué se valora | Puntos orientativos |
+| --- | --- | --- |
+| Límite | Formar correctamente el límite notable y conservar el factor 3 | 2 |
+| Derivada | Aplicar producto y simplificar sin perder términos | 2 |
+| Integral | Elegir el cambio, transformar el diferencial y añadir constante | 3 |
+| Crecimiento | Factorizar la derivada, construir el signo e interpretar intervalos | 3 |
+
+Si llegas al resultado correcto sin dejar visible el método, un examen puede penalizarte. Si el método es correcto pero hay un error aritmético aislado, todavía conservas una parte importante de la puntuación.
+
+## Cómo corregirte después
 
 - Comprueba las hipótesis del método.
 - Separa un error conceptual de uno aritmético.
 - Anota el primer paso que no sabías decidir.
 - Repite ejercicios del mismo patrón con números distintos.
 
-En el [Campus de Método Nebula](/campus/) Cálculo I se organiza por decisiones de método, ejercicios graduados y simulacros para transformar cada fallo en práctica concreta.
-`,je=`---
+Después de corregirte, clasifica cada fallo: reconocimiento de método, álgebra, derivada o integral, lectura del enunciado, o revisión final. Repite al día siguiente un ejercicio del mismo patrón con números distintos; repetir exactamente la misma solución memoriza el recorrido, pero no entrena la decisión.
+
+Para preparar Cálculo I o Análisis Matemático con tu formato real de examen, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/). Puedes completar el bloque de integrales con la guía de [sustitución y cambio de variable](/blog/integracion-por-sustitucion-cambio-variable-ejercicios/) y el plan de [seis semanas para aprobar Cálculo I](/blog/como-aprobar-calculo-i-ingenieria-seis-semanas/).
+`,Ue=`---
 title: "Examen de Matemáticas de 2º ESO: modelo resuelto"
 seoTitle: "Examen Matemáticas 2º ESO: modelo resuelto"
 date: 2026-10-19
@@ -12606,7 +14074,7 @@ Un modelo global ayuda a descubrir qué procedimiento falla antes del examen. Re
 - Si fallas geometría, dibuja y anota los datos antes de usar una fórmula.
 
 En el [Campus de Método Nebula](/campus/) los modelos globales se conectan con rutas de repaso y ejercicios graduados para transformar cada error en la siguiente práctica.
-`,Se=`---
+`,Be=`---
 title: "Examen de Matemáticas de 3º ESO: modelo resuelto"
 seoTitle: "Examen Matemáticas 3º ESO: modelo resuelto"
 date: 2026-10-20
@@ -12645,7 +14113,7 @@ Un examen global no se prepara repasando temas al azar. Conviene reconocer el ti
 - Marca el primer paso que no sabías iniciar: es el mejor objetivo de repaso.
 
 En el [Campus de Método Nebula](/campus/) los modelos globales se conectan con rutas por tema, ejercicios graduados y corrección de errores para pasar de practicar a mejorar de forma medible.
-`,Pe=`---
+`,Te=`---
 title: Factores de conversión en 3.º ESO: ejercicios resueltos
 seoTitle: "Factores de conversión 3.º ESO: ejercicios resueltos"
 date: 2026-11-05
@@ -12787,7 +14255,7 @@ Las unidades cúbicas requieren especial cuidado porque el factor se eleva al cu
 Los factores de conversión funcionan porque las unidades se comportan como símbolos algebraicos: deben cancelarse hasta que solo quede la unidad buscada. Escribe siempre los pasos, especialmente en áreas, volúmenes y magnitudes compuestas.
 
 Si quieres practicar problemas de Física y Química con unidades, modelos y comprobaciones, consulta las [clases particulares de Física](/clases-particulares/fisica-ingenieria/).
-`,ze=`---
+`,ke=`---
 title: Física · PAU 2022 · Julio · Comunidad Valenciana — examen resuelto
 seoTitle: PAU Física Comunidad Valenciana 2022 · Julio resuelta paso a paso
 date: 2022-06-01
@@ -13021,7 +14489,7 @@ $$\\lambda_0 = \\dfrac{hc}{W} = \\dfrac{6{,}63\\cdot10^{-34}\\cdot3\\cdot10^{8}}
 $$p = m v = 9{,}1\\cdot10^{-31}\\cdot2{,}96\\cdot10^{5} = 2{,}69\\cdot10^{-25}\\ \\text{kg·m/s}$$
 Longitud de onda de De Broglie:
 $$\\lambda_{dB} = \\dfrac{h}{p} = \\dfrac{6{,}63\\cdot10^{-34}}{2{,}69\\cdot10^{-25}} = 2{,}46\\cdot10^{-9}\\ \\text{m} = 2{,}46\\ \\text{nm}$$
-`,Ae=`---
+`,Ne=`---
 title: Física · PAU 2022 · Junio · Comunidad Valenciana — examen resuelto
 seoTitle: PAU Física Comunidad Valenciana 2022 · Junio resuelta paso a paso
 date: 2022-06-01
@@ -13247,7 +14715,7 @@ $$E_0=m_0c^{2}=5{,}52\\cdot10^{-27}\\cdot(3\\cdot10^{8})^{2}=4{,}97\\cdot10^{-10
 **Sistema del laboratorio** (en movimiento, $\\gamma=1{,}528$):
 $$E=\\gamma E_0=1{,}528\\cdot3105=4744\\ \\text{MeV}\\qquad E_c=(\\gamma-1)E_0=1639\\ \\text{MeV}$$
 **Sistema propio** (en reposo, $\\gamma=1$): $E_c=0$ y $E=E_0=3105\\ \\text{MeV}$.
-`,Le=`---
+`,Fe=`---
 title: Física · PAU 2022 · Madrid — examen resuelto
 seoTitle: PAU Física Madrid 2022 resuelta paso a paso
 date: 2022-06-01
@@ -13504,7 +14972,7 @@ $$E_c=\\dfrac{3{,}98\\cdot10^{-14}}{1{,}6\\cdot10^{-19}}=2{,}49\\cdot10^{5}\\ \\
 **(b)** De la energía cinética relativista $E_c=(\\gamma-1)m_e c^2$, con $m_e c^2=8{,}19\\cdot10^{-14}\\ \\text{J}$, se obtiene $\\gamma=1+\\dfrac{E_c}{m_e c^2}=1{,}486$:
 
 $$v=c\\sqrt{1-\\dfrac{1}{\\gamma^2}}=c\\sqrt{1-\\dfrac{1}{1{,}486^2}}=0{,}740\\,c=2{,}22\\cdot10^{8}\\ \\text{m/s}$$
-`,we=`---
+`,Ve=`---
 title: Física · PAU 2023 · Cantabria — examen resuelto
 seoTitle: PAU Física Cantabria 2023 resuelta paso a paso
 date: 2023-06-01
@@ -13813,7 +15281,7 @@ $$N=10^{16}\\,e^{-5{,}01\\cdot10^{-3}\\cdot365}=10^{16}\\,e^{-1{,}83}=1{,}61\\cd
 La actividad es $A=\\lambda N$ (con $\\lambda$ en $\\text{s}^{-1}$):
 
 $$A=5{,}80\\cdot10^{-8}\\cdot1{,}61\\cdot10^{15}=9{,}3\\cdot10^{7}\\ \\text{Bq}$$
-`,He=`---
+`,Ge=`---
 title: Física · PAU 2023 · Serie alternativa · Madrid — examen resuelto
 seoTitle: PAU Física Madrid 2023 · Serie alternativa resuelta paso a paso
 date: 2023-06-01
@@ -14067,7 +15535,7 @@ Número máximo de núcleos:
 $$N_{\\text{lim}} = \\dfrac{A_{\\text{lim}}}{\\lambda} = \\dfrac{6000}{2{,}1\\cdot10^{-6}} = 2{,}86\\cdot10^{9}\\ \\text{núcleos}.$$
 Masa máxima:
 $$m_{\\text{lim}} = \\dfrac{M_{\\text{Rn}}\\,N_{\\text{lim}}}{N_A} = \\dfrac{222\\cdot 2{,}86\\cdot10^{9}}{6{,}02\\cdot10^{23}} \\approx 1{,}05\\cdot10^{-12}\\ \\text{g}.$$
-`,Me=`---
+`,Qe=`---
 title: Física · PAU 2023 · Madrid — examen resuelto
 seoTitle: PAU Física Madrid 2023 resuelta paso a paso
 date: 2023-06-01
@@ -14308,7 +15776,7 @@ $$\\dfrac{hc}{\\lambda_1} - \\dfrac{hc}{\\lambda_2} = e(V_1 - V_2)$$
 $$h = \\dfrac{e(V_1 - V_2)}{c\\left(\\dfrac{1}{\\lambda_1} - \\dfrac{1}{\\lambda_2}\\right)} = \\dfrac{1{,}6\\cdot10^{-19}(2{,}5-1{,}5)}{3\\cdot10^{8}\\left(\\dfrac{1}{379\\cdot10^{-9}}-\\dfrac{1}{544\\cdot10^{-9}}\\right)} = 6{,}66\\cdot10^{-34}\\ \\text{J·s}$$
 
 **(b)** El potencial de frenado depende solo de la frecuencia de la luz y del trabajo de extracción, no de la intensidad del haz; por tanto sigue siendo $V = 2{,}5\\ \\text{V}$. En cambio, el número de fotoelectrones (y la corriente máxima) es proporcional a la intensidad: al reducirla a la mitad, la corriente máxima pasa a $5\\ \\text{pA}$.
-`,De=`---
+`,Ke=`---
 title: Física · PAU 2024 · Modelo A · Andalucía — examen resuelto
 seoTitle: PAU Física Andalucía 2024 · Modelo A resuelta paso a paso
 date: 2024-06-01
@@ -14506,7 +15974,7 @@ ii) Mismo momento $p=m_p v_p=6{,}35\\cdot10^{-24}\\ \\text{kg·m·s}^{-1}$. Para
 $$E_c=\\dfrac{p^2}{2m_e}=\\dfrac{(6{,}35\\cdot10^{-24})^2}{2\\cdot9{,}1\\cdot10^{-31}}=2{,}21\\cdot10^{-17}\\ \\text{J}$$
 
 iii) $v_e=\\dfrac{p}{m_e}=\\dfrac{6{,}35\\cdot10^{-24}}{9{,}1\\cdot10^{-31}}=6{,}97\\cdot10^{6}\\ \\text{m·s}^{-1}$.
-`,Re=`---
+`,We=`---
 title: Física · PAU 2024 · Modelo B · Andalucía — examen resuelto
 seoTitle: PAU Física Andalucía 2024 · Modelo B resuelta paso a paso
 date: 2024-06-01
@@ -14701,7 +16169,7 @@ $$E_e = 0{,}007188\\cdot1{,}66\\cdot10^{-27}\\cdot(3\\cdot10^{8})^2 = 1{,}07\\cd
 Por nucleón: $\\dfrac{E_e}{3} = 3{,}58\\cdot10^{-13}\\ \\text{J} \\approx 2{,}23\\ \\text{MeV/nucleón}$.
 
 **(b)(ii)** Con los datos del enunciado, $^{3}_{1}\\text{H}$ tiene mayor energía de enlace por nucleón ($2{,}66$ frente a $2{,}23\\ \\text{MeV}$), luego resulta el más estable según este cálculo.
-`,Be=`---
+`,Je=`---
 title: Física · PAU 2024 · Cantabria — examen resuelto
 seoTitle: PAU Física Cantabria 2024 resuelta paso a paso
 date: 2024-06-01
@@ -15010,7 +16478,7 @@ Como $A=\\lambda N$, el cociente $A/A_0=N/N_0=e^{-\\lambda t}=0{,}6$.
 **(c)** Átomos restantes: $N=0{,}6\\,N_0=6\\cdot10^{19}$. Actividad:
 
 $$A=\\lambda N=3{,}94\\cdot10^{-8}\\ \\text{s}^{-1}\\cdot6\\cdot10^{19}=2{,}36\\cdot10^{12}\\ \\text{Bq}$$
-`,Oe=`---
+`,Xe=`---
 title: Física · PAU 2024 · Murcia — examen resuelto
 seoTitle: PAU Física Murcia 2024 resuelta paso a paso
 date: 2024-06-01
@@ -15299,7 +16767,7 @@ $$\\Delta m=M(\\text{Ra})-M(\\text{Rn})-M(\\text{He})=223{,}0185-219{,}0095-4{,}
 Energía liberada $Q=\\Delta m\\,c^2$:
 
 $$Q=6{,}4\\cdot10^{-3}\\cdot1{,}66\\cdot10^{-27}\\cdot(3\\cdot10^{8})^2=9{,}56\\cdot10^{-13}\\ \\text{J}$$
-`,Ue=`---
+`,Ze=`---
 title: Física · PAU 2025 · Extraordinaria · Andalucía — examen resuelto
 seoTitle: PAU Física Andalucía 2025 · Extraordinaria resuelta paso a paso
 date: 2025-06-01
@@ -15571,7 +17039,7 @@ $$A=\\lambda N=9{,}08\\cdot10^{-13}\\cdot2{,}52\\cdot10^{18}=2{,}29\\cdot10^{6}\
 **(iii) Tiempo para el $25\\%$.**
 $N=0{,}25\\,N_0=\\left(\\tfrac12\\right)^2 N_0$ corresponde a **dos periodos**:
 $$t=2\\,T_{1/2}=2\\cdot24200=48400\\ \\text{años}$$
-`,Ie=`---
+`,Ye=`---
 title: Física · PAU 2025 · Serie alternativa · Madrid — examen resuelto
 seoTitle: PAU Física Madrid 2025 · Serie alternativa resuelta paso a paso
 date: 2025-06-01
@@ -15772,7 +17240,7 @@ $$t = \\dfrac{d_{AB}}{v_{vidrio}} = \\dfrac{3{,}63\\cdot10^{-2}}{\\,c/1{,}55\\,}
 **(c) Ángulo mínimo para reflexión total hacia el aire.**
 En vidrio-aire el ángulo límite cumple $n_{vidrio}\\sin\\beta_L = 1$. Para que el rayo llegue al vidrio con ese $\\beta_L$, por Snell en agua-vidrio $n_{agua}\\sin\\beta_{min}=n_{vidrio}\\sin\\beta_L = 1$:
 $$\\sin\\beta_{min} = \\dfrac{1}{n_{agua}} = \\dfrac{1}{1{,}33}\\ \\Rightarrow\\ \\beta_{min} = 48{,}8^\\circ$$
-`,Te=`---
+`,ea=`---
 title: Física · PAU 2025 · Madrid — examen resuelto
 seoTitle: PAU Física Madrid 2025 resuelta paso a paso
 date: 2025-06-01
@@ -15959,7 +17427,7 @@ $$A = \\lambda N_{\\text{Al}} = 3{,}05\\cdot10^{-14}\\cdot 8{,}3\\cdot10^{19} = 
 $$\\dfrac{N_0}{N(t)} = \\dfrac{0{,}1\\%}{0{,}08\\%} = 1{,}25.$$
 De $N(t) = N_0\\,e^{-t/\\tau}$:
 $$t = \\tau\\,\\ln\\!\\dfrac{N_0}{N(t)} = 3{,}27\\cdot10^{13}\\cdot\\ln(1{,}25) = 7{,}31\\cdot10^{12}\\ \\text{s} \\approx 0{,}232\\ \\text{millones de años}.$$
-`,ke=`---
+`,aa=`---
 title: Física · PAU 2026 · Andalucía — examen resuelto
 seoTitle: PAU Física Andalucía 2026 resuelta paso a paso
 date: 2026-06-01
@@ -16233,7 +17701,7 @@ $$E_c = e\\,\\Delta V = 1{,}6\\cdot10^{-19}\\cdot0{,}075 = 1{,}2\\cdot10^{-20}\\
 **(b)** Con $E_c=\\dfrac{p^2}{2m}$, el momento es $p=\\sqrt{2mE_c}$ y la longitud de onda $\\lambda=\\dfrac{h}{\\sqrt{2mE_c}}$. Como $E_c$ es igual, $\\lambda\\propto\\dfrac{1}{\\sqrt{m}}$; la partícula más ligera (electrón) tiene mayor $\\lambda$:
 $$\\lambda_e = \\dfrac{6{,}63\\cdot10^{-34}}{\\sqrt{2\\cdot9{,}1\\cdot10^{-31}\\cdot1{,}2\\cdot10^{-20}}} = 4{,}49\\cdot10^{-9}\\ \\text{m} = 4{,}49\\ \\text{nm}$$
 $$\\lambda_p = \\dfrac{6{,}63\\cdot10^{-34}}{\\sqrt{2\\cdot1{,}67\\cdot10^{-27}\\cdot1{,}2\\cdot10^{-20}}} = 1{,}05\\cdot10^{-10}\\ \\text{m} = 0{,}105\\ \\text{nm}$$
-`,Ne=`---
+`,na=`---
 title: Física · PAU 2026 · Cantabria — examen resuelto
 seoTitle: PAU Física Cantabria 2026 resuelta paso a paso
 date: 2026-06-01
@@ -16408,7 +17876,7 @@ $$T_{1/2}=\\dfrac{\\ln 2}{\\lambda}=\\dfrac{0{,}693}{4{,}0\\cdot10^{-8}}=1{,}73\
 
 **(c)** La actividad inicial es $A_0=\\lambda N_0=4{,}0\\cdot10^{-8}\\cdot10^{21}=4{,}0\\cdot10^{13}\\ \\text{Bq}$. Como $A=A_0 e^{-\\lambda t}$:
 $$t=\\dfrac{1}{\\lambda}\\ln\\dfrac{A_0}{A}=\\dfrac{1}{4{,}0\\cdot10^{-8}}\\ln\\dfrac{4{,}0\\cdot10^{13}}{10^{6}}=4{,}4\\cdot10^{8}\\ \\text{s}\\approx 13{,}9\\ \\text{años}$$
-`,Fe=`---
+`,ia=`---
 title: Física · PAU 2026 · Madrid — examen resuelto
 seoTitle: PAU Física Madrid 2026 resuelta paso a paso
 date: 2026-06-01
@@ -16590,7 +18058,7 @@ $$m_0 = \\dfrac{N_0\\,M}{N_A} = \\dfrac{7{,}00\\cdot10^{15}\\cdot130{,}9}{6{,}02
 **(c) Tiempo para el $20\\%$.**
 $A = A_0 e^{-\\lambda t}$ con $A=0{,}2\\,A_0$:
 $$t = -\\dfrac{\\ln 0{,}2}{\\lambda} = \\dfrac{1{,}609}{1{,}00\\cdot10^{-6}} = 1{,}61\\cdot10^{6}\\ \\text{s} = 18{,}6\\ \\text{días}$$
-`,Ve=`---
+`,oa=`---
 title: Física y Química: cómo plantear problemas antes de calcular
 date: 2026-05-23
 updated: 2026-05-23
@@ -16660,7 +18128,7 @@ Parece lento al principio, pero acelera mucho cuando el examen mezcla temas. El 
 Para aplicar este método con contenidos de ESO, puedes practicar con las guías de [MRU](/blog/mru-eso-movimiento-rectilineo-uniforme-ejercicios/), [MRUA](/blog/mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios/) y [gravitación](/blog/gravitacion-eso-ley-universal-peso-ejercicios/).
 
 Si necesitas apoyo en problemas técnicos, revisa [Física para Bachillerato e Ingeniería](/clases-particulares/fisica-ingenieria/), [Química](/clases-particulares/quimica/) o [contacta](/contacto/) para organizar un plan.
-`,Ge=`---
+`,ra=`---
 title: "Fracciones algebraicas en 4º ESO: simplificar y operar con ejemplos"
 seoTitle: "Fracciones algebraicas 4º ESO: ejercicios resueltos"
 date: 2026-10-31
@@ -16757,7 +18225,7 @@ Al dividir, multiplica por la inversa de la segunda fracción.
 4. \\(x\\neq5,-5\\).
 
 En el [Campus de Método Nebula](/campus/) las fracciones algebraicas se conectan con factorización, ecuaciones y funciones mediante ejercicios graduados para que cada simplificación se pueda justificar.
-`,Qe=`---
+`,sa=`---
 title: "Funciones cuadráticas y parábolas en 4 ESO: ejercicios resueltos"
 seoTitle: "Funciones cuadráticas 4 ESO: parábolas y ejercicios resueltos"
 date: "2026-11-07"
@@ -16863,7 +18331,7 @@ Una tabla de valores puede ayudar, pero no sustituye el análisis. Si se calcula
 - Ignorar que la escala de los ejes puede deformar visualmente la curva.
 
 El [Campus de Método Nebula](/campus/) conecta funciones lineales, parábolas, ecuaciones y gráficas con ejemplos explicados y ejercicios graduados. El objetivo es que el alumno pueda pasar de una expresión a una representación razonada, no que memorice un dibujo.
-`,Ke=`---
+`,ta=`---
 title: "Funciones lineales y afines de 3º ESO: gráficas y ejercicios"
 seoTitle: "Funciones lineales y afines 3º ESO: ejercicios"
 date: 2026-11-03
@@ -16967,7 +18435,151 @@ La cuota fija es la ordenada y el precio por contenido es la pendiente. Con \\(5
 4. El corte es \\((3,0)\\).
 
 En el [Campus de Método Nebula](/campus/) las funciones se conectan con tablas, gráficas, ecuaciones y problemas contextualizados. Así puedes practicar cada representación antes de ejercicios de examen más largos.
-`,We=`---
+`,ca=`---
+title: "GCSE Biology Enzymes: Required Practical, Graphs and Exam Questions"
+seoTitle: "GCSE Biology Enzymes: Required Practical and Exam Questions"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "GCSE Biology enzymes explained through the required practical: variables, graphs, temperature, pH, denaturation and exam-question method."
+tag: "GCSE Biology"
+category: "Exámenes internacionales"
+relatedService: "/clases-particulares/gcse-ib/"
+relatedPosts: "gcse-physics-thermal-heating-curves-en,gcse-chemistry-rates-collision-theory-en,gcse-mock-exams-six-week-revision-plan-en"
+image: "/favicon.svg"
+language: "en"
+---
+
+Enzyme questions in GCSE Biology test more than a definition. You may need to explain a graph, plan a required practical, identify variables and use particle-level reasoning without turning the answer into a list of facts.
+
+> **Direct answer.** Enzymes are biological catalysts with an active site. Temperature and pH affect the rate because they change collisions and, at extreme values, can alter the active site's shape.
+
+## What an enzyme does
+
+An enzyme has an active site with a shape that allows a specific substrate to bind. The enzyme-substrate complex forms, a reaction happens, and the products leave. The enzyme itself can be used again.
+
+The useful exam language is specific: say that the active site's shape is complementary to the substrate. Do not say an enzyme works on every substance.
+
+## Temperature: explain the whole graph
+
+At low temperatures, particles have less kinetic energy, so successful collisions happen less often. As temperature rises, the rate increases until the optimum.
+
+Above the optimum, bonds in the enzyme can be disrupted. The active site changes shape, the substrate no longer fits as effectively and the enzyme is denatured. A high-temperature fall in rate is not explained simply by saying that particles slow down.
+
+## pH and the active site
+
+Each enzyme has an optimum pH. Very acidic or alkaline conditions can disturb bonds that maintain the active site's shape. In a graph, a low rate at both extremes does not mean pH has stopped all collisions; it means the enzyme is no longer in its most effective structure.
+
+## Required practical: planning a fair test
+
+A common practical investigates how pH affects amylase breaking down starch. Iodine solution turns blue-black if starch is present. The endpoint is when the iodine no longer turns blue-black.
+
+A clear method changes one independent variable, such as pH, and controls the others:
+
+| Variable type | Example |
+| --- | --- |
+| Independent | pH of the buffer |
+| Dependent | Time until starch is no longer detected |
+| Control | Temperature, volumes, amylase concentration and mixing method |
+
+Use water baths to keep temperature constant. Repeat each pH value and calculate a mean to reduce the effect of random variation.
+
+## Converting time into rate
+
+If equal amounts are used, a simple relative rate can be calculated as:
+
+$$
+\\text{rate}=\\frac{1}{\\text{time}}.
+$$
+
+This matters because a smaller time means a larger rate. Plotting time directly can make a graph look inverted; always label axes and explain which quantity you have graphed.
+
+## Evaluation points that earn marks
+
+- Use a range of pH values with equal intervals around the expected optimum.
+- Repeat measurements and identify anomalies using evidence, not preference.
+- Use apparatus with an appropriate resolution for volume and time.
+- Keep temperature stable with a water bath.
+- Avoid claiming that repeats remove all error; they improve reliability.
+
+## Common GCSE Biology mistakes
+
+- Writing that the enzyme is used up in the reaction.
+- Confusing denaturation with the enzyme being killed.
+- Naming a control variable without saying how it is controlled.
+- Treating rate and time as the same quantity.
+- Explaining the optimum only with «more collisions» and ignoring active-site shape.
+
+Methods, graphs and explanations improve fastest when you practise the wording expected by mark schemes. Use [GCSE tutoring and Campus support](/clases-particulares/gcse-ib/) for targeted Biology, Maths or Science preparation, and continue with the [GCSE six-week mock exam plan](/blog/gcse-mock-exams-six-week-revision-plan-en/).
+`,la=`---
+title: "GCSE Biology Osmosis Required Practical: Potato Cylinders, Graphs and Evaluation"
+seoTitle: "GCSE Biology Osmosis Required Practical: Potato Cylinders"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "GCSE Biology osmosis required practical explained: potato cylinders, concentration, percentage change in mass, graphs, variables and evaluation."
+tag: "GCSE Biology"
+category: "Exámenes internacionales"
+relatedService: "/clases-particulares/gcse-ib/"
+relatedPosts: "gcse-biology-enzymes-required-practical-en,gcse-physics-thermal-heating-curves-en,gcse-mock-exams-six-week-revision-plan-en"
+image: "/favicon.svg"
+language: "en"
+---
+
+The potato-cylinder osmosis practical is easy to perform badly if you focus only on the final graph. GCSE exam questions often ask why mass changed, why percentage change is better than raw mass, and how the method becomes a fair test.
+
+> **Direct answer.** Water moves by osmosis through a partially permeable membrane from a more dilute solution to a more concentrated solution. In potato cylinders, measure the percentage change in mass after placing equal cylinders in different sugar or salt concentrations.
+
+## The core mechanism
+
+Potato cells contain a cell membrane that is partially permeable. If the surrounding solution has a higher water potential than the cell sap, water enters the cells and mass increases. If the solution is more concentrated, water leaves the cells and mass decreases.
+
+Avoid saying that solute moves by osmosis. Osmosis is the net movement of water molecules.
+
+## A practical method that answers the question
+
+1. Use a cork borer to cut potato cylinders of equal diameter.
+2. Trim them to the same length and blot them consistently before weighing.
+3. Record their initial masses.
+4. Put cylinders into a range of known solution concentrations for the same time.
+5. Remove, blot in the same way and record final masses.
+6. Repeat each concentration and calculate a mean.
+
+The independent variable is solution concentration. The dependent variable is percentage change in mass. Controls include potato source, cylinder size, volume of solution, temperature, immersion time and blotting method.
+
+## Why calculate percentage change?
+
+Cylinders do not always start at exactly the same mass. Percentage change makes outcomes comparable:
+
+$$
+\\text{percentage change}=
+\\frac{\\text{final mass}-\\text{initial mass}}{\\text{initial mass}}\\times100.
+$$
+
+A cylinder rising from 2.0 g to 2.2 g and one rising from 4.0 g to 4.4 g have the same 10% increase, even though their raw changes differ.
+
+## Reading the graph
+
+Plot concentration on the x-axis and mean percentage change in mass on the y-axis. The concentration where the line crosses zero is the approximate isotonic point: there is no net movement of water because the solution and cell sap have similar water potential.
+
+Do not describe this as «no osmosis». Water still moves both ways; the net change is zero.
+
+## Evaluation that is specific
+
+- Use the same potato or similar tissue because different potatoes can have different solute concentrations.
+- Use more concentration values near the zero-crossing to estimate the isotonic point more precisely.
+- Blot every cylinder with the same pressure and time; surface water changes the measured mass.
+- Use repeats, calculate a mean and identify anomalies with evidence.
+- Keep the volume of solution large enough that concentration does not change greatly.
+
+## Common mark-losing statements
+
+- «Water moves from high concentration to low concentration» without saying what is concentrated: water or solute.
+- Calling the cell wall partially permeable instead of the cell membrane.
+- Giving only one control variable without explaining how it is controlled.
+- Using raw mass change where cylinders started with different masses.
+- Saying zero change means no molecules move.
+
+For another GCSE Biology required-practical pattern, read [enzymes: required practical and exam questions](/blog/gcse-biology-enzymes-required-practical-en/). Targeted revision and practice are available through [GCSE tutoring and Campus support](/clases-particulares/gcse-ib/).
+`,da=`---
 title: "GCSE Chemistry: acids, bases and salts without guessing equations"
 seoTitle: "GCSE Chemistry: acids, bases and salts step by step"
 date: "2026-10-24"
@@ -17086,7 +18698,7 @@ The titre is final reading minus initial reading. Repeating a method without con
 - Using $\\mathrm{cm^3}$ directly in $n=cV$.
 
 Método Nebula's virtual campus links particles, chemical amounts, acids, salts and experimental methods through graded GCSE questions. The contact button opens a structured practice route.
-`,Je=`---
+`,ua=`---
 title: "Química GCSE: ácidos, bases y sales con un método que evita ecuaciones al azar"
 seoTitle: "Química GCSE: ácidos, bases y sales paso a paso"
 date: "2026-10-24"
@@ -17205,7 +18817,7 @@ El volumen gastado es lectura final menos lectura inicial. Repetir sin controlar
 - Trabajar con $\\mathrm{cm^3}$ en $n=cV$.
 
 El campus virtual de Método Nebula reúne estructura de la materia, cantidades químicas, ácidos, sales y métodos experimentales con ejercicios y preguntas GCSE. El botón de contacto permite convertir estos patrones en una ruta de práctica.
-`,Xe=`---
+`,ma=`---
 title: "GCSE Chemistry: understand bonding and explain any property"
 date: "2026-09-17"
 updated: "2026-10-28"
@@ -17290,7 +18902,7 @@ The comparison works because it applies the same reasoning chain to both materia
 Check every answer for particles, force, structure and property. If one is absent, the explanation can still be improved.
 
 Método Nebula's virtual campus develops atoms, elements and bonding through visual theory, examples, exercises, multiple-choice questions and extended responses. If you want to move from memorising definitions to building answers that earn marks, the contact button opens a level diagnosis and a structured study route.
-`,Ze=`---
+`,pa=`---
 title: "Química GCSE: entiende los enlaces y explica cualquier propiedad"
 date: "2026-09-17"
 updated: "2026-10-28"
@@ -17375,7 +18987,7 @@ La comparación funciona porque usa la misma estructura de razonamiento en ambos
 Corrige buscando los cuatro eslabones: partículas, fuerza, estructura y propiedad. Si uno no aparece, la respuesta aún puede mejorar.
 
 El campus virtual de Método Nebula desarrolla átomos, elementos y enlaces con teoría visual, ejemplos, ejercicios, preguntas de opción múltiple y preguntas de respuesta extendida. Si quieres pasar de memorizar definiciones a construir explicaciones que puntúan, el botón de contacto abre un diagnóstico del nivel y una ruta de trabajo.
-`,Ye=`---
+`,$a=`---
 title: "GCSE Chemistry Chemical Analysis: 6 Worked Exam Questions"
 seoTitle: "GCSE Chemical Analysis: 6 Worked Questions"
 date: "2026-10-26"
@@ -17478,7 +19090,7 @@ Nitric acid removes interfering ions without adding a halide. Hydrochloric acid 
 - Using hydrochloric acid before a halide test.
 
 The Método Nebula virtual campus connects chemical analysis, bonding, ions and reactions through visual theory, required practicals, graded exercises and worked GCSE questions. Use the contact button to access a bilingual route where each test is learnt as a chain of procedure, evidence and conclusion.
-`,ea=`---
+`,ga=`---
 title: "Química GCSE: análisis químico con 6 ejercicios resueltos"
 seoTitle: "Análisis químico GCSE: 6 ejercicios resueltos"
 date: "2026-10-26"
@@ -17581,7 +19193,7 @@ El ácido nítrico elimina interferencias sin introducir iones haluro. Utilizar 
 - Usar ácido clorhídrico antes de la prueba de haluros.
 
 El campus virtual de Método Nebula conecta análisis químico, enlace, iones y reacciones con teoría visual, prácticas obligatorias, ejercicios graduados y preguntas GCSE resueltas. El botón de contacto permite acceder a una ruta bilingüe donde cada prueba se aprende como una cadena de procedimiento, evidencia y conclusión.
-`,aa=`---
+`,fa=`---
 title: "GCSE Chemistry: electrolysis and electrode products without memorising lists"
 date: "2026-10-07"
 updated: "2026-10-28"
@@ -17692,7 +19304,7 @@ Tests do not replace half-equations. A precise extended answer distinguishes **p
 - Applying inert-electrode rules when an electrode reacts.
 
 Método Nebula's virtual campus develops electrochemistry with particle models, product prediction, half-equations, copper electrodes and fuel cells, supported by exercises and exam questions. The contact button opens a study route designed to reason out each product instead of memorising tables.
-`,na=`---
+`,ba=`---
 title: "Química GCSE: electrólisis y productos de los electrodos sin memorizar listas"
 date: "2026-10-07"
 updated: "2026-10-07"
@@ -17807,7 +19419,7 @@ Estas pruebas no sustituyen a las semiecuaciones. Son evidencias experimentales 
 - Aplicar reglas de electrodos inertes cuando el electrodo participa.
 
 El campus virtual de Método Nebula desarrolla electroquímica con modelos de partículas, predicción de productos, semiecuaciones, electrodos de cobre y pilas de combustible, además de ejercicios y preguntas de examen. El botón de contacto permite solicitar una ruta para razonar cada producto en lugar de memorizar tablas.
-`,oa=`---
+`,xa=`---
 title: "GCSE Energy Changes: Reaction Profiles, Bonds and Calorimetry Explained Precisely"
 seoTitle: "GCSE Energy Changes: Profiles and Calorimetry"
 date: "2026-07-27"
@@ -17897,7 +19509,7 @@ A strong evaluation links each limitation to the direction of its effect instead
 ## Taking chemical energy into the exam
 
 Método Nebula's virtual campus connects bonding, energy profiles, rates and equilibrium through visual theory, graded calculations and worked GCSE questions. The contact button gives access to a bilingual route where explanation, equation and experimental evaluation are practised as one skill.
-`,ia=`---
+`,va=`---
 title: "Cambios energéticos GCSE: perfiles de reacción, enlaces y calorimetría explicados con rigor"
 seoTitle: "Cambios energéticos GCSE: perfiles y calorimetría"
 date: "2026-07-27"
@@ -17987,7 +19599,7 @@ Una buena evaluación conecta cada limitación con la dirección del error, no s
 ## Llevar la energía química al examen
 
 El campus virtual de Método Nebula conecta enlace, perfiles energéticos, velocidad y equilibrio mediante teoría visual, cálculos graduados y preguntas GCSE resueltas. El botón de contacto da acceso a una ruta bilingüe para practicar explicación, ecuación y evaluación experimental como una sola competencia.
-`,ra=`---
+`,ya=`---
 title: "GCSE Chemistry: master equations and moles without the usual mistakes"
 date: "2026-09-12"
 updated: "2026-10-28"
@@ -18096,7 +19708,7 @@ The essential answers are $\\mathrm{2Mg+O_2\\rightarrow2MgO}$; 0.50 mol; the bal
 Método Nebula's virtual campus connects foundations, formulae and amounts, bonding, reactions and exam practice. Layered theory, worked examples, exercises, multiple-choice questions and exam problems make the step from concept to calculation deliberate rather than improvised.
 
 If equations make sense separately but collapse in a longer problem, the contact button opens a review of the current level and a GCSE Chemistry route with a clear goal and deadline.
-`,sa=`---
+`,ha=`---
 title: "Química GCSE: domina ecuaciones y moles con una ruta que evita los errores típicos"
 date: "2026-09-12"
 updated: "2026-10-28"
@@ -18213,7 +19825,7 @@ Las respuestas esenciales son: $\\mathrm{2Mg+O_2\\rightarrow2MgO}$; 0,50 mol; la
 El campus virtual de Método Nebula conecta fundamentos, fórmulas y cantidades, enlaces, reacciones y práctica de examen. Incluye teoría por capas, ejemplos, ejercicios, preguntas de opción múltiple, errores comunes y preguntas de examen para que el salto entre concepto y cálculo no dependa de una hoja suelta.
 
 Si las ecuaciones “se entienden” por separado pero se desordenan en un problema largo, el botón de contacto sirve para plantear el caso, revisar el nivel y construir una ruta de Química GCSE con un objetivo y una fecha claros.
-`,ta=`---
+`,qa=`---
 title: "GCSE Chemistry: the periodic table and Groups 1, 7 and 0 without memorising facts"
 seoTitle: "Periodic Table GCSE: Groups 1, 7 and 0 Trends and Questions"
 date: "2026-08-23"
@@ -18303,7 +19915,7 @@ The prediction follows from position and structure rather than recognising the e
 ## Turning trends into GCSE answers
 
 Método Nebula's virtual campus links atomic structure, bonding, the periodic table and reactions through organised theory, comparisons and GCSE questions. Use the contact button to access a bilingual route with graded exercises and worked exams so trends are reasoned rather than memorised.
-`,ca=`---
+`,_a=`---
 title: "Química GCSE: tabla periódica y grupos 1, 7 y 0 para predecir propiedades sin memorizar datos"
 seoTitle: "Química GCSE: tabla periódica y grupos 1, 7 y 0"
 date: "2026-08-23"
@@ -18393,7 +20005,7 @@ La predicción surge de posición y estructura, no de reconocer el nombre del el
 ## Convertir tendencias en respuestas GCSE
 
 El campus virtual de Método Nebula enlaza estructura atómica, enlace, tabla periódica y reacciones mediante teoría organizada, comparaciones y preguntas GCSE. El botón de contacto permite acceder a una ruta bilingüe con ejercicios graduados y exámenes resueltos, para razonar las tendencias en lugar de memorizar flechas.
-`,la=`---
+`,Ea=`---
 title: "GCSE Chemistry: rates of reaction and collision theory for explaining every graph"
 seoTitle: "GCSE Chemistry: rates and collision theory"
 date: "2026-09-23"
@@ -18486,7 +20098,7 @@ When timing a fixed product amount, $1/t$ can represent relative rate. Explain w
 ## Practising explanations that earn marks
 
 Método Nebula's virtual campus combines particle theory, graphs, practical work and graded GCSE questions. Each factor is trained through a cause–collision–result chain and model answers. Use the contact button to access this work alongside moles, chemical energetics and equilibrium.
-`,da=`---
+`,Ca=`---
 title: "Química GCSE: velocidad de reacción y teoría de colisiones para explicar cualquier gráfica"
 seoTitle: "Química GCSE: velocidad de reacción y colisiones"
 date: "2026-09-23"
@@ -18579,7 +20191,78 @@ Si se utiliza tiempo para alcanzar una cantidad fija, una medida sencilla de vel
 ## Practicar explicaciones que sí puntúan
 
 El campus virtual de Método Nebula combina teoría de partículas, gráficas, prácticas y preguntas GCSE graduadas. Cada factor se trabaja con la cadena causa–colisión–resultado y con modelos de respuesta. Utiliza el botón de contacto si quieres acceder a este entrenamiento junto con moles, energía química y equilibrio.
-`,ua=`---
+`,ja=`---
+title: "GCSE and IB tutor in Spain: seven questions to choose the right online support"
+seoTitle: "GCSE and IB Tutor in Spain: Questions for Parents"
+date: "2026-11-17"
+updated: "2026-11-17"
+description: "How families in Spain can choose online GCSE, IGCSE or IB support for Maths, Physics and Chemistry: programme fit, evidence, language and study structure."
+tag: "GCSE e IB"
+category: "Exámenes internacionales"
+relatedService: "/clases-particulares/gcse-ib/"
+relatedPosts: "gcse-tutor-metodo-nebula-campus-en,ib-tutor-metodo-nebula-campus-en,gcse-revision-resources-maths-physics-chemistry-en"
+image: "/favicon.svg"
+language: "en"
+---
+
+Finding GCSE or IB support in Spain can feel confusing because the label alone says very little. “Maths tutor” may mean a lesson that repeats classroom notes, while a useful plan identifies the exact course, assessment conditions and evidence of what is currently blocking the student. The same distinction matters whether the help is online or local.
+
+> **Direct answer.** Choose support that starts from the student's actual programme, level, assessment date and recent work. Ask how the tutor will turn a marked question or mock into a specific next task, and how the student will practise independently between sessions.
+
+## 1. Does the plan identify the exact course?
+
+For GCSE or IGCSE, ask for the subject, tier where relevant and exam board. For IB Mathematics, ask whether the student is taking AA or AI and SL or HL. For IB Physics and Chemistry, record the course level, current unit and the form of assessment causing difficulty.
+
+A tutor does not need to promise that every student follows the same route. The better sign is a willingness to check the specification, school materials and recent questions before proposing one.
+
+## 2. What evidence will shape the first lesson?
+
+A useful diagnostic can begin with one attempted question, a recent marked homework task or a mock paper. A score alone is not enough. The tutor should be able to separate a conceptual gap from a calculation slip, a timing problem or an unclear written explanation.
+
+For example, an incorrect Physics answer may originate in the diagram, the model, the unit conversion or the calculation. Giving another formula sheet will not repair all four possibilities.
+
+## 3. How will exam technique be taught?
+
+Ask how the student will move from topic exercises to unfamiliar questions. Strong support includes timed work at the right stage, feedback against the available markscheme or rubric, and a method for revisiting errors later. It does not mean completing full papers every week without analysing why marks were lost.
+
+For GCSE, the tier and question wording should guide practice. For IB, the written method, interpretation and use of technology need to match the course rather than being treated as optional extras.
+
+## 4. Is there a study route between lessons?
+
+Students often understand an example during a lesson but lose the process by the next week. Ask what happens after the call. A good answer names the next concept, a worked example, independent questions and a way to check the result.
+
+The [Método Nebula Campus](/campus/gcse-ib/) is designed for that bridge: original theory, visible worked reasoning, graded practice and exam-style application. The purpose is not to fill every evening with worksheets; it is to make the next action clear.
+
+## 5. Can the explanation work in English and Spanish?
+
+For international-school students in Spain, language can be a real obstacle even when the academic idea is understood. Bilingual explanation can help unpack vocabulary or a difficult model. The final practice, however, should still use the language, notation and command terms required by the course.
+
+Ask whether the tutor can distinguish between explaining a concept in a familiar language and training a response in the assessment language. They are related but not identical tasks.
+
+## 6. Are the limits of support clear?
+
+Good academic support develops the student's own reasoning. It can explain techniques, review a plan and give feedback on the student's work. It should not complete assessed coursework, write an Internal Assessment or promise a grade without evidence about the starting point and available study time.
+
+Clear limits protect both the student and the value of the work they submit.
+
+## 7. What should a family send before contacting a tutor?
+
+Prepare a short message with:
+
+- subject and programme (GCSE, IGCSE or IB);
+- level, tier and exam board where known;
+- next mock, coursework deadline or final-exam date;
+- one recent question, marked task or mock result; and
+- the aspect that currently feels hardest.
+
+This replaces a vague request for “extra help” with enough information to discuss an appropriate route.
+
+## Turning the answers into a practical plan
+
+[Método Nebula's GCSE, IGCSE and IB tutoring](/clases-particulares/gcse-ib/) combines an individual diagnosis with a Campus route for Maths, Physics and Chemistry. The first step is always to confirm the student's actual course and evidence, then decide whether the next priority is content, method, exam communication or practice under time.
+
+If you are preparing GCSE specifically, the guide to [using past papers and mark schemes](/blog/gcse-past-papers-mark-schemes-method-en/) shows how to turn a result into a focused next step rather than a number with no plan behind it.
+`,Sa=`---
 title: "GCSE Maths: master algebra and graphs by seeing one idea three ways"
 date: "2026-10-14"
 updated: "2026-10-28"
@@ -18660,7 +20343,7 @@ An inequality produces an interval, not only a number. Reverse the sign when mul
 Express one linear relationship as a story, equation, table and graph. Repeat with a quadratic, then solve a problem where two models intersect. This transfer is more valuable than a page of identical expansions.
 
 Método Nebula's virtual campus develops number, algebra and graphs, coordinate geometry and functions through theory, examples, practice and exam questions. The contact button can turn scattered errors into a focused Foundation or Higher route.
-`,ma=`---
+`,Aa=`---
 title: "Matemáticas GCSE: domina álgebra y gráficas viendo una idea de tres formas"
 date: "2026-10-14"
 updated: "2026-10-28"
@@ -18759,7 +20442,7 @@ Resolver una desigualdad produce un intervalo, no solo un número. Si multiplica
 Toma una relación lineal y exprésala como historia, ecuación, tabla y gráfica. Repite con una cuadrática. Después resuelve una pregunta donde dos modelos se intersecten. Esa transferencia prepara mejor que una página de expansiones idénticas.
 
 El campus virtual de Método Nebula desarrolla números, álgebra y gráficas, geometría analítica y funciones con teoría, ejemplos, práctica y preguntas de examen. Si quieres convertir errores dispersos en una ruta de nivel básico o avanzado, utiliza el botón de contacto.
-`,$a=`---
+`,za=`---
 title: "GCSE Circle Theorems: How to Recognise the Diagram and Justify Every Angle"
 seoTitle: "Circle Theorems GCSE: Rules, Proofs and Exam Questions"
 date: "2026-07-25"
@@ -18853,7 +20536,7 @@ A clear proof alternates statement and justification:
 ## Practising recognition and reasoning
 
 Método Nebula's virtual campus connects circle theorems, similarity, trigonometry and coordinate geometry through visual theory and graded GCSE questions. The contact button gives access to a bilingual route with fully worked identification, calculation and proof exercises.
-`,pa=`---
+`,Pa=`---
 title: "Teoremas de la circunferencia GCSE: cómo reconocer la figura y justificar cada ángulo"
 seoTitle: "Teoremas de la circunferencia GCSE: guía y pruebas"
 date: "2026-07-25"
@@ -18947,7 +20630,7 @@ Una prueba clara alterna afirmación y justificación:
 ## Practicar reconocimiento y razonamiento
 
 El campus virtual de Método Nebula conecta teoremas de la circunferencia, semejanza, trigonometría y geometría analítica con teoría visual y preguntas GCSE graduadas. El botón de contacto permite acceder a una ruta bilingüe con ejercicios de identificación, cálculo y prueba completamente resueltos.
-`,ga=`---
+`,La=`---
 title: "GCSE Maths: histograms and cumulative frequency without confusing height and area"
 seoTitle: "Histograms and Cumulative Frequency GCSE: Density and Questions"
 date: "2026-10-15"
@@ -19038,7 +20721,7 @@ A cumulative curve can estimate how many values lie below a point inside a class
 The total bar area must represent the total frequency. The final cumulative value must equal $N$, and $Q_1<\\text{median}<Q_3$ with a positive IQR.
 
 Método Nebula's virtual campus develops statistics through tables, histograms, cumulative frequency, box plots and distribution comparisons. The contact button opens a route that trains calculation and written interpretation together.
-`,fa=`---
+`,wa=`---
 title: "Matemáticas GCSE: histogramas y frecuencia acumulada sin confundir altura y área"
 date: "2026-10-15"
 updated: "2026-10-15"
@@ -19146,7 +20829,7 @@ Cuando se pregunta cuántos datos están por debajo de un valor interior de una 
 La suma de las áreas de las barras debe representar el total. La acumulada final tiene que coincidir con $N$; además, debe cumplirse $Q_1<\\text{mediana}<Q_3$ y el IQR ha de ser positivo.
 
 El campus virtual de Método Nebula desarrolla estadística con tablas, histogramas, frecuencia acumulada, diagramas de caja y comparación de distribuciones mediante ejercicios y preguntas de examen. El botón de contacto permite solicitar una ruta que trabaja conjuntamente el cálculo y la interpretación escrita.
-`,xa=`---
+`,Ha=`---
 title: "GCSE Maths: probability trees and conditional probability without adding the wrong branches"
 seoTitle: "GCSE Maths: probability trees and conditional probability"
 date: "2026-09-16"
@@ -19264,7 +20947,7 @@ A condition cannot be reversed by swapping letters. $P(A\\mid B)$ and $P(B\\mid 
 ## From one tree to complete GCSE preparation
 
 Método Nebula's virtual campus connects probability, statistics and algebra through visual examples, graded practice and exam questions. Trees are trained first as structures and then as conditional calculations. Use the contact button to access a bilingual route with theory, exercises and worked models.
-`,ba=`---
+`,Ma=`---
 title: "Matemáticas GCSE: árboles de probabilidad y probabilidad condicionada sin sumar ramas equivocadas"
 seoTitle: "Matemáticas GCSE: árboles y probabilidad condicionada"
 date: "2026-09-16"
@@ -19382,7 +21065,7 @@ No se invierte una condición intercambiando letras. $P(A\\mid B)$ y $P(B\\mid A
 ## De un árbol a una preparación GCSE completa
 
 El campus virtual de Método Nebula conecta probabilidad, estadística y álgebra con ejemplos visuales, práctica graduada y preguntas de examen. Los árboles se trabajan primero como estructura y después como cálculo condicionado. El botón de contacto permite acceder a una ruta bilingüe con teoría, ejercicios y modelos resueltos.
-`,va=`---
+`,Ra=`---
 title: "GCSE Maths: quadratic equations and completing the square step by step"
 seoTitle: "Quadratic Equations GCSE: Factorising, Formula and Completing Square"
 date: "2026-11-10"
@@ -19454,7 +21137,112 @@ This is especially useful when a question asks whether a line meets a parabola, 
 4. Substitute each solution into the original equation.
 
 For wider algebra practice, see [GCSE algebra and graphs](/blog/gcse-maths-algebra-graphs-revision-en/). If you are preparing for a specific paper, [GCSE and IB support](/clases-particulares/gcse-ib/) can turn the topics and mark scheme into a focused revision plan.
-`,ya=`---
+`,Da=`---
+title: "GCSE Maths Ratio, Proportion and Percentages: Exam Questions Step by Step"
+seoTitle: "GCSE Maths Ratio, Proportion and Percentages: Exam Practice"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "GCSE Maths ratio, proportion and percentage exam questions explained step by step, including reverse percentages, compound change and common mark-losing errors."
+tag: "GCSE Maths"
+category: "Exámenes internacionales"
+relatedService: "/clases-particulares/gcse-ib/"
+relatedPosts: "gcse-maths-algebra-graphs-revision-en,gcse-maths-similarity-area-volume-scale-factors-en,gcse-maths-revision-plan-foundation-higher-en"
+image: "/favicon.svg"
+language: "en"
+---
+
+Ratio, proportion and percentage questions reward structure more than speed. A GCSE exam can hide the same calculation inside a recipe, a scale drawing, a sale price or a population model. The reliable first move is to decide whether the quantities change by a fixed amount, a fixed multiplier or a stated ratio.
+
+> **Direct answer.** Use a multiplier for percentage change, a unitary method or scale factor for direct proportion, and check whether the total number of ratio parts matches the quantity you are splitting.
+
+## Ratio: split the total into parts first
+
+Divide £420 in the ratio $3:4$. The total number of parts is:
+
+$$
+3+4=7.
+$$
+
+One part is $420\\div 7=60$. The two shares are therefore:
+
+$$
+3\\times60=180,\\qquad 4\\times60=240.
+$$
+
+Always add the final shares back together. It catches a surprising number of calculator and transcription mistakes.
+
+## Direct and inverse proportion
+
+When $y$ is directly proportional to $x$:
+
+$$
+y=kx.
+$$
+
+If $y=18$ when $x=6$, then $k=3$, so $y=3x$. A doubling of $x$ doubles $y$.
+
+For inverse proportion:
+
+$$
+y=\\frac{k}{x}.
+$$
+
+If six workers take ten hours at the same rate, twelve workers take five hours. The product of the paired values stays constant; it is not a direct-proportion situation just because both numbers appear in the question.
+
+## Percentage increase and decrease: work with multipliers
+
+A 15% increase means multiply by:
+
+$$
+1+0.15=1.15.
+$$
+
+A 15% decrease means multiply by $0.85$. For compound change, multiply repeatedly. An £800 value that rises by 4% for three years is:
+
+$$
+800\\times1.04^3.
+$$
+
+Do not add $4+4+4$ to the original percentage. Each year's change applies to the value after the previous year.
+
+## Reverse percentages: divide by the multiplier
+
+A coat costs £69 after a 20% reduction. The sale price represents 80% of the original, so:
+
+$$
+\\text{original price}=\\frac{69}{0.80}=86.25.
+$$
+
+Multiplying £69 by $1.20$ would be wrong: it treats the reduced price as though it were the original value.
+
+## Exam-style question: percentage change after a discount
+
+A phone is reduced by 25% and then increased by 25%. Is it back at its original price?
+
+Start with £100. After the reduction:
+
+$$
+100\\times0.75=75.
+$$
+
+After the increase:
+
+$$
+75\\times1.25=93.75.
+$$
+
+The final price is 6.25% below the original. Equal percentage rises and falls do not cancel because they act on different starting values.
+
+## A short checklist before you commit an answer
+
+1. Have you identified the original amount?
+2. Is this a ratio, direct proportion, inverse proportion or percentage multiplier question?
+3. Are the units compatible?
+4. Does an increase give a sensible larger result?
+5. For a reverse percentage, have you divided by the multiplier?
+
+In GCSE Maths, these topics often connect to scale factors, algebra and financial maths. Continue with [similarity and scale factors](/blog/gcse-maths-similarity-area-volume-scale-factors-en/) and use [GCSE tutoring and Campus support](/clases-particulares/gcse-ib/) if you want targeted practice from your exam board and current grade.
+`,Ia=`---
 title: "GCSE Maths Resit: a 14-Day Plan to Reach Grade 4 or 5"
 seoTitle: "GCSE Maths Resit: 14-Day Grade 4–5 Plan"
 date: "2026-10-01"
@@ -19543,7 +21331,7 @@ Review formulas, the error log and two representative questions. Do not attempt 
 - Ask whether the result is sensible in context.
 
 The Método Nebula virtual campus turns this schedule into a personal route: an initial diagnostic, concise theory, graded exercises, worked past papers and an error record. If Grade 4 or 5 is the target, the contact button can be used to build a fourteen-day route from your actual paper rather than a generic topic list.
-`,ha=`---
+`,Oa=`---
 title: "Recuperación de Matemáticas GCSE: un plan de 14 días para alcanzar el Grade 4 o 5"
 seoTitle: "Recuperación GCSE Maths: plan de 14 días"
 date: "2026-10-01"
@@ -19632,7 +21420,7 @@ Revisa fórmulas, tarjetas de errores y dos preguntas representativas. No intent
 - Pregunta si la respuesta tiene sentido en el contexto.
 
 El campus virtual de Método Nebula convierte este plan en una ruta personal: diagnóstico inicial, teoría breve, ejercicios por dificultad, exámenes resueltos y registro de errores. Si necesitas alcanzar el Grade 4 o 5, el botón de contacto permite organizar un itinerario de catorce días alrededor de tus resultados reales, no de una lista genérica de temas.
-`,qa=`---
+`,Ua=`---
 title: "GCSE Maths: an eight-week plan to improve at Foundation or Higher"
 date: "2026-09-10"
 updated: "2026-10-28"
@@ -19726,7 +21514,7 @@ Ask: which topic no longer needs support, which error repeats, which question ca
 ## From the article to a complete route
 
 Método Nebula's virtual campus organises GCSE Mathematics by unit, with theory, worked examples, guided exercises, independent practice, exam questions, tests and error review. The contact button can turn an exam date, current tier and starting point into a realistic calendar.
-`,_a=`---
+`,Ba=`---
 title: "Matemáticas GCSE: el plan de 8 semanas para subir nota en nivel básico o avanzado"
 date: "2026-09-10"
 updated: "2026-10-28"
@@ -19828,12 +21616,12 @@ Cada domingo responde: ¿qué tema ha dejado de necesitar apoyo?, ¿qué error s
 El campus virtual de Método Nebula permite recorrer Matemáticas GCSE por unidades, con teoría, ejemplos trabajados, ejercicios guiados, práctica independiente, preguntas de examen, pruebas y revisión de errores. No sustituye el esfuerzo: evita que ese esfuerzo se disperse.
 
 Si quieres saber por dónde empezar, qué nivel encaja con la situación y cómo convertir la fecha del examen en un calendario real, utiliza el botón de contacto. La primera conversación sirve para diagnosticar, no para vender horas al azar.
-`,Ea=`---
-title: "GCSE Maths: similarity and length, area and volume scale factors without mixing them up"
-seoTitle: "Similarity and Scale Factors GCSE: Length, Area and Volume"
+`,Ta=`---
+title: "GCSE Maths Similarity: length, area and volume scale factors with worked questions"
+seoTitle: "Similarity and Scale Factors GCSE: Worked Questions and Answers"
 date: "2026-08-16"
-updated: "2026-11-09"
-description: "Similarity and scale factors for GCSE: length, area and volume calculations, similar triangles, missing lengths and inverse questions."
+updated: "2026-11-30"
+description: "GCSE Maths similarity and scale factors: worked questions on length, area and volume, similar triangles, missing lengths and inverse problems."
 tag: "GCSE"
 category: "Exámenes internacionales"
 relatedService: "/clases-particulares/gcse-ib/"
@@ -19943,6 +21731,30 @@ $$
 
 If the small container holds 640 mL, the large one holds 1250 mL.
 
+## GCSE worked question: use the area ratio first
+
+Two similar triangles have areas of $18\\ \\mathrm{cm^2}$ and $98\\ \\mathrm{cm^2}$. A side on the smaller triangle measures $9\\ \\mathrm{cm}$. Find the corresponding side on the larger triangle.
+
+The area ratio from small to large is:
+
+$$
+\\frac{98}{18}=\\frac{49}{9}.
+$$
+
+Area uses the square of the length factor, so recover the linear factor before scaling the side:
+
+$$
+k=\\sqrt{\\frac{49}{9}}=\\frac73.
+$$
+
+Therefore the required side is:
+
+$$
+9\\times\\frac73=21\\ \\mathrm{cm}.
+$$
+
+In an exam, show the square root step. Writing $9\\times49/9$ would use an area factor as if it were a length factor and loses the method marks.
+
 ## Common mistakes
 
 - Using the length factor for areas.
@@ -19954,7 +21766,7 @@ If the small container holds 640 mL, the large one holds 1250 mL.
 ## Turning scales into a GCSE method
 
 Método Nebula's virtual campus connects similarity, geometry, trigonometry and mensuration through visual theory, graded exercises and GCSE questions. Use the contact button to access a bilingual route where linear, square and cubic factors are trained with checks and worked models.
-`,Ca=`---
+`,ka=`---
 title: "Matemáticas GCSE: semejanza y factores de escala de longitud, área y volumen sin mezclarlos"
 seoTitle: "Matemáticas GCSE: semejanza y factores de escala"
 date: "2026-08-16"
@@ -20080,7 +21892,7 @@ Si el pequeño contiene 640 mL, el grande contiene 1250 mL.
 ## Convertir escalas en un método GCSE
 
 El campus virtual de Método Nebula conecta semejanza, geometría, trigonometría y medidas mediante teoría visual, ejercicios graduados y preguntas GCSE. El botón de contacto permite acceder a una ruta bilingüe donde los factores lineal, cuadrático y cúbico se entrenan con comprobaciones y modelos resueltos.
-`,ja=`---
+`,Na=`---
 title: "GCSE Maths Simultaneous Equations: 5 Worked Exam Questions"
 seoTitle: "GCSE Simultaneous Equations: 5 Worked Questions"
 date: "2026-10-20"
@@ -20250,7 +22062,7 @@ The two intersections are $(3,5)$ and $(-2,0)$. A linear-quadratic system may ha
 - Checking only one equation.
 
 The Método Nebula virtual campus brings together GCSE algebra, guided examples, graded practice and worked papers. Use the contact button to request a bilingual route that identifies whether the difficulty lies in modelling, elimination or checking and then selects the next practice set.
-`,Sa=`---
+`,Fa=`---
 title: "Matemáticas GCSE: sistemas de ecuaciones con 5 ejercicios resueltos paso a paso"
 seoTitle: "Sistemas de ecuaciones GCSE: 5 ejercicios resueltos"
 date: "2026-10-20"
@@ -20420,7 +22232,7 @@ Hay dos intersecciones: $(3,5)$ y $(-2,0)$. En estos sistemas es frecuente encon
 - Comprobar en una sola ecuación.
 
 El campus virtual de Método Nebula reúne álgebra GCSE, ejemplos guiados, ejercicios graduados y exámenes resueltos. El botón de contacto permite solicitar una ruta bilingüe que detecta si el bloqueo está en el planteamiento, la eliminación o la comprobación y propone la práctica siguiente.
-`,Pa=`---
+`,Va=`---
 title: "GCSE Maths: transformations and vectors without getting lost on the grid"
 seoTitle: "GCSE Maths: transformations and vectors"
 date: "2026-10-19"
@@ -20539,7 +22351,7 @@ In a multi-mark question, write each equality and state the geometric conclusion
 - Describing the image without naming the transformation.
 
 Método Nebula's virtual campus connects geometry, coordinates, transformations and vectors through worked examples and graded GCSE questions. Contact us for a route combining accurate construction with algebraic reasoning.
-`,za=`---
+`,Ga=`---
 title: "Matemáticas GCSE: transformaciones y vectores sin perderte en el plano"
 seoTitle: "Matemáticas GCSE: transformaciones y vectores"
 date: "2026-10-19"
@@ -20658,7 +22470,7 @@ En preguntas de varios puntos, escribe cada igualdad y justifica la conclusión 
 - Describir una figura sin nombrar la transformación.
 
 El campus de Método Nebula reúne geometría, coordenadas, transformaciones y vectores con ejemplos, práctica graduada y preguntas GCSE. Contacta si quieres una ruta que combine dibujo preciso y justificación algebraica.
-`,Aa=`---
+`,Qa=`---
 title: "GCSE Maths: trigonometry and bearings without impossible angles"
 seoTitle: "Bearings and Trigonometry GCSE: Questions, Rules and Methods"
 date: "2026-09-30"
@@ -20753,7 +22565,7 @@ Add or subtract $180^\\circ$ and return to $000^\\circ$–$360^\\circ$. The reve
 Use this chain: north references → clockwise turns → journey triangle → internal angles → trigonometric rule → calculation → geometric check → three-digit bearing. Every step should justify the next.
 
 Método Nebula's virtual campus develops trigonometry, geometry and bearings through visual theory, guided exercises and exam-style questions. The contact button opens a route in which the diagram is a reasoning tool, not decoration.
-`,La=`---
+`,Ka=`---
 title: "Matemáticas GCSE: trigonometría y rumbos con un dibujo que evita ángulos imposibles"
 date: "2026-09-30"
 updated: "2026-09-30"
@@ -20865,7 +22677,7 @@ El rumbo inverso se obtiene sumando o restando $180^\\circ$ y ajustando al inter
 La resolución puede leerse como una cadena: nortes de referencia → giros horarios → triángulo del recorrido → ángulos internos → razón o ley trigonométrica → cálculo → comprobación geométrica → rumbo con tres cifras. Cada eslabón deja visible de dónde procede el siguiente.
 
 El campus virtual de Método Nebula desarrolla trigonometría, geometría y rumbos con teoría visual, ejercicios guiados y preguntas tipo examen. El botón de contacto abre una ruta en la que el dibujo funciona como herramienta de razonamiento y no como boceto decorativo.
-`,wa=`---
+`,Wa=`---
 title: "GCSE Mock Exams: a Six-Week Maths and Science Revision Plan"
 seoTitle: "GCSE Mocks: Six-Week Maths and Science Plan"
 date: "2026-10-04"
@@ -20940,7 +22752,7 @@ During the final 24 hours, review that page, essential equations and two represe
 Four 50-minute sessions can beat one Sunday marathon. A useful structure is 10 minutes of closed-book recall, 30 minutes of problems and 10 minutes of marking. Add one timed session at the weekend.
 
 The Método Nebula virtual campus organises GCSE Maths, Physics and Chemistry into connected routes with visual theory, graded practice, mock papers and fully reasoned solutions. Use the contact button to request a diagnostic and turn these six weeks into a calendar matched to your subjects, tier and mock date.
-`,Ha=`---
+`,Ja=`---
 title: "Simulacros GCSE: plan de seis semanas para preparar Matemáticas y Ciencias"
 seoTitle: "Simulacros GCSE: plan de revisión de 6 semanas"
 date: "2026-10-04"
@@ -21015,7 +22827,7 @@ En las últimas 24 horas revisa esa lista, fórmulas esenciales y dos ejemplos r
 Cuatro sesiones semanales de 50 minutos pueden superar a una maratón dominical. Una estructura útil es: 10 minutos de recuperación sin apuntes, 30 de problemas y 10 de corrección. Añade una sesión cronometrada el fin de semana.
 
 El campus virtual de Método Nebula organiza Matemáticas, Física y Química GCSE en rutas conectadas, con teoría visual, práctica graduada, simulacros y soluciones justificadas. Desde el botón de contacto puedes solicitar un diagnóstico para transformar estas seis semanas en un calendario ajustado a tus asignaturas, nivel y fecha de simulacro.
-`,Ma=`---
+`,Xa=`---
 title: "How to Use GCSE Past Papers and Mark Schemes Without Wasting Them"
 seoTitle: "GCSE Past Papers and Mark Schemes: a Better Method"
 date: "2026-10-07"
@@ -21103,7 +22915,7 @@ Early in revision, topic questions concentrate practice. Nearer the exam, a full
 Every paper should produce three outputs: a score, a short error list and a repair set. If it produces only a grade, it has measured the problem without changing it.
 
 The Método Nebula virtual campus connects GCSE papers to the relevant theory, graded exercises and solutions that explain where each mark comes from. Use the contact button to access a bilingual route in which every paper generates targeted practice, progress tracking and a clear next step.
-`,Da=`---
+`,Za=`---
 title: "Cómo utilizar exámenes anteriores y criterios de corrección GCSE sin desperdiciarlos"
 seoTitle: "Exámenes anteriores GCSE: método de corrección"
 date: "2026-10-07"
@@ -21191,7 +23003,7 @@ Al principio, las preguntas por tema permiten concentrar la práctica. Más cerc
 Cada documento debe producir tres resultados: una puntuación, una lista breve de errores y un conjunto de tareas de reparación. Si solo produce una nota, has medido el problema sin corregirlo.
 
 El campus virtual de Método Nebula integra exámenes GCSE con teoría vinculada, ejercicios graduados y soluciones que explican de dónde sale cada punto. El botón de contacto permite acceder a una ruta bilingüe donde cada examen genera práctica específica, seguimiento y un siguiente paso claro.
-`,Ra=`---
+`,Ya=`---
 title: "GCSE Physics Density, Pressure and Gas Laws: 5 Worked Questions"
 seoTitle: "GCSE Density and Pressure: 5 Worked Questions"
 date: "2026-10-23"
@@ -21312,7 +23124,7 @@ Heating a gas in a rigid container makes the particles move faster. Each collisi
 - Applying $P_1V_1=P_2V_2$ when temperature changes without justification.
 
 The Método Nebula virtual campus connects particles, density, forces, pressure and gas models through visual theory, graded exercises and worked GCSE questions. Use the contact button to request a bilingual route that trains conversions, calculations and particle explanations against exam criteria.
-`,Ba=`---
+`,en=`---
 title: "Física GCSE: densidad, presión y gases con 5 ejercicios resueltos"
 seoTitle: "Densidad y presión GCSE: 5 ejercicios resueltos"
 date: "2026-10-23"
@@ -21433,7 +23245,7 @@ Al calentar un gas en un recipiente rígido, las partículas se mueven más depr
 - Aplicar $P_1V_1=P_2V_2$ si cambia la temperatura sin justificarlo.
 
 El campus virtual de Método Nebula conecta partículas, densidad, fuerzas, presión y modelos de gases con teoría visual, ejercicios graduados y preguntas GCSE resueltas. Desde el botón de contacto puedes solicitar una ruta bilingüe que entrena conversiones, cálculos y explicaciones microscópicas con criterios de examen.
-`,Oa=`---
+`,an=`---
 title: "GCSE Physics: master electricity and circuits without losing formula marks"
 date: "2026-09-15"
 updated: "2026-10-28"
@@ -21522,7 +23334,7 @@ Two identical lamps are in parallel. One breaks and opens its branch. In the ide
 Begin with symbols and units, continue with one-equation problems and finish with multi-step questions combining circuits, power, energy and explanation. Move from topic practice to mixed sets and finally a timed paper.
 
 Método Nebula's virtual campus organises electricity and magnetism through theory, worked examples, exercises and exam questions. The contact button can diagnose whether the block lies in the concept, the circuit or the calculation and turn it into a concrete plan.
-`,Ua=`---
+`,nn=`---
 title: "Física GCSE: domina electricidad y circuitos sin perder puntos por una fórmula"
 date: "2026-09-15"
 updated: "2026-10-28"
@@ -21637,7 +23449,7 @@ Dos lámparas idénticas están en paralelo. Una se rompe y abre su rama. ¿Qué
 Empieza con símbolos y unidades; continúa con problemas de una ecuación; termina con cuestiones de varios pasos que mezclen circuitos, potencia, energía y explicación. Después haz práctica por tema, una mezcla aleatoria y finalmente un examen cronometrado.
 
 El campus virtual de Método Nebula organiza electricidad y magnetismo con teoría, ejemplos trabajados, ejercicios, preguntas de examen y revisión. Si quieres detectar si el bloqueo está en el concepto, el montaje o el cálculo, utiliza el botón de contacto y lo convertimos en un plan concreto.
-`,Ia=`---
+`,on=`---
 title: "GCSE Physics: energy, work and power without confusing joules and watts"
 date: "2026-09-22"
 updated: "2026-10-28"
@@ -21738,7 +23550,7 @@ Do not search for a formula merely because it contains every number. Model the e
 A robust solution exposes **model → equation → substitution with units → result → check**. An efficiency between 0 and 1, power in watts and a closed energy balance provide independent checks.
 
 Método Nebula's virtual campus develops energy, work and power through visual theory, guided examples, exercise banks and exam questions. The contact button opens a route in which formulae form a connected system rather than a list to memorise.
-`,Ta=`---
+`,rn=`---
 title: "Física GCSE: energía, trabajo y potencia sin confundir julios, vatios y eficiencia"
 date: "2026-09-22"
 updated: "2026-09-22"
@@ -21856,7 +23668,7 @@ Buscar una fórmula que contenga todos los números suele ocultar la física. Un
 Una solución sólida deja visible la cadena **modelo → ecuación → sustitución con unidades → resultado → comprobación**. Si la eficiencia queda entre 0 y 1, la potencia tiene unidades de W y el balance de energía cierra, hay tres comprobaciones independientes de que el razonamiento es coherente.
 
 El campus virtual de Método Nebula trabaja energía, trabajo y potencia con teoría visual, ejemplos guiados, bancos de ejercicios y preguntas de examen corregibles paso a paso. Para quienes necesitan que las fórmulas formen un sistema y no una lista para memorizar, el botón de contacto permite solicitar una ruta de estudio.
-`,ka=`---
+`,sn=`---
 title: "GCSE Physics: a five-step method for forces and free-body diagrams"
 date: "2026-09-20"
 updated: "2026-10-28"
@@ -21947,7 +23759,7 @@ At terminal velocity, weight and drag balance: resultant force and acceleration 
 ## From the diagram to complete preparation
 
 Método Nebula's virtual campus organises measurement and motion, forces and pressure, energy and exam practice through theory, diagrams and graduated exercises. If a paper shows that formulae are known but force selection is weak, the contact button opens a focused GCSE Physics route.
-`,Na=`---
+`,tn=`---
 title: "Física GCSE: el método de 5 pasos para dominar fuerzas y diagramas"
 date: "2026-09-20"
 updated: "2026-10-28"
@@ -22065,7 +23877,7 @@ Para la velocidad terminal, el peso y la resistencia del aire se equilibran: la 
 ## Del diagrama a una preparación completa
 
 El campus virtual de Método Nebula organiza medida y movimiento, fuerzas y presión, energía y práctica de examen con teoría, diagramas, ejemplos y ejercicios graduados. Si un examen revela que sabes las fórmulas pero no decides qué fuerzas incluir, el botón de contacto permite convertir ese patrón en una ruta específica de Física GCSE.
-`,Fa=`---
+`,cn=`---
 title: "GCSE Magnetism: How to Understand Motors, Generators and Induction Without Memorising Diagrams"
 seoTitle: "GCSE Magnetism: Motors, Generators and Induction"
 date: "2026-07-30"
@@ -22163,7 +23975,7 @@ Increasing voltage reduces current for the same power and therefore reduces $I^2
 ## Building a connected understanding of magnetism
 
 Método Nebula's virtual campus connects electricity, forces, energy, motors and generators through visual theory, graded exercises and worked GCSE questions. The contact button gives access to a bilingual route where every direction rule is practised alongside its physical explanation and calculation.
-`,Va=`---
+`,ln=`---
 title: "Magnetismo GCSE: cómo entender motores, generadores e inducción sin memorizar dibujos"
 seoTitle: "Magnetismo GCSE: motores, generadores e inducción"
 date: "2026-07-30"
@@ -22261,7 +24073,7 @@ Elevar la tensión reduce la corriente para la misma potencia y disminuye las p�
 ## Preparar magnetismo con continuidad
 
 El campus virtual de Método Nebula conecta electricidad, fuerzas, energía, motores y generadores con teoría visual, ejercicios graduados y preguntas GCSE resueltas. El botón de contacto da acceso a un itinerario bilingüe donde cada regla de dirección se practica junto a su explicación física y su cálculo.
-`,Ga=`---
+`,dn=`---
 title: "GCSE Physics: motion graphs and stopping distance without mixing up gradient and area"
 seoTitle: "GCSE Physics: motion graphs and stopping distance"
 date: "2026-08-29"
@@ -22377,7 +24189,7 @@ The stopping distance is therefore 43.2 m. In the figure, the two contributions 
 ## From one graph to an exam plan
 
 Método Nebula's virtual campus connects motion, forces, energy and road safety through structured theory, conceptual graph work and graded GCSE questions. Use the contact button to access a bilingual route with exercises and model answers so gradient, area and units become one reliable method.
-`,Qa=`---
+`,un=`---
 title: "Física GCSE: gráficas de movimiento y distancia de frenado sin confundir pendiente y área"
 seoTitle: "Física GCSE: gráficas y distancia de frenado"
 date: "2026-08-29"
@@ -22493,7 +24305,7 @@ Por tanto, la distancia de detención es 43.2 m. En la figura, ambos resultados 
 ## Del gráfico a un plan de examen
 
 El campus virtual de Método Nebula conecta movimiento, fuerzas, energía y seguridad vial mediante teoría, gráficas interactivas conceptuales y preguntas GCSE graduadas. El botón de contacto permite acceder a un itinerario bilingüe con ejercicios y modelos de respuesta, para que pendiente, área y unidades se conviertan en un método estable.
-`,Ka=`---
+`,mn=`---
 title: "GCSE Physics: half-life and radioactivity through graphs that explain decay"
 seoTitle: "Half-Life GCSE Physics: Radioactive Decay, Graphs and Questions"
 date: "2026-10-22"
@@ -22586,7 +24398,7 @@ Each measure should be linked to how it reduces dose.
 - Confusing contamination with irradiation.
 
 Método Nebula's virtual campus develops nuclear physics through nuclear structure, radiation, half-life, activity, safety and exam questions. The contact button opens a route connecting calculations, graphs and scientific explanations.
-`,Wa=`---
+`,pn=`---
 title: "Física GCSE: vida media y radiactividad con gráficas que explican el decaimiento"
 date: "2026-10-22"
 updated: "2026-10-22"
@@ -22697,7 +24509,7 @@ Cada medida debe vincularse con cómo reduce la exposición, no recitarse como u
 - Confundir contaminación e irradiación.
 
 El campus virtual de Método Nebula desarrolla física nuclear con estructura del núcleo, radiaciones, vida media, actividad, seguridad y preguntas de examen. El botón de contacto permite solicitar una ruta que conecta cálculos, gráficas y explicaciones científicas.
-`,Ja=`---
+`,$n=`---
 title: "GCSE Physics: stellar life cycles and H–R diagrams without memorising a list"
 seoTitle: "GCSE Physics: stellar life cycles explained"
 date: "2026-09-29"
@@ -22773,7 +24585,7 @@ equal $T$ gives $L\\propto R^2$. A therefore has ten times B's radius. There is 
 ## From one topic to complete preparation
 
 Space physics combines extended explanations, graph reading, scales and energy. Método Nebula's virtual campus organises the theory into a route, adds graded questions and demonstrates how each idea becomes an exam answer. Use the contact button if you want to practise this unit alongside waves, nuclear physics and energy.
-`,Xa=`---
+`,gn=`---
 title: "Física GCSE: ciclo de vida de las estrellas y diagrama H–R sin memorizar una lista"
 seoTitle: "Física GCSE: ciclo de vida de las estrellas"
 date: "2026-09-29"
@@ -22849,7 +24661,7 @@ si $T$ es igual, $L\\propto R^2$. Por tanto, el radio de A es diez veces el de B
 ## Del tema aislado a una preparación completa
 
 Espacio combina explicaciones largas, lectura de gráficas, escalas y energía. El campus virtual de Método Nebula reúne la teoría en una ruta, añade preguntas graduadas y muestra cómo convertir cada idea en una respuesta de examen. Si quieres practicar este bloque junto con ondas, nuclear y energía, utiliza el botón de contacto para acceder al plan adecuado.
-`,Za=`---
+`,fn=`---
 title: "GCSE Physics: heating curves, specific heat capacity and state changes without mixing formulas"
 seoTitle: "Heating Curves GCSE Physics: Specific Heat Capacity and Questions"
 date: "2026-10-12"
@@ -22967,7 +24779,7 @@ The experimental value of $c$ is often too high if all electrical energy is assi
 A complete answer names energy, motion, separation and forces. “Particles expand” is inaccurate: their average separation usually changes; the particles themselves do not grow.
 
 Método Nebula's virtual campus develops thermal energy, particles, state changes and heat transfer through structured theory and GCSE questions. Contact us to combine calculations and scientific explanations in one plan.
-`,Ya=`---
+`,bn=`---
 title: "Física GCSE: curvas de calentamiento, calor específico y cambios de estado sin mezclar fórmulas"
 seoTitle: "Física GCSE: curvas de calentamiento y cambios de estado"
 date: "2026-10-12"
@@ -23085,7 +24897,7 @@ El valor experimental suele salir demasiado alto si se atribuye al bloque toda l
 Una explicación completa nombra energía, movimiento, separación y fuerzas. “Las partículas se expanden” es impreciso: normalmente aumenta su separación; las partículas no crecen.
 
 El campus de Método Nebula desarrolla energía térmica, partículas, cambios de estado y transferencia de calor con teoría y preguntas GCSE. Contacta para practicar cálculos y explicaciones científicas en un mismo plan.
-`,en=`---
+`,xn=`---
 title: "GCSE Physics: reflection and refraction without mixing up frequency, speed and wavelength"
 seoTitle: "Reflection and Refraction GCSE Physics: Rules and Questions"
 date: "2026-10-29"
@@ -23185,7 +24997,7 @@ Thick pencil lines, a tilted normal or measuring from the block face create syst
 Check the normal, units, direction and $v=f\\lambda$. If the wave slows down but your wavelength increases, the answer is inconsistent.
 
 Método Nebula's virtual campus links waves, light and sound through structured theory, graded questions and GCSE exam practice. Use the contact button if you want a plan with corrected diagrams and explanations.
-`,an=`---
+`,vn=`---
 title: "Física GCSE: reflexión y refracción sin confundir frecuencia, velocidad y longitud de onda"
 seoTitle: "Física GCSE: reflexión y refracción paso a paso"
 date: "2026-10-29"
@@ -23285,7 +25097,7 @@ Una línea gruesa, una normal inclinada o medir desde la cara del bloque introdu
 Antes de terminar, revisa normal, unidades, dirección y relación $v=f\\lambda$. Si el medio reduce la velocidad pero tu longitud de onda aumenta, hay una incoherencia.
 
 El campus de Método Nebula conecta ondas, luz y sonido con teoría, ejercicios graduados y preguntas de examen GCSE. Si quieres practicar dibujos y explicaciones con corrección, utiliza el botón de contacto para construir un plan.
-`,nn=`---
+`,yn=`---
 title: "GCSE revision resources for Maths, Physics and Chemistry: a structured route"
 seoTitle: "GCSE Revision Resources for Maths, Physics and Chemistry"
 date: "2026-11-11"
@@ -23381,7 +25193,7 @@ The Campus works as an independent route and also supports individual lessons. I
 No resource bank can guarantee a grade. Progress depends on the starting point, time available and whether practice is attempted honestly. What a structured platform can do is make the next action clear and give the student evidence of whether the method transfers to a new question.
 
 Explore [how the Campus works](/campus/) or see [GCSE and IB support](/clases-particulares/gcse-ib/) to match the resource route to a subject, tier and upcoming assessment.
-`,on=`---
+`,hn=`---
 title: "GCSE Tutor: structured support with Método Nebula and the Campus"
 seoTitle: "GCSE Tutor for Maths, Physics and Chemistry | Método Nebula"
 date: "2026-11-03"
@@ -23454,7 +25266,7 @@ That structure is useful for pupils who need to recover a foundation, prepare fo
 No tutor or Campus can guarantee a grade without knowing the starting point, available time and work completed between lessons. Método Nebula instead offers a transparent process: diagnose, explain, practise, review and adapt. Progress is measured through increasingly independent questions and exam-style reasoning, not through a promise based on hours alone.
 
 For a tailored GCSE route, visit [GCSE and IB tuition](/clases-particulares/gcse-ib/) or [see how the Campus works](/campus/). Share the subject, exam board, tier, exam date and a recent question or mock paper to start with a useful academic diagnosis.
-`,rn=`---
+`,qn=`---
 title: "Geometría analítica en 4º ESO: rectas, pendientes y distancias"
 seoTitle: "Geometría analítica 4º ESO: rectas y ejercicios"
 date: 2026-10-27
@@ -23504,7 +25316,7 @@ Entre \\((0,0)\\) y \\((3,4)\\), \\(d=5\\).
 3. \\(5\\).
 
 En el [Campus de Método Nebula](/campus/) las coordenadas, rectas y distancias se conectan con funciones y geometría mediante ejercicios graduados.
-`,sn=`---
+`,_n=`---
 title: "Gráficas de MRU y MRUA en 4º ESO: ejercicios interpretados"
 seoTitle: "Gráficas de MRU y MRUA: ejercicios resueltos 4º ESO"
 date: 2026-11-05
@@ -23622,7 +25434,7 @@ Una velocidad negativa indica que el móvil se desplaza en el sentido contrario 
 4. El móvil se detiene en el cruce y después cambia de sentido.
 
 Para los conceptos y fórmulas de base, revisa las guías de [MRU](/blog/mru-eso-movimiento-rectilineo-uniforme-ejercicios/) y [MRUA](/blog/mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios/). Para practicar Física con un plan de estudio adaptado, consulta las [clases particulares de Física](/clases-particulares/fisica-ingenieria/).
-`,tn=`---
+`,En=`---
 title: "Gravitación en ESO: ley universal, masa, peso y ejercicios resueltos"
 seoTitle: "Gravitación en ESO: ley de Newton, masa, peso y ejercicios"
 date: "2026-08-26"
@@ -23840,7 +25652,7 @@ $$
 Todas las masas se atraen con una fuerza que aumenta con las masas y disminuye con el cuadrado de la distancia. La masa se mide en kg y no cambia al viajar; el peso es una fuerza, se mide en N y vale $P=mg$ cerca de la Tierra. La caída libre es un MRUA con aceleración $g$.
 
 Para practicar el movimiento de caída, repasa el [MRUA con fórmulas y ejercicios](/blog/mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios/). Para aprender a identificar datos, unidades y modelo antes de calcular, consulta [cómo plantear problemas de Física y Química](/blog/fisica-y-quimica-como-plantear-problemas/). También puedes consultar las [clases particulares de Física](/clases-particulares/fisica-ingenieria/).
-`,cn=`---
+`,Cn=`---
 title: "IB Chemistry acids, bases, pH and titration calculations"
 seoTitle: "IB Chemistry Acids, Bases, pH and Titration Calculations"
 date: "2026-10-24"
@@ -23931,7 +25743,7 @@ Select concordant titres before calculating a mean, and report the volume to the
 - Ask whether the question concerns an equivalence point, an endpoint or an equilibrium mixture.
 
 For original calculation practice and feedback on chemical explanations, use [GCSE and IB preparation](/clases-particulares/gcse-ib/).
-`,ln=`---
+`,jn=`---
 title: "IB Chemistry: equilibrium, Kc and Le Châtelier explained"
 seoTitle: "IB Chemistry: Equilibrium, Kc and Le Châtelier"
 date: "2026-10-16"
@@ -24007,7 +25819,7 @@ This reasoning applies only to gases. A solid added to a heterogeneous equilibri
 - Use a table of initial, change and equilibrium amounts when algebra is needed.
 
 For original practice and feedback on the reasoning, see [GCSE and IB preparation](/clases-particulares/gcse-ib/). This connects naturally with [stoichiometry](/blog/ib-chemistry-stoichiometry-moles-limiting-reagent-en/) and rate ideas from [collision theory](/blog/gcse-chemistry-rates-collision-theory-en/).
-`,dn=`---
+`,Sn=`---
 title: "IB Chemistry organic reactions: mechanisms, functional groups and evidence"
 seoTitle: "IB Chemistry Organic Reactions and Mechanisms Explained"
 date: "2026-10-26"
@@ -24084,7 +25896,7 @@ When a reaction has not been memorised, compare reactant and product systematica
 - Check whether the requested answer needs a product, a reagent, conditions, an equation or an explanation.
 
 This approach is more reliable than guessing from a long reaction map, and it links structure directly to reactivity. For calculation work that often accompanies organic synthesis questions, see [IB Chemistry stoichiometry](/blog/ib-chemistry-stoichiometry-moles-limiting-reagent-en/).
-`,un=`---
+`,An=`---
 title: "IB Chemistry: stoichiometry, moles and limiting reagent problems"
 seoTitle: "IB Chemistry: Stoichiometry, Moles and Limiting Reagent Problems"
 date: "2026-10-14"
@@ -24174,7 +25986,7 @@ For example, if a stated molar volume is $24.0\\ \\mathrm{dm^3\\,mol^{-1}}$, the
 - Round only at the end unless a question specifies otherwise.
 
 For Chemistry support based on your programme and assessment format, see [GCSE and IB preparation](/clases-particulares/gcse-ib/). The linked guide on [equations and moles](/blog/gcse-chemistry-equations-moles-revision-en/) provides additional practice foundations.
-`,mn=`---
+`,zn=`---
 title: IB y GCSE: cómo preparar exámenes internacionales con rúbrica y calendario
 date: 2026-06-10
 updated: 2026-06-10
@@ -24242,7 +26054,77 @@ Cada semana conviene responder tres preguntas:
 Esta revisión evita estudiar por inercia. En programas internacionales, donde el formato importa mucho, una preparación sin feedback acaba dejando puntos fáciles por el camino.
 
 Para organizar esa preparación puedes ver [clases para GCSE, IGCSE e IB](/clases-particulares/gcse-ib/) o [contactar](/contacto/) para revisar syllabus, fecha y objetivo.
-`,$n=`---
+`,Pn=`---
+title: "IB Mathematics 2027 curriculum: what students should check before planning revision"
+seoTitle: "IB Mathematics 2027 Curriculum: What Changes for AA and AI"
+date: "2026-11-17"
+updated: "2026-11-17"
+description: "A practical guide to the IB Mathematics curriculum transition from 2027: how to check the correct AA or AI guide, assessment session and revision materials."
+tag: "IB Mathematics"
+category: "Exámenes internacionales"
+relatedService: "/campus/gcse-ib/"
+relatedPosts: "como-preparar-ib-mathematics-aa-ai,ib-mathematics-internal-assessment-metodo-ideas,ib-study-resources-mathematics-physics-chemistry-en"
+image: "/favicon.svg"
+language: "en"
+---
+
+IB Mathematics revision is entering a transition period. The International Baccalaureate states that new Mathematics: Analysis and Approaches and Mathematics: Applications and Interpretation courses begin teaching in 2027, with first assessment in 2029. That does **not** mean every current student should replace their revision plan. It means the first task is to identify the course guide and assessment session that actually apply to you.
+
+> **Direct answer.** Before choosing resources, confirm your Mathematics course (AA or AI), level (SL or HL), first year of study and examination session. Use the guide issued for your cohort and your school's instructions; then build revision around the assessment you will sit, rather than around a generic list of IB topics.
+
+## Why the cohort matters
+
+Two students can both say “I take IB Maths AA” while working from different course documents. A student who begins the new course in 2027 will follow a different guide from a student completing the current course in 2027 or 2028. A revision video, worksheet or past-paper recommendation only helps when it matches the student's actual programme.
+
+The official [IB Mathematics overview](https://www.ibo.org/programmes/diploma-programme/curriculum/mathematics/) is the right place to verify the transition dates and find the relevant subject brief. Your school remains the source for the guide, sequence and assessment advice that apply to your cohort.
+
+## The four details to write at the top of your revision plan
+
+Before sorting topics, record:
+
+1. **Course:** Mathematics: Analysis and Approaches (AA) or Applications and Interpretation (AI).
+2. **Level:** Standard Level (SL) or Higher Level (HL).
+3. **Cohort and session:** when you started the course and when you will be assessed.
+4. **School requirements:** current unit, internal deadlines, approved technology and any teacher guidance.
+
+These facts prevent the most expensive revision mistake: preparing a question format, topic list or assessment expectation that belongs to another cohort.
+
+## AA and AI still need different study habits
+
+The names are similar, but the useful study routine is not identical. AA students should give sustained attention to algebraic structure, functions, calculus and communicating a mathematical argument. AI students should repeatedly practise choosing a model, using technology thoughtfully, interpreting output in context and evaluating whether a result makes sense.
+
+Both courses require more than a final answer. In either route, write enough working, diagrams, graphs and interpretation for another reader to follow the decision. This makes a calculator result checkable and exposes a weak assumption before it costs marks.
+
+## How to audit resources during a curriculum change
+
+For every resource, ask five questions:
+
+- Does it name the correct course: AA or AI?
+- Is it intended for SL, HL or both?
+- Does it state the syllabus or assessment years it covers?
+- Does the question style match your guide and teacher's materials?
+- Does it make the method and interpretation visible, not just the final answer?
+
+If the first three answers are unclear, do not discard the resource automatically. Use it for underlying mathematics only after checking that the specific question type is relevant to your course. Keep current school material and officially released guidance at the centre of the plan.
+
+## A revision cycle that survives the transition
+
+Start with a question from your own course. Classify the first point of failure as one of four types: missing knowledge, an incorrect method choice, an execution error or weak communication. Then use a short resource route to repair that point:
+
+1. rebuild the concept with one clear example;
+2. solve a changed version without notes;
+3. attempt an exam-style question from the correct course;
+4. review the written evidence, timing and interpretation; and
+5. return to the error a few days later.
+
+The cycle is stable even when a syllabus changes because it trains transferable mathematical decisions rather than memorising a one-off worksheet.
+
+## Planning support without mixing cohorts
+
+The [Método Nebula Campus](/campus/gcse-ib/) can organise original theory, worked examples and practice around the course evidence a student brings. Individual support starts by confirming AA or AI, SL or HL, cohort, current unit and next assessment date. That protects the study plan from a mismatch between materials and the programme actually being assessed.
+
+For a wider breakdown of the two routes, see [how to prepare IB Mathematics AA and AI](/blog/como-preparar-ib-mathematics-aa-ai/). Always treat the official guide and the school's instructions as the final authority for your own assessment.
+`,Ln=`---
 title: "IB Mathematics AA: differential equations and modelling"
 seoTitle: "IB Mathematics AA: Differential Equations and Modelling"
 date: "2026-10-18"
@@ -24342,7 +26224,7 @@ The result is smaller than 120, as the negative rate predicts. A numerical answe
 IB Mathematics content and assessment differ between AA/AI and SL/HL, and a revised AA course begins first teaching in 2027. Check your own course guide and session before assuming that a method is assessed in the same way. This article develops separable-model mathematics; it does not replace the current subject guide.
 
 For connected calculus work, see [derivatives](/blog/que-son-las-derivadas-y-para-que-se-utilizan/) and [integrals](/blog/que-son-las-integrales-y-para-que-se-utilizan/). The [IB Mathematics preparation route](/preparacion-examenes/ib-mathematics/) can adapt practice to AA/AI and SL/HL.
-`,pn=`---
+`,wn=`---
 title: "IB Mathematics AA integration: areas, volumes and interpretation"
 seoTitle: "IB Mathematics AA Integration: Areas, Volumes and Applications"
 date: "2026-10-28"
@@ -24436,7 +26318,7 @@ For a rate such as litres per minute, integrating over minutes gives litres. A b
 - Reporting an answer without units or a conclusion in context.
 
 The 2027 Mathematics AA update retains a focus on functions and calculus while changing some course details, so students should check the guide that applies to their own session. This article gives original practice mathematics, not reproduced assessment questions. For connected modelling, read [differential equations](/blog/ib-mathematics-aa-differential-equations-modelling-en/).
-`,gn=`---
+`,Hn=`---
 title: "IB Mathematics AA: números complejos, forma polar y teorema de De Moivre"
 seoTitle: "IB Mathematics AA: números complejos, forma polar y De Moivre"
 date: "2026-11-10"
@@ -24503,7 +26385,7 @@ Las raíces quedan regularmente espaciadas sobre un círculo.
 - Un argumento puede diferir en múltiplos de $2\\pi$ sin cambiar el número complejo.
 
 Para integrar este bloque con el estilo de preguntas AA y tus condiciones de examen, consulta la [preparación de IB Mathematics](/preparacion-examenes/ib-mathematics/) y la guía de [IB Mathematics AA y AI](/blog/como-preparar-ib-mathematics-aa-ai/).
-`,fn=`---
+`,Mn=`---
 title: "IB Mathematics AI probability: binomial and normal distributions"
 seoTitle: "IB Mathematics AI Binomial and Normal Distributions"
 date: "2026-10-30"
@@ -24586,7 +26468,7 @@ A normal model can assign a small probability to an impossible negative value if
 - Give a probability as a decimal or percentage with sensible rounding and an interpretation in context.
 
 The current Mathematics AI material treats technology as a tool for calculation and interpretation, not a replacement for model selection. Pair this with [regression and residuals](/blog/ib-mathematics-ai-regression-correlation-technology-en/) to strengthen the modelling side of statistics.
-`,xn=`---
+`,Rn=`---
 title: "IB Mathematics AI: regression, correlation and technology interpretation"
 seoTitle: "IB Mathematics AI: Regression, Correlation and Technology"
 date: "2026-10-20"
@@ -24663,7 +26545,7 @@ Suppose a scatter plot rises more steeply as $x$ increases. A linear, quadratic 
 The current AI guide expects students to select, fit, test and reflect on models, including reasonable domains and the danger of extrapolation. Compare a linear, exponential or quadratic shape before selecting one, and explain why the model is appropriate for the context rather than merely reporting the calculator output.
 
 For deeper statistical interpretation, consult [regression and ANOVA](/blog/regresion-lineal-anova-cuando-utilizar-interpretar-resultados/). The [IB Mathematics preparation route](/preparacion-examenes/ib-mathematics/) can connect technology output with the wording expected in assessment.
-`,bn=`---
+`,Dn=`---
 title: "IB Mathematics Internal Assessment: cómo elegir una pregunta y construir un método propio"
 seoTitle: "IB Mathematics IA: pregunta, método y estructura sin perder autoría"
 date: "2026-11-10"
@@ -24718,7 +26600,7 @@ Evita introducir resultados antes de explicar cómo se obtuvieron. Una gráfica 
 - ¿Has seguido las indicaciones vigentes de tu centro y asignatura?
 
 La preparación puede incluir orientación sobre la pregunta, explicación de técnicas y feedback sobre un borrador propio, pero no sustituye la autoría del alumno. Para organizar AA o AI, SL o HL y tus fechas reales, consulta la [preparación de IB Mathematics](/preparacion-examenes/ib-mathematics/) o la guía para [preparar IB Mathematics AA y AI](/blog/como-preparar-ib-mathematics-aa-ai/).
-`,vn=`---
+`,In=`---
 title: "IB Physics Data Booklet: waves, fields and electricity explained"
 seoTitle: "IB Physics Data Booklet: Waves, Fields and Electricity Formulas"
 date: "2026-10-12"
@@ -24805,7 +26687,7 @@ The old wavelength was $0.68\\ \\mathrm{m}$, so the wavelength changes with the 
 - Field strength is N C$^{-1}$ or V m$^{-1}$, whereas potential is J C$^{-1}$.
 
 For worked practice in a specific IB syllabus, use [GCSE and IB preparation](/clases-particulares/gcse-ib/). The connected GCSE guides on [waves](/blog/gcse-physics-waves-refraction-en/) and [electricity](/blog/gcse-physics-electricity-revision-en/) reinforce the same physical reasoning.
-`,yn=`---
+`,On=`---
 title: "IB Physics Formula Booklet: mechanics, units and worked problems"
 seoTitle: "IB Physics Formula Booklet: Mechanics, Units and Worked Problems"
 date: "2026-10-10"
@@ -24900,7 +26782,7 @@ This is also a useful consistency check. If a graph gives a positive impulse but
 - Quote a sensible number of significant figures from the data supplied.
 
 This article explains the mechanics formulas rather than reproducing any official booklet. For individual IB Physics support with your current syllabus and paper format, see [GCSE and IB preparation](/clases-particulares/gcse-ib/).
-`,hn=`---
+`,Un=`---
 title: "IB Physics uncertainties and graphs: data analysis with worked examples"
 seoTitle: "IB Physics Uncertainties, Graphs and Data Analysis"
 date: "2026-10-22"
@@ -24992,7 +26874,7 @@ If the uncertainty bars overlap a proposed line, the data may be consistent with
 - Use uncertainty to qualify a conclusion rather than hiding a disagreement.
 
 This guide uses original examples rather than reproducing assessment material. For tailored work on experimental reasoning and physics calculations, see [GCSE and IB preparation](/clases-particulares/gcse-ib/).
-`,qn=`---
+`,Bn=`---
 title: "IB study resources for Mathematics, Physics and Chemistry"
 seoTitle: "IB Study Resources for Mathematics, Physics and Chemistry"
 date: "2026-11-13"
@@ -25065,7 +26947,7 @@ Some students need only a reliable resource route; others benefit from a tutor w
 The platform does not replace the student's own thinking or guarantee a result. It gives that work structure: understand, attempt, check, correct and apply again in a changed context.
 
 For support that starts from the student's exact programme, visit [IB and GCSE tuition](/clases-particulares/gcse-ib/) or [explore the virtual Campus](/campus/).
-`,_n=`---
+`,Tn=`---
 title: "IB Tutor: how Método Nebula supports Mathematics, Physics and Chemistry"
 seoTitle: "IB Tutor for Mathematics, Physics and Chemistry | Método Nebula"
 date: "2026-11-01"
@@ -25134,15 +27016,15 @@ The Campus does not promise that watching content replaces study. Its value is s
 IB courses and assessment arrangements can differ by subject, level and session. Método Nebula therefore works from the student's own syllabus and materials rather than claiming that one sequence suits everybody. The work can be explained in English or Spanish when that improves understanding, while the final mathematical and scientific communication is practised in the language and format required by the course.
 
 For individual tuition and an explanation of the relevant Campus route, visit [GCSE and IB support](/clases-particulares/gcse-ib/) or [explore the virtual Campus](/campus/). Bring the subject, level, upcoming assessment date and one recent piece of work: that is enough to begin with a specific diagnosis.
-`,En=`---
-title: Integración por partes: fórmula y ejercicios resueltos
-seoTitle: "Fórmula de integración por partes: elegir u y dv + ejercicios"
+`,kn=`---
+title: Integración por partes: regla ALPES y ejercicios resueltos
+seoTitle: "Fórmula de integración por partes: regla ALPES y 10 ejercicios resueltos"
 date: 2026-08-06
-updated: 2026-11-09
-description: Fórmula de integración por partes explicada paso a paso: cómo elegir u y dv, cuándo usarla, ejemplos resueltos e integrales definidas.
+updated: 2026-11-30
+description: Domina la fórmula de integración por partes y la regla ALPES para elegir u y dv con diez ejercicios resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: metodos-de-integracion-como-elegir,integracion-por-sustitucion-cambio-variable-ejercicios,que-son-las-integrales-y-para-que-se-utilizan
 image: /favicon.svg
 ---
@@ -25151,7 +27033,23 @@ La integración por partes transforma una integral \\(\\int u\\,dv\\) en \\(uv-\
 
 La fórmula no decide por sí sola qué parte será \\(u\\) y cuál \\(dv\\). Esa elección es el centro del método: la nueva integral debe ser más sencilla que la original o formar con ella una ecuación que podamos despejar.
 
-> **Respuesta directa.** La fórmula es \\(\\int u\\,dv=uv-\\int v\\,du\\). Elige como \\(u\\) el factor que se simplifica al derivarlo y como \\(dv\\) el que puede integrarse sin dificultad. Si la nueva integral no es más sencilla, cambia la elección o utiliza otra técnica.
+## Fórmula de la integración por partes
+
+La integración por partes transforma la integral de un producto en otra integral que debe ser más sencilla. Su fórmula es $\\int u\\,dv=uv-\\int v\\,du$. Se elige como $u$ el factor que mejora al derivarlo y como $dv$ el que se integra de forma directa.
+
+$$
+\\boxed{\\int u\\,dv=uv-\\int v\\,du}
+$$
+
+| Prioridad ALPES para elegir $u$ | Ejemplos | Motivo |
+| --- | --- | --- |
+| **A**rcotangente y funciones inversas | $\\arctan x$, $\\arcsin x$ | Su derivada suele ser algebraica |
+| **L**ogaritmos | $\\ln x$, $\\log x$ | No tienen una primitiva inmediata como factor aislado |
+| **P**olinomios | $x$, $x^2$, $3x-1$ | Pierden grado al derivar |
+| **E**xponenciales | $e^x$, $2^x$ | Se mantienen al derivar e integrar |
+| **S**eno y coseno | $\\sin x$, $\\cos x$ | Se alternan sin simplificarse |
+
+ALPES es una guía, no una regla automática: después de elegir, comprueba que $du$ sea más simple y que $dv$ se pueda integrar sin crear un problema peor.
 
 ## De dónde sale la fórmula
 
@@ -25818,16 +27716,16 @@ Después de aplicar la fórmula, pueden ocurrir tres cosas útiles: la nueva int
 
 Para una pregunta de Selectividad, escribe primero qué vas a tomar como \\(u\\) y qué parte integrarás como \\(dv\\). Esa línea hace visible tu decisión y ayuda a detectar un mal planteamiento antes de arrastrar signos. Alterna ejercicios cortos con problemas de modelo y revisa siempre derivando el resultado. El [Campus](/campus/) y la [preparación de Matemáticas para Selectividad](/preparacion-examenes/matematicas-selectividad/) ofrecen una ruta de práctica y corrección para convertir ese método en autonomía.
 
-Si quieres practicar el método con ejercicios de tu grado y recibir corrección sobre la elección de \\(u\\), los signos y la presentación, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
-`,Cn=`---
-title: Integración por sustitución: cambio de variable y ejercicios
-seoTitle: "Integral por sustitución: cambio de variable, fórmula y ejercicios"
+Si quieres practicar integración por partes con ejercicios de Cálculo I o Análisis Matemático y recibir corrección sobre la elección de \\(u\\), los signos y la presentación, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
+`,Nn=`---
+title: Integración por sustitución: cómo elegir el cambio de variable
+seoTitle: "Integración por sustitución paso a paso: cómo elegir el cambio (8 ejercicios)"
 date: 2026-08-12
-updated: 2026-11-09
-description: Aprende integración por sustitución con cambio de variable. Identifica cuándo usarla, elige u, transforma dx y resuelve ejercicios paso a paso.
+updated: 2026-11-30
+description: Aprende a elegir el cambio de variable, transformar dx y ajustar los límites en integración por sustitución con ocho ejercicios resueltos.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: integrales-inmediatas-ejercicios-resueltos,metodos-de-integracion-como-elegir,integracion-por-partes-formula-ejercicios-resueltos
 image: /favicon.svg
 ---
@@ -26547,12 +28445,12 @@ En cálculo multivariable, la misma idea exige corregir áreas mediante el deter
 Si preparas Matemáticas para PAU, no memorices un cambio de variable como una receta aislada. Identifica la función interior, comprueba que aparece su derivada —quizá con un factor constante— y deja el cambio escrito antes de operar. Después practica ejercicios de tu comunidad con un reloj y revisa si el problema pedía además interpretar una integral definida. En la [preparación de Matemáticas para Selectividad 2027](/preparacion-examenes/matematicas-selectividad/) puedes organizar esa práctica por tipos de ejercicio.
 
 Si estás trabajando sustituciones más exigentes en Cálculo y necesitas corregir la elección del cambio sobre ejercicios reales de tu asignatura, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
-`,jn=`---
+`,Fn=`---
 title: Integral definida e indefinida: diferencias y ejemplos
-seoTitle: "Integral definida e indefinida: diferencias, fórmula y ejemplos"
+seoTitle: "Integral definida vs indefinida: diferencias en 1 tabla + ejemplos"
 date: 2026-08-10
-updated: 2026-11-09
-description: Diferencias entre integral definida e indefinida, su fórmula, significado y ejemplos resueltos. Aprende cuándo aparece la constante C y cómo evaluar límites.
+updated: 2026-11-30
+description: Compara integral definida e indefinida en una tabla clara y aprende cuándo usar límites o la constante C con ejemplos resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
@@ -27256,7 +29154,7 @@ El valor queda entre \\(f(0)=1\\) y \\(f(2)=7\\), como debe ocurrir.
 La integral indefinida busca una familia de primitivas y termina con \\(+C\\). La integral definida mide una acumulación neta sobre un intervalo y termina en un número. El teorema fundamental permite calcular esa acumulación restando valores de una primitiva y explica por qué la constante desaparece.
 
 Antes de operar, identifica qué objeto pide el problema. Después comprueba por derivación y, en integrales definidas, añade controles de signo, unidades, cotas y continuidad. Si necesitas trabajar estas diferencias sobre problemas de tu grado, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
-`,Sn=`---
+`,Vn=`---
 title: "Integrales dobles: cálculo, regiones y ejercicios resueltos"
 date: "2026-09-03"
 updated: "2026-09-03"
@@ -27874,7 +29772,7 @@ $$
 Dibuja primero y escribe después los límites. En una integral iterada, resuelve la integral interior tratando la otra variable como constante. Cambia el orden cuando simplifique el integrando o los límites, reconstruyendo siempre la región. Para áreas integra uno; para volúmenes usa altura superior menos inferior; para masas introduce la densidad.
 
 Si necesitas trabajar regiones y cambios de orden con ejercicios de tu temario, las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/) permiten practicar el planteamiento y no solo la integración mecánica.
-`,Pn=`---
+`,Gn=`---
 title: Integrales de funciones racionales y fracciones parciales
 date: 2026-08-03
 updated: 2026-08-03
@@ -28636,11 +30534,12 @@ Una integral racional se resuelve en tres capas: división si la fracción es im
 El método termina cuando cada sumando encaja en una primitiva conocida. La comprobación más segura se hace antes y después de integrar: primero reuniendo la descomposición y después derivando el resultado.
 
 Si necesitas aplicar estas plantillas a ejercicios de tu asignatura y corregir la factorización o el sistema de coeficientes, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
-`,zn=`---
+`,Qn=`---
 title: Integrales impropias: convergencia y ejercicios resueltos
+seoTitle: "Integrales impropias: criterios de convergencia con ejercicios resueltos"
 date: 2026-08-15
-updated: 2026-08-15
-description: Aprende a clasificar integrales impropias, plantear los límites correctos y decidir su convergencia con criterios y ejercicios resueltos.
+updated: 2026-11-30
+description: Clasifica integrales impropias y decide su convergencia con límites, comparación e integrales p mediante ejercicios resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
@@ -29434,7 +31333,7 @@ Una integral es impropia por un intervalo infinito, por una singularidad o por a
 La clasificación debe preceder al valor. Antes de integrar, marca sobre el intervalo cada punto fuera del dominio y estudia por separado el comportamiento local y la cola en infinito. Después elige entre cálculo exacto y comparación. Esta secuencia evita cancelaciones ilegítimas, sustituciones de $\\infty$ como si fuera un número y conclusiones basadas únicamente en que el integrando tiende a cero.
 
 Si necesitas trabajar convergencia, comparaciones y técnicas de integración sobre ejercicios de tu asignatura, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
-`,An=`---
+`,Kn=`---
 title: Integrales inmediatas: ejercicios resueltos paso a paso
 seoTitle: "Integrales inmediatas: ejercicios resueltos paso a paso"
 date: 2026-11-05
@@ -29599,7 +31498,131 @@ Si aparece una función dentro de otra junto con su derivada, puede corresponder
 Una integral inmediata se reconoce después de simplificar, no antes. Separa términos, identifica la primitiva y deriva tu resultado para comprobarlo. Esa rutina evita usar sustitución o partes cuando no hacen falta.
 
 Si necesitas practicar estas técnicas con ejercicios de tu temario, consulta las [clases particulares de Cálculo](/clases-particulares/calculo-universitario/).
-`,Ln=`---
+`,Wn=`---
+title: "Integrales de línea y teorema de Green: ejercicios para Ingeniería"
+seoTitle: "Integrales de línea y teorema de Green: ejercicios resueltos"
+date: "2026-11-27"
+updated: "2026-11-27"
+description: "Integrales de línea, campos conservativos y teorema de Green explicados con ejercicios de Cálculo Vectorial para estudiantes de Ingeniería."
+tag: "Cálculo Vectorial"
+category: "Matemáticas universitarias"
+relatedService: "/clases-particulares/matematicas-universidad/"
+relatedPosts: "derivadas-parciales-gradiente-ejercicios,maximos-minimos-varias-variables-ejercicios,multiplicadores-lagrange-extremos-restricciones-ejercicios"
+image: "/favicon.svg"
+---
+
+Una integral de línea no se resuelve eligiendo una fórmula al azar. Primero hay que distinguir si integras una función a lo largo de una curva, el trabajo de un campo vectorial o una circulación sobre una curva cerrada. Esa decisión determina el método.
+
+> **Respuesta directa.** Para calcular $\\int_C\\mathbf F\\cdot d\\mathbf r$, comprueba primero si el campo es conservativo. Si no lo es y $C$ es una curva cerrada simple, el teorema de Green puede convertir la integral de línea en una integral doble.
+
+## Parametrizar una curva
+
+Si una curva $C$ se describe por:
+
+$$
+\\mathbf r(t)=(x(t),y(t)),\\qquad a\\leq t\\leq b,
+$$
+
+entonces:
+
+$$
+d\\mathbf r=\\mathbf r'(t)\\,dt.
+$$
+
+Para un campo $\\mathbf F=(P,Q)$:
+
+$$
+\\int_C\\mathbf F\\cdot d\\mathbf r
+=
+\\int_a^b
+\\left[P(x(t),y(t))x'(t)+Q(x(t),y(t))y'(t)\\right]dt.
+$$
+
+No olvides los límites ni el sentido de recorrido: invertir la orientación cambia el signo de una integral de trabajo o circulación.
+
+## Caso rápido: campo conservativo
+
+Considera:
+
+$$
+\\mathbf F(x,y)=(2xy,\\;x^2+3y^2).
+$$
+
+En un dominio simplemente conexo:
+
+$$
+\\frac{\\partial P}{\\partial y}=2x,
+\\qquad
+\\frac{\\partial Q}{\\partial x}=2x.
+$$
+
+Como coinciden, el campo es conservativo. Buscamos un potencial $\\phi$ tal que $\\nabla\\phi=\\mathbf F$:
+
+$$
+\\phi(x,y)=x^2y+y^3.
+$$
+
+Por tanto, de $A$ a $B$:
+
+$$
+\\int_C\\mathbf F\\cdot d\\mathbf r=\\phi(B)-\\phi(A).
+$$
+
+No necesitas parametrizar cada trayecto: el resultado solo depende de los extremos.
+
+## Teorema de Green
+
+Para una curva cerrada $C$ orientada en sentido antihorario que encierra una región $D$:
+
+$$
+\\oint_C P\\,dx+Q\\,dy
+=
+\\iint_D
+\\left(\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}\\right)dA.
+$$
+
+Es especialmente útil cuando la curva está formada por varios tramos o su parametrización sería incómoda.
+
+## Ejemplo sobre un rectángulo
+
+Calcula la circulación de:
+
+$$
+\\mathbf F=(-y,\\;x)
+$$
+
+sobre el borde del rectángulo $0\\leq x\\leq2$, $0\\leq y\\leq1$, con orientación positiva.
+
+Aquí:
+
+$$
+\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}
+=
+1-(-1)=2.
+$$
+
+Así:
+
+$$
+\\oint_C\\mathbf F\\cdot d\\mathbf r
+=
+\\iint_D2\\,dA
+=
+2\\cdot(2\\cdot1)=4.
+$$
+
+El resultado mide una circulación positiva del campo alrededor de la región.
+
+## Errores habituales
+
+- Confundir $\\int_C f\\,ds$ con $\\int_C\\mathbf F\\cdot d\\mathbf r$.
+- Usar Green en una curva que no es cerrada.
+- Olvidar cambiar el signo si la orientación es horaria.
+- Comprobar derivadas cruzadas sin verificar el dominio.
+- Parametrizar cuando existe un potencial y se pide solo trabajo entre dos puntos.
+
+Para construir la base de estos problemas, repasa [derivadas parciales y gradiente](/blog/derivadas-parciales-gradiente-ejercicios/). En Cálculo Vectorial, Física Matemática o Ingeniería, las [clases de Matemáticas universitarias](/clases-particulares/matematicas-universidad/) pueden adaptarse a los ejercicios y la notación de tu grado.
+`,Jn=`---
 title: "Integrales trigonométricas: ejercicios universitarios resueltos"
 seoTitle: "Integrales trigonométricas: ejercicios resueltos"
 date: 2026-10-24
@@ -29672,7 +31695,90 @@ $$
 3. \\(x/2+\\sin(2x)/4+C\\).
 
 En el [Campus de Método Nebula](/campus/) los métodos de integración se entrenan como decisiones: reconocer estructura, elegir técnica y comprobar cada primitiva.
-`,wn=`---
+`,Xn=`---
+title: "Kps y precipitación selectiva: cómo resolver ejercicios con ion común"
+seoTitle: "Kps y precipitación selectiva: ejercicios universitarios"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "Ejercicios de producto de solubilidad Kps: cociente iónico, precipitación, ion común y separación selectiva para Química General universitaria."
+tag: "Química universitaria"
+category: "Química"
+relatedService: "/clases-particulares/quimica/"
+relatedPosts: "equilibrio-quimico-kc-kp-le-chatelier-ejercicios-universidad,acidos-bases-ph-titulaciones-ejercicios-universidad,estequiometria-universitaria-ejercicios-resueltos"
+image: "/favicon.svg"
+---
+
+Los ejercicios de producto de solubilidad no se resuelven mirando si una sal «parece poco soluble». La decisión depende de comparar el cociente iónico de la mezcla con $K_{ps}$ y, en separaciones, de calcular qué ion alcanza antes su condición de precipitación.
+
+> **Respuesta directa.** Calcula $Q_{ps}$ con las concentraciones actuales. Si $Q_{ps}>K_{ps}$, precipita; si $Q_{ps}<K_{ps}$, la disolución está insaturada; si son iguales, está en equilibrio.
+
+## De la ecuación a Kps
+
+Para una sal poco soluble:
+
+$$
+AgCl(s)\\rightleftharpoons Ag^+(aq)+Cl^-(aq),
+$$
+
+la expresión es:
+
+$$
+K_{ps}=[Ag^+][Cl^-].
+$$
+
+El sólido no aparece. Si la sal fuera $CaF_2$:
+
+$$
+CaF_2(s)\\rightleftharpoons Ca^{2+}(aq)+2F^-(aq),
+$$
+
+entonces:
+
+$$
+K_{ps}=[Ca^{2+}][F^-]^2.
+$$
+
+El exponente viene de la estequiometría. Ese cuadrado es una fuente muy frecuente de errores.
+
+## Ejercicio: ¿se forma precipitado?
+
+Se mezclan disoluciones de modo que, tras la mezcla, $[Ag^+]=1{,}0\\times10^{-3}$ M y $[Cl^-]=2{,}0\\times10^{-4}$ M. Si $K_{ps}(AgCl)=1{,}8\\times10^{-10}$:
+
+$$
+Q_{ps}=(1{,}0\\times10^{-3})(2{,}0\\times10^{-4})=2{,}0\\times10^{-7}.
+$$
+
+Como $Q_{ps}>K_{ps}$, la concentración de iones es demasiado alta para mantenerse toda disuelta: se forma AgCl sólido hasta que el producto vuelve a ser $K_{ps}$.
+
+No igualas concentraciones iniciales a las de equilibrio sin justificarlo. Primero decide si precipita; después, si el ejercicio lo pide, planteas el equilibrio final.
+
+## Efecto del ion común
+
+Si añades NaCl a una disolución saturada de AgCl, aumentas $[Cl^-]$. Como $K_{ps}$ debe mantenerse a temperatura fija, la concentración de $[Ag^+]$ en disolución disminuye y puede precipitar más AgCl.
+
+No significa que $K_{ps}$ cambie. Cambia la composición del equilibrio, no la constante.
+
+## Precipitación selectiva
+
+Imagina dos cationes metálicos y añades un anión precipitante poco a poco. Para cada sal, calcula la concentración mínima del anión necesaria:
+
+$$
+[\\text{anión}]_{\\text{inicio}}=
+\\left(\\frac{K_{ps}}{[\\text{catión}]^a}\\right)^{1/b}.
+$$
+
+La sal que necesita menor concentración de anión comienza a precipitar antes. Para decidir si la separación es útil, no basta con saber cuál empieza primero: estudia también cuánto debe precipitar para que la otra comience a hacerlo.
+
+## Qué no debes confundir
+
+- Kps y solubilidad molar no son la misma magnitud.
+- Un valor de Kps no se compara directamente entre sales con estequiometrías diferentes sin calcular.
+- El ion común altera la solubilidad, no el valor de Kps a temperatura constante.
+- Qps se calcula con condiciones actuales; Kps es la referencia de equilibrio.
+- Las diluciones por mezcla cambian las concentraciones antes de calcular Qps.
+
+La habilidad central es mantener el orden: dilución, cociente iónico, decisión de precipitación y, solo después, equilibrio. Para practicar equilibrios relacionados, consulta [Kc, Kp y Le Châtelier](/blog/equilibrio-quimico-kc-kp-le-chatelier-ejercicios-universidad/) o trabaja problemas de tu grado con [clases particulares de Química](/clases-particulares/quimica/).
+`,Zn=`---
 title: "Ley de Hooke y muelles: ejercicios de 4º ESO con gráficas"
 seoTitle: "Ley de Hooke 4º ESO: muelles y ejercicios"
 date: 2026-10-25
@@ -29737,7 +31843,7 @@ Con \\(m=0{,}5\\text{ kg}\\) y \\(k=100\\text{ N/m}\\), \\(x=0{,}049\\text{ m}\\
 2. \\(80\\text{ N/m}\\).
 
 En el [Campus de Método Nebula](/campus/) fuerzas, muelles, energía y gráficas se practican como modelos conectados con ejercicios graduados.
-`,Hn=`---
+`,Yn=`---
 title: "Ley de Ohm en 4º ESO: circuitos y ejercicios resueltos"
 seoTitle: "Ley de Ohm 4º ESO: ejercicios resueltos"
 date: 2026-11-02
@@ -29841,7 +31947,7 @@ La intensidad del circuito es \\(I=12/6=2\\text{ A}\\). Por tanto, las caídas d
 4. La tensión.
 
 En el [Campus de Método Nebula](/campus/) la electricidad se trabaja desde las magnitudes y los dibujos de circuito hasta problemas de serie, paralelo y potencia, con ejercicios graduados para que cada fórmula tenga un significado físico.
-`,Mn=`---
+`,ei=`---
 title: Límites trigonométricos: ejercicios resueltos y métodos
 seoTitle: "Límites trigonométricos: ejercicios resueltos paso a paso"
 date: 2026-11-05
@@ -30003,7 +32109,80 @@ Esta vía es más clara que derivar numerador y denominador sin identificar la i
 ## Resumen práctico
 
 Primero identifica cuál de los límites notables puede aparecer. Después ajusta el argumento, conserva las constantes y revisa que trabajas en radianes. Para otras indeterminaciones, consulta la guía general de [límites e indeterminaciones](/blog/como-resolver-limites-indeterminaciones-ejercicios/).
-`,Dn=`---
+`,ai=`---
+title: "Mann–Whitney U o Wilcoxon: cómo elegir e interpretar en Psicología"
+seoTitle: "Mann–Whitney U vs Wilcoxon: ejercicios de Psicología"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "Diferencia Mann–Whitney U y Wilcoxon con un ejercicio de Psicología: muestras independientes, datos pareados, rangos, hipótesis e interpretación."
+tag: "Estadística aplicada"
+category: "Estadística"
+relatedService: "/clases-particulares/estadistica-universidad/"
+relatedPosts: "t-student-psicologia-ejercicios-resueltos,que-prueba-estadistica-utilizar-guia-test-correcto,anova-un-factor-post-hoc-ejercicios-universidad"
+image: "/favicon.svg"
+---
+
+Mann–Whitney U y Wilcoxon aparecen juntos en muchos apuntes, pero responden a diseños distintos. Confundirlos no es un error de fórmula: es un error sobre quién ha medido los datos y cuándo.
+
+> **Respuesta directa.** Usa Mann–Whitney U para dos grupos independientes; usa Wilcoxon de rangos con signo para dos medidas de las mismas personas o parejas emparejadas. Ambos trabajan con rangos, pero no son intercambiables.
+
+## Caso 1: dos grupos independientes
+
+Quieres comparar la puntuación de ansiedad de un grupo que recibe intervención A y otro grupo diferente que recibe intervención B. Cada estudiante participa una sola vez.
+
+La opción no paramétrica habitual para comparar ambos grupos es Mann–Whitney U. La hipótesis nula plantea que las distribuciones de ambos grupos son iguales; si sus formas son comparables, suele interpretarse como una comparación de localización o mediana.
+
+El procedimiento básico es:
+
+1. Reunir todas las puntuaciones y ordenarlas.
+2. Asignar rangos, promediando en caso de empate.
+3. Sumar rangos de cada grupo.
+4. Calcular $U$ y obtener p-valor exacto o aproximado.
+
+Para el grupo 1, con tamaño $n_1$ y suma de rangos $R_1$:
+
+$$
+U_1=n_1n_2+\\frac{n_1(n_1+1)}{2}-R_1.
+$$
+
+No hace falta calcularlo a mano si usas SPSS, Jamovi o R, pero sí debes reconocer cuándo la salida corresponde a grupos independientes.
+
+## Caso 2: antes y después en las mismas personas
+
+Ahora mides estrés antes y después de un programa en los mismos 18 estudiantes. Las observaciones están vinculadas persona a persona. Aquí Mann–Whitney no sirve: ignoraría ese emparejamiento.
+
+Wilcoxon analiza las diferencias dentro de cada pareja. El método elimina diferencias cero, ordena los valores absolutos de las diferencias y asigna signos según la dirección del cambio.
+
+La pregunta es distinta: ¿las diferencias típicas entre antes y después se centran en cero?
+
+## Ejemplo de decisión rápida
+
+| Pregunta | Diseño | Prueba |
+| --- | --- | --- |
+| ¿Difieren dos clases distintas? | Independiente | Mann–Whitney U |
+| ¿Cambia el mismo grupo tras una intervención? | Pareado | Wilcoxon |
+| ¿Cambian dos miembros de cada pareja? | Pareado | Wilcoxon |
+
+No elijas una prueba porque hay dos columnas en la hoja de datos. Comprueba si cada fila contiene dos medidas vinculadas de la misma unidad.
+
+## Qué informar en un resultado
+
+Una conclusión útil no es «se acepta la alternativa». Incluye la prueba, el contraste, el p-valor, una medida descriptiva y la dirección del efecto:
+
+> El grupo A presentó puntuaciones más bajas que el grupo B, $U=42$, $p=0{,}018$.
+
+En muestras pareadas, informa una mediana de diferencias o la mediana antes y después. Si el software ofrece tamaño de efecto, explica qué representa y no lo confundas con el p-valor.
+
+## Errores que penalizan
+
+- Usar Mann–Whitney para pretest y postest de las mismas personas.
+- Cambiar a no paramétrica solo porque la muestra es pequeña, sin mirar diseño ni datos.
+- Llamar «medias» a los rangos.
+- Olvidar qué significa una puntuación más alta en la escala.
+- Concluir causalidad cuando el diseño solo compara grupos observados.
+
+Para decidir entre técnicas antes de abrir el programa, consulta [qué prueba estadística utilizar](/blog/que-prueba-estadistica-utilizar-guia-test-correcto/). Si preparas Estadística en Psicología, puedes practicar salidas reales con [clases de Estadística y Probabilidad](/clases-particulares/estadistica-universidad/).
+`,ni=`---
 title: Matemáticas Aplicadas a las CCSS II · PAU 2022 · País Vasco — examen resuelto
 seoTitle: PAU Matemáticas Aplicadas a las CCSS II País Vasco 2022 resuelta
 date: 2022-06-01
@@ -30205,7 +32384,7 @@ $$\\begin{vmatrix} 1 & 1 & 1 \\\\ 6 & -2{,}5 & -1{,}5 \\\\ 1 & -2 & 1 \\end{vmat
 
 Por tanto el sistema es compatible determinado y lo resolvemos por Cramer:
 $$x=\\dfrac{\\begin{vmatrix} 90 & 1 & 1 \\\\ 210 & -2{,}5 & -1{,}5 \\\\ 0 & -2 & 1 \\end{vmatrix}}{-22{,}5}=50,\\quad y=\\dfrac{\\begin{vmatrix} 1 & 90 & 1 \\\\ 6 & 210 & -1{,}5 \\\\ 1 & 0 & 1 \\end{vmatrix}}{-22{,}5}=30,\\quad z=\\dfrac{\\begin{vmatrix} 1 & 1 & 90 \\\\ 6 & -2{,}5 & 210 \\\\ 1 & -2 & 0 \\end{vmatrix}}{-22{,}5}=10$$
-`,Rn=`---
+`,ii=`---
 title: Matemáticas Aplicadas a las CCSS II · PAU 2023 · Comunidad Valenciana — examen resuelto
 seoTitle: PAU Matemáticas Aplicadas a las CCSS II Comunidad Valenciana 2023 resuelta
 date: 2023-06-01
@@ -30358,7 +32537,7 @@ $$f(x)=\\begin{cases} 1\\,200+5x & \\text{si } 0\\leq x\\leq 250 \\\\ 1\\,700+3x
 **(c)** La segunda empresa tiene $g(x)=1\\,200+3x$. Buscamos $x$ con $f(x)=g(x)$. En el tramo $x>900$:
 $$2\\,600+2x=1\\,200+3x\\Rightarrow x=1\\,400\\ \\text{kWh}.$$
 El importe es $g(1\\,400)=1\\,200+3\\cdot1\\,400=5\\,400$ €. Por tanto sí: con un consumo de $1\\,400$ kWh ambas pagan $5\\,400$ €.
-`,Bn=`---
+`,oi=`---
 title: Matemáticas Aplicadas a las CCSS II · PAU 2024 · Comunidad Valenciana — examen resuelto
 seoTitle: PAU Matemáticas Aplicadas a las CCSS II Comunidad Valenciana 2024 resuelta
 date: 2024-06-01
@@ -30490,7 +32669,7 @@ Sumando la $1.ª$ y la $3.ª$: $4x=220\\Rightarrow x=55$. Entonces $y+z=165$.
 Sustituyendo en la $2.ª$: $1250\\cdot55+1125y+1000z=247250\\Rightarrow1125y+1000z=178500$, y con $z=165-y$:
 $$1125y+1000(165-y)=178500\\Rightarrow125y=13500\\Rightarrow y=108,\\ z=57.$$
 Comprobación: $55+108+57=220$ y $1250\\cdot55+1125\\cdot108+1000\\cdot57=247250$.
-`,On=`---
+`,ri=`---
 title: Matemáticas Aplicadas a las CCSS II · PAU 2024 · Navarra — examen resuelto
 seoTitle: PAU Matemáticas Aplicadas a las CCSS II Navarra 2024 resuelta
 date: 2024-06-01
@@ -30630,7 +32809,7 @@ $$4r+c=45,\\qquad 7r+3c=85$$
 De la primera $c=45-4r$; sustituyendo en la segunda: $7r+3(45-4r)=85\\Rightarrow -5r=-50\\Rightarrow r=10$. Entonces $s=30$ y $c=45-40=5$.
 
 Interpretación: **30 personas hicieron senderismo, 10 rápel y 5 ciclismo de montaña**.
-`,Un=`---
+`,si=`---
 title: Matemáticas Aplicadas a las CCSS II · PAU 2024 · País Vasco — examen resuelto
 seoTitle: PAU Matemáticas Aplicadas a las CCSS II País Vasco 2024 resuelta
 date: 2024-06-01
@@ -30857,7 +33036,7 @@ $$x=\\dfrac{\\begin{vmatrix} 36 & 5 & 5 \\\\ 0 & -7 & 0 \\\\ 0 & 2 & -1 \\end{vm
 $$z=\\dfrac{\\begin{vmatrix} 5 & 5 & 36 \\\\ 5 & -7 & 0 \\\\ 2 & 2 & 0 \\end{vmatrix}}{180}=\\dfrac{864}{180}=4{,}8.$$
 
 Las tres puntuaciones suman $1{,}4+1+4{,}8=7{,}2$, como exige el enunciado.
-`,In=`---
+`,ti=`---
 title: Matemáticas Aplicadas a las CCSS II · PAU 2025 · Comunidad Valenciana · Extraordinaria — examen resuelto
 seoTitle: PAU Matemáticas Aplicadas a las CCSS II Comunidad Valenciana 2025 resuelta
 date: 2025-06-01
@@ -30992,7 +33171,7 @@ $$f'(x)=\\dfrac{(x+1)^{2}-x\\cdot 2(x+1)}{(x+1)^{4}}=\\dfrac{1-x}{(x+1)^{3}}.$$
 $f'(x)=0\\Rightarrow x=1$. Estudiando el signo: $f$ es **decreciente** en $(-\\infty,-1)$, **creciente** en $(-1,1)$ y **decreciente** en $(1,+\\infty)$. Hay un **máximo local** en $x=1$, con $f(1)=\\dfrac{1}{4}$. No hay mínimos locales.
 
 **(d)** Con dominio $\\mathbb{R}\\setminus\\{-1\\}$, paso por $(0,0)$, asíntota vertical $x=-1$, asíntota horizontal $y=0$ y máximo en $\\big(1,\\tfrac{1}{4}\\big)$, se dibuja la curva: a la izquierda de $x=-1$ decrece hacia $y=0^{-}$... creciendo hasta el máximo $(1,\\tfrac14)$ y decreciendo de nuevo hacia $y=0^{+}$.
-`,Tn=`---
+`,ci=`---
 title: Matemáticas Aplicadas a las CCSS II · PAU 2025 · Madrid — examen resuelto
 seoTitle: PAU Matemáticas Aplicadas a las CCSS II Madrid 2025 resuelta
 date: 2025-06-01
@@ -31136,7 +33315,7 @@ $$\\boxed{1125\\text{ kg rayada},\\ 675\\text{ kg negra con pepitas},\\ 900\\tex
 **(b)** Si el precio común es $p$ €/kg, la tercera ecuación pasa a $p(x+y+z)=5400$, es decir $2700p=5400\\Rightarrow p=2$ €/kg. Con el sistema
 $$\\begin{cases} x+y+z=2700\\\\ x-3y+z=0\\end{cases}$$
 se obtiene $y=675$ y $x+z=2025$. Como hay dos ecuaciones y tres incógnitas, el sistema es **compatible indeterminado**: la solución **no es única**. Se venderían $675$ kg de negra con pepitas y, entre rayada y negra sin pepitas, $2025$ kg repartidos de cualquier forma válida.
-`,kn=`---
+`,li=`---
 title: Matemáticas Aplicadas a las CCSS II · PAU 2025 · Murcia — examen resuelto
 seoTitle: PAU Matemáticas Aplicadas a las CCSS II Murcia 2025 resuelta
 date: 2025-06-01
@@ -31312,7 +33491,7 @@ $$f'(x)=\\frac{-x^2+2x+3}{(1-x)^2},\\qquad f'(x)=0\\iff x^2-2x-3=0\\iff x=-1,\\ 
 El numerador $-x^2+2x+3$ es positivo entre $-1$ y $3$: $f$ **crece** en $(-1,1)\\cup(1,3)$ y **decrece** en $(-\\infty,-1)\\cup(3,+\\infty)$.
 
 **(d)** **Mínimo local** en $x=-1$: $f(-1)=\\dfrac{4}{2}=2$, punto $(-1,2)$. **Máximo local** en $x=3$: $f(3)=\\dfrac{12}{-2}=-6$, punto $(3,-6)$.
-`,Nn=`---
+`,di=`---
 title: Matemáticas Aplicadas a las CCSS II · PAU 2026 · Andalucía — examen resuelto
 seoTitle: PAU Matemáticas Aplicadas a las CCSS II Andalucía 2026 resuelta
 date: 2026-06-01
@@ -31446,7 +33625,7 @@ $$x=25,\\quad y=40,\\quad z=55.$$
 Cada entrada Estándar cuesta $25$€, la Premium $40$€ y la VIP $55$€. La recaudación total es $1800+1000+1560=4360$€.
 
 **(b)** Estándar: $34\\cdot 25=850$€; Premium: $30\\cdot 40=1200$€; VIP: $42\\cdot 55=2310$€. La mayor recaudación se obtuvo con las entradas **VIP**, con $2310$€.
-`,Fn=`---
+`,ui=`---
 title: Matemáticas Aplicadas a las CCSS II · PAU 2026 · Aragón — examen resuelto
 seoTitle: PAU Matemáticas Aplicadas a las CCSS II Aragón 2026 resuelta
 date: 2026-06-01
@@ -31553,7 +33732,7 @@ $$\\begin{cases} 0{,}9n+0{,}9c+0{,}9m=117 \\\\ c=\\dfrac{n}{4} \\\\ m=2n \\end{c
 De la primera, $n+c+m=\\dfrac{117}{0{,}9}=130$. Sustituyendo:
 $$n+\\dfrac{n}{4}+2n=130\\Rightarrow \\dfrac{13n}{4}=130\\Rightarrow n=40.$$
 Entonces $c=\\dfrac{40}{4}=10$ y $m=2\\cdot 40=80$.
-`,Vn=`---
+`,mi=`---
 title: Matemáticas Aplicadas a las CCSS II · PAU 2026 · Asturias — examen resuelto
 seoTitle: PAU Matemáticas Aplicadas a las CCSS II Asturias 2026 resuelta
 date: 2026-06-01
@@ -31806,7 +33985,7 @@ $|F|=0\\iff m=\\pm\\sqrt2$. Para esos valores la matriz ampliada tiene rango $2>
 $$|F_x|=\\begin{vmatrix}2&1\\\\4&m\\end{vmatrix}=2m-4,\\qquad |F_y|=\\begin{vmatrix}2m&2\\\\ m^2+2&4\\end{vmatrix}=-2(m^2-4m+2),$$
 $$x=\\frac{2m-4}{m^2-2},\\qquad y=\\frac{-2(m^2-4m+2)}{m^2-2}.$$
 Por ejemplo, para $m=0$: $(x,y)=(2,2)$.
-`,Gn=`---
+`,pi=`---
 title: Matemáticas Aplicadas a las CCSS II · PAU 2026 · Cataluña — examen resuelto
 seoTitle: PAU Matemáticas Aplicadas a las CCSS II Cataluña 2026 resuelta
 date: 2026-06-01
@@ -31939,7 +34118,7 @@ $$P(M\\cap C)=\\dfrac{172}{2000}=0{,}086,\\qquad P(M\\mid I)=\\dfrac{178}{668}\\
 - Igual número de becados de máster y doctorado: $m=d$.
 
 Sustituyendo $g+m=933$ y $m=d$ en la primera ecuación: $933+d=1036\\Rightarrow d=103$, luego $m=103$ y $g=933-103=830$.
-`,Qn=`---
+`,$i=`---
 title: Matemáticas Aplicadas a las CCSS II · PAU 2026 · Comunidad Valenciana — examen resuelto
 seoTitle: PAU Matemáticas Aplicadas a las CCSS II Comunidad Valenciana 2026 resuelta
 date: 2026-06-01
@@ -31971,7 +34150,7 @@ Al ser un problema de **mínimo** sobre región no acotada (con gradiente positi
 
 **(b)** El coste mínimo es
 $$f(2,4)=5\\cdot2+4\\cdot4=10+16=26\\ \\text{€}.$$
-`,Kn=`---
+`,gi=`---
 title: Matemáticas Aplicadas a las CCSS II · PAU 2026 · Madrid — examen resuelto
 seoTitle: PAU Matemáticas Aplicadas a las CCSS II Madrid 2026 resuelta
 date: 2026-06-01
@@ -32158,7 +34337,7 @@ $$\\begin{array}{c|ccccc}
 f & 16 & 9 & -3 & -8 & 7
 \\end{array}$$
 El mínimo es $f(4,-2)=-8$, alcanzado en $D(4,-2)$.
-`,Wn=`---
+`,fi=`---
 title: Matemáticas II · PAU 2025 · Andalucía — examen resuelto
 seoTitle: Matemáticas II · PAU 2025 · Andalucía — examen resuelto
 date: 2025-10-16
@@ -32424,7 +34603,7 @@ $$
 Antes de repetirlo, anota qué apartado te hizo detenerte: límite, estudio de función, geometría, integral o probabilidad. Practicar con ese diagnóstico es más efectivo que limitarse a comprobar el resultado final.
 
 Si quieres una planificación con ejercicios graduados, explicaciones y seguimiento, puedes trabajar estos bloques en el [Campus de Método Nebula](/campus/).
-`,Jn=`---
+`,bi=`---
 title: Matemáticas II · PAU 2025 · Aragón — examen resuelto
 seoTitle: Matemáticas II · PAU 2025 · Aragón — examen resuelto
 date: 2025-10-18
@@ -32678,7 +34857,7 @@ $$
 Si fallas una opción, no memorices el último número: vuelve al primer modelo que se ha usado (matriz, producto vectorial, derivada o probabilidad condicionada) y repite un ejercicio parecido al día siguiente.
 
 Puedes practicar estas técnicas con itinerario, explicaciones y seguimiento en el [Campus de Método Nebula](/campus/).
-`,Xn=`---
+`,xi=`---
 title: Matemáticas II · PAU 2025 · Cantabria — examen resuelto
 seoTitle: Matemáticas II · PAU 2025 · Cantabria — examen resuelto
 date: 2025-10-20
@@ -32944,7 +35123,7 @@ $$
 Cuando corrijas, separa un error de cálculo de un error de planteamiento. El segundo indica el bloque que debes volver a entrenar; el primero suele resolverse escribiendo los pasos intermedios con más orden.
 
 Puedes practicar matrices, análisis, geometría y probabilidad con una ruta guiada en el [Campus de Método Nebula](/campus/).
-`,Zn=`---
+`,vi=`---
 title: Matemáticas II · PAU 2025 · Comunidad Valenciana — examen resuelto
 seoTitle: Matemáticas II · PAU 2025 · Comunidad Valenciana — examen resuelto
 date: 2025-10-26
@@ -33144,7 +35323,7 @@ $$
 En las cuestiones largas, deja una línea entre cada transformación y escribe siempre qué se está sustituyendo. Esa presentación hace que el corrector pueda seguir tu razonamiento incluso si cometes un pequeño error aritmético.
 
 Puedes entrenar estas técnicas de forma guiada en el [Campus de Método Nebula](/campus/).
-`,Yn=`---
+`,yi=`---
 title: PAU 2025 Matemáticas II: examen resuelto de Madrid
 seoTitle: PAU 2025 Matemáticas II Madrid: examen resuelto
 date: 2026-10-20
@@ -33396,7 +35575,7 @@ Por tanto, entre quienes no son lectores habituales, aproximadamente el 47,25 % 
 Haz primero un bloque de cada pareja de alternativas y marca el primer paso que no hayas sabido justificar. Cuando lo repases, intenta explicar ese paso con tus propias palabras: es la forma más rápida de detectar si realmente dominas el método.
 
 Si quieres organizar la práctica por bloques, corregir errores recurrentes y avanzar con una ruta de estudio, puedes hacerlo en el [Campus de Método Nebula](/campus/).
-`,eo=`---
+`,hi=`---
 title: Matemáticas II · PAU 2025 · Murcia — examen resuelto
 seoTitle: Matemáticas II · PAU 2025 · Murcia — examen resuelto
 date: 2025-10-22
@@ -33626,7 +35805,7 @@ $$
 Si se atasca una cuestión, identifica primero su familia: sistema, optimización, integral, posición relativa o distribución. A partir de ahí el camino de resolución suele ser mucho más claro.
 
 Puedes entrenar esos bloques con práctica guiada y seguimiento en el [Campus de Método Nebula](/campus/).
-`,ao=`---
+`,qi=`---
 title: Matemáticas II · PAU 2025 · Navarra — examen resuelto
 seoTitle: Matemáticas II · PAU 2025 · Navarra — examen resuelto
 date: 2025-10-24
@@ -33870,7 +36049,7 @@ $$
 Aquí conviven optimización, parámetros, geometría y teoremas de análisis. Cuando repases, etiqueta cada error con uno de esos bloques: así conviertes la corrección en un plan de estudio real.
 
 Para practicar por bloques y recibir seguimiento, puedes acceder al [Campus de Método Nebula](/campus/).
-`,no=`---
+`,_i=`---
 title: Matemáticas II · PAU 2026 · Andalucía — examen resuelto
 seoTitle: Matemáticas II · PAU 2026 · Andalucía — examen resuelto
 date: 2026-10-18
@@ -34126,7 +36305,7 @@ Haz una primera vuelta sin consultar la solución. Al corregir, señala el prime
 
 Si quieres trabajar estos bloques con una ruta de práctica, explicaciones y seguimiento, tienes el [Campus de Método Nebula](/campus/).
 
-`,oo=`---
+`,Ei=`---
 title: Matemáticas II · PAU 2026 · Aragón — examen resuelto
 seoTitle: Matemáticas II · PAU 2026 · Aragón — examen resuelto
 date: 2026-10-16
@@ -34369,7 +36548,7 @@ $$L=\\frac{(1-0)\\cdot1-1}{1}=\\boxed{0}.$$
 Haz una primera vuelta sin consultar la solución. Al corregir, señala el primer paso que no supiste justificar y repítelo al día siguiente. Así conviertes un modelo de examen en una lista concreta de técnicas que debes entrenar.
 
 Si quieres trabajar estos bloques con una ruta de práctica, explicaciones y seguimiento, tienes el [Campus de Método Nebula](/campus/).
-`,io=`---
+`,Ci=`---
 title: Matemáticas II · PAU 2026 · Principado de Asturias — examen resuelto
 seoTitle: Matemáticas II · PAU 2026 · Principado de Asturias — examen resuelto
 date: 2026-10-14
@@ -34839,7 +37018,7 @@ La probabilidad de que la alarma salte al menos una vez es aproximadamente del *
 Haz una primera vuelta sin consultar la solución. Al corregir, señala el primer paso que no supiste justificar y repítelo al día siguiente. Así conviertes un modelo de examen en una lista concreta de técnicas que debes entrenar.
 
 Si quieres trabajar estos bloques con una ruta de práctica, explicaciones y seguimiento, tienes el [Campus de Método Nebula](/campus/).
-`,ro=`---
+`,ji=`---
 title: Matemáticas II · PAU 2026 · Cantabria — examen resuelto
 seoTitle: Matemáticas II · PAU 2026 · Cantabria — examen resuelto
 date: 2026-10-28
@@ -35057,7 +37236,7 @@ $$
 Cuando hayas terminado un bloque, comprueba si puedes explicar por qué se ha usado cada fórmula. Ese hábito evita aprender solo la apariencia de un procedimiento.
 
 Puedes practicar estos contenidos con ejercicios guiados en el [Campus de Método Nebula](/campus/).
-`,so=`---
+`,Si=`---
 title: Matemáticas II · PAU 2026 · Cataluña — examen resuelto
 seoTitle: Matemáticas II · PAU 2026 · Cataluña — examen resuelto
 date: 2026-10-10
@@ -35340,7 +37519,7 @@ Haz una primera vuelta sin consultar la solución. Al corregir, señala el prime
 
 Si quieres trabajar estos bloques con una ruta de práctica, explicaciones y seguimiento, tienes el [Campus de Método Nebula](/campus/).
 
-`,to=`---
+`,Ai=`---
 title: Matemáticas II · PAU 2026 · Comunitat Valenciana — examen resuelto
 seoTitle: Matemáticas II · PAU 2026 · Comunitat Valenciana — examen resuelto
 date: 2026-10-08
@@ -35634,7 +37813,7 @@ Haz una primera vuelta sin consultar la solución. Al corregir, señala el prime
 
 Si quieres trabajar estos bloques con una ruta de práctica, explicaciones y seguimiento, tienes el [Campus de Método Nebula](/campus/).
 
-`,co=`---
+`,zi=`---
 title: PAU 2026 Matemáticas II: examen resuelto de Madrid
 seoTitle: PAU 2026 Matemáticas II Madrid: examen resuelto
 date: 2026-10-18
@@ -35835,7 +38014,7 @@ $$\\boxed{y-\\frac{2e^2}{5}=\\frac{2e^2}{25}(x-2).}$$
 Elige primero una sola opción en las preguntas 4 y 5 y resuélvela con tiempo. En la corrección, anota si el bloqueo fue de planteamiento, cálculo o justificación: ese diagnóstico te dice qué entrenar en el siguiente modelo.
 
 Puedes organizar esa práctica y recibir seguimiento en el [Campus de Método Nebula](/campus/).
-`,lo=`---
+`,Pi=`---
 title: Matemáticas II · PAU 2026 · Región de Murcia — examen resuelto
 seoTitle: Matemáticas II · PAU 2026 · Región de Murcia — examen resuelto
 date: 2026-10-04
@@ -36040,7 +38219,7 @@ Haz una primera vuelta sin consultar la solución. Al corregir, señala el prime
 
 Si quieres trabajar estos bloques con una ruta de práctica, explicaciones y seguimiento, tienes el [Campus de Método Nebula](/campus/).
 
-`,uo=`---
+`,Li=`---
 title: Matemáticas II · PAU 2026 · País Vasco — examen resuelto
 seoTitle: Matemáticas II · PAU 2026 · País Vasco — examen resuelto
 date: 2026-09-30
@@ -36273,7 +38452,523 @@ Haz una primera vuelta sin consultar la solución. Al corregir, señala el prime
 
 Si quieres trabajar estos bloques con una ruta de práctica, explicaciones y seguimiento, tienes el [Campus de Método Nebula](/campus/).
 
-`,mo=`---
+`,wi=`---
+title: "MATLAB fzero, integral y trapz: raíces e integración numérica con datos de Ingeniería"
+seoTitle: "MATLAB fzero, integral y trapz: ejercicios de Ingeniería"
+date: "2026-11-27"
+updated: "2026-11-30"
+description: "Cómo usar fzero, integral y trapz en MATLAB para Ingeniería: intervalos con cambio de signo, integración de funciones, datos experimentales no uniformes y validación."
+tag: "MATLAB"
+category: "Matemáticas universitarias"
+relatedService: "/clases-particulares/ingenieria/"
+relatedPosts: "integrales-impropias-convergencia-ejercicios,integrales-dobles-ejercicios-resueltos,matlab-sistemas-lineales-condicionamiento-ingenieria"
+image: "/favicon.svg"
+---
+
+En Ingeniería, muchas ecuaciones no se despejan de forma cerrada y muchos datos provienen de sensores, no de una función conocida. MATLAB distingue bien ambos escenarios: fzero busca una raíz de una función escalar; integral calcula una integral adaptativa cuando conoces la función; trapz integra valores muestreados.
+
+> **Objetivo de este artículo.** Elegir la herramienta correcta entre fzero, integral y trapz, justificar el intervalo o la malla de datos y comprobar que un resultado numérico tiene sentido físico y de unidades.
+
+## fzero no resuelve cualquier ecuación
+
+fzero trabaja con una ecuación escalar de una variable:
+
+$$
+f(x)=0.
+$$
+
+Por ejemplo, para encontrar el tiempo en que una temperatura modelada alcanza 60 °C:
+
+$$
+T(t)=20+80(1-e^{-0.15t}).
+$$
+
+Definimos el residuo:
+
+\`\`\`matlab
+T = @(t) 20 + 80*(1-exp(-0.15*t));
+f = @(t) T(t) - 60;
+\`\`\`
+
+Antes de usar un algoritmo, comprueba dos tiempos que encierren un cambio de signo:
+
+\`\`\`matlab
+f(0)
+f(10)
+\`\`\`
+
+Si uno es negativo y otro positivo, puedes usar el intervalo:
+
+\`\`\`matlab
+[t60,fval,exitflag,output] = fzero(f,[0 10]);
+\`\`\`
+
+Después, valida el resultado:
+
+\`\`\`matlab
+T(t60)
+fval
+exitflag
+\`\`\`
+
+t60 tiene unidades de tiempo porque t era la variable temporal. El valor fval debe ser cercano a cero; exitflag informa si el proceso terminó con éxito. No entregues solo la cifra t60 sin escribir qué condición física satisface.
+
+## Por qué el intervalo es mejor que un punto a ciegas
+
+Con una estimación inicial de un solo punto, fzero intenta localizar un intervalo donde la función cambie de signo. Si ya conoces dos puntos con signos opuestos, dáselos explícitamente. Así el problema está mejor planteado y la raíz queda encerrada.
+
+Hay una limitación fundamental: una raíz de multiplicidad par puede no implicar cambio de signo. Por ejemplo, $(x-2)^2$ vale cero en 2 pero no cambia de signo. fzero no es una herramienta para detectar automáticamente todas esas raíces a partir de cualquier punto.
+
+## Una ecuación de balance de energía
+
+Supón que un caudal de enfriamiento depende de una temperatura desconocida y el balance se expresa como:
+
+$$
+Q_{\\text{generado}}-Q_{\\text{extraído}}(T)=0.
+$$
+
+En MATLAB el trabajo empieza por definir un residuo con unidades consistentes:
+
+\`\`\`matlab
+Qgen = 2500;
+Qout = @(T) 180*(T-20) + 0.8*(T-20).^2;
+balance = @(T) Qgen - Qout(T);
+
+Tsol = fzero(balance,[20 100]);
+balance(Tsol)
+\`\`\`
+
+El punto antes de potencia permite que la función admita vectores si luego quieres representarla. Es una práctica sencilla que evita errores al pasar de cálculo a gráficos.
+
+## integral: cuando conoces la función
+
+Si conoces analíticamente la potencia $P(t)$ y buscas energía:
+
+$$
+E=\\int_{t_0}^{t_f}P(t)\\,dt,
+$$
+
+usa integral con una función anónima:
+
+\`\`\`matlab
+P = @(t) 1200*exp(-0.2*t).*sin(t).^2;
+E = integral(P,0,20);
+\`\`\`
+
+El punto antes de multiplicación o potencia es necesario cuando MATLAB evalúa P en vectores de puntos. Si escribes sin los puntos, una expresión que funciona con un escalar puede fallar durante la integración.
+
+integral adapta internamente los puntos de evaluación. No confundas esto con integrar datos de una tabla: para eso está trapz.
+
+## trapz: cuando tienes mediciones
+
+Supón mediciones de velocidad tomadas en tiempos irregulares:
+
+\`\`\`matlab
+t = [0 0.3 0.9 1.4 2.2 3.0];
+v = [0 1.8 3.6 4.1 3.0 1.2];
+
+desplazamiento = trapz(t,v);
+\`\`\`
+
+La respuesta aproxima:
+
+$$
+s\\approx\\int v(t)\\,dt.
+$$
+
+Es esencial pasar ambos vectores. trapz(v) asumiría separación unidad entre muestras, lo que sería incorrecto porque los tiempos no están espaciados uniformemente.
+
+Antes de usarlo, revisa:
+
+\`\`\`matlab
+numel(t) == numel(v)
+all(diff(t) > 0)
+\`\`\`
+
+Las mediciones deben tener la misma longitud y t debe estar ordenado. Un vector de tiempo desordenado puede producir una integral sin significado físico aunque MATLAB devuelva un número.
+
+## Error de discretización: compara mallas
+
+Para una función conocida, puedes usar integral como referencia y trapz sobre una malla para estudiar el efecto del paso:
+
+\`\`\`matlab
+f = @(x) exp(-x.^2);
+Iref = integral(f,0,2);
+
+x1 = linspace(0,2,21);
+x2 = linspace(0,2,201);
+
+I1 = trapz(x1,f(x1));
+I2 = trapz(x2,f(x2));
+
+err1 = abs(I1-Iref);
+err2 = abs(I2-Iref);
+\`\`\`
+
+Una malla diez veces más densa suele reducir el error trapezoidal en una función suave, pero no debes prometer una tasa sin verificar condiciones. Si los datos tienen ruido, una malla más densa no elimina automáticamente el error de medición.
+
+## Integrales impropias y singularidades
+
+Si aparece un extremo infinito o una singularidad, no ocultes el análisis matemático tras una llamada numérica. Determina primero si la integral debería converger y localiza los puntos problemáticos. Para una función conocida, integral puede trabajar con intervalos finitos y algunas transformaciones internas, pero la interpretación de la convergencia sigue siendo tuya.
+
+Cuando hay una discontinuidad dentro del intervalo, divide el problema en subintervalos donde la función esté bien definida y analiza el límite. Una única llamada que devuelve un número no equivale a una demostración de existencia.
+
+## Errores que cambian la solución
+
+- Pasar a fzero una ecuación en lugar de una función que devuelva el residuo.
+- No comprobar cambio de signo al usar un intervalo.
+- Ignorar fval y exitflag.
+- Usar ^ y * en lugar de .^ y .* para funciones evaluadas en vectores.
+- Aplicar integral a datos tabulados o trapz a datos con espaciado irregular sin pasar la coordenada.
+- Integrar una velocidad y llamar al resultado energía sin revisar unidades.
+- Aumentar el número de puntos sin comprobar si domina el error de medición.
+
+Para reforzar el análisis previo, continúa con [integrales impropias y convergencia](/blog/integrales-impropias-convergencia-ejercicios/). En Métodos Numéricos, Termodinámica, Señales o Física, las [clases de Cálculo I y Análisis Matemático](/clases-particulares/calculo-universitario/) pueden trabajar los ejercicios y datos de tu asignatura.
+
+Las sintaxis de fzero y trapz se apoyan en la [documentación oficial de fzero](https://www.mathworks.com/help/matlab/ref/fzero.html) y [trapz](https://www.mathworks.com/help/matlab/ref/trapz.html).
+`,Hi=`---
+title: "MATLAB ode45 para vibraciones: oscilador amortiguado, tolerancias y eventos"
+seoTitle: "MATLAB ode45: oscilador amortiguado y tolerancias"
+date: "2026-11-27"
+updated: "2026-11-27"
+description: "Cómo resolver un oscilador amortiguado con ode45 en MATLAB: sistema de primer orden, condiciones iniciales, RelTol, AbsTol, gráficas y eventos."
+tag: "MATLAB"
+category: "Física y Química"
+relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedPosts: "oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria,maxima-ecuaciones-diferenciales-ode2-rk-ingenieria,circuitos-rlc-fasores-resonancia-ingenieria"
+image: "/favicon.svg"
+---
+
+ode45 es un punto de partida excelente para muchas ecuaciones diferenciales no rígidas de Ingeniería, pero requiere que traduzcas correctamente el modelo a un sistema de primer orden. El error más común no es elegir una tolerancia: es poner posición y velocidad en el orden equivocado o devolver un vector fila cuando el solver espera un vector columna.
+
+> **Objetivo de este artículo.** Modelar un oscilador masa–muelle amortiguado con ode45, definir condiciones iniciales, interpretar las tolerancias y comprobar que la simulación respeta el comportamiento físico esperado.
+
+## Del modelo de segundo orden al sistema de primer orden
+
+Partimos de:
+
+$$
+m x''+c x'+kx=F(t).
+$$
+
+Define el estado:
+
+$$
+y_1=x,\\qquad y_2=x'.
+$$
+
+Entonces:
+
+$$
+y_1'=y_2,
+\\qquad
+y_2'=\\frac{F(t)-cy_2-ky_1}{m}.
+$$
+
+ode45 trabaja con $y'=f(t,y)$, por eso debes devolver ambas derivadas:
+
+\`\`\`matlab
+m = 1.0;
+c = 0.8;
+k = 20.0;
+
+F = @(t) 0;
+
+odefun = @(t,y) [ ...
+    y(2);
+    (F(t) - c*y(2) - k*y(1))/m ...
+];
+\`\`\`
+
+El punto y coma dentro del vector genera una columna. Si usas una coma, MATLAB crea una fila y el solver puede interpretar mal el tamaño del estado.
+
+## Condiciones iniciales y resolución
+
+Supón que el sistema parte de $x(0)=0.10$ m y $x'(0)=0$ m/s:
+
+\`\`\`matlab
+tspan = [0 15];
+y0 = [0.10; 0];
+
+[t,y] = ode45(odefun, tspan, y0);
+
+x = y(:,1);
+v = y(:,2);
+
+plot(t,x,'LineWidth',1.5)
+grid on
+xlabel('Tiempo (s)')
+ylabel('Desplazamiento x (m)')
+title('Oscilador amortiguado')
+\`\`\`
+
+Cada fila de y corresponde al instante de la misma fila de t. La primera columna representa la posición y la segunda la velocidad porque ese fue el orden que definiste en odefun. No cambies esa interpretación a mitad del análisis.
+
+## Comprueba primero el régimen de amortiguamiento
+
+Antes de mirar la gráfica, calcula:
+
+$$
+\\Delta=c^2-4mk.
+$$
+
+Con los valores anteriores:
+
+$$
+\\Delta=0.8^2-4(1)(20)<0.
+$$
+
+El sistema es subamortiguado: debes esperar oscilaciones con amplitud decreciente. Si tu gráfica crece sin límite con $F(t)=0$, revisa signos, unidades o el orden de las variables de estado.
+
+Puedes comparar la frecuencia natural y la amortiguada:
+
+\`\`\`matlab
+wn = sqrt(k/m);
+zeta = c/(2*sqrt(m*k));
+wd = wn*sqrt(1-zeta^2);
+\`\`\`
+
+Estas cantidades conectan la simulación numérica con la solución analítica de la ecuación diferencial.
+
+## RelTol y AbsTol: qué controlan de verdad
+
+MATLAB ajusta el tamaño de paso para mantener el error local de cada componente dentro de una combinación de tolerancia relativa y absoluta:
+
+$$
+|e_i|\\leq\\max(\\mathrm{RelTol}|y_i|,\\mathrm{AbsTol}_i).
+$$
+
+No copies tolerancias muy pequeñas por reflejo. Escoge escalas coherentes con las unidades de posición y velocidad y comprueba si el resultado relevante cambia al endurecerlas:
+
+\`\`\`matlab
+opts1 = odeset('RelTol',1e-5,'AbsTol',1e-7);
+opts2 = odeset('RelTol',1e-8,'AbsTol',1e-10);
+
+[t1,y1] = ode45(odefun,tspan,y0,opts1);
+[t2,y2] = ode45(odefun,tspan,y0,opts2);
+\`\`\`
+
+Como ode45 escoge sus propios puntos internos, no compares y1 y y2 fila a fila si t1 y t2 no coinciden. Interpola o pide una malla de salida concreta para comparar una magnitud física.
+
+## Pedir valores en instantes determinados
+
+Si necesitas valores cada 0,01 s para una tabla o una gráfica común:
+
+\`\`\`matlab
+tEval = 0:0.01:15;
+[t,y] = ode45(odefun,tEval,y0,opts1);
+\`\`\`
+
+ode45 sigue haciendo pasos internos adaptativos y evalúa la solución en los puntos que has solicitado. Una malla más densa no reemplaza una tolerancia apropiada; solo define dónde quieres recibir la salida.
+
+## Fuerza externa y resonancia
+
+Para una excitación sinusoidal:
+
+\`\`\`matlab
+F0 = 3;
+Omega = 4.3;
+F = @(t) F0*cos(Omega*t);
+
+odefun = @(t,y) [ ...
+    y(2);
+    (F(t) - c*y(2) - k*y(1))/m ...
+];
+\`\`\`
+
+No etiquetes cualquier amplitud grande como resonancia. Compara Omega con la frecuencia natural y considera el amortiguamiento. Para estudiar el estado estacionario, simula suficiente tiempo como para separar el transitorio de la respuesta forzada.
+
+## Detectar un evento físico
+
+Un evento puede detener la integración al alcanzar una condición, por ejemplo cuando la posición cruza cero en sentido descendente. Crea una función local al final del script:
+
+\`\`\`matlab
+function [value,isterminal,direction] = cruceCero(t,y)
+    value = y(1);
+    isterminal = 1;
+    direction = -1;
+end
+\`\`\`
+
+Después la añades a las opciones:
+
+\`\`\`matlab
+opts = odeset(opts1,'Events',@cruceCero);
+[t,y,te,ye,ie] = ode45(odefun,tspan,y0,opts);
+\`\`\`
+
+te contiene el instante del evento. No supongas que el último punto ordinario de t coincide con precisión con el cruce: usa la salida de evento.
+
+## Cuándo ode45 deja de ser una buena primera opción
+
+ode45 suele ser apropiado para problemas no rígidos. Si el solver reduce el paso de forma extrema, muestra muchas evaluaciones o el sistema contiene escalas de tiempo muy separadas, investiga rigidez y considera solvers como ode15s. Cambiar de solver debe responder al problema, no a que una gráfica parezca más suave.
+
+## Errores que invalidan una simulación
+
+- Devolver [x;v] en lugar de [v;aceleración].
+- Olvidar dividir la fuerza neta por m.
+- Usar una condición inicial fila sin comprobar el formato de salida.
+- Mezclar radianes por segundo y hercios al construir una fuerza sinusoidal.
+- Comparar soluciones en mallas de tiempo distintas sin interpolar.
+- Elegir RelTol muy pequeña y concluir que eso valida el modelo.
+- Usar MaxStep para “forzar precisión” sin estudiar tolerancias ni eventos.
+
+Para entender la ecuación antes de simularla, repasa [el oscilador amortiguado y su ecuación diferencial](/blog/oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria/). Para Física II, Vibraciones o Métodos Numéricos, las [clases de Física e Ingeniería](/clases-particulares/fisica-ingenieria/) pueden usar MATLAB con el modelo de tu asignatura.
+
+La sintaxis y la interpretación de ode45, las opciones de odeset y los eventos se han contrastado con la [documentación oficial de ode45](https://www.mathworks.com/help/matlab/ref/ode45.html) y el [resumen de opciones ODE](https://www.mathworks.com/help/matlab/math/summary-of-ode-options.html).
+`,Mi=`---
+title: "MATLAB para sistemas lineales en Ingeniería: barra inversa, rango y condicionamiento"
+seoTitle: "MATLAB para sistemas lineales: A\\\\b, rango y condicionamiento"
+date: "2026-11-27"
+updated: "2026-11-30"
+description: "Guía práctica de MATLAB para sistemas lineales de Ingeniería: operador A\\\\b, sistemas sobredeterminados, residuo, rango, condicionamiento y errores numéricos."
+tag: "MATLAB"
+category: "Matemáticas universitarias"
+relatedService: "/clases-particulares/algebra-lineal-universidad/"
+relatedPosts: "matrices-determinantes-sistemas-ecuaciones-guia,minimos-cuadrados-proyeccion-ortogonal-algebra-lineal,maxima-algebra-lineal-matrices-autovalores-ingenieria"
+image: "/favicon.svg"
+---
+
+En MATLAB, resolver un sistema lineal no significa calcular una inversa por costumbre. El operador de barra inversa elige algoritmos adecuados a la estructura de $A$ y sirve tanto para sistemas cuadrados como para problemas de mínimos cuadrados. Pero su resultado debe interpretarse: una solución puede existir y aun así ser numéricamente poco fiable si la matriz está mal condicionada.
+
+> **Objetivo de este artículo.** Resolver y verificar sistemas $Ax=b$ en MATLAB, distinguir sistema cuadrado, sobredeterminado y subdeterminado, y diagnosticar cuándo un número aparentemente correcto merece desconfianza.
+
+## Construir el problema sin perder dimensiones
+
+Una matriz se introduce por filas; los espacios o comas separan columnas y el punto y coma separa filas:
+
+\`\`\`matlab
+A = [2 -1  0;
+     1  3  4;
+     0  2  1];
+
+b = [1; 9; 3];
+size(A)
+size(b)
+\`\`\`
+
+El vector b debe ser columna si quieres representar $Ax=b$. Antes de ejecutar una operación, comprueba que A tiene tantas filas como entradas tiene b. MATLAB puede emitir un error de dimensiones, pero anticiparlo evita confundir una traspuesta con un dato físico distinto.
+
+## El operador correcto: x = A\\\\b
+
+Para un sistema cuadrado no singular:
+
+\`\`\`matlab
+A = [2 -1; 1 3];
+b = [1; 9];
+
+x = A\\b
+residuo = A*x - b
+norm(residuo)
+\`\`\`
+
+El operador A barra inversa b resuelve $Ax=b$. No se lee como una división numérica ordinaria. El residuo es la primera comprobación: su norma debería ser pequeña respecto a la escala de b, aunque que sea pequeña no basta para asegurar que x tenga muchos dígitos correctos.
+
+Evita este patrón como solución habitual:
+
+\`\`\`matlab
+x = inv(A)*b;
+\`\`\`
+
+La inversa explícita hace más trabajo, suele ser menos estable y oculta el tipo de problema que estás resolviendo. Puede ser útil en una demostración concreta, pero no es la herramienta estándar para obtener x.
+
+## Sistema sobredeterminado: ajuste por mínimos cuadrados
+
+En un ajuste con más ecuaciones que incógnitas, por ejemplo datos experimentales frente a un modelo lineal:
+
+\`\`\`matlab
+A = [1 0;
+     1 1;
+     1 2;
+     1 3];
+
+b = [1.1; 1.9; 3.2; 3.8];
+
+x = A\\b;
+ajuste = A*x;
+r = b - ajuste;
+norm(r)
+\`\`\`
+
+Aquí MATLAB devuelve un vector que minimiza $\\lVert Ax-b\\rVert_2$. No debes escribir que ha “resuelto exactamente” las cuatro ecuaciones salvo que el residuo sea cero. La condición geométrica verificable es que el residuo sea ortogonal al espacio columna de A:
+
+\`\`\`matlab
+A'*r
+\`\`\`
+
+La salida debería ser cercana a cero, con un margen coherente con la aritmética de punto flotante.
+
+## Sistema subdeterminado: una solución básica no es todas las soluciones
+
+Si hay menos ecuaciones que incógnitas, MATLAB puede devolver una solución básica:
+
+\`\`\`matlab
+A = [1 1 1;
+     1 2 3];
+
+b = [2; 4];
+
+x = A\\b
+rank(A)
+\`\`\`
+
+Eso no describe automáticamente el espacio completo de soluciones. Para una entrega de Álgebra Lineal, usa reducción, rango–nulidad y una base del núcleo para parametrizar la familia. MATLAB ayuda a comprobar; no reemplaza la argumentación.
+
+## Rango y singularidad
+
+Las funciones rank y rcond responden preguntas distintas:
+
+\`\`\`matlab
+rank(A)
+rcond(A)
+\`\`\`
+
+rank estima el número de direcciones independientes, con una tolerancia numérica. rcond estima el recíproco de una medida de condicionamiento para matrices cuadradas. Si rcond es muy pequeño, la matriz está cerca de ser singular y pequeñas perturbaciones en datos pueden producir grandes cambios en la solución.
+
+Para inspeccionar una matriz mal condicionada puedes usar la matriz de Hilbert:
+
+\`\`\`matlab
+H = hilb(8);
+cond(H)
+rcond(H)
+\`\`\`
+
+No es un problema de que MATLAB “falle”. Es una propiedad del problema: los datos no contienen información suficiente para recuperar una solución estable con muchos dígitos.
+
+## Escala y residuo relativo
+
+Un residuo absoluto de $10^{-8}$ puede ser excelente o pésimo según las unidades. Usa un indicador relativo:
+
+\`\`\`matlab
+resRel = norm(A*x - b) / norm(b)
+\`\`\`
+
+Si b puede ser nulo, adapta la comprobación. Además, un residuo pequeño no implica siempre error pequeño en x: una matriz con condición alta puede amplificarlo. Este contraste entre residuo y condicionamiento es frecuente en Métodos Numéricos.
+
+## Mínimos cuadrados: no formes ecuaciones normales por defecto
+
+Para un problema sobredeterminado, esta expresión es matemáticamente conocida:
+
+$$
+(A^TA)x=A^Tb.
+$$
+
+Sin embargo, formar $A^TA$ puede empeorar el condicionamiento. La instrucción A barra inversa b evita que tengas que construirlo manualmente y aprovecha factorizaciones internas más adecuadas. Si el ejercicio pide derivar ecuaciones normales, muéstralas; si pide calcular de forma fiable, usa la herramienta apropiada.
+
+## Errores prácticos que cambian el resultado
+
+- Usar / en lugar de \\\\: resuelven problemas matriciales distintos.
+- Escribir b como vector fila cuando el modelo necesita columna.
+- Aplicar inv(A)*b a cualquier matriz.
+- Llamar solución exacta a un ajuste con residuo no nulo.
+- Interpretar rank como una verdad exacta sin considerar la tolerancia y la escala.
+- Ignorar cond o rcond ante datos casi dependientes.
+- Usar números con unidades mezcladas sin escalar el problema.
+
+Para comprender la teoría que hay bajo los comandos, revisa [matrices, determinantes y sistemas](/blog/matrices-determinantes-sistemas-ecuaciones-guia/) y [mínimos cuadrados y proyección ortogonal](/blog/minimos-cuadrados-proyeccion-ortogonal-algebra-lineal/). Las [clases de Álgebra Lineal para Universidad](/clases-particulares/algebra-lineal-universidad/) pueden trabajar el tipo de sistemas y tolerancias que aparecen en tu grado.
+
+La sintaxis de A barra inversa b y los casos cuadrado, sobredeterminado y subdeterminado siguen la [documentación oficial de MathWorks](https://www.mathworks.com/help/matlab/math/systems-of-linear-equations.html).
+`,Ri=`---
 title: Matrices, determinantes y sistemas de ecuaciones: guía completa para primero de carrera
 date: 2026-06-25
 updated: 2026-06-25
@@ -36448,7 +39143,797 @@ No hagas solo sistemas numéricos. Mezcla:
 - Problemas donde haya que decidir si usar Gauss, determinante o interpretación geométrica.
 
 Si este bloque te cuesta, empieza por [Álgebra Lineal en la universidad](/blog/algebra-lineal-universidad-que-estudiar-primero-errores/) y revisa la página de [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
-`,$o=`---
+`,Di=`---
+title: "Maxima para Álgebra Lineal en Ingeniería: matrices, sistemas, autovalores y verificación"
+seoTitle: "Maxima para Álgebra Lineal: matrices y autovalores en Ingeniería"
+date: "2026-11-27"
+updated: "2026-11-28"
+description: "Guía técnica de Maxima para Álgebra Lineal: creación de matrices, resolución de sistemas, rango, determinante, autovalores, autovectores y comprobaciones."
+tag: "Maxima"
+category: "Matemáticas universitarias"
+relatedService: "/clases-particulares/matematicas-universidad/"
+relatedPosts: "algebra-lineal-nucleo-imagen-rango-ejercicios,valores-propios-vectores-propios-diagonalizacion-ejercicios-resueltos,minimos-cuadrados-proyeccion-ortogonal-algebra-lineal"
+image: "/favicon.svg"
+---
+
+En Álgebra Lineal, Maxima es muy eficaz para revisar operaciones largas, pero el resultado solo es útil si sabes qué objeto matemático has construido. Un vector fila no es un vector columna, resolver un sistema no equivale a invertir una matriz y que un programa dé autovalores no prueba por sí solo que la matriz sea diagonalizable.
+
+> **Objetivo de este artículo.** Usar Maxima para comprobar sistemas, determinantes, rango, base del núcleo y autovalores, manteniendo el razonamiento que se exige en Álgebra Lineal de Ingeniería.
+
+## Crear matrices y reconocer sus dimensiones
+
+Una matriz se construye por filas:
+
+\`\`\`maxima
+A : matrix([2,-1,0],
+           [1, 3,4],
+           [0, 2,1])$
+B : matrix([1,2],
+           [3,4],
+           [5,6])$
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+A = matrix([2, -1, 0], [1, 3, 4], [0, 2, 1])
+B = matrix([1, 2], [3, 4], [5, 6])
+\`\`\`
+
+Antes de multiplicar, comprueba las dimensiones con matrix_size:
+
+\`\`\`maxima
+matrix_size(A);
+matrix_size(B);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+[3, 3]
+[3, 2]
+\`\`\`
+
+El producto $AB$ solo existe si el número de columnas de $A$ coincide con el número de filas de $B$. Maxima avisará de una incompatibilidad, pero en un examen debes detectar esa condición antes de pulsar Enter.
+
+La transpuesta se obtiene con transpose:
+
+\`\`\`maxima
+transpose(B);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+matrix([1, 3, 5],
+       [2, 4, 6])
+\`\`\`
+
+## Sistemas lineales: qué devuelve linsolve
+
+Para resolver:
+
+$$
+\\begin{cases}
+2x-y=1\\\\
+x+3y=9
+\\end{cases}
+$$
+
+puedes usar:
+
+\`\`\`maxima
+linsolve([2*x-y = 1, x+3*y = 9], [x,y]);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+[x = 12/7, y = 17/7]
+\`\`\`
+
+La salida representa una lista de soluciones. En un sistema compatible determinado aparecerá un único par. En un sistema compatible indeterminado, Maxima puede dejar un parámetro libre; eso es información sobre la dimensión del espacio de soluciones, no un error del programa.
+
+Cuando el problema está dado como $Ax=b$, conserva la estructura matricial y comprueba el resultado:
+
+\`\`\`maxima
+A : matrix([2,-1],[1,3])$
+b : matrix([1],[9])$
+xsol : invert(A).b$
+ratsimp(A.xsol-b);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+matrix([0],
+       [0])
+\`\`\`
+
+La última línea debe dar la matriz cero. Esta vía requiere que $A$ sea cuadrada e invertible; no la uses de forma automática para un sistema rectangular o singular.
+
+## Determinante, rango e invertibilidad
+
+Para una matriz cuadrada:
+
+\`\`\`maxima
+determinant(A);
+rank(A);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+7
+2
+\`\`\`
+
+Un determinante no nulo implica que la matriz cuadrada es invertible y tiene rango completo. Sin embargo, el determinante no sirve para estudiar de manera general matrices rectangulares. Para ellas, el rango es el objeto adecuado.
+
+Un flujo correcto para un ejercicio es:
+
+1. Identificar el tamaño de la matriz.
+2. Calcular o justificar el rango.
+3. Aplicar rango–nulidad si se pide el núcleo.
+4. Concluir compatibilidad de un sistema con rango de la matriz ampliada cuando proceda.
+
+No sustituyas todas esas frases por una captura de salida de Maxima.
+
+## Núcleo e imagen: comprobar, no adivinar
+
+Para una aplicación $T(x)=Ax$, el núcleo es el conjunto de soluciones de $Ax=0$. Por ejemplo:
+
+\`\`\`maxima
+C : matrix([1,2,3],
+           [2,4,6])$
+linsolve([x+2*y+3*z = 0,
+          2*x+4*y+6*z = 0], [x,y,z]);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+[x = -2 %r2 - 3 %r1, y = %r2, z = %r1]
+\`\`\`
+
+La salida debe traducirse a una forma paramétrica. Si, por ejemplo, quedan parámetros libres $y=s$ y $z=t$, escribe cada solución como combinación lineal de vectores y extrae una base. Maxima puede resolver la ecuación; el paso de convertir parámetros a base sigue siendo una decisión matemática que debes explicar.
+
+Para la imagen, las columnas pivote de una reducción por filas se identifican en la matriz original, no en una matriz reducida si se pide una base del espacio columna. Este detalle evita uno de los errores más frecuentes.
+
+## Autovalores y autovectores
+
+Para una matriz cuadrada $M$:
+
+\`\`\`maxima
+M : matrix([4,1],
+           [2,3])$
+eigenvalues(M);
+eigenvectors(M);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+[[5, 2], [1, 1]]
+[[[5, 2], [1, 1]], [[[1, 1]], [[1, -2]]]]
+\`\`\`
+
+La función eigenvalues devuelve autovalores y sus multiplicidades; eigenvectors añade listas de autovectores. Antes de ejecutar, puedes verificar el polinomio característico:
+
+\`\`\`maxima
+expand(determinant(M - lambda*ident(2)));
+solve(%, lambda);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+lambda^2 - 7 lambda + 10
+[lambda = 5, lambda = 2]
+\`\`\`
+
+Esta comprobación es importante cuando el ejercicio pide desarrollar el método. Usar eigenvalues para verificar no equivale a haber demostrado cómo se obtiene el polinomio característico.
+
+Para comprobar un par $(\\lambda,v)$:
+
+\`\`\`maxima
+lambda : 5$
+v : matrix([1],[1])$
+ratsimp(M.v - lambda*v);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+matrix([0],
+       [0])
+\`\`\`
+
+El resultado debe ser la matriz columna nula.
+
+## Diagonalización: la condición que no debes omitir
+
+Una matriz de tamaño $n$ es diagonalizable cuando reúne $n$ autovectores linealmente independientes. No basta con que tenga autovalores.
+
+Si construyes una matriz $P$ con autovectores por columnas y una diagonal $D$ con sus autovalores en el mismo orden, verifica:
+
+\`\`\`maxima
+P : matrix([1,1],
+           [1,-2])$
+D : matrix([5,0],
+           [0,2])$
+ratsimp(M.P - P.D);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+matrix([0, 0],
+       [0, 0])
+\`\`\`
+
+o, si $P$ es invertible:
+
+\`\`\`maxima
+ratsimp(invert(P).M.P - D);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+matrix([0, 0],
+       [0, 0])
+\`\`\`
+
+La correspondencia de orden es crucial. Colocar autovalores y autovectores en órdenes distintos produce una diagonalización aparentemente razonable pero falsa.
+
+## Precisión exacta frente a decimal
+
+Maxima mantiene racionales exactos cuando escribes 1/3, pero usa aproximaciones si introduces 0.333. Para una demostración de Álgebra Lineal, trabaja con enteros, fracciones y raíces exactas mientras sea posible. Pasa a formato numérico al final con numer solo si el contexto es numérico.
+
+## Errores que Maxima no arregla
+
+- Declarar una matriz por columnas cuando el constructor espera filas.
+- Aplicar invert a una matriz singular.
+- Confundir la matriz punto con el producto elemento a elemento.
+- Interpretar una lista de parámetros como una sola solución.
+- Llamar diagonalizable a una matriz sin contar autovectores independientes.
+- Elegir columnas de una matriz reducida como base de la imagen.
+- Introducir decimales antes de tiempo y perder una estructura exacta.
+
+Para practicar lo que hay detrás de la salida, continúa con [núcleo, imagen y rango](/blog/algebra-lineal-nucleo-imagen-rango-ejercicios/) y [autovalores y diagonalización](/blog/valores-propios-vectores-propios-diagonalizacion-ejercicios-resueltos/). Las [clases de Matemáticas universitarias](/clases-particulares/matematicas-universidad/) permiten trabajar las matrices y convenciones de tu asignatura.
+
+Las funciones determinant, eigenvalues y eigenvectors están descritas en la [referencia oficial de Maxima](https://maxima.sourceforge.io/docs/manual/intromax.html).
+`,Ii=`---
+title: "Maxima para Cálculo en Ingeniería: límites, derivadas, integrales y comprobación de resultados"
+seoTitle: "Maxima para Cálculo: límites, derivadas e integrales en Ingeniería"
+date: "2026-11-27"
+updated: "2026-11-30"
+description: "Tutorial práctico de Maxima para Cálculo de Ingeniería: sintaxis de límites, derivadas, integrales definidas e impropias, simplificación y verificación de resultados."
+tag: "Maxima"
+category: "Matemáticas universitarias"
+relatedService: "/clases-particulares/calculo-universitario/"
+relatedPosts: "integrales-impropias-convergencia-ejercicios,integracion-por-partes-formula-ejercicios-resueltos,regla-lhopital-cuando-usarla-ejercicios"
+image: "/favicon.svg"
+---
+
+Maxima es especialmente útil en Cálculo cuando se usa como verificador de un procedimiento que ya entiendes. Puede derivar, integrar y calcular límites simbólicos en segundos; no puede decidir por ti qué hipótesis tiene un teorema ni corregir un planteamiento matemático mal escrito.
+
+> **Objetivo de este artículo.** Aprenderás a introducir expresiones sin ambigüedad, comprobar derivadas e integrales, diagnosticar límites indeterminados y evitar los errores de sintaxis que más tiempo hacen perder en una práctica de Ingeniería.
+
+## Antes de ejecutar: reglas mínimas de sintaxis
+
+Maxima termina cada instrucción con punto y coma para mostrar el resultado o con dólar para ejecutarla sin imprimirlo:
+
+\`\`\`maxima
+f(x) := x^3*exp(-x)$
+f(2);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+8 %e^-2
+\`\`\`
+
+Usa asterisco para multiplicar y paréntesis cuando una expresión pueda interpretarse de más de una forma. Por ejemplo, escribe 1/(x+1), no 1/x+1, si quieres el inverso de toda la suma.
+
+Las asignaciones se hacen con dos puntos. La igualdad matemática se escribe con = y se usa, por ejemplo, en solve u ode2. Esta diferencia es esencial:
+
+\`\`\`maxima
+a : 3$
+solve(a*x = 12, x);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+[x = 4]
+\`\`\`
+
+La segunda línea resuelve una ecuación; no reasigna la variable x.
+
+## Límites: confirmar una hipótesis, no sustituirla
+
+Para calcular un límite bilateral:
+
+\`\`\`maxima
+limit((sin(x)-x)/x^3, x, 0);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+- 1/6
+\`\`\`
+
+El resultado es $-1/6$. Antes de abrir Maxima, identifica la forma $0/0$ y piensa qué método usarías en un examen: desarrollo de Taylor o L'Hôpital. Después, usa el resultado para comprobar el signo y el factor.
+
+Para límites laterales:
+
+\`\`\`maxima
+limit(1/x, x, 0, plus);
+limit(1/x, x, 0, minus);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+inf
+minf
+\`\`\`
+
+Si los resultados difieren, el límite bilateral no existe. No escribas solo el que devuelve una calculadora: el sentido de aproximación forma parte del problema.
+
+Para infinito se utilizan inf y minf:
+
+\`\`\`maxima
+limit((3*x^2-x+1)/(x^2+4), x, inf);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+3
+\`\`\`
+
+## Derivadas y derivadas parciales
+
+La derivada ordinaria se obtiene con diff:
+
+\`\`\`maxima
+g : x^2*log(x)$
+diff(g, x);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+2 x log(x) + x
+\`\`\`
+
+Para una derivada segunda:
+
+\`\`\`maxima
+diff(g, x, 2);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+2 log(x) + 3
+\`\`\`
+
+En varias variables, puedes encadenar pares variable–orden:
+
+\`\`\`maxima
+u : x^2*y^3 + sin(x*y)$
+diff(u, x, 2, y, 1);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+- 2 y sin(x y) - x y^2 cos(x y) + 6 y^2
+\`\`\`
+
+Una comprobación potente de una integral es derivar tu resultado y simplificar la diferencia:
+
+\`\`\`maxima
+F : x^2*log(x)/2 - x^2/4$
+ratsimp(diff(F, x) - x*log(x));
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+0
+\`\`\`
+
+Si Maxima devuelve 0, has verificado la derivada en el sentido simbólico. Eso no sustituye revisar el dominio: $x\\log x$ requiere $x>0$ en el contexto real habitual.
+
+## Integrales indefinidas: verifica y mira si queda sin evaluar
+
+Para pedir una primitiva:
+
+\`\`\`maxima
+integrate(x*log(x), x);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+x^2 log(x)/2 - x^2/4
+\`\`\`
+
+No des por hecho que toda salida está resuelta. Maxima puede dejar una forma nominal, reconocible por una integral sin evaluar. En ese caso, prueba a simplificar la expresión, factorizar o cambiar de estrategia matemática. La documentación oficial indica que integrate reconoce varios casos especiales, pero no garantiza una forma cerrada para cualquier integrando.
+
+Un buen flujo de trabajo es:
+
+1. Simplifica el integrando con factor, expand o ratsimp cuando tenga sentido.
+2. Calcula la integral.
+3. Deriva el resultado.
+4. Simplifica la diferencia con el integrando original.
+5. Añade la constante $C$ al escribir una integral indefinida en la entrega.
+
+## Integral definida e impropia
+
+La sintaxis de una integral definida es:
+
+\`\`\`maxima
+integrate(exp(-x^2), x, 0, 1);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+sqrt(%pi) erf(1)/2
+\`\`\`
+
+Para una impropia en infinito:
+
+\`\`\`maxima
+integrate(1/(1+x^2), x, 0, inf);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+%pi/2
+\`\`\`
+
+No confundas que Maxima produzca un valor con haber demostrado convergencia. En una práctica o examen, justifica por qué el extremo impropio se interpreta mediante un límite y revisa discontinuidades internas.
+
+Por ejemplo, para una integral con singularidad en cero, separa el análisis matemático de la orden:
+
+\`\`\`maxima
+assume(p > 0, p < 1)$
+limit((1-a^(1-p))/(1-p), a, 0, plus);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+1/(1 - p)
+\`\`\`
+
+Aquí tú decides después para qué valores de $p$ existe ese límite.
+
+## L'Hôpital: úsalo como contraste, no como atajo automático
+
+Maxima puede derivar numerador y denominador, pero el criterio de L'Hôpital lo pones tú. Para una expresión $N(x)/D(x)$:
+
+\`\`\`maxima
+N : exp(x)-1$
+D : x$
+limit(diff(N,x)/diff(D,x), x, 0);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+1
+\`\`\`
+
+Solo tiene sentido después de haber verificado que la forma inicial es $0/0$ o $\\infty/\\infty$, y que las condiciones del teorema son aplicables. En la solución escrita, explica la indeterminación y muestra cada paso relevante; no pegues la salida del programa.
+
+## Sustitución numérica, precisión y gráficos
+
+Con una expresión simbólica, ev permite evaluar bajo condiciones. Para obtener una aproximación decimal, usa numer:
+
+\`\`\`maxima
+h : integrate(sin(x)/x, x, 0, 1)$
+float(rectform(ev(h, numer)));
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+0.946083070367183
+\`\`\`
+
+Para explorar el comportamiento de una función antes de resolver un problema de optimización:
+
+\`\`\`maxima
+plot2d([sin(x)/x, 1-x^2/6], [x,-4,4],
+       [legend, "sin(x)/x", "Taylor orden 2"]);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+Se abre una gráfica con sin(x)/x y su aproximación de Taylor de orden 2.
+\`\`\`
+
+El gráfico sirve para detectar una escala absurda o una aproximación local que se usa demasiado lejos de su centro. No prueba una igualdad matemática.
+
+## Errores concretos que bloquean ejercicios
+
+- Usar una coma decimal: Maxima usa punto, como 0.25.
+- Escribir e^x en lugar de %e^x o exp(x).
+- Omitir el asterisco: 2x no es una multiplicación válida.
+- Confundir : con =.
+- Pedir integrate(f,x) cuando la dependencia real era f(x).
+- Mostrar un decimal cuando se pedía la expresión exacta.
+- Copiar una salida sin indicar el dominio, la constante de integración o la convergencia.
+
+En Cálculo para Ingeniería, Maxima debe funcionar como una segunda comprobación, no como sustituto del razonamiento. Para entrenar el método manual, continúa con [integrales impropias y convergencia](/blog/integrales-impropias-convergencia-ejercicios/) o trabaja tu temario con [clases de Cálculo I y Análisis Matemático](/clases-particulares/calculo-universitario/).
+
+La sintaxis de diff, limit e integrate se apoya en la [documentación oficial de Maxima](https://maxima.sourceforge.io/docs/manual/intromax.html).
+`,Oi=`---
+title: "Maxima para ecuaciones diferenciales: ode2, condiciones iniciales, rk y gráficas"
+seoTitle: "Maxima para ecuaciones diferenciales: ode2 y RK en Ingeniería"
+date: "2026-11-27"
+updated: "2026-11-28"
+description: "Tutorial detallado de Maxima para EDO en Ingeniería: ode2, ic1, ic2, solución numérica Runge–Kutta rk, representación y comprobación de condiciones iniciales."
+tag: "Maxima"
+category: "Matemáticas universitarias"
+relatedService: "/clases-particulares/matematicas-universidad/"
+relatedPosts: "ecuaciones-diferenciales-identificar-metodo-correcto,oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria,circuitos-rlc-fasores-resonancia-ingenieria"
+image: "/favicon.svg"
+---
+
+Maxima permite resolver ciertas ecuaciones diferenciales de primer y segundo orden de forma simbólica y aproximar otras numéricamente. La distinción importa: una solución simbólica, una solución particular y una tabla de Runge–Kutta no son el mismo objeto y no se interpretan igual en una asignatura de Ingeniería.
+
+> **Objetivo de este artículo.** Formular bien una EDO en Maxima, obtener una solución con ode2, imponer condiciones iniciales con ic1 o ic2, calcular una aproximación con rk y comprobar que el resultado responde al modelo físico.
+
+## La comilla delante de diff no es decorativa
+
+En una ecuación diferencial, necesitas que Maxima conserve la derivada sin evaluarla al escribir el modelo. Para:
+
+$$
+y'(x)=-2y(x),
+$$
+
+la entrada correcta es:
+
+\`\`\`maxima
+eq : 'diff(y,x) = -2*y$
+ode2(eq, y, x);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+y = %e^(-2 x) %c
+\`\`\`
+
+La comilla en 'diff crea la forma no evaluada de la derivada. Si omites esa comilla, Maxima intenta derivar y respecto a x antes de haber definido la función, y el planteamiento no representa la EDO deseada.
+
+La solución general contiene una constante, normalmente %c:
+
+$$
+y(x)=Ce^{-2x}.
+$$
+
+Esa constante no es un resultado molesto: representa la familia de soluciones compatible con la ecuación.
+
+## Condición inicial de primer orden con ic1
+
+Si además sabes que $y(0)=3$, guarda primero la solución general y aplica la condición:
+
+\`\`\`maxima
+solg : ode2(eq, y, x)$
+sol : ic1(solg, x = 0, y = 3);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+y = 3 %e^(-2 x)
+\`\`\`
+
+Debes obtener una expresión equivalente a:
+
+$$
+y(x)=3e^{-2x}.
+$$
+
+No confundas el segundo argumento de ic1 con una sustitución libre. La estructura x = 0, y = 3 identifica el punto y el valor de la solución.
+
+Comprueba la condición y la ecuación por separado:
+
+\`\`\`maxima
+subst(0, x, rhs(sol));
+ratsimp(diff(rhs(sol),x) + 2*rhs(sol));
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+3
+0
+\`\`\`
+
+La primera salida debe ser 3 y la segunda 0. Esa doble comprobación es muy útil antes de entregar una práctica.
+
+## Ecuaciones de segundo orden e ic2
+
+Para el oscilador ideal:
+
+$$
+y''+4y=0,
+$$
+
+escribe:
+
+\`\`\`maxima
+eq2 : 'diff(y,x,2) + 4*y = 0$
+solg2 : ode2(eq2, y, x)$
+sol2 : ic2(solg2, x = 0, y = 1,
+           'diff(y,x) = 0);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+y = cos(2 x)
+\`\`\`
+
+La condición de velocidad inicial requiere de nuevo la forma no evaluada 'diff(y,x). Un error habitual es sustituirla por una sintaxis de derivada que Maxima evalúa antes de usarla como condición.
+
+El resultado debe ser equivalente a $y(x)=\\cos(2x)$. Verifica tanto posición como velocidad inicial:
+
+\`\`\`maxima
+subst(0, x, rhs(sol2));
+subst(0, x, diff(rhs(sol2),x));
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+1
+0
+\`\`\`
+
+subst sustituye de forma local y evita que una asignación temporal de x afecte a la comprobación siguiente en una sesión de consola.
+
+## Un modelo de Ingeniería: oscilador amortiguado
+
+Para:
+
+$$
+m x''+c x'+kx=0,
+$$
+
+puedes mantener parámetros simbólicos:
+
+\`\`\`maxima
+ode : m*'diff(x,t,2) + c*'diff(x,t) + k*x = 0$
+ode;
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+m d^2x/dt^2 + c dx/dt + k x = 0
+\`\`\`
+
+Maxima puede devolver una forma dependiente de relaciones entre parámetros. Para una práctica concreta, sustituye valores después de plantear el modelo:
+
+\`\`\`maxima
+odenum : ev(ode, m = 1, c = 2, k = 10)$
+solg : ode2(odenum, x, t)$
+ic2(solg, t = 0, x = 0.1, 'diff(x,t) = 0);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+x = %e^(-t) (sin(3 t)/30 + cos(3 t)/10)
+\`\`\`
+
+Primero decide matemáticamente si es subamortiguado, crítico o sobreamortiguado a partir de $c^2-4mk$. La salida simbólica no sustituye esa interpretación física.
+
+## Cuando ode2 no da una forma útil
+
+ode2 resuelve clases concretas de EDO ordinarias de orden uno y dos. Si devuelve una solución implícita, no encuentra resultado o el modelo necesita una aproximación, pasa a un método numérico con expectativas claras.
+
+Para:
+
+$$
+x'=t-x^2,\\qquad x(0)=1,
+$$
+
+usa rk:
+
+\`\`\`maxima
+datos : rk(t-x^2, x, 1, [t,0,8,0.1])$
+plot2d([discrete, datos], [xlabel,"t"], [ylabel,"x"]);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+Se abre la gráfica de los pares [t, x] calculados por Runge–Kutta.
+\`\`\`
+
+La lista datos contiene pares de la forma [t,x]. No es una expresión cerrada $x(t)$; es una aproximación en nodos espaciados 0,1 unidades.
+
+## Elegir el paso en Runge–Kutta
+
+No elijas el paso solo porque es cómodo. Repite el cálculo con un paso menor y compara valores representativos:
+
+\`\`\`maxima
+a : rk(t-x^2, x, 1, [t,0,4,0.1])$
+b : rk(t-x^2, x, 1, [t,0,4,0.05])$
+last(a);
+last(b);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+[4.0, 1.9312259200921549]
+[4.0, 1.9312267804182452]
+\`\`\`
+
+Si el valor final cambia de forma importante, el paso original no era suficiente para la precisión requerida. El análisis también debe considerar estabilidad, rigidez y el intervalo del problema; Maxima no decide esos criterios de modelización.
+
+## Representar soluciones simbólicas correctamente
+
+Si sol contiene una ecuación, la función rhs extrae el miembro derecho para dibujarlo:
+
+\`\`\`maxima
+plot2d(rhs(sol2), [x,0,10],
+       [xlabel,"x"], [ylabel,"y"]);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+Se abre la gráfica de y = cos(2 x) en el intervalo [0, 10].
+\`\`\`
+
+Graficar la ecuación completa en lugar de rhs(sol2) es un error frecuente. Para comparar dos soluciones, pasa una lista de expresiones:
+
+\`\`\`maxima
+plot2d([rhs(sol2), exp(-x)], [x,0,5],
+       [legend,"oscilador","referencia"]);
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+Se abre una gráfica comparativa de cos(2 x) y %e^(-x).
+\`\`\`
+
+Un gráfico ayuda a descubrir un signo incorrecto, pero no demuestra satisfacción de una condición inicial. Para eso, sustituye explícitamente y calcula el residuo.
+
+## Diagnóstico de errores frecuentes
+
+- Escribir diff sin comilla al formular la EDO.
+- Usar y(x) en una llamada a ode2 que ha sido formulada para y, o al revés, sin mantener una convención.
+- Aplicar ic1 a una ecuación de segundo orden.
+- Olvidar una de las dos condiciones de ic2.
+- Leer los puntos de rk como una solución exacta.
+- Hacer una gráfica sin acotar ejes y concluir que el comportamiento es estable.
+- Ajustar parámetros hasta obtener una salida bonita sin justificar el modelo.
+
+Si necesitas elegir el método manual antes de usar software, revisa [cómo identificar el método de una ecuación diferencial](/blog/ecuaciones-diferenciales-identificar-metodo-correcto/). Para vibraciones, señales, circuitos o Física Matemática, las [clases de Matemáticas universitarias](/clases-particulares/matematicas-universidad/) pueden trabajarse con Maxima y con desarrollo manual paralelo.
+
+La sintaxis de ode2, ic2 y rk sigue la [documentación oficial de ecuaciones diferenciales de Maxima](https://maxima.sourceforge.io/docs/manual/Differential-Equations.html) y su [referencia numérica](https://maxima.sourceforge.io/docs/manual/Numerical.html).
+`,Ui=`---
 title: "Máximos y mínimos de varias variables: guía y ejercicios"
 date: "2026-09-01"
 updated: "2026-09-01"
@@ -37018,7 +40503,7 @@ Todos los valores cumplen $f<1$, pero pueden acercarse tanto como se quiera a $1
 Primero separa el problema interior del problema de frontera. En el interior, resuelve $\\nabla f=0$ y clasifica con la hessiana; si el determinante es cero, cambia de argumento. En una región compacta, analiza cada frontera y compara todos los candidatos. Con una restricción regular, Lagrange expresa el paralelismo de los gradientes, pero no evita la comprobación final.
 
 Conviene dominar antes las [derivadas parciales y el gradiente](/blog/derivadas-parciales-gradiente-ejercicios/). Si necesitas practicar clasificaciones y restricciones con los ejercicios de tu asignatura, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
-`,po=`---
+`,Bi=`---
 title: "Mecánica de fluidos: ejercicios resueltos de continuidad y Bernoulli"
 seoTitle: "Continuidad y Bernoulli: ejercicios resueltos | Fluidos"
 date: "2026-10-18"
@@ -37120,7 +40605,7 @@ La densidad se cancela: para este modelo ideal, la rapidez de salida depende de 
 - Pregunta si hay pérdidas o una bomba: si las hay, Bernoulli ideal no es suficiente.
 
 El [campus virtual de Método Nebula](/contacto/) organiza los problemas de Física para Ingeniería por modelo físico, con teoría, ejercicios guiados y exámenes resueltos. Esa práctica te enseña a reconocer cuándo usar continuidad, energía o ambas sin depender de una fórmula aislada.
-`,go=`---
+`,Ti=`---
 title: Métodos de integración: cómo elegir la técnica adecuada
 date: 2026-08-01
 updated: 2026-08-01
@@ -37712,7 +41197,7 @@ Primero simplifica. Después busca una forma inmediata o una composición con su
 La elección no se memoriza como una lista de palabras clave. Se entrena comparando la estructura del integrando con las reglas de derivación que ya conoces y comprobando si cada transformación reduce la dificultad.
 
 Si estás preparando Cálculo universitario y necesitas aplicar este árbol de decisión a tus hojas de problemas o exámenes, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
-`,fo=`---
+`,ki=`---
 title: Microeconomía I: diez tipos de problemas que debes dominar antes del examen
 date: 2026-07-05
 updated: 2026-07-05
@@ -37851,7 +41336,120 @@ Para cada tipo de problema, prepara una ficha:
 - No distinguir demanda individual y demanda de mercado.
 
 Si quieres trabajar Microeconomía I desde ejercicios reales, revisa [clases particulares de Economía y ADE](/clases-particulares/economia-ade/) y la guía de [Matemáticas I en ADE y Economía](/blog/como-aprobar-matematicas-i-ade-economia/).
-`,xo=`---
+`,Ni=`---
+title: "Mínimos cuadrados y proyección ortogonal: ajuste lineal con Álgebra Lineal"
+seoTitle: "Mínimos cuadrados y proyección ortogonal: ejercicio de Ingeniería"
+date: "2026-11-27"
+updated: "2026-11-27"
+description: "Ejercicio de mínimos cuadrados para Ingeniería: matriz de diseño, ecuaciones normales, proyección ortogonal y lectura geométrica del ajuste lineal."
+tag: "Álgebra Lineal"
+category: "Matemáticas universitarias"
+relatedService: "/clases-particulares/matematicas-universidad/"
+relatedPosts: "algebra-lineal-nucleo-imagen-rango-ejercicios,matrices-determinantes-sistemas-ecuaciones-guia,valores-propios-vectores-propios-diagonalizacion-ejercicios-resueltos"
+image: "/favicon.svg"
+---
+
+El método de mínimos cuadrados aparece cuando un sistema tiene más ecuaciones que incógnitas y no existe una solución exacta. En Ingeniería no se trata de “hacer una recta bonita”: se busca el vector de parámetros cuyo error sea perpendicular al espacio de modelos.
+
+> **Respuesta directa.** Para ajustar $A\\hat{x}\\approx b$, minimiza $\\lVert A x-b\\rVert^2$. Si las columnas de $A$ son linealmente independientes, el ajuste cumple las ecuaciones normales $A^TA\\hat{x}=A^Tb$.
+
+## Un ajuste lineal como sistema sobredeterminado
+
+Quieres ajustar una recta:
+
+$$
+y\\approx a+bx
+$$
+
+a tres observaciones $(0,1)$, $(1,2)$ y $(2,2)$. La matriz de diseño y el vector de datos son:
+
+$$
+A=
+\\begin{pmatrix}
+1&0\\\\
+1&1\\\\
+1&2
+\\end{pmatrix},
+\\qquad
+b=
+\\begin{pmatrix}
+1\\\\2\\\\2
+\\end{pmatrix}.
+$$
+
+No hay por qué existir una recta que pase exactamente por los tres puntos. En lugar de exigir $Ax=b$, buscamos el vector $\\hat{x}=(a,b)^T$ que deja el residuo más corto.
+
+## Ecuaciones normales paso a paso
+
+Calculamos:
+
+$$
+A^TA=
+\\begin{pmatrix}
+3&3\\\\
+3&5
+\\end{pmatrix},
+\\qquad
+A^Tb=
+\\begin{pmatrix}
+5\\\\6
+\\end{pmatrix}.
+$$
+
+Por tanto:
+
+$$
+\\begin{pmatrix}
+3&3\\\\
+3&5
+\\end{pmatrix}
+\\begin{pmatrix}
+a\\\\b
+\\end{pmatrix}
+=
+\\begin{pmatrix}
+5\\\\6
+\\end{pmatrix}.
+$$
+
+Resolviendo, se obtiene $a=7/6$ y $b=1/2$. La recta de mínimos cuadrados es:
+
+$$
+\\hat{y}=\\frac76+\\frac12x.
+$$
+
+## La interpretación geométrica que suele caer en examen
+
+El vector ajustado $A\\hat{x}$ es la proyección ortogonal de $b$ sobre el espacio columna de $A$. El residuo:
+
+$$
+r=b-A\\hat{x}
+$$
+
+es perpendicular a cada columna de $A$. Por eso:
+
+$$
+A^Tr=0.
+$$
+
+Esta igualdad no es una fórmula independiente que haya que memorizar: expresa exactamente que el error no conserva componente en las direcciones permitidas por el modelo.
+
+## Cuándo usar QR en vez de ecuaciones normales
+
+Las ecuaciones normales son muy útiles para aprender y para ejercicios pequeños. En cálculo numérico, formar $A^TA$ puede empeorar el condicionamiento. Por eso los métodos QR o SVD son preferibles en implementaciones reales.
+
+En un examen, identifica qué te piden: derivar el ajuste suele llevar a ecuaciones normales; calcular de forma estable o analizar rango puede llevar a QR o descomposición en valores singulares.
+
+## Errores frecuentes
+
+- Intentar resolver $Ax=b$ como si siempre fuera compatible.
+- Confundir el espacio columna de $A$ con el núcleo de $A$.
+- Decir que el residuo es cero en un ajuste por mínimos cuadrados.
+- Aplicar $(A^TA)^{-1}A^Tb$ sin comprobar independencia de columnas.
+- Interpretar el coeficiente de determinación sin mirar primero el modelo y los residuos.
+
+Si preparas Álgebra Lineal, Métodos Numéricos o tratamiento de datos en Ingeniería, conviene practicar la transición entre matrices y geometría. Puedes ampliar con [núcleo, imagen y rango](/blog/algebra-lineal-nucleo-imagen-rango-ejercicios/) o trabajar problemas de tu asignatura con [clases de Matemáticas universitarias](/clases-particulares/matematicas-universidad/).
+`,Fi=`---
 title: "Disoluciones y molaridad en 1º Bachillerato: problemas resueltos"
 seoTitle: "Molaridad y disoluciones: ejercicios resueltos"
 date: 2026-11-05
@@ -37967,7 +41565,93 @@ La concentración baja porque el mismo soluto queda repartido en más volumen.
 4. \\(c_2=(2{,}0\\cdot50)/400=0{,}25\\text{ M}\\).
 
 La [guía de mol y estequiometría](/blog/bachillerato-fisica-quimica-mol-estequiometria/) explica las conversiones que se usan antes y después de una reacción. Para practicar química con ejercicios de tu nivel, consulta las [clases particulares de Química](/clases-particulares/quimica/).
-`,bo=`---
+`,Vi=`---
+title: Momento de inercia: problemas resueltos para Física e Ingeniería
+date: 2026-11-24
+updated: 2026-11-24
+description: Aprende a resolver problemas de momento de inercia en Física e Ingeniería: eje de giro, teorema de ejes paralelos, energía rotacional y errores típicos.
+tag: Física universitaria
+category: Física y Química
+relatedService: /clases-particulares/ingenieria/
+relatedPosts: bachillerato-fisica-momento-choques,diagramas-cuerpo-libre-metodo-errores-frecuentes,examen-calculo-1-ingenieria-simulacro-resuelto
+image: /favicon.svg
+---
+
+El **momento de inercia** es una de las primeras ideas de Física universitaria que exige dejar de pensar solo en masas puntuales. Dos objetos con la misma masa pueden responder de forma muy distinta al mismo par de fuerzas si esa masa está distribuida a distinta distancia del eje.
+
+Para una distribución continua,
+
+$$
+I=\\int r^2\\,dm,
+$$
+
+donde $r$ es la distancia perpendicular de cada elemento de masa al eje elegido. El eje no es un detalle: cambiarlo cambia el momento de inercia.
+
+## La relación central de la dinámica rotacional
+
+La analogía con el movimiento lineal organiza casi todos los problemas:
+
+$$
+F=ma \\qquad\\longleftrightarrow\\qquad \\tau=I\\alpha.
+$$
+
+El par $\\tau$ juega el papel de la fuerza; $I$, el de la masa; y $\\alpha$, el de la aceleración. Pero no apliques la fórmula antes de dibujar el eje, las fuerzas y los brazos de palanca.
+
+## Tablas útiles, pero solo con el eje correcto
+
+Algunos resultados habituales son:
+
+$$
+I_{\\text{aro}}=MR^2,\\qquad
+I_{\\text{disco}}=\\frac12MR^2,\\qquad
+I_{\\text{barra, centro}}=\\frac1{12}ML^2.
+$$
+
+Memorizar estas expresiones no resuelve por sí solo el ejercicio. Hay que comprobar si el eje del enunciado pasa por el centro, por un extremo o por un punto desplazado. Una barra respecto a un extremo, por ejemplo, no usa directamente la fórmula respecto a su centro.
+
+## Teorema de los ejes paralelos
+
+Si conoces el momento de inercia respecto a un eje que pasa por el centro de masas, puedes desplazarlo una distancia perpendicular $d$:
+
+$$
+I=I_{CM}+Md^2.
+$$
+
+Para una barra homogénea de longitud $L$ que gira alrededor de un extremo:
+
+$$
+I=\\frac1{12}ML^2+M\\left(\\frac L2\\right)^2
+=\\frac13ML^2.
+$$
+
+El paso que más se olvida es justificar que los ejes son paralelos y que $d$ se mide entre ellos, no hasta un punto cualquiera del objeto.
+
+## Energía de rotación y rodadura
+
+La energía cinética de un sólido rígido que gira es
+
+$$
+K_{rot}=\\frac12I\\omega^2.
+$$
+
+En rodadura sin deslizamiento se suma a la energía de traslación:
+
+$$
+K=\\frac12Mv_{CM}^2+\\frac12I_{CM}\\omega^2,\\qquad v_{CM}=R\\omega.
+$$
+
+Por eso una esfera, un disco y un aro no bajan igual por un plano inclinado aunque tengan la misma masa y radio: su distribución de masa cambia la parte de energía asociada al giro.
+
+## Errores que conviene corregir antes del examen
+
+- Usar el radio del objeto en lugar de la distancia al eje.
+- Confundir fuerza con par: $\\tau=rF\\sin\\theta$.
+- Elegir una fórmula tabulada para un eje distinto.
+- Mezclar $v=R\\omega$ cuando hay deslizamiento.
+- Olvidar unidades: $I$ se mide en $\\mathrm{kg\\,m^2}$.
+
+En las [clases de Física para Ingeniería](/clases-particulares/fisica-ingenieria/) trabajamos el diagrama, la elección de eje y el planteamiento antes de sustituir números. Puedes compartir el enunciado, tu grado y la fecha de convocatoria en [contacto](/contacto/) para organizar una preparación ajustada a tu asignatura.
+`,Gi=`---
 title: "Movimiento circular uniforme: ejercicios de 1º Bachillerato"
 seoTitle: "Movimiento circular uniforme: ejercicios resueltos"
 date: 2026-10-23
@@ -38027,7 +41711,7 @@ $$
 3. Hacia el centro de la trayectoria.
 
 En el [Campus de Método Nebula](/campus/) el movimiento circular se conecta con fuerzas, energía y representación vectorial mediante problemas graduados.
-`,vo=`---
+`,Qi=`---
 title: "MRU en ESO: movimiento rectilíneo uniforme con fórmulas y ejercicios"
 seoTitle: "MRU en ESO: fórmulas, gráficas y ejercicios resueltos"
 date: "2026-08-12"
@@ -38262,7 +41946,7 @@ En MRU la trayectoria es recta y la velocidad es constante, así que $a=0$. Usa 
 Cuando la velocidad deja de ser constante, el modelo correcto pasa a ser el [MRUA: movimiento rectilíneo uniformemente acelerado](/blog/mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios/). Para reforzar el método general de planteamiento, consulta también [cómo resolver problemas de Física y Química](/blog/fisica-y-quimica-como-plantear-problemas/).
 
 Si necesitas practicar con ejercicios de tu curso, puedes consultar las [clases particulares de Física](/clases-particulares/fisica-ingenieria/).
-`,yo=`---
+`,Ki=`---
 title: "MRUA en ESO: movimiento rectilíneo acelerado con fórmulas y ejercicios"
 seoTitle: "MRUA en ESO: fórmulas, gráficas y ejercicios resueltos"
 date: "2026-08-19"
@@ -38478,7 +42162,7 @@ Sigue avanzando en el sentido inicial, pero más despacio.
 En MRUA la trayectoria es recta y la aceleración es constante. Usa $v=v_0+at$ para velocidades y $x=x_0+v_0t+\\frac12at^2$ para posiciones. En una gráfica $v-t$, la pendiente es la aceleración y el área es el desplazamiento.
 
 Para consolidar la base, repasa el [MRU con ejercicios](/blog/mru-eso-movimiento-rectilineo-uniforme-ejercicios/) y el método de [plantear problemas de Física y Química](/blog/fisica-y-quimica-como-plantear-problemas/). Si necesitas practicar con tu temario, puedes consultar las [clases particulares de Física](/clases-particulares/fisica-ingenieria/).
-`,ho=`---
+`,Wi=`---
 title: "Multiplicadores de Lagrange: máximos y mínimos con restricciones"
 seoTitle: "Multiplicadores de Lagrange: extremos con restricciones y ejercicios"
 date: "2026-11-10"
@@ -38541,7 +42225,7 @@ junto con ambas ecuaciones de restricción. Antes de derivar, comprueba que las 
 - Ignorar extremos de frontera cuando la región los tiene.
 
 Para repasar gradiente y derivadas parciales, continúa con [derivadas parciales y gradiente](/blog/derivadas-parciales-gradiente-ejercicios/). En las [clases de Cálculo universitario](/clases-particulares/calculo-universitario/) se puede trabajar el planteamiento y la comprobación con el formato concreto de tu asignatura.
-`,qo=`---
+`,Ji=`---
 title: "Normalización de bases de datos: 1FN, 2FN y 3FN con ejemplo completo"
 seoTitle: "Normalización de bases de datos: 1FN, 2FN y 3FN explicadas"
 date: "2026-11-10"
@@ -38599,7 +42283,7 @@ Supón que Asignatura guarda \`profesor_id\`, \`profesor_nombre\` y \`departamen
 Pregúntate qué sucede si cambias el profesor, añades un alumno sin matrícula o borras la última matrícula de una asignatura. Si el diseño obliga a actualizar muchas filas o hace desaparecer un hecho independiente, probablemente hay una dependencia mal ubicada.
 
 La normalización no sustituye a pensar en consultas, índices y uso real de los datos, pero da una base fiable para hacerlo. Continúa con [Python y SQL para empezar en datos](/blog/python-y-sql-para-empezar-en-datos/) o profundiza en la ruta de [Python, SQL y Data Engineering](/formacion-it/python-sql-data-engineering/).
-`,_o=`---
+`,Xi=`---
 title: "Notación científica en 4 ESO: cómo operar y ejercicios resueltos"
 seoTitle: "Notación científica 4 ESO: ejercicios resueltos paso a paso"
 date: "2026-11-05"
@@ -38711,7 +42395,120 @@ El orden de magnitud aproxima una cantidad a la potencia de diez más representa
 - Dar un resultado sin unidad en un problema físico o químico.
 
 En el [Campus de Método Nebula](/campus/) este contenido se conecta con potencias, conversiones de unidades y problemas de Física y Química mediante explicaciones, ejemplos resueltos y práctica gradual. Así la notación científica deja de ser una regla aislada y se convierte en una herramienta para entender cantidades reales.
-`,Eo=`---
+`,Zi=`---
+title: "Oscilador armónico amortiguado: ecuaciones diferenciales para Ingeniería"
+seoTitle: "Oscilador amortiguado: ecuación diferencial y ejercicios"
+date: "2026-11-27"
+updated: "2026-11-27"
+description: "Oscilador armónico amortiguado explicado con ecuaciones diferenciales: casos subamortiguado, crítico y sobreamortiguado para Física e Ingeniería."
+tag: "Ecuaciones diferenciales"
+category: "Matemáticas universitarias"
+relatedService: "/clases-particulares/matematicas-universidad/"
+relatedPosts: "ecuaciones-diferenciales-identificar-metodo-correcto,series-taylor-maclaurin-ejercicios-resueltos,clases-calculo-analisis-matematico-universidad"
+image: "/favicon.svg"
+---
+
+El oscilador masa–muelle amortiguado conecta Ecuaciones Diferenciales, Física y Vibraciones. El enunciado puede hablar de una suspensión, un sensor o una máquina, pero el modelo básico es el mismo: inercia, fuerza recuperadora y rozamiento proporcional a la velocidad.
+
+> **Respuesta directa.** El modelo libre amortiguado es $m x''+c x'+kx=0$. La relación entre $c^2$ y $4mk$ decide si el movimiento oscila, vuelve al equilibrio lo más rápido posible o vuelve sin oscilar.
+
+## Construir el modelo físico
+
+Para un desplazamiento $x(t)$ respecto al equilibrio:
+
+- La fuerza elástica es $-kx$.
+- La fuerza de amortiguamiento viscoso es $-cx'$.
+- La segunda ley de Newton da:
+
+$$
+m x''=-cx'-kx.
+$$
+
+Reordenando:
+
+$$
+m x''+cx'+kx=0.
+$$
+
+Las unidades ayudan a detectar errores: $m x''$, $cx'$ y $kx$ deben tener unidades de fuerza.
+
+## Ecuación característica
+
+Buscamos soluciones de la forma $x(t)=e^{rt}$. La ecuación característica es:
+
+$$
+mr^2+cr+k=0.
+$$
+
+Su discriminante es:
+
+$$
+\\Delta=c^2-4mk.
+$$
+
+No clasifiques el movimiento mirando solo si $c$ es “grande”. Debes compararlo con $2\\sqrt{mk}$.
+
+## Subamortiguado: todavía hay oscilación
+
+Si $c^2<4mk$, las raíces son complejas:
+
+$$
+r=-\\frac{c}{2m}\\pm i\\omega_d,
+$$
+
+donde:
+
+$$
+\\omega_d=\\sqrt{\\frac{k}{m}-\\left(\\frac{c}{2m}\\right)^2}.
+$$
+
+La solución tiene la forma:
+
+$$
+x(t)=e^{-ct/(2m)}
+\\left[A\\cos(\\omega_dt)+B\\sin(\\omega_dt)\\right].
+$$
+
+La envolvente exponencial disminuye con el tiempo, mientras seno y coseno describen las oscilaciones. Es el caso típico de una vibración que se va apagando.
+
+## Amortiguamiento crítico y sobreamortiguado
+
+Si $c^2=4mk$, hay una raíz doble. La solución es:
+
+$$
+x(t)=(A+Bt)e^{-ct/(2m)}.
+$$
+
+El sistema regresa al equilibrio sin oscilar y, dentro de este modelo, tan rápido como es posible sin sobrepasarlo.
+
+Si $c^2>4mk$, aparecen dos raíces reales negativas distintas. El retorno también es sin oscilación, pero suele ser más lento. Más amortiguamiento no implica siempre una vuelta más rápida.
+
+## Ejemplo de clasificación
+
+Para $m=1$ kg, $k=25$ N/m y $c=6$ N·s/m:
+
+$$
+c^2-4mk=36-100=-64.
+$$
+
+Como es negativo, el sistema es subamortiguado. Su frecuencia amortiguada es:
+
+$$
+\\omega_d=\\sqrt{25-9}=4\\text{ rad/s}.
+$$
+
+Después se usan las condiciones iniciales $x(0)$ y $x'(0)$ para calcular $A$ y $B$.
+
+## Errores frecuentes
+
+- Usar $kx$ como fuerza positiva sin fijar un eje y signos coherentes.
+- Confundir frecuencia natural $\\sqrt{k/m}$ con frecuencia amortiguada.
+- Decir que el amortiguamiento crítico oscila una vez.
+- Olvidar que las constantes se determinan con posición y velocidad inicial.
+- Aplicar este modelo a un sistema con fuerza externa sin añadir el término de forzamiento.
+
+Para reconocer primero qué tipo de ecuación diferencial te están pidiendo, consulta [cómo identificar el método correcto](/blog/ecuaciones-diferenciales-identificar-metodo-correcto/). Las [clases de Matemáticas universitarias](/clases-particulares/matematicas-universidad/) pueden trabajar el modelo de vibraciones específico de tu asignatura.
+`,Yi=`---
 title: p-valor, intervalo de confianza y tamaño del efecto explicados con un mismo ejemplo
 date: 2026-07-10
 updated: 2026-07-10
@@ -38828,7 +42625,7 @@ Si te dan una salida de software, localiza:
 5. La frase de interpretación.
 
 Para evitar confusiones habituales, lee también [errores más comunes en Inferencia Estadística](/blog/errores-comunes-inferencia-estadistica/) y [qué prueba estadística utilizar](/blog/que-prueba-estadistica-utilizar-guia-test-correcto/).
-`,Co=`---
+`,eo=`---
 title: "Derivadas en Matemáticas CCSS PAU: coste marginal, beneficio y optimización con interpretación"
 seoTitle: "Derivadas CCSS PAU: coste, beneficio y optimización"
 date: "2026-08-18"
@@ -38952,7 +42749,7 @@ Compara cambios porcentuales, por lo que es adimensional. Su interpretación dep
 ## Convertir la visibilidad en preparación
 
 Las derivadas son el clúster con mayor tracción orgánica actual de Método Nebula. Este artículo amplía esa entrada hacia CCSS y economía; el campus virtual la conecta con funciones, matrices y programación lineal mediante ejercicios y modelos PAU. El botón de contacto permite acceder al itinerario completo y a la práctica corregida.
-`,jo=`---
+`,ao=`---
 title: "Inferencia estadística en Matemáticas CCSS PAU: intervalos de confianza y tamaño muestral con sentido"
 seoTitle: "Inferencia estadística PAU: intervalos y tamaño muestral"
 date: "2026-10-02"
@@ -39076,7 +42873,7 @@ Comprueba las condiciones del modelo y expresa el resultado como proporción o p
 - Omitir unidades o contexto.
 
 El campus de Método Nebula reúne probabilidad, distribuciones, muestreo e inferencia con modelos PAU resueltos. Contacta para integrar fórmulas e interpretación en un plan de examen.
-`,So=`---
+`,no=`---
 title: "Integrales en Matemáticas CCSS PAU: áreas, acumulación y aplicaciones económicas con sentido"
 seoTitle: "Integrales CCSS PAU: áreas y acumulación"
 date: "2026-08-13"
@@ -39196,7 +42993,7 @@ No es la media de los extremos salvo en funciones lineales. En contexto puede re
 ## Integrar el tema en la preparación CCSS
 
 El campus virtual de Método Nebula conecta derivadas, funciones marginales, integrales, matrices y optimización mediante teoría y modelos económicos. Incluye ejercicios graduados y exámenes PAU resueltos. El botón de contacto permite acceder al recorrido y practicar tanto el cálculo como la interpretación que exige la prueba.
-`,Po=`---
+`,io=`---
 title: "Matrices en Matemáticas CCSS PAU: producción, costes y sistemas con interpretación económica"
 seoTitle: "Matrices CCSS PAU: producción, costes y sistemas"
 date: "2026-09-08"
@@ -39324,7 +43121,7 @@ Entonces $\\vec x_n=T^n\\vec x_0$. Antes de interpretar, comprueba si filas o co
 ## Del contexto a una solución defendible
 
 El campus virtual de Método Nebula trabaja matrices CCSS con modelos de producción, sistemas, programación lineal y probabilidad. Incluye teoría, ejercicios graduados y problemas PAU donde la interpretación cuenta tanto como la operación. El botón de contacto permite acceder al recorrido completo y practicar con corrección contextual.
-`,zo=`---
+`,oo=`---
 title: "Matemáticas CCSS PAU: domina programación lineal y convierte enunciados en puntos"
 date: "2026-09-30"
 updated: "2026-10-28"
@@ -39424,7 +43221,7 @@ No es magia ni una regla sin motivo: es una propiedad de la geometría lineal.
 ¿Variables definidas? ¿Todas las restricciones traducidas? ¿Semiplanos verificados? ¿Vértices exactos? ¿Función objetivo evaluada? ¿Respuesta redactada con unidades? Si las seis respuestas son sí, el ejercicio está completo y el corrector puede seguir el razonamiento.
 
 El campus virtual de Método Nebula incluye Matemáticas CCSS con sistemas, representación, programación lineal, probabilidad e inferencia, organizados en teoría, ejemplos y práctica de examen. Si quieres dejar de depender de plantillas y aprender a modelizar, utiliza el botón de contacto.
-`,Ao=`---
+`,ro=`---
 title: "Convocatoria extraordinaria PAU: un plan de 30 días para remontar sin empezar de cero"
 seoTitle: "Convocatoria extraordinaria PAU: plan de 30 días"
 date: "2026-10-30"
@@ -39518,7 +43315,7 @@ Dormir no compite con el estudio: protege memoria de trabajo, lectura y control 
 La ventaja es disponer de evidencia real. Tu examen anterior revela el tipo de presión, las decisiones de tiempo y los contenidos que no se consolidaron. Utiliza esa evidencia para diseñar un plan más pequeño, más medible y más exigente en la práctica.
 
 El campus virtual de Método Nebula reúne teoría, ejercicios graduados, exámenes resueltos y rutas de recuperación para Matemáticas, Física y Química PAU. Desde el botón de contacto puedes enviar tus resultados y recibir una propuesta de 30 días centrada en los bloques que más puntos pueden devolverte, sin reiniciar todo el curso.
-`,Lo=`---
+`,so=`---
 title: "Cómo corregir un simulacro de PAU para subir nota: el sistema que convierte fallos en un plan"
 date: "2026-10-27"
 updated: "2026-10-28"
@@ -39627,7 +43424,7 @@ No necesitas un paper completo cada día. Haz el siguiente cuando hayas trabajad
 El campus virtual de Método Nebula permite pasar del diagnóstico a la unidad concreta, revisar teoría, observar ejemplos, practicar, responder preguntas de examen y volver a medir. La ventaja no es acumular contenido; es conservar una ruta entre el fallo y la siguiente evidencia.
 
 Si tienes modelos corregidos pero no sabes convertirlos en un calendario, utiliza el botón de contacto. Podemos revisar objetivo, comunidad, asignaturas, fecha y punto de partida para proponer un recorrido realista.
-`,wo=`---
+`,to=`---
 title: "PAU, EBAU, EvAU o Selectividad: qué significa cada nombre y cómo encontrar tu modelo oficial"
 seoTitle: "PAU, EBAU, EvAU o Selectividad: diferencias y modelos"
 date: "2026-10-10"
@@ -39715,7 +43512,7 @@ donde $L$ representa exámenes locales, $A$ exámenes de estructura afín y $E$ 
 Una vez identificados los bloques, realiza un diagnóstico con un examen reciente, mide el porcentaje por apartado y asigna horas según frecuencia, debilidad y puntuación. El documento oficial deja de ser un archivo informativo y se convierte en el mapa de la preparación.
 
 El campus virtual de Método Nebula organiza los contenidos de PAU por materia y bloque, conecta cada explicación con ejercicios y exámenes resueltos y permite adaptar el itinerario al modelo oficial de cada alumno. Desde el botón de contacto puedes enviar tu comunidad, asignatura y convocatoria para construir una ruta precisa, sin estudiar a ciegas con materiales de otra prueba.
-`,Ho=`---
+`,co=`---
 title: "Campo eléctrico en PAU: cómo dominar potencial, trabajo y condensadores sin perder los signos"
 seoTitle: "Campo eléctrico PAU: potencial y condensadores"
 date: "2026-07-22"
@@ -39846,7 +43643,7 @@ Elegir la forma adecuada depende de qué magnitud permanece constante al cambiar
 ## Una ruta completa de electromagnetismo
 
 El campus virtual de Método Nebula conecta campo, potencial, energía, condensadores e inducción mediante teoría, ejercicios escalonados y exámenes PAU resueltos. El botón de contacto permite acceder a una ruta donde cada problema empieza con el diagrama de signos y termina con una comprobación física.
-`,Mo=`---
+`,lo=`---
 title: "Campo gravitatorio PAU: 3 ejercicios resueltos de satélites, órbitas y energía"
 seoTitle: "Campo gravitatorio PAU: 3 ejercicios resueltos"
 date: "2026-10-02"
@@ -40039,7 +43836,7 @@ Hay que aportar energía. La energía final sigue siendo negativa porque el sat�
 Dibujo y radio → ley física → deducción simbólica → sustitución SI → unidades → interpretación. La deducción simbólica permite ver dependencias, detectar datos irrelevantes y conservar puntos aunque falle una operación numérica.
 
 El campus virtual de Método Nebula desarrolla campo gravitatorio, potencial, energía, satélites, órbitas y escape con teoría, demostraciones, ejercicios y problemas PAU. El botón de contacto permite solicitar una ruta centrada en el desarrollo matemático que conecta todo el bloque.
-`,Do=`---
+`,uo=`---
 title: "Física cuántica PAU: efecto fotoeléctrico y fotones para entender por qué existe una frecuencia umbral"
 seoTitle: "Efecto fotoeléctrico PAU: fórmula de Einstein y ejercicios"
 date: "2026-10-10"
@@ -40151,7 +43948,7 @@ asocia longitud de onda a partículas con momento. En preguntas PAU conviene dis
 - Usar $c=f\\lambda$ con la velocidad de un electrón.
 
 El campus virtual de Método Nebula desarrolla cuántica, relatividad y nuclear con teoría, gráficos y problemas PAU. Contacta para entrenar conversiones, modelos y explicaciones.
-`,Ro=`---
+`,mo=`---
 title: "Electromagnetismo PAU: 3 ejercicios resueltos de campos, fuerzas e inducción"
 seoTitle: "Electromagnetismo PAU: 3 ejercicios resueltos"
 date: "2026-10-24"
@@ -40308,7 +44105,7 @@ El sentido se obtiene con Lenz: la corriente inducida crea un campo que intenta 
 Dibujo → vectores → ley física → módulo → dirección → comprobación de unidades. Para inducción añade: “qué hace variar el flujo”. Esta secuencia produce soluciones legibles y conserva puntuación parcial.
 
 El campus virtual de Método Nebula desarrolla electromagnetismo con fundamentos, ejemplos visuales, ejercicios y preguntas PAU. Si quieres convertir reglas sueltas en un mapa coherente y entrenable, utiliza el botón de contacto.
-`,Bo=`---
+`,po=`---
 title: "Física PAU: el formulario razonado que conecta ecuaciones, unidades y comprobaciones"
 seoTitle: "Formulario razonado de Física PAU por bloques"
 date: "2026-10-20"
@@ -40420,7 +44217,7 @@ El control dimensional detecta conversiones, exponentes y ecuaciones mal recorda
 Tapa una columna y reconstruye su contenido. Después resuelve una pregunta y marca qué información faltaba. El formulario debe reducirse con la práctica: si crece indefinidamente, está sustituyendo al razonamiento.
 
 El campus virtual de Método Nebula conecta cada ley de Física PAU con su deducción, esquema, unidades, ejercicios graduados y exámenes resueltos. Desde el botón de contacto puedes solicitar una ruta por bloques para transformar un formulario pasivo en un sistema de resolución y comprobación que funcione bajo tiempo real.
-`,Oo=`---
+`,$o=`---
 title: "Física PAU: cómo interpretar gráficas, datos experimentales e incertidumbre con rigor"
 seoTitle: "Gráficas e incertidumbre experimental en Física PAU"
 date: "2026-10-22"
@@ -40510,7 +44307,7 @@ La incertidumbre no debe expresarse con precisión artificial. Ajusta el valor a
 Termina siempre con tres elementos: magnitud obtenida, unidad y comparación física. Si la ordenada en el origen debería ser cero y no lo es, considera un error sistemático antes de atribuirlo al azar.
 
 El campus virtual de Método Nebula incluye análisis de datos, linealizaciones y preguntas experimentales dentro de cada bloque de Física PAU, con gráficas cuidadas y soluciones justificadas. El botón de contacto permite acceder a ejercicios graduados y simulacros donde cada pendiente, unidad e incertidumbre se interpreta como parte del modelo, no como un trámite gráfico.
-`,Uo=`---
+`,go=`---
 title: "Movimiento armónico simple en PAU: de la proyección circular a energía, velocidad y aceleración"
 seoTitle: "Movimiento armónico simple PAU: método y ejercicios"
 date: "2026-10-28"
@@ -40651,7 +44448,7 @@ En una gráfica $x(t)$, la pendiente representa $v$ y la concavidad determina el
 - Aplicar la fórmula del péndulo a amplitudes grandes sin justificar.
 
 El campus virtual de Método Nebula integra MAS y ondas con teoría, ejercicios graduados y problemas PAU. El contacto sirve para diagnosticar si el bloqueo está en la fase, las derivadas o la interpretación física.
-`,Io=`---
+`,fo=`---
 title: "Física nuclear PAU: defecto de masa, energía de enlace y radiactividad con unidades bajo control"
 seoTitle: "Física nuclear PAU: defecto de masa y energía de enlace"
 date: "2026-10-06"
@@ -40779,7 +44576,7 @@ Ambas pueden liberar energía al producir núcleos con mayor energía de enlace 
 - Aplicar una disminución lineal a una ley exponencial.
 
 El campus de Método Nebula conecta estructura nuclear, decaimiento, energía de enlace y problemas PAU. Contacta para practicar balances y conversiones con corrección detallada.
-`,To=`---
+`,bo=`---
 title: "Física PAU: domina ondas desde cero y convierte las fórmulas en puntos de examen"
 date: "2026-09-22"
 updated: "2026-10-28"
@@ -40884,7 +44681,7 @@ Una respuesta de calidad indica qué se conserva, qué cambia y por qué.
 Resuelve una pregunta de lectura de gráfica, otra de ecuación de onda, una de interferencia y una de energía o intensidad. Dos días después mézclalas sin encabezado. Finalmente intégralas en un modelo cronometrado de tu comunidad y corrige con su criterio oficial.
 
 El campus virtual de Método Nebula desarrolla fundamentos, movimiento armónico, ondas y óptica mediante teoría, ejemplos, ejercicios y preguntas de examen. Si quieres convertir este bloque en una fuente estable de puntos, utiliza el botón de contacto para diagnosticar el punto de partida y construir el recorrido.
-`,ko=`---
+`,xo=`---
 title: "Óptica geométrica PAU: 3 ejercicios resueltos de lentes, espejos y signos"
 seoTitle: "Óptica PAU: 3 ejercicios resueltos de lentes y espejos"
 date: "2026-10-23"
@@ -41019,7 +44816,7 @@ La imagen es real, invertida y mide la mitad que el objeto. El diagrama de rayos
 - Corregir signos “al final” en vez de mantener un convenio.
 
 El campus de Método Nebula desarrolla ondas y óptica con diagramas, ecuaciones y ejercicios PAU. Contacta si necesitas convertir el convenio de signos en un procedimiento verificable.
-`,No=`---
+`,vo=`---
 title: "Relatividad especial en Física PAU: dilatación temporal, contracción y energía sin paradojas"
 seoTitle: "Relatividad especial PAU: tiempo, longitud y energía"
 date: "2026-09-27"
@@ -41124,7 +44921,7 @@ La respuesta PAU debe especificar observador, sucesos y magnitud propia. Frases 
 ## Entrenar el bloque, no una sola fórmula
 
 En el campus virtual de Método Nebula, relatividad se trabaja junto con cuántica y nuclear mediante teoría conectada, ejemplos progresivos y problemas PAU completos. El objetivo es decidir el sistema de referencia antes de sustituir. El botón de contacto permite acceder a una ruta que combina diagnóstico, práctica y exámenes resueltos.
-`,Fo=`---
+`,yo=`---
 title: "Matemáticas CCSS PAU: probabilidad condicionada y Bayes sin confundir los sucesos"
 seoTitle: "Probabilidad condicionada y Bayes en PAU CCSS"
 date: "2026-10-17"
@@ -41223,7 +45020,7 @@ La tabla y el árbol deben producir exactamente el mismo resultado. Utilizar amb
 El denominador de Bayes debe ser al menos tan grande como el numerador porque contiene ese camino y posiblemente otros. El resultado debe estar entre 0 y 1. Además, todas las hojas del árbol deben sumar 1.
 
 El campus virtual de Método Nebula desarrolla probabilidad condicionada, árboles, tablas, teorema de la probabilidad total, Bayes y distribuciones con ejercicios graduados y modelos PAU resueltos. El botón de contacto permite acceder a una ruta que empieza por traducir el lenguaje y termina con problemas cronometrados, para que la fórmula nunca sustituya a la comprensión del suceso.
-`,Vo=`---
+`,ho=`---
 title: "Derivabilidad con parámetros en PAU: continuidad, derivadas laterales y tangentes sin saltos lógicos"
 seoTitle: "Derivabilidad con parámetros PAU: método completo"
 date: "2026-09-13"
@@ -41357,7 +45154,7 @@ Una vez determinada la derivabilidad, el signo de $f'$ estudia crecimiento y dec
 ## Ampliar el clúster de mayor demanda
 
 Las consultas sobre derivadas concentran la mayor visibilidad orgánica actual de la web. Este artículo cubre una intención más avanzada y específica, mientras el campus virtual convierte esa entrada en un recorrido de continuidad, derivadas, representación y optimización. Incluye teoría, ejercicios escalonados y modelos PAU; el botón de contacto permite acceder al itinerario completo.
-`,Go=`---
+`,qo=`---
 title: "Geometría métrica PAU: distancias, ángulos y posiciones relativas sin memorizar fórmulas sueltas"
 seoTitle: "Geometría métrica PAU: distancias y ángulos"
 date: "2026-09-10"
@@ -41488,7 +45285,7 @@ Este procedimiento es más seguro que intentar recordar una fórmula larga de co
 ## De la fórmula al modelo de examen
 
 El campus virtual de Método Nebula conecta vectores, rectas, planos, sistemas y geometría métrica con ejercicios visuales y modelos PAU resueltos. La práctica obliga a justificar cada vector y cada perpendicularidad. El botón de contacto permite acceder al recorrido completo y trabajar los problemas con corrección paso a paso.
-`,Qo=`---
+`,_o=`---
 title: "Matemáticas II PAU: cómo repartir 90 minutos y elegir los ejercicios correctos"
 seoTitle: "Matemáticas II PAU: estrategia para 90 minutos"
 date: "2026-10-12"
@@ -41577,7 +45374,7 @@ Sustituye las soluciones cuando sea posible. En una integral definida, estima el
 Una planificación temporal no se estrena el día de la prueba. Realiza simulacros y registra tiempo planificado, tiempo real, puntos y motivo de cada desvío. Tras varias pruebas aparecerá tu patrón: lentitud algebraica, exceso de revisión temprana o mala elección inicial.
 
 El campus virtual de Método Nebula reúne teoría, ejercicios graduados y exámenes PAU resueltos con indicaciones de tiempo y criterios de corrección. El botón de contacto permite solicitar un diagnóstico para elegir una estrategia de 90 minutos basada en tus bloques fuertes, tus errores recurrentes y el modelo oficial que vas a realizar.
-`,Ko=`---
+`,Eo=`---
 title: "Matemáticas II PAU: 15 errores que restan puntos aunque conozcas el temario"
 seoTitle: "15 errores frecuentes en Matemáticas II PAU"
 date: "2026-10-15"
@@ -41689,7 +45486,7 @@ No intentes revisar quince elementos en cada línea. Asigna una comprobación a 
 Después de cada simulacro, cuenta errores por categoría. Si un tipo aparece tres veces, crea una tarjeta con un ejemplo y una prueba de control. El objetivo es que el fallo active automáticamente su comprobación.
 
 El campus virtual de Método Nebula trabaja estos errores con desarrollos completos, ejercicios equivalentes y exámenes PAU comentados. Desde el botón de contacto puedes enviar un simulacro corregido y organizar una ruta que no se limite a repetir teoría: identifica dónde se pierden puntos y entrena la comprobación exacta que los recupera.
-`,Wo=`---
+`,Co=`---
 title: "Matemáticas II PAU: domina vectores, rectas y planos sin memorizar veinte fórmulas"
 date: "2026-09-27"
 updated: "2026-10-28"
@@ -41813,7 +45610,7 @@ Pero no uses esta fórmula para cualquier distancia. Punto–recta, rectas paral
 Alterna ejercicios de construcción, posición relativa, ángulos y distancias. Luego resuelve una pregunta que combine dos partes: por ejemplo, hallar un plano y medir una distancia. Finalmente incluye el bloque en un modelo PAU con tiempo real.
 
 El campus virtual de Método Nebula desarrolla Matemáticas II desde vectores y sistemas hasta rectas, planos y geometría métrica, con ejemplos y preguntas de examen. Si quieres ordenar este bloque según los errores que realmente cometes, el botón de contacto permite iniciar el diagnóstico.
-`,Jo=`---
+`,jo=`---
 title: "Integrales PAU: ejercicios resueltos de áreas, signos y parámetros"
 seoTitle: "Integrales PAU: áreas, signos y ejercicios resueltos"
 date: "2026-10-14"
@@ -41946,7 +45743,7 @@ Una buena presentación incluye ecuación de cortes, orden de las funciones, int
 - Perder signos al evaluar el extremo inferior.
 
 El campus de Método Nebula incluye teoría, métodos de integración, áreas y modelos PAU resueltos paso a paso. Contacta para organizar el bloque según tu comunidad y nota objetivo.
-`,Xo=`---
+`,So=`---
 title: "Límites y asíntotas en Matemáticas II PAU: cómo decidir el método antes de calcular"
 seoTitle: "Límites y asíntotas PAU: método paso a paso"
 date: "2026-09-18"
@@ -42059,7 +45856,7 @@ Los límites determinan dominio extendido, ramas y asíntotas. Después se combi
 ## Aprovechar el clúster que ya funciona
 
 Los límites y las derivadas son ya una de las puertas de entrada orgánica más fuertes de Método Nebula. En el campus virtual, esta explicación se conecta con continuidad, representación, derivabilidad e integrales mediante ejercicios graduados y modelos PAU. El botón de contacto permite pasar de artículos sueltos a un itinerario completo con exámenes resueltos.
-`,Zo=`---
+`,Ao=`---
 title: "Matrices y determinantes en PAU: cuándo usar inversa, Gauss o propiedades sin hacer cuentas de más"
 date: "2026-10-25"
 updated: "2026-10-25"
@@ -42194,7 +45991,7 @@ El rango es el número de filas no nulas tras escalonar, o el orden máximo de u
 Inversa para despejar una ecuación matricial invertible; Gauss para sistemas y rangos; determinantes para invertibilidad, parámetros y simplificación; Cramer para sistemas pequeños cuando se pide explícitamente o resulta muy directo.
 
 El campus virtual de Método Nebula desarrolla matrices, determinantes, rango, inversa, Gauss, Cramer y sistemas con parámetros mediante teoría y ejercicios PAU. El botón de contacto permite solicitar una ruta para elegir el método con criterio y justificar cada operación.
-`,Yo=`---
+`,zo=`---
 title: "Probabilidad y distribuciones PAU: ejercicios resueltos de binomial y normal"
 seoTitle: "Probabilidad PAU: ejercicios resueltos de binomial y normal"
 date: "2026-10-17"
@@ -42316,7 +46113,7 @@ El intervalo está centrado en la media y se extiende una desviación típica a 
 Variable → modelo → suceso → cálculo → comprobación → frase final. Escribe las seis etapas incluso cuando la calculadora haga la operación central. El corrector debe ver por qué ese resultado responde a esa pregunta.
 
 El campus virtual de Método Nebula desarrolla probabilidad, distribuciones y preparación de examen con teoría, ejemplos, ejercicios y simulación. Si quieres identificar si pierdes puntos por modelo, lenguaje o cálculo, utiliza el botón de contacto.
-`,ei=`---
+`,Po=`---
 title: "Sistemas con parámetro PAU: ejercicios resueltos de Rouché–Frobenius y rangos"
 seoTitle: "Sistemas con parámetro PAU: ejercicios resueltos"
 date: "2026-10-10"
@@ -42475,7 +46272,7 @@ Esta interpretación ayuda a revisar el resultado. Si el sistema tiene tres inc�
 La discusión completa sigue una estructura verificable: matriz $A$ y ampliada → determinante o menores → valores críticos → caso general → sustitución de cada valor crítico → rangos → clasificación → resolución. Esta secuencia separa la justificación algebraica de la obtención posterior de soluciones.
 
 El campus virtual de Método Nebula desarrolla matrices, determinantes, Gauss, Rouché–Frobenius y discusión con parámetros mediante teoría y problemas PAU graduados. El botón de contacto permite solicitar una ruta para construir discusiones completas y verificables.
-`,ai=`---
+`,Lo=`---
 title: "Ácido-base y pH PAU: ejercicios resueltos de neutralización y equilibrio"
 seoTitle: "Ácido-base PAU: ejercicios resueltos de pH"
 date: "2026-10-02"
@@ -42599,7 +46396,7 @@ El indicador debe cambiar de color dentro del salto de pH relevante, no simpleme
 Alterna un ácido fuerte, uno débil, una neutralización y una valoración. En cada ejercicio escribe la ruta antes de calcular. Después mezcla ácido-base con equilibrio y estequiometría, como ocurre en preguntas de PAU.
 
 El campus virtual de Método Nebula desarrolla ácido-base desde especies y equilibrio hasta valoraciones y preguntas de examen, con ejemplos, ejercicios y errores comunes. Si quieres saber qué parte de la cadena falla y practicarla en orden, utiliza el botón de contacto.
-`,ni=`---
+`,wo=`---
 title: "Cinética química PAU: cómo interpretar órdenes, Arrhenius y mecanismos de reacción"
 seoTitle: "Cinética química PAU: órdenes y Arrhenius"
 date: "2026-07-18"
@@ -42715,7 +46512,7 @@ En un perfil energético, cambia la altura de la barrera, no la diferencia entre
 ## Convertir datos cinéticos en razonamiento
 
 El campus virtual de Método Nebula enlaza cinética, termoquímica y equilibrio mediante tablas experimentales, gráficos y problemas PAU resueltos. El botón de contacto permite acceder a una ruta con ejercicios por niveles para aprender a extraer la ley antes de introducir números.
-`,oi=`---
+`,Ho=`---
 title: "Enlace químico PAU: geometría molecular, polaridad y fuerzas intermoleculares con una sola lógica"
 seoTitle: "Geometría molecular y polaridad PAU: VSEPR, Lewis y ejercicios"
 date: "2026-09-25"
@@ -42803,7 +46600,7 @@ Una comparación completa menciona tipo de partícula, fuerza dominante y energ�
 ## Convertir el mapa en respuestas PAU
 
 El campus virtual de Método Nebula enlaza estructura atómica, enlace, periodicidad y orgánica en una secuencia común. Incluye teoría, ejercicios de Lewis, comparaciones de propiedades y modelos PAU resueltos con el nivel de justificación exigido. El botón de contacto permite entrar en una ruta donde cada respuesta se corrige por razonamiento, no solo por resultado.
-`,ii=`---
+`,Mo=`---
 title: "Equilibrio químico PAU: ejercicios resueltos con Kc, Q y Le Châtelier"
 seoTitle: "Equilibrio químico PAU: ejercicios resueltos"
 date: "2026-09-25"
@@ -42925,7 +46722,7 @@ Son preguntas frecuentes porque obligan a razonar más allá de una regla memori
 Entrena cuatro formatos: escribir $K$, comparar $Q$ y $K$, resolver una tabla y justificar una perturbación. Después mezcla equilibrio con cinética, termoquímica o ácido-base. En PAU los bloques pueden conectarse y la elección del método cuenta tanto como el cálculo.
 
 El campus virtual de Método Nebula organiza Química PAU desde fundamentos hasta cinética y equilibrio, con ejemplos guiados, ejercicios, preguntas de examen y errores comunes. Si quieres detectar qué decisión falla y convertirla en una secuencia de práctica, utiliza el botón de contacto.
-`,ri=`---
+`,Ro=`---
 title: "Estequiometría PAU: gases, disoluciones y reactivo limitante con un mapa que evita atajos"
 seoTitle: "Estequiometría PAU: gases, disoluciones y moles"
 date: "2026-09-20"
@@ -43059,7 +46856,7 @@ Esta igualdad no se aplica a una reacción química que consume soluto. Si se me
 ## Del cálculo aislado al dominio de química
 
 El campus virtual de Método Nebula trabaja esta misma ruta en problemas de gases, valoraciones, equilibrio, electroquímica y termoquímica. Incluye teoría, ejercicios por niveles y modelos PAU completos para que las conversiones se conviertan en un procedimiento estable. El botón de contacto da acceso al itinerario y a la práctica corregida.
-`,si=`---
+`,Do=`---
 title: "Estructura atómica PAU: configuraciones electrónicas, números cuánticos y periodicidad sin contradicciones"
 seoTitle: "Estructura atómica PAU: configuración y números cuánticos"
 date: "2026-10-04"
@@ -43183,7 +46980,7 @@ La carga nuclear efectiva y el apantallamiento explican tendencias de radio, ene
 - Explicar tendencias solo con “hay más protones”, ignorando distancia y apantallamiento.
 
 El campus de Método Nebula desarrolla estructura atómica, enlace y periodicidad mediante teoría y problemas PAU. Contacta para convertir configuraciones y justificaciones en un procedimiento coherente.
-`,ti=`---
+`,Io=`---
 title: "Química PAU: laboratorio, rendimiento, pureza y análisis de errores en un mismo problema"
 seoTitle: "Rendimiento, pureza y errores de laboratorio en PAU"
 date: "2026-10-27"
@@ -43305,7 +47102,7 @@ Relaciona instrumento y función. Una balanza mide masa; una pipeta aforada tran
 Verifica conservación de átomos, unidades, reactivo limitante y sentido de los porcentajes. Si el rendimiento es menor que 100 %, la masa real debe ser menor que la teórica. Si la pureza disminuye manteniendo la masa comercial, disminuyen los moles reactivos.
 
 El campus virtual de Método Nebula integra estequiometría, disoluciones y laboratorio con problemas encadenados, esquemas y exámenes PAU resueltos. El botón de contacto permite acceder a una ruta donde pureza, reactivo limitante y rendimiento dejan de ser fórmulas separadas y se convierten en un único razonamiento verificable.
-`,ci=`---
+`,Oo=`---
 title: "Química orgánica PAU: ejercicios resueltos de reacciones, isomería y síntesis"
 seoTitle: "Química orgánica PAU: ejercicios resueltos"
 date: "2026-10-17"
@@ -43460,7 +47257,7 @@ Una respuesta rigurosa incluye:
 - Escribir el polímero conservando el doble enlace del monómero.
 
 El campus virtual de Método Nebula desarrolla nomenclatura, isomería y un mapa completo de adición, eliminación, sustitución, oxidación, esterificación y polimerización con problemas PAU. El botón de contacto permite solicitar una ruta para reconstruir transformaciones a partir de la estructura.
-`,li=`---
+`,Uo=`---
 title: "Electroquímica PAU: cómo resolver pilas, potenciales y reacciones redox sin perder los signos"
 date: "2026-09-25"
 updated: "2026-09-25"
@@ -43582,7 +47379,7 @@ El cálculo de $E^\\circ_{\\text{pila}}$ cierra la parte energética. La represe
 - Decir que una reacción es espontánea sin relacionarlo con el signo de $E^\\circ$.
 
 El campus virtual de Método Nebula desarrolla números de oxidación, ajuste ion-electrón, pilas, potenciales, electrólisis y leyes de Faraday con ejercicios progresivos y modelos de examen. El botón de contacto permite acceder a una ruta centrada en el razonamiento completo, sin depender de reglas aisladas.
-`,di=`---
+`,Bo=`---
 title: "Equilibrios de solubilidad PAU: cómo usar Kps, predecir precipitados y resolver el ion común"
 seoTitle: "Kps y solubilidad PAU: precipitación, Q y ejercicios"
 date: "2026-07-20"
@@ -43700,7 +47497,7 @@ Los problemas de precipitación selectiva comparan el pH o la concentración de 
 ## Integrar solubilidad con equilibrio y ácido-base
 
 El campus virtual de Método Nebula conecta $K_{ps}$ con equilibrio, pH, estequiometría y análisis químico mediante teoría, ejercicios graduados y modelos PAU resueltos. El botón de contacto permite acceder a una ruta que entrena tanto la tabla de equilibrio como la decisión química final.
-`,ui=`---
+`,To=`---
 title: "Termoquímica PAU: ley de Hess, entalpías y signos sin perder energía por el camino"
 seoTitle: "Termoquímica PAU: ley de Hess, entalpías y signos"
 date: "2026-10-18"
@@ -43828,7 +47625,7 @@ No todas las discrepancias se arreglan diciendo “pérdida de calor”. Una com
 - Dar el calor total cuando piden entalpía molar.
 
 El campus virtual de Método Nebula conecta termoquímica, equilibrio y espontaneidad mediante teoría y problemas PAU. El botón de contacto permite trabajar el razonamiento y no solo la tabla de datos.
-`,mi=`---
+`,ko=`---
 title: "Química PAU: volumetrías ácido-base y redox paso a paso, sin fórmulas automáticas"
 seoTitle: "Volumetrías ácido-base y redox en Química PAU"
 date: "2026-10-25"
@@ -43939,7 +47736,7 @@ En algunas valoraciones redox, el propio reactivo actúa como indicador; en otra
 - Describir un color sin explicar qué marca.
 
 El campus virtual de Método Nebula conecta equilibrio ácido-base, redox, estequiometría y técnicas de laboratorio con ejercicios graduados y modelos PAU resueltos. Desde el botón de contacto puedes acceder a una ruta donde cada volumetría se construye desde la reacción y se comprueba con unidades, proporciones y procedimiento experimental.
-`,$i=`---
+`,No=`---
 title: "Plano inclinado con y sin rozamiento: ejercicios resueltos de 1º Bachillerato"
 seoTitle: "Plano inclinado: ejercicios con y sin rozamiento"
 date: 2026-11-05
@@ -44075,7 +47872,93 @@ Si la primera no supera al máximo rozamiento estático, el bloque puede permane
 4. \\(a=(20-2\\cdot9{,}8\\sin45^\\circ)/2\\approx3{,}07\\text{ m/s}^2\\), cuesta arriba.
 
 Antes de resolver problemas más largos, practica los [diagramas de cuerpo libre](/blog/diagramas-cuerpo-libre-metodo-errores-frecuentes/) y las [leyes de Newton en ESO](/blog/eso-fisica-quimica-leyes-newton-dinamica/). Para apoyo individualizado, consulta las [clases particulares de Física](/clases-particulares/fisica-ingenieria/).
-`,pi=`---
+`,Fo=`---
+title: "Potencia estadística y tamaño muestral: cómo interpretar un resultado no significativo"
+seoTitle: "Potencia estadística y tamaño muestral: guía universitaria"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "Aprende qué son la potencia estadística, el tamaño muestral y el error de tipo II, y cómo interpretar un p-valor no significativo en un ejercicio universitario."
+tag: "Inferencia estadística"
+category: "Estadística"
+relatedService: "/clases-particulares/estadistica-universidad/"
+relatedPosts: "p-valor-intervalo-confianza-tamano-efecto-ejemplo,que-prueba-estadistica-utilizar-guia-test-correcto,t-student-psicologia-ejercicios-resueltos"
+image: "/favicon.svg"
+---
+
+Un resultado no significativo no demuestra automáticamente que «no haya efecto». En Estadística universitaria, esa conclusión depende de cuánto efecto buscabas, cuántos datos tenías y cuánta variabilidad había en la muestra. Ahí entran la potencia estadística y el tamaño muestral.
+
+> **Respuesta directa.** La potencia es la probabilidad de detectar un efecto real de un tamaño concreto. Si una prueba no resulta significativa con una muestra pequeña, puede significar que no hay evidencia suficiente, no que el efecto sea exactamente cero.
+
+## Los cuatro elementos que van juntos
+
+Al planificar o interpretar un contraste hay cuatro piezas conectadas:
+
+- Nivel de significación, normalmente $\\alpha=0{,}05$.
+- Tamaño del efecto que interesa detectar.
+- Tamaño muestral $n$.
+- Potencia, que suele buscarse alrededor de $0{,}80$.
+
+Si mantienes fijo el resto, una muestra mayor aumenta la capacidad para distinguir una señal del ruido. Pero no convierte cualquier diferencia minúscula en una diferencia importante: por eso se debe mirar también el tamaño del efecto y su intervalo de confianza.
+
+## Error de tipo I y error de tipo II
+
+En un contraste se parte de una hipótesis nula, por ejemplo:
+
+$$
+H_0:\\mu_1=\\mu_2.
+$$
+
+Un error de tipo I consiste en rechazar $H_0$ cuando era cierta. Su probabilidad se controla con $\\alpha$. Un error de tipo II consiste en no rechazar $H_0$ cuando sí existía una diferencia relevante. Su probabilidad se representa por $\\beta$.
+
+La potencia es:
+
+$$
+\\text{Potencia}=1-\\beta.
+$$
+
+No es una propiedad fija de la t de Student o de ANOVA. Cambia con la pregunta, los datos y el efecto que se pretende detectar.
+
+## Ejemplo: dos grupos con una muestra limitada
+
+Imagina que se comparan dos métodos de estudio. La media del grupo A es 7,1 y la del grupo B es 7,6. El contraste devuelve $p=0{,}12$.
+
+La lectura incorrecta es: «Los métodos son iguales». La lectura responsable es: «Con estos datos no hay evidencia suficiente para afirmar una diferencia al nivel elegido». Para ir más lejos necesitas revisar:
+
+1. El tamaño del efecto observado, por ejemplo $d$ de Cohen.
+2. El intervalo de confianza de la diferencia de medias.
+3. El número de estudiantes y la dispersión de las notas.
+4. Qué diferencia habría sido útil detectar antes de recoger los datos.
+
+Si el intervalo es muy amplio y admite tanto una mejora relevante como una diferencia nula, el estudio es impreciso. Si es estrecho y excluye mejoras relevantes, la conclusión de ausencia práctica es más defendible.
+
+## Tamaño del efecto antes que una cifra aislada
+
+Un p-valor depende, entre otras cosas, de $n$. Con una muestra enorme, una diferencia poco útil puede terminar siendo significativa. Con una muestra pequeña, una diferencia importante puede no alcanzar el umbral.
+
+Por eso conviene informar en conjunto:
+
+$$
+\\text{estimación} + \\text{intervalo de confianza} + \\text{tamaño del efecto} + p\\text{-valor}.
+$$
+
+En una comparación de medias, $d$ de Cohen expresa la diferencia en unidades de desviación típica. No sustituye a interpretar el contexto: una diferencia de 0,3 desviaciones puede ser relevante en un ámbito y poco útil en otro.
+
+## Cómo plantear un ejercicio de potencia
+
+Antes de recoger datos, fija una diferencia mínima relevante, el nivel $\\alpha$ y la potencia deseada. Con esa información se estima el tamaño muestral necesario. Es mejor formular «quiero poder detectar una diferencia de 0,4 puntos» que pedir una muestra grande sin criterio.
+
+Después de obtener un resultado no significativo, no intentes calcular la potencia observada para salvar o invalidar el p-valor. Resulta más claro estudiar el intervalo de confianza y comparar su amplitud con la diferencia relevante.
+
+## Errores que restan puntos en un examen
+
+- Traducir $p>0{,}05$ como «la hipótesis nula es verdadera».
+- Olvidar que la potencia se define respecto a un efecto concreto.
+- Elegir $n$ por costumbre, sin justificar qué diferencia se desea detectar.
+- Hablar de significación sin incluir una interpretación práctica.
+- Confundir precisión de la estimación con significación estadística.
+
+Si estás preparando inferencia, Psicología, Ciencias de la Salud, Economía o un TFG, empieza por decidir la pregunta y qué resultado sería relevante. Puedes ampliar con [p-valor, intervalo de confianza y tamaño del efecto](/blog/p-valor-intervalo-confianza-tamano-efecto-ejemplo/) o trabajar ejercicios con [clases particulares de Estadística y Probabilidad](/clases-particulares/estadistica-universidad/).
+`,Vo=`---
 title: "Preparar la PAU 2027 desde enero: calendario realista para llegar con práctica"
 seoTitle: "Preparar la PAU 2027 desde enero: calendario y plan de estudio"
 date: "2026-11-10"
@@ -44140,7 +48023,7 @@ Deja huecos reales. Si cada tarde está ocupada, el calendario se rompe en cuant
 El [Campus](/campus/) puede servirte como estructura entre clases: teoría clara, práctica graduada y resolución razonada. Para Matemáticas, el [plan de preparación de Selectividad](/preparacion-examenes/matematicas-selectividad/) organiza los bloques, los modelos y la corrección.
 
 Las fechas, modelos y criterios de la convocatoria 2027 deben verificarse con tu comunidad autónoma cuando estén disponibles. Mientras tanto, puedes empezar la parte que más determina el resultado: construir una rutina que convierta cada error en una práctica concreta.
-`,gi=`---
+`,Go=`---
 title: Preparar la PAU desde verano: plan realista para llegar fuerte a septiembre
 date: 2026-07-21
 updated: 2026-07-21
@@ -44202,7 +48085,7 @@ También conviene evitar convertir el verano en una repetición del curso. Desca
 Al terminar deberías poder nombrar tus tres bloqueos prioritarios, resolver mejor los ejercicios básicos que en la primera semana y tener un sistema de corrección. No hace falta llegar sabiendo todo el temario de PAU; hace falta que el aprendizaje de septiembre no se apoye en terreno inestable.
 
 Cuando empiece el curso, continúa con [un calendario de Selectividad que se pueda cumplir](/blog/preparar-selectividad-con-calendario/) y usa los modelos oficiales de tu comunidad. Si quieres priorizar asignaturas, nota objetivo y fechas de forma realista, puedes consultar las [clases para Selectividad y PAU](/clases-particulares/selectividad/).
-`,fi=`---
+`,Qo=`---
 title: Preparar la Selectividad con un calendario que sí se cumple
 date: 2026-06-07
 updated: 2026-06-07
@@ -44271,7 +48154,7 @@ El calendario debe tener colchón. Si no hay huecos, se romperá el primer día 
 En Nebula el calendario se construye con asignaturas, nota objetivo, fechas y punto de partida. Después se revisa semanalmente para ajustar prioridades.
 
 Si necesitas preparar PAU, Matemáticas, Física, Química u otra materia con un plan medible, revisa [clases particulares para Selectividad y PAU](/clases-particulares/selectividad/) o [reserva un diagnóstico](/contacto/).
-`,xi=`---
+`,Ko=`---
 title: Tu primer proyecto de Python para datos: qué hacer antes de aprender más librerías
 date: 2026-07-21
 updated: 2026-07-21
@@ -44340,7 +48223,7 @@ También es importante separar trabajo propio y código reutilizado. Si consulta
 Termina cuando otra persona pueda abrir el cuaderno, entender la pregunta, ejecutar las celdas y llegar a la misma conclusión. Si todavía quieres añadir una sexta visualización o una predicción, guárdala para una versión dos. Acabar y explicar un proyecto breve vale más que dejar varios a medias.
 
 Si estás decidiendo qué aprender antes, empieza por la guía [Python y SQL para empezar en datos](/blog/python-y-sql-para-empezar-en-datos/). Para trabajar Python desde la base o conectar el proyecto con una asignatura, revisa las [clases particulares de Programación](/clases-particulares/programacion-universidad/).
-`,bi=`---
+`,Wo=`---
 title: Probabilidad condicionada y teorema de Bayes: problemas universitarios resueltos
 date: 2026-06-27
 updated: 2026-06-27
@@ -44498,7 +48381,7 @@ Sigue siempre estos pasos:
 5. Interpreta el resultado en el contexto.
 
 Si estás preparando Estadística, también puedes leer [Estadística desde cero para elegir contrastes](/blog/estadistica-desde-cero-para-elegir-contrastes/) o revisar la página de [clases particulares de Estadística y Probabilidad](/clases-particulares/estadistica-universidad/).
-`,vi=`---
+`,Jo=`---
 title: Problemas de optimización con derivadas: ejercicios resueltos
 date: 2026-09-05
 updated: 2026-09-05
@@ -45127,7 +49010,7 @@ Una respuesta queda cerrada cuando recupera todas las variables originales, demu
 Si el modelo admite solo valores enteros, compara los enteros cercanos al óptimo continuo. Si el dominio es abierto o infinito, estudia sus fronteras mediante límites antes de afirmar que el mejor valor se alcanza.
 
 Si necesitas practicar modelización y comprobación sobre problemas de tu asignatura, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
-`,yi=`---
+`,Xo=`---
 title: "Proporcionalidad directa e inversa en 2º ESO: problemas resueltos"
 seoTitle: "Proporcionalidad directa e inversa 2º ESO: ejercicios"
 date: 2026-11-01
@@ -45206,7 +49089,118 @@ Distancia y tiempo solo son inversamente proporcionales si la distancia es fija 
 3. Inversos: a mayor velocidad, menor tiempo.
 
 En el [Campus de Método Nebula](/campus/) la proporcionalidad se conecta con porcentajes, escalas, unidades y funciones para que puedas elegir el modelo correcto antes de calcular.
-`,hi=`---
+`,Zo=`---
+title: "Python: listas, diccionarios y funciones con ejercicios resueltos"
+seoTitle: "Python listas, diccionarios y funciones: ejercicios resueltos"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "Aprende a usar listas, diccionarios y funciones en Python con ejercicios resueltos para universidad, programación y análisis de datos."
+tag: "Python"
+category: "Programación y datos"
+relatedService: "/formacion-it/python-sql-data-engineering/"
+relatedPosts: "primer-proyecto-python-principiantes-datos,python-y-sql-para-empezar-en-datos,normalizacion-bases-datos-1fn-2fn-3fn"
+image: "/favicon.svg"
+---
+
+Las listas, los diccionarios y las funciones son tres herramientas que aparecen desde el primer ejercicio útil de Python. La clave no es memorizar su sintaxis, sino elegir cuál representa mejor tus datos y dividir una tarea en pasos comprobables.
+
+> **Respuesta directa.** Usa una lista cuando el orden importa y almacenas varios valores; un diccionario cuando cada valor necesita una clave; y una función cuando una operación tiene nombre, entrada y salida reutilizables.
+
+## Listas: una colección ordenada
+
+Una lista guarda elementos en un orden concreto:
+
+~~~python
+notas = [6.5, 8.0, 7.25, 5.0]
+~~~
+
+El primer elemento tiene índice 0. Para recorrerla:
+
+~~~python
+for nota in notas:
+    print(nota)
+~~~
+
+Ejercicio: calcula cuántas notas son aprobados sin escribir cuatro condiciones manuales:
+
+~~~python
+aprobados = 0
+for nota in notas:
+    if nota >= 5:
+        aprobados += 1
+
+print(aprobados)
+~~~
+
+El contador empieza en cero y solo aumenta cuando se cumple la condición. Es el patrón básico de muchos problemas de examen.
+
+## Diccionarios: relaciona una clave con un valor
+
+Un diccionario es útil cuando quieres acceder a un dato por su nombre:
+
+~~~python
+alumno = {
+    "nombre": "Lucía",
+    "grado": "Ingeniería",
+    "nota": 8.0
+}
+
+print(alumno["nota"])
+~~~
+
+Las claves deben representar un campo estable. No uses una lista de listas si el problema pide datos con significado distinto y después necesitas recordar que la posición 2 era la nota.
+
+## Funciones: encapsula una tarea
+
+Una función recibe parámetros, realiza una operación y devuelve un resultado:
+
+~~~python
+def media(valores):
+    return sum(valores) / len(valores)
+~~~
+
+Así puedes reutilizarla:
+
+~~~python
+notas = [6.5, 8.0, 7.25, 5.0]
+print(media(notas))
+~~~
+
+El uso de return es importante. Imprimir un resultado dentro de la función sirve para verlo, pero no permite emplearlo después en otro cálculo.
+
+## Ejercicio integrado
+
+Guarda varias asignaturas y sus notas, y devuelve las que están aprobadas:
+
+~~~python
+calificaciones = {
+    "Álgebra": 7.0,
+    "Programación": 4.5,
+    "Estadística": 6.0
+}
+
+def asignaturas_aprobadas(datos):
+    resultado = []
+    for asignatura, nota in datos.items():
+        if nota >= 5:
+            resultado.append(asignatura)
+    return resultado
+
+print(asignaturas_aprobadas(calificaciones))
+~~~
+
+El diccionario modela la relación asignatura-nota; la lista resultado conserva una colección ordenada de asignaturas aprobadas; la función hace que la tarea se pueda probar y reutilizar.
+
+## Errores que conviene detectar pronto
+
+- Usar = en una condición en lugar de ==.
+- Intentar acceder a una clave que no existe sin comprobarla.
+- Modificar una lista mientras la recorres sin entender el efecto.
+- Olvidar que len de una lista puede ser cero antes de dividir.
+- Imprimir una función en vez de devolver un valor reutilizable.
+
+Si ya manejas estas estructuras, el siguiente paso puede ser leer datos, limpiarlos o combinarlos con SQL. Empieza por [tu primer proyecto Python para datos](/blog/primer-proyecto-python-principiantes-datos/) y consulta la ruta de [Python, SQL y Data Engineering](/formacion-it/python-sql-data-engineering/) para una preparación guiada.
+`,Yo=`---
 title: Python y SQL para empezar en datos: qué aprender primero
 date: 2026-06-01
 updated: 2026-06-01
@@ -45284,7 +49278,7 @@ No midas el progreso por horas de vídeo. Mídelo por entregables:
 Esa evidencia es la que convierte el estudio en una base profesional.
 
 Para acompañar esta base puedes revisar [clases particulares de Programación desde cero](/clases-particulares/programacion-universidad/) o leer la ruta de [transición al sector IT en 6 meses](/blog/transicion-al-sector-it-en-6-meses/).
-`,qi=`---
+`,er=`---
 title: Qué prueba estadística utilizar: guía para elegir el test correcto
 date: 2026-07-09
 updated: 2026-11-05
@@ -45494,15 +49488,15 @@ No. Responden bajo marcos distintos. La elección depende de la pregunta y de la
 El software calcula, pero no conoce tu diseño ni tu pregunta. La decisión debe estar razonada antes de seleccionar un menú.
 
 Para practicar la interpretación, continúa con [p-valor, intervalo de confianza y tamaño del efecto](/blog/p-valor-intervalo-confianza-tamano-efecto-ejemplo/) o revisa las [clases de Estadística para Psicología, ADE y Ciencias Sociales](/clases-particulares/estadistica-psicologia-ade/).
-`,_i=`---
-title: Qué son las derivadas y para qué se utilizan
-seoTitle: "Qué son las derivadas: definición, para qué sirven y ejemplos"
+`,ar=`---
+title: Qué son las derivadas: explicación fácil y ejemplos resueltos
+seoTitle: "Qué son las derivadas: explicación fácil + 7 ejemplos resueltos"
 date: 2026-06-19
-updated: 2026-11-09
-description: Descubre qué son las derivadas, qué miden y para qué sirven. Explicación con pendiente, tasa de cambio, ejemplos y aplicaciones paso a paso.
+updated: 2026-11-30
+description: Aprende qué es una derivada, cómo se interpreta y qué reglas usar con siete ejemplos resueltos paso a paso y aplicaciones reales.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: derivadas-2-bachillerato-ejercicios-examen,regla-cadena-ejercicios-resueltos,derivadas-producto-cociente-ejercicios
 image: /favicon.svg
 ---
@@ -45511,21 +49505,30 @@ Una derivada mide **cómo cambia una magnitud cuando cambia otra**. En una gráf
 
 La dificultad no está solo en aplicar reglas. Está en entender qué pregunta responde la derivada.
 
-> **Respuesta directa.** Una derivada es el ritmo de cambio instantáneo de una función. Sirve para calcular pendientes, velocidades, tasas de crecimiento y puntos máximos o mínimos. Su valor no solo se calcula: debe interpretarse dentro del problema y con las unidades correspondientes.
+> **Respuesta directa.** Una derivada es el ritmo de cambio instantáneo de una función. Sirve para calcular pendientes, velocidades, tasas de crecimiento y puntos máximos o mínimos. Su valor no solo se calcula: debe interpretarse dentro del problema y con las unidades correspondientes. Es una herramienta esencial de Cálculo I, optimización y Análisis Matemático.
+
+## Definición de derivada
+
+La derivada de una función en un punto es el límite de su tasa media de cambio cuando el incremento de la variable tiende a cero. Si existe, representa la pendiente de la recta tangente y la tasa de cambio instantánea de la magnitud estudiada.
+
+$$
+f'(x)=\\lim_{h\\to 0}\\frac{f(x+h)-f(x)}{h}
+$$
+
+| Estructura de la función | Regla que se aplica |
+| --- | --- |
+| $u(x)+v(x)$ | $(u+v)'=u'+v'$ |
+| $u(x)v(x)$ | $(uv)'=u'v+uv'$ |
+| $u(x)/v(x)$ | $(u/v)'=(u'v-uv')/v^2$ |
+| $f(g(x))$ | $(f\\circ g)'=f'(g(x))g'(x)$ |
 
 ## Elige la regla según la estructura
 
 Antes de derivar, identifica qué operación domina la función. Si una función está dentro de otra, consulta la [regla de la cadena con ejercicios resueltos](/blog/regla-cadena-ejercicios-resueltos/). Si aparecen dos funciones multiplicadas o divididas, utiliza la guía de [derivadas de producto y cociente](/blog/derivadas-producto-cociente-ejercicios/). Esta decisión inicial evita aplicar una fórmula correcta a una estructura equivocada.
 
-## La idea básica
+## La idea básica y su interpretación
 
 Si una función \\(f(x)\\) describe una relación entre dos variables, la derivada \\(f'(x)\\) mide el cambio instantáneo de \\(f\\) respecto a \\(x\\).
-
-La definición formal es:
-
-$$
-f'(x)=\\lim_{h\\to 0}\\frac{f(x+h)-f(x)}{h}
-$$
 
 Ese cociente compara cuánto cambia la función cuando \\(x\\) aumenta una cantidad pequeña \\(h\\). El límite hace que esa cantidad sea cada vez más pequeña hasta capturar el cambio en un punto. La guía sobre [cómo resolver límites e indeterminaciones](/blog/como-resolver-limites-indeterminaciones-ejercicios/) desarrolla las técnicas algebraicas que sostienen este cálculo.
 
@@ -45612,16 +49615,16 @@ Si solo practicas reglas, cualquier enunciado nuevo parece distinto. Si entiende
 
 En Matemáticas II, una derivada suele ser el comienzo del razonamiento, no el final: hay que usarla para estudiar crecimiento, extremos, curvatura o una situación de optimización y justificar cada decisión. Cuando la técnica básica ya es segura, practica preguntas de modelo con tiempo y corrige el primer paso que te hizo desviarte. El [itinerario de Matemáticas para Selectividad 2027](/preparacion-examenes/matematicas-selectividad/) reúne esa práctica por bloques, simulacros y exámenes resueltos.
 
-Puedes continuar con [qué son las integrales y para qué se utilizan](/blog/que-son-las-integrales-y-para-que-se-utilizan/) o revisar [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
-`,Ei=`---
-title: Qué son las integrales y para qué se utilizan
-seoTitle: "Qué son las integrales: para qué sirven, tipos y ejemplos"
+Puedes continuar con [qué son las integrales y para qué se utilizan](/blog/que-son-las-integrales-y-para-que-se-utilizan/) y entrenar la elección de método con un [simulacro de examen de Cálculo I para Ingeniería](/blog/examen-calculo-1-ingenieria-simulacro-resuelto/). Si estudias Cálculo I o Análisis Matemático y necesitas convertir reglas en resolución de problemas de examen, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
+`,nr=`---
+title: Qué son las integrales: explicación fácil con ejemplos y dibujos
+seoTitle: "Qué son las integrales: explicación fácil con ejemplos y dibujos (2026)"
 date: 2026-06-21
-updated: 2026-11-09
-description: Aprende qué son las integrales y para qué sirven con ejemplos. Diferencia entre integral definida e indefinida, área bajo la curva y acumulación.
+updated: 2026-11-30
+description: Entiende qué son las integrales, qué acumulan y cómo se interpretan con dibujos, aplicaciones y ejemplos resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: integrales-trigonometricas-ejercicios-resueltos,teorema-fundamental-calculo-ejemplos-ejercicios,integral-definida-e-indefinida-diferencias-ejemplos
 image: /favicon.svg
 ---
@@ -45630,7 +49633,7 @@ Una integral mide **acumulación**. Si la derivada responde a "a qué ritmo camb
 
 Por eso las integrales aparecen cuando queremos calcular áreas, distancias recorridas, trabajo, masa, probabilidad acumulada, consumo total o cualquier cantidad que se obtiene sumando pequeñas contribuciones.
 
-> **Respuesta directa.** Una integral suma contribuciones infinitesimales para obtener una cantidad total. Sirve para calcular áreas, desplazamientos, trabajo, masa o probabilidad acumulada. La integral indefinida busca primitivas; la definida evalúa una acumulación entre dos límites.
+> **Respuesta directa.** Una integral suma contribuciones infinitesimales para obtener una cantidad total. Sirve para calcular áreas, desplazamientos, trabajo, masa o probabilidad acumulada. La integral indefinida busca primitivas; la definida evalúa una acumulación entre dos límites. Es una idea central en Cálculo I y Análisis Matemático.
 
 ## La idea geométrica
 
@@ -45720,14 +49723,18 @@ Antes de resolver, pregúntate:
 
 Cuando entiendes la integral como acumulación, las técnicas de cálculo dejan de parecer recetas sueltas y empiezan a tener sentido.
 
+## Pregunta frecuente: ¿la cantidad acumulada es siempre posición?
+
+No. Si integras velocidad respecto del tiempo, obtienes **desplazamiento**, no necesariamente posición. Para calcular la posición hay que sumar la posición inicial: $x(t)=x(t_0)+\\int_{t_0}^{t}v(s)\\,ds$. En otros contextos, la cantidad acumulada puede ser trabajo, carga, masa, probabilidad, coste o cualquier magnitud compatible con las unidades del integrando y del diferencial.
+
 ## Integrales en Matemáticas de Selectividad
 
 En PAU, una integral puede pedir una primitiva, un área o la interpretación de una cantidad acumulada. Antes de elegir una técnica, dibuja o describe qué representa el integrando, marca los límites si los hay y comprueba las unidades al final. Si necesitas ordenar ese trabajo con modelos y simulacros, revisa la [preparación online de Matemáticas para Selectividad 2027](/preparacion-examenes/matematicas-selectividad/).
 
 El paso siguiente es distinguir con claridad la [integral definida de la indefinida](/blog/integral-definida-e-indefinida-diferencias-ejemplos/) y aprender a reconocer la estructura del integrando. La guía de [métodos de integración y elección de técnica](/blog/metodos-de-integracion-como-elegir/) organiza ese diagnóstico; después puedes profundizar en [fracciones parciales](/blog/integrales-funciones-racionales-fracciones-parciales/) y aplicar la integral definida al [área entre dos curvas](/blog/area-entre-dos-curvas-ejercicios-resueltos/).
 
-Puedes leer también [qué son las derivadas y para qué se utilizan](/blog/que-son-las-derivadas-y-para-que-se-utilizan/) o revisar [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
-`,Ci=`---
+Puedes leer también [qué son las derivadas y para qué se utilizan](/blog/que-son-las-derivadas-y-para-que-se-utilizan/) y comprobar cómo se combinan límites, derivadas e integrales en un [simulacro de examen de Cálculo I para Ingeniería](/blog/examen-calculo-1-ingenieria-simulacro-resuelto/). Si preparas Cálculo I o Análisis Matemático y necesitas practicar integrales con el formato de tu examen, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
+`,ir=`---
 title: "Examen resuelto de Química: junio de 2023 · modelo 1"
 seoTitle: "Examen resuelto de Química: junio de 2023"
 date: "2026-11-05"
@@ -46146,7 +50153,7 @@ $$V=\\frac{nRT}{P}=\\frac{0,224\\cdot0,082\\cdot298}{1}\\approx\\boxed{5,47\\ \\
 Comprobación rápida: al usar la misma intensidad en ambos apartados, la masa de cloro que vuelve a salir de la ley de Faraday coincide con el dato inicial. Es una buena señal de que las unidades y la especie química se han usado bien.
 
 ---
-`,ji=`---
+`,or=`---
 title: "Examen resuelto de Química: junio de 2023 · modelo 2"
 seoTitle: "Examen resuelto de Química: junio de 2023 · modelo 2"
 date: "2026-11-05"
@@ -46547,7 +50554,7 @@ $$K_p=K_cRT\\approx0,577\\cdot0,082\\cdot1200\\approx56,8.$$
 **Resultado:** $m(\\mathrm{CO})\\approx13,75$ g, $m(\\mathrm C)\\approx8,05$ g, $\\alpha\\approx26,8\\%$, $K_c\\approx0,577$ y $K_p\\approx56,8$.
 
 ---
-`,Si=`---
+`,rr=`---
 title: "Examen resuelto de Química: junio de 2023 · modelo 3"
 seoTitle: "Examen resuelto de Química: junio de 2023 · modelo 3"
 date: "2026-11-05"
@@ -46910,7 +50917,7 @@ Es una **esterificación**.
 **b4)** $\\mathrm{Ca(HCO_3)_2}$: hidrogenocarbonato de calcio.
 
 ---
-`,Pi=`---
+`,sr=`---
 title: "Examen resuelto de Química: junio de 2023 · modelo 4"
 seoTitle: "Examen resuelto de Química: junio de 2023 · modelo 4"
 date: "2026-11-05"
@@ -47255,7 +51262,7 @@ $$\\%\\,\\mathrm{CaS}=\\frac{30,24}{35}\\cdot100\\approx86,4\\%.$$
 **Resultado:** la muestra tiene una riqueza de **86,4 % en CaS**.
 
 ---
-`,zi=`---
+`,tr=`---
 title: "Examen resuelto de Química: septiembre de 2018 · modelo 1"
 seoTitle: "Examen resuelto de Química: septiembre de 2018"
 date: "2026-11-05"
@@ -47484,7 +51491,7 @@ $$k=\\frac{v}{[A][B]^2}=\\frac{2,32\\cdot10^{-3}}{0,1\\cdot0,2^2}=0,58\\ \\mathr
 a) Si al aumentar la concentración de A al doble la velocidad se incrementa en una potencia de 2: 21, 22, etc, en el caso propuesto al doble, es decir, 21, el exponente de la potencia es el orden de reacción respecto al reactivo A, en este supuesto es 1; del mismo modo, si se incrementa la concentración de B al triple, y la velocidad crece en una potencia de 3: 31, 32, 33, etc, el orden de reacción respecto al reactivo B es el exponente de la potencia, y como en este supuesto la velocidad se hace nueve veces mayor, el orden de reacción de B es 2, es decir, 32.
 
 ---
-`,Ai=`---
+`,cr=`---
 title: "Examen resuelto de Química: septiembre de 2022 · modelo 1"
 seoTitle: "Examen resuelto de Química: septiembre de 2022"
 date: "2026-11-05"
@@ -47853,7 +51860,7 @@ $$V=\\frac{nRT}{P}=\\frac{0,01265\\cdot0,082\\cdot298}{700/760}\\approx0,336\\ \
 a) A partir de la ecuación deducida de las leyes de Faraday, se obtiene la masa de calcio que se deposita en el cátodo a la intensidad de corriente y tiempo indicados.
 
 ---
-`,Li=`---
+`,lr=`---
 title: "Examen resuelto de Química: septiembre de 2023 · modelo 1"
 seoTitle: "Examen resuelto de Química: septiembre de 2023"
 date: "2026-11-05"
@@ -48211,7 +52218,7 @@ $$V=\\frac{nRT}{P}=\\frac{50\\cdot0,082\\cdot298}{1}\\approx1\\,222\\ \\mathrm L
 **Resultado:** se liberan alrededor de **1222 L de dióxido de carbono**.
 
 ---
-`,wi=`---
+`,dr=`---
 title: "Examen resuelto de Química: septiembre de 2023 · modelo 2"
 seoTitle: "Examen resuelto de Química: septiembre de 2023 · modelo 2"
 date: "2026-11-05"
@@ -48603,7 +52610,7 @@ Como la dependencia con $s$ es distinta, la solubilidad molar no tiene por qué 
 b) Falsa. El equilibrio de solubilidad del MgF2 es: MgF2 (s) ⇄ Mg2+ (ac) + 2 F– (ac), y al añadir NaF, se están añadiendo iones fluoruro (F–), lo que incrementa la concentración de estos iones, por lo que, según el principio de Le Chatelier, el equilibrio se desplaza en el sentido en el que se consumen dichos iones, hacia la izquierda, provocando una disminución de la solubilidad del MgF2.
 
 ---
-`,Hi=`---
+`,ur=`---
 title: "Examen resuelto de Química: septiembre de 2023 · modelo 3"
 seoTitle: "Examen resuelto de Química: septiembre de 2023 · modelo 3"
 date: "2026-11-05"
@@ -49022,7 +53029,7 @@ $$\\mathrm{CH_3COOH+HOCH_2CH_2CH_2CH_3\\rightleftharpoons CH_3COOCH_2CH_2CH_2CH_
 $$\\mathrm{2C_2H_2+5O_2\\longrightarrow4CO_2+2H_2O}.$$
 
 ---
-`,Mi=`---
+`,mr=`---
 title: "Examen resuelto de Química: septiembre de 2023 · modelo 4"
 seoTitle: "Examen resuelto de Química: septiembre de 2023 · modelo 4"
 date: "2026-11-05"
@@ -49378,7 +53385,539 @@ $$m=\\frac{M Q}{2F}=\\frac{112,4\\cdot13500}{2\\cdot96485}\\approx7,86\\ \\mathr
 **Resultado:** se depositan **7,86 g de cadmio**.
 
 ---
-`,Di=`---
+`,pr=`---
+title: "R para análisis de datos en Economía: regresión, diagnóstico y predicción reproducible"
+seoTitle: "R para análisis de datos económicos: regresión y diagnóstico"
+date: "2026-11-28"
+updated: "2026-11-28"
+description: "Tutorial de R para Economía: importar datos, limpiar valores perdidos, estimar una regresión lineal, diagnosticar residuos, interpretar coeficientes y predecir."
+tag: "R y Economía"
+category: "Economía y ADE"
+relatedService: "/clases-particulares/economia-ade/"
+relatedPosts: "econometria-desde-cero-interpretar-regresion,regresion-multiple-r2-ajustado-multicolinealidad,van-tir-ejercicio-inversion-finanzas-ade"
+image: "/favicon.svg"
+---
+
+En Economía, R es útil cuando el análisis se puede repetir y auditar: desde la importación hasta la tabla final, cada decisión queda escrita. Una regresión con una línea de código puede ser rápida; una regresión que documenta unidades, valores perdidos, diagnóstico y alcance de la predicción es defendible en una práctica, un TFG o un informe.
+
+> **Objetivo de este artículo.** Construir un flujo completo en R para estudiar ventas, precios y renta: importar una tabla, auditar datos, estimar un modelo lineal, revisar supuestos y realizar una predicción sin confundir asociación con causalidad.
+
+## El ejemplo económico y las unidades
+
+Imagina una base mensual con las variables ventas, precio, renta y publicidad. Cada fila contiene un mes. Antes de modelar, establece las unidades: unidades vendidas, euros por unidad, índice de renta disponible e inversión publicitaria en miles de euros.
+
+Si cada fila es un mes, no puedes interpretar el resultado como si cada observación fuese un consumidor independiente. La frecuencia y el diseño condicionan qué significan los errores estándar y la causalidad.
+
+## Importar y revisar antes de limpiar
+
+Para importar un CSV estándar:
+
+\`\`\`r
+datos <- read.csv(
+  "ventas_mensuales.csv",
+  na.strings = c("", "NA", "."),
+  stringsAsFactors = FALSE
+)
+
+str(datos)
+summary(datos)
+colSums(is.na(datos))
+\`\`\`
+
+No elimines valores perdidos solo porque impiden ejecutar lm. Primero averigua si son errores de carga, meses sin actividad, una variable no observada o un patrón relacionado con el resultado. Las decisiones de limpieza deben poder explicarse.
+
+Comprueba intervalos imposibles y duplicados:
+
+\`\`\`r
+subset(datos, precio <= 0 | ventas < 0)
+sum(duplicated(datos))
+\`\`\`
+
+Un precio cero puede significar promoción, dato faltante codificado como cero o un error. Cada caso requiere una respuesta distinta.
+
+## Crear variables con significado económico
+
+En muchos modelos de demanda interesa trabajar con logaritmos si las variables son positivas:
+
+\`\`\`r
+datos$log_ventas <- log(datos$ventas)
+datos$log_precio <- log(datos$precio)
+datos$log_renta <- log(datos$renta)
+\`\`\`
+
+En un modelo log-log, el coeficiente de log_precio se interpreta aproximadamente como elasticidad: el cambio porcentual esperado en ventas ante un cambio porcentual en precio, manteniendo constantes los otros regresores. Esa lectura requiere explicar el dominio y no usar logaritmos sobre cero o números negativos.
+
+Para conservar explícita la muestra empleada:
+
+\`\`\`r
+vars <- c("log_ventas", "log_precio", "log_renta", "publicidad")
+muestra <- datos[complete.cases(datos[vars]), vars]
+nrow(muestra)
+\`\`\`
+
+Anota cuántas filas has perdido y por qué. Cambiar de muestra entre modelos sin decirlo puede alterar resultados y comparaciones.
+
+## Estimar una regresión múltiple
+
+Un modelo lineal se ajusta con una fórmula:
+
+\`\`\`r
+modelo <- lm(
+  log_ventas ~ log_precio + log_renta + publicidad,
+  data = muestra
+)
+
+summary(modelo)
+coef(modelo)
+confint(modelo)
+\`\`\`
+
+La fórmula se lee como respuesta a la izquierda y explicativas a la derecha. El resumen presenta coeficientes, errores estándar, estadísticos t y medidas globales, pero no sustituye una interpretación.
+
+Si el coeficiente de log_precio fuese -1.2, la lectura condicional sería: dentro de este modelo y esta muestra, un aumento del 1 % en precio se asocia con una caída aproximada del 1,2 % en ventas, manteniendo renta y publicidad constantes. No afirma automáticamente que subir el precio cause ese efecto: puede haber endogeneidad, estacionalidad u otras variables omitidas.
+
+## Ejemplo práctico: regresión, predicción y error
+
+Para que el ejemplo no dependa de un archivo externo, se crea una muestra didáctica de 20 observaciones. Cada bloque muestra su resultado inmediatamente después.
+
+\`\`\`r
+datos <- data.frame(
+  ventas = c(118,123,130,128,142,150,149,160,168,172,
+             180,191,197,205,214,221,229,238,246,254),
+  precio = c(10.8,10.6,10.7,10.5,10.4,10.3,10.2,10.1,10.0,9.9,
+             9.8,9.7,9.8,9.6,9.5,9.4,9.3,9.2,9.1,9.0),
+  renta = c(100,101,100,102,103,104,104,105,106,107,
+            108,108,109,110,111,112,113,114,115,116),
+  publicidad = c(4,4,5,4,5,6,5,6,6,7,6,7,8,7,8,8,9,9,10,9)
+)
+
+datos$log_ventas <- log(datos$ventas)
+datos$log_precio <- log(datos$precio)
+datos$log_renta <- log(datos$renta)
+
+round(datos[1:2, c("ventas", "log_ventas", "log_precio", "log_renta")], 4)
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+  ventas log_ventas log_precio log_renta
+1    118     4.7707     2.3795    4.6052
+2    123     4.8122     2.3609    4.6151
+\`\`\`
+
+\`\`\`r
+modelo <- lm(
+  log_ventas ~ log_precio + log_renta + publicidad,
+  data = datos
+)
+
+round(coef(modelo), 4)
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+(Intercept)  log_precio   log_renta  publicidad
+     4.2272     -2.3154      1.2925      0.0305
+\`\`\`
+
+\`\`\`r
+nuevo <- data.frame(
+  log_precio = log(9.2),
+  log_renta = log(117),
+  publicidad = 9
+)
+
+round(predict(modelo, nuevo, interval = "prediction"), 4)
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+    fit    lwr    upr
+1 5.518 5.3976 5.6385
+\`\`\`
+
+\`\`\`r
+round(sqrt(mean(residuals(modelo)^2)), 4)
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+[1] 0.0241
+\`\`\`
+
+La última línea es la raíz del error cuadrático medio de los residuos en escala logarítmica. El intervalo de la segunda salida es de predicción, no de confianza. Como estos datos son didácticos y construidos, sus coeficientes verifican sintaxis y flujo de trabajo; no constituyen una estimación causal de un mercado real.
+
+## Diagnóstico: el modelo no termina en summary
+
+Los gráficos básicos del objeto lm muestran residuos frente a ajustados, normalidad aproximada, escala–localización e influencia:
+
+\`\`\`r
+par(mfrow = c(2, 2))
+plot(modelo)
+par(mfrow = c(1, 1))
+\`\`\`
+
+Busca patrones, no una estética perfecta. Una curvatura en residuos frente a valores ajustados puede indicar no linealidad; una dispersión que aumenta con el ajuste puede sugerir heterocedasticidad; puntos con gran influencia requieren revisión de datos y contexto.
+
+Extrae métricas específicas:
+
+\`\`\`r
+res <- residuals(modelo)
+ajustados <- fitted(modelo)
+hatvalues(modelo)
+cooks.distance(modelo)
+\`\`\`
+
+No borres una observación solo porque tiene una distancia de Cook alta. Comprueba si es un error, un episodio económico real o un caso que exige un modelo más adecuado.
+
+## Interacciones y términos no lineales
+
+Si sospechas que el efecto de publicidad depende de la renta, expresa la interacción:
+
+\`\`\`r
+m_interaccion <- lm(
+  log_ventas ~ log_precio + log_renta * publicidad,
+  data = muestra
+)
+
+summary(m_interaccion)
+\`\`\`
+
+El asterisco añade efectos principales e interacción. No interpretes un coeficiente de interacción aislado sin evaluar el efecto marginal en valores concretos de las variables implicadas.
+
+Para un término cuadrático de precio:
+
+\`\`\`r
+m_cuadratico <- lm(
+  log_ventas ~ log_precio + I(log_precio^2) + log_renta,
+  data = muestra
+)
+\`\`\`
+
+La función I evita que el operador tenga el significado especial de la sintaxis de fórmulas. Este detalle evita muchos errores de prácticas.
+
+## Predicción: media esperada y observación futura
+
+Para estimar ventas esperadas en un escenario:
+
+\`\`\`r
+nuevo <- data.frame(
+  log_precio = log(12),
+  log_renta = log(105),
+  publicidad = 8
+)
+
+predict(modelo, newdata = nuevo, interval = "confidence")
+predict(modelo, newdata = nuevo, interval = "prediction")
+\`\`\`
+
+El intervalo de confianza se refiere a la media esperada del modelo; el intervalo de predicción incluye además la variabilidad de una observación futura y suele ser más ancho. No intercambies ambas preguntas en un informe comercial o económico.
+
+Las etiquetas de las columnas en nuevo deben coincidir con las del modelo. Si has ajustado transformaciones, introdúcelas de la misma forma; no pases precio si el modelo se entrenó con log_precio.
+
+## Tabla mínima de resultados reproducibles
+
+Un análisis entregable debería dejar claros:
+
+1. Origen y frecuencia de los datos.
+2. Definición y unidades de cada variable.
+3. Reglas de limpieza y tamaño de la muestra final.
+4. Fórmula del modelo.
+5. Coeficientes con incertidumbre.
+6. Diagnóstico de residuos e influencia.
+7. Qué puede y qué no puede concluirse causalmente.
+
+## Errores frecuentes en Economía con R
+
+- Importar números con coma decimal sin comprobar cómo quedaron leídos.
+- Ajustar un modelo con valores perdidos sin declarar la muestra efectiva.
+- Interpretar un coeficiente log-log sin comprobar que todas las variables sean positivas.
+- Usar $R^2$ como prueba de causalidad.
+- Predecir fuera del rango de precio o renta observado sin advertir extrapolación.
+- Confundir intervalo de confianza con intervalo de predicción.
+- Presentar una tabla de R sin explicar la unidad económica del coeficiente.
+
+Para profundizar en la lectura econométrica, continúa con [cómo interpretar una regresión](/blog/econometria-desde-cero-interpretar-regresion/) y [R² ajustado y multicolinealidad](/blog/regresion-multiple-r2-ajustado-multicolinealidad/). Las [clases particulares de Economía y ADE](/clases-particulares/economia-ade/) pueden trabajar datos reales, Econometría, Estadística o tu práctica en R.
+
+La sintaxis de lm, residuals y predict se basa en la [documentación oficial de R para modelos lineales](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/lm.html) y [predicciones de objetos lm](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/predict.lm.html).
+`,$r=`---
+title: "R para series temporales económicas: estacionalidad, ARIMA y previsión con datos mensuales"
+seoTitle: "R para series temporales económicas: ARIMA y previsión"
+date: "2026-11-28"
+updated: "2026-11-28"
+description: "Tutorial de R para series temporales económicas: objeto ts, descomposición, estacionalidad, ACF/PACF, ARIMA, diagnósticos y previsión mensual."
+tag: "R y Economía"
+category: "Economía y ADE"
+relatedService: "/clases-particulares/economia-ade/"
+relatedPosts: "econometria-desde-cero-interpretar-regresion,r-analisis-datos-economia-regresion-diagnostico,series-numericas-criterios-convergencia-universidad"
+image: "/favicon.svg"
+---
+
+Una serie temporal económica no es una columna de números con fechas al lado. El orden, la frecuencia, la estacionalidad y los cambios de nivel contienen información que se pierde si aplicas una regresión ordinaria sin estructura temporal. En R, el primer paso no es ajustar ARIMA: es construir correctamente el objeto de serie y preguntarse qué proceso económico ha generado los datos.
+
+> **Objetivo de este artículo.** Analizar una serie mensual de ventas, inflación, turismo o desempleo con R: crear un objeto ts, separar tendencia y estacionalidad, estudiar autocorrelación, ajustar un ARIMA y validar una previsión sin prometer más de lo que los datos permiten.
+
+## La tabla base debe tener tiempo regular
+
+Supón una tabla con una observación mensual y una variable ventas reales. Antes de convertirla en serie, comprueba que no falten meses ni haya duplicados:
+
+\`\`\`r
+datos <- read.csv("ventas_mensuales.csv", stringsAsFactors = FALSE)
+
+head(datos)
+tail(datos)
+nrow(datos)
+\`\`\`
+
+Si falta abril de un año, no construyas un objeto ts como si la siguiente fila fuera abril. Primero decide cómo tratar el hueco: recuperar el dato, marcarlo como ausente y usar un método apropiado, o limitar el periodo. La frecuencia no se inventa.
+
+## Crear una serie mensual con ts
+
+Si los datos van de enero de 2018 a diciembre de 2025:
+
+\`\`\`r
+ventas_ts <- ts(
+  datos$ventas_reales,
+  start = c(2018, 1),
+  frequency = 12
+)
+
+plot(ventas_ts,
+     xlab = "Año",
+     ylab = "Ventas reales",
+     main = "Ventas mensuales")
+\`\`\`
+
+El argumento frequency igual a 12 indica periodicidad mensual. No significa que R haya detectado estacionalidad; solo codifica la estructura temporal que tú conoces.
+
+Para localizar un periodo:
+
+\`\`\`r
+window(ventas_ts, start = c(2022, 1), end = c(2024, 12))
+\`\`\`
+
+Trabajar con índices temporales correctos evita desalinear una serie con tipos de interés, precios o campañas comerciales.
+
+## Transformación y lectura económica
+
+Muchas series económicas presentan una dispersión que crece con el nivel. Si los valores son positivos, el logaritmo puede facilitar una lectura en tasas aproximadas:
+
+\`\`\`r
+log_ventas <- log(ventas_ts)
+plot(log_ventas, main = "Logaritmo de ventas")
+\`\`\`
+
+No uses logaritmos si hay ceros o valores negativos sin explicar cómo los tratas. Añadir una constante solo para que el código funcione cambia la interpretación; debe estar justificado por el problema.
+
+Para estudiar variación mensual aproximada:
+
+\`\`\`r
+crecimiento <- diff(log_ventas)
+plot(crecimiento,
+     main = "Variación mensual aproximada",
+     ylab = "Diferencia de logaritmos")
+abline(h = 0, lty = 2)
+\`\`\`
+
+La diferencia de logaritmos se interpreta aproximadamente como una tasa de crecimiento cuando las variaciones son moderadas. No la llames porcentaje exacto sin precisar la aproximación.
+
+## Descomposición: tendencia, estacionalidad y residuo
+
+La descomposición clásica requiere al menos dos ciclos completos y una frecuencia conocida:
+
+\`\`\`r
+descomp <- decompose(ventas_ts, type = "multiplicative")
+plot(descomp)
+\`\`\`
+
+El modelo multiplicativo es razonable cuando la amplitud estacional crece con el nivel. Si la variación estacional parece de tamaño constante, examina una versión aditiva o trabaja sobre el logaritmo.
+
+Para una descomposición más flexible de una serie mensual sin valores perdidos, usa STL:
+
+\`\`\`r
+stl_ventas <- stl(log_ventas, s.window = "periodic")
+plot(stl_ventas)
+\`\`\`
+
+STL separa componentes suavizados. No conviertas automáticamente el componente estacional en una prueba de causalidad: que las ventas tengan patrón mensual no identifica por sí solo qué mecanismo lo produce.
+
+## Autocorrelación antes de ARIMA
+
+La función acf muestra correlaciones con retardos; pacf ayuda a estudiar correlaciones parciales:
+
+\`\`\`r
+acf(crecimiento, main = "ACF de crecimiento")
+pacf(crecimiento, main = "PACF de crecimiento")
+\`\`\`
+
+No elijas p y q contando barras de forma mecánica. Considera el gráfico, el tamaño de la muestra, el conocimiento económico y los diagnósticos posteriores. Un salto de política, una crisis o una revisión metodológica puede crear estructuras que un ARIMA simple no representa bien.
+
+## Ajustar un modelo ARIMA con R base
+
+Un ARIMA se expresa por los órdenes no estacionales p, d, q y, si procede, una parte estacional. Para una serie diferenciada una vez y con componente autorregresivo de orden uno:
+
+\`\`\`r
+modelo <- arima(
+  log_ventas,
+  order = c(1, 1, 0),
+  seasonal = list(order = c(0, 1, 1), period = 12)
+)
+
+modelo
+\`\`\`
+
+La diferenciación d igual a 1 combate una tendencia estocástica; D igual a 1 en la parte estacional aplica una diferencia a doce meses. No diferencies por rutina: una diferenciación excesiva puede introducir dependencia artificial y hacer el modelo más difícil de interpretar.
+
+## Ejemplo práctico: STL, ARIMA y previsión a tres meses
+
+El siguiente ejemplo genera 96 meses de datos con una semilla fija. Cada bloque incorpora el resultado que produce para que puedas contrastar tu consola paso a paso.
+
+\`\`\`r
+set.seed(20261128)
+
+t <- 1:96
+ventas <- 200 + 0.75*t + 22*sin(2*pi*t/12) + rnorm(96, 0, 4)
+ventas_ts <- ts(ventas, start = c(2018, 1), frequency = 12)
+log_ventas <- log(ventas_ts)
+
+stl_ventas <- stl(log_ventas, s.window = "periodic")
+
+round(tail(stl_ventas$time.series, 1), 4)
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+         seasonal  trend remainder
+Dec 2025   0.0083 5.6176    0.0131
+\`\`\`
+
+\`\`\`r
+modelo <- arima(
+  log_ventas,
+  order = c(1, 1, 0),
+  seasonal = list(order = c(0, 1, 1), period = 12)
+)
+
+round(modelo$coef, 4)
+round(modelo$aic, 4)
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+    ar1    sma1
+-0.5088 -0.8445
+
+[1] -385.688
+\`\`\`
+
+\`\`\`r
+pred <- predict(modelo, n.ahead = 3)
+
+round(pred$pred, 4)
+round(pred$se, 4)
+\`\`\`
+
+**Resultado**
+
+\`\`\`text
+        Jan    Feb    Mar
+2026 5.6842 5.7042 5.7288
+
+        Jan    Feb    Mar
+2026 0.0212 0.0237 0.0285
+\`\`\`
+
+Las tres últimas líneas de calendario son pronósticos y errores estándar en escala logarítmica. Para comunicar unidades o euros, hay que especificar la transformación inversa y el tratamiento de su sesgo; no basta con presentar exp de un pronóstico como si fuera automáticamente la media esperada original.
+
+## Diagnóstico de residuos del modelo
+
+Extrae los residuos y revisa si aún queda autocorrelación:
+
+\`\`\`r
+e <- residuals(modelo)
+
+acf(e, main = "ACF de residuos ARIMA")
+Box.test(e, lag = 24, type = "Ljung-Box")
+\`\`\`
+
+La prueba de Ljung–Box ayuda a comprobar si permanece autocorrelación conjunta hasta el retardo elegido. Un p-valor alto no demuestra que el modelo sea verdadero; indica que no se ha detectado esa estructura lineal concreta con esa prueba y muestra.
+
+No olvides mirar también valores atípicos y cambios de varianza. Una serie con intervenciones o rupturas estructurales puede necesitar variables explicativas o un tratamiento por periodos.
+
+## Previsión y escala correcta
+
+Para prever doce meses:
+
+\`\`\`r
+pred <- predict(modelo, n.ahead = 12)
+
+pronostico_log <- pred$pred
+error_log <- pred$se
+\`\`\`
+
+Si ajustaste el modelo en logaritmos, los pronósticos están en escala logarítmica. Volver con exp es una transformación útil, pero debes explicar que la media en escala original no equivale en general a la exponencial de la media logarítmica. Para informes sencillos, indica claramente la escala y el método de transformación.
+
+Una visualización mínima:
+
+\`\`\`r
+ts.plot(
+  log_ventas,
+  ts(pronostico_log,
+     start = c(2026, 1),
+     frequency = 12),
+  col = c("black", "blue"),
+  lty = c(1, 2)
+)
+legend("topleft",
+       legend = c("Histórico", "Previsión"),
+       col = c("black", "blue"),
+       lty = c(1, 2))
+\`\`\`
+
+No presentes el pronóstico como una certeza puntual. Informa horizonte, modelo, intervalo y qué supuestos económicos lo sostienen.
+
+## Validación temporal: nunca mezcles futuro y pasado
+
+Una prueba útil consiste en separar los últimos doce meses como periodo de validación:
+
+\`\`\`r
+entrenamiento <- window(log_ventas, end = c(2024, 12))
+prueba <- window(log_ventas, start = c(2025, 1))
+
+m_train <- arima(
+  entrenamiento,
+  order = c(1, 1, 0),
+  seasonal = list(order = c(0, 1, 1), period = 12)
+)
+
+p_train <- predict(m_train, n.ahead = length(prueba))$pred
+error_abs_medio <- mean(abs(p_train - prueba))
+error_abs_medio
+\`\`\`
+
+Esta validación respeta el orden temporal. Dividir filas al azar, como en un conjunto de datos transversal, filtra información futura hacia el entrenamiento y da una impresión engañosa de precisión.
+
+## Errores frecuentes en series económicas
+
+- Construir ts ignorando meses ausentes o duplicados.
+- Usar frecuencia 12 sin comprobar que los datos sean mensuales.
+- Confundir una tendencia visual con estacionariedad o no estacionariedad demostrada.
+- Diferenciar de forma automática sin analizar el efecto.
+- Ajustar ARIMA y no revisar residuos.
+- Hacer validación aleatoria en vez de temporal.
+- Pronosticar en logaritmos y comunicar el resultado como si estuviera en euros o unidades.
+- Atribuir causalidad a un patrón estacional sin variables ni diseño causal.
+
+Para unir la lectura estadística con la interpretación económica, consulta [cómo interpretar una regresión en Econometría](/blog/econometria-desde-cero-interpretar-regresion/). Las [clases particulares de Economía y ADE](/clases-particulares/economia-ade/) pueden trabajar R, Econometría, series temporales y previsión con el formato de datos de tu asignatura.
+
+La sintaxis de arima procede de la [documentación del paquete stats de R](https://cran.r-project.org/doc/manuals/r-release/packages/stats/refman/stats.html); para descomposición y herramientas disponibles en series temporales, consulta la [vista de tareas de CRAN](https://cran.r-project.org/web/views/TimeSeries.html).
+`,gr=`---
 title: R, SPSS, Jamovi o Python: qué programa estadístico conviene usar en la universidad
 date: 2026-07-14
 updated: 2026-07-14
@@ -49508,7 +54047,7 @@ Independientemente del software, debes poder:
 El software cambia; el razonamiento estadístico permanece.
 
 Para decidir qué análisis hacer antes de abrir ningún programa, lee [qué prueba estadística utilizar](/blog/que-prueba-estadistica-utilizar-guia-test-correcto/) o revisa [clases particulares de Estadística y Probabilidad](/clases-particulares/estadistica-universidad/).
-`,Ri=`---
+`,fr=`---
 title: Regla de la cadena: ejercicios resueltos paso a paso
 seoTitle: "Regla de la cadena: fórmula y ejercicios resueltos"
 date: 2026-11-05
@@ -49708,15 +54247,15 @@ Si la duda está en distinguir esos casos, consulta la guía de [derivadas de pr
 La regla de la cadena traduce una idea simple: un cambio en \\(x\\) atraviesa cada capa de una función compuesta. Identifica la interior, deriva la exterior, conserva la interior y multiplica por su derivada. Después simplifica y comprueba que ningún factor de la cadena haya desaparecido.
 
 Para pasar del concepto a ejercicios de nivel universitario, puedes consultar las [clases particulares de Cálculo](/clases-particulares/calculo-universitario/).
-`,Bi=`---
-title: Regla de L'Hôpital: cuándo utilizarla y cuándo no
-seoTitle: "Regla de L'Hôpital: cuándo usarla y ejercicios resueltos"
+`,br=`---
+title: Regla de L'Hôpital: cuándo usarla y cuándo no
+seoTitle: "Regla de L'Hôpital: cuándo usarla y cuándo no (ejercicios resueltos)"
 date: 2026-08-23
-updated: 2026-11-05
-description: Aprende cuándo usar la regla de L'Hôpital, sus condiciones, cómo transformar indeterminaciones y ejercicios resueltos paso a paso.
+updated: 2026-11-30
+description: Aprende cuándo puedes usar la regla de L'Hôpital, cuándo no y cómo transformar cada indeterminación con ejercicios resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: como-resolver-limites-indeterminaciones-ejercicios,que-son-las-derivadas-y-para-que-se-utilizan,como-aprobar-calculo-i-ingenieria-seis-semanas
 image: /favicon.svg
 ---
@@ -50397,7 +54936,7 @@ En una solución escrita, deja visible la forma indeterminada antes de cada flec
 Simplifica siempre el nuevo cociente antes de decidir el paso siguiente.
 
 Si estás preparando Cálculo universitario y necesitas decidir qué técnica admite cada límite sobre tus propios ejercicios, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
-`,Oi=`---
+`,xr=`---
 title: Regresión lineal y ANOVA: cuándo utilizar cada método y cómo interpretar los resultados
 seoTitle: "Regresión lineal o ANOVA: cuándo usar cada método"
 date: 2026-07-11
@@ -50566,7 +55105,7 @@ Usa esta regla:
 - Varios predictores mixtos: modelo lineal/regresión con variables codificadas.
 
 Para profundizar en regresión, lee [Econometría desde cero](/blog/econometria-desde-cero-interpretar-regresion/). Para decidir entre pruebas, revisa [qué prueba estadística utilizar](/blog/que-prueba-estadistica-utilizar-guia-test-correcto/) o consulta las [clases de Estadística para Psicología, ADE y Ciencias Sociales](/clases-particulares/estadistica-psicologia-ade/).
-`,Ui=`---
+`,vr=`---
 title: "Regresión logística: cómo interpretar odds ratio, probabilidades y resultados"
 seoTitle: "Regresión logística: interpretar odds ratio y probabilidades"
 date: "2026-11-10"
@@ -50613,7 +55152,7 @@ Un intervalo de confianza para el odds ratio ayuda a ver la precisión. Si un in
 ## Una forma responsable de terminar un ejercicio
 
 Describe qué resultado está modelizado, qué predictores aparecen, cuál es el odds ratio relevante y qué limitación debe tener en cuenta el lector. Para decidir si este modelo es el adecuado frente a otros análisis, revisa la guía de [regresión lineal y ANOVA](/blog/regresion-lineal-anova-cuando-utilizar-interpretar-resultados/) o busca apoyo en [Estadística universitaria](/clases-particulares/estadistica-universidad/).
-`,Ii=`---
+`,yr=`---
 title: "Regresión múltiple: R² ajustado, multicolinealidad y diagnóstico del modelo"
 seoTitle: "Regresión múltiple: R² ajustado, VIF y multicolinealidad"
 date: "2026-11-10"
@@ -50662,7 +55201,7 @@ donde $R_j^2$ procede de predecir $X_j$ con los demás predictores. No hay un um
 - Informa de intervalos de confianza además de p-valores.
 
 Para distinguir este modelo de otros análisis, consulta [regresión lineal y ANOVA](/blog/regresion-lineal-anova-cuando-utilizar-interpretar-resultados/). Las [clases de Estadística universitaria](/clases-particulares/estadistica-universidad/) pueden centrarse en interpretar tu salida de R, SPSS, Jamovi o Python sin sustituir tu trabajo académico.
-`,Ti=`---
+`,hr=`---
 title: "Semejanza y escalas en 2º ESO: problemas resueltos"
 seoTitle: "Semejanza y escalas 2º ESO: ejercicios resueltos"
 date: 2026-10-30
@@ -50725,7 +55264,82 @@ $$
 3. Por \\(4\\).
 
 En el [Campus de Método Nebula](/campus/) la semejanza se conecta con proporcionalidad, Thales y geometría mediante ejercicios graduados para identificar la razón antes de calcular.
-`,ki=`---
+`,qr=`---
+title: Series numéricas y criterios de convergencia: guía para Cálculo y Análisis Matemático
+date: 2026-11-24
+updated: 2026-11-24
+description: Aprende a decidir la convergencia de series numéricas en Cálculo universitario: comparación, cociente, raíz, alternadas y errores frecuentes de examen.
+tag: Series numéricas
+category: Matemáticas universitarias
+relatedService: /clases-particulares/calculo-universitario/
+relatedPosts: series-taylor-maclaurin-ejercicios-resueltos,integrales-impropias-convergencia-ejercicios,como-aprobar-calculo-i-ingenieria-seis-semanas
+image: /favicon.svg
+---
+
+Las **series numéricas** suelen bloquear en Análisis Matemático porque hay muchos criterios y todos parecen aplicables. La forma más eficaz de estudiar no es memorizar una tabla: es identificar la estructura de $a_n$ y elegir una comparación que responda a esa estructura.
+
+Una serie tiene la forma
+
+$$
+\\sum_{n=1}^{\\infty}a_n.
+$$
+
+La pregunta no es si los términos “se hacen pequeños”, sino si las sumas parciales se acercan a un límite finito. Que $a_n\\to0$ es necesario para converger, pero no suficiente: la serie armónica $\\sum 1/n$ es el contraejemplo básico.
+
+## Un árbol de decisión para elegir criterio
+
+Antes de escribir fórmulas, revisa estas pistas:
+
+1. **Potencias de $n$:** compara con una p-serie, $\\sum 1/n^p$.
+2. **Factoriales o exponenciales:** prueba el criterio del cociente o de la raíz.
+3. **Términos positivos parecidos a una expresión conocida:** usa comparación directa o por el límite.
+4. **Signos alternos:** comprueba Leibniz antes de buscar algo más complicado.
+5. **Logaritmos, radicales o fracciones poco claras:** intenta estimar el comportamiento dominante para $n$ grande.
+
+La elección tiene que escribirse en la solución. “Aplicamos el criterio del cociente” no basta: indica qué límite calculas y qué conclusión permite.
+
+## Ejemplo: criterio del cociente
+
+Estudia la serie
+
+$$
+\\sum_{n=1}^{\\infty}\\frac{3^n}{n!}.
+$$
+
+Si $a_n=3^n/n!$, entonces
+
+$$
+\\left|\\frac{a_{n+1}}{a_n}\\right|
+=\\frac{3^{n+1}}{(n+1)!}\\frac{n!}{3^n}
+=\\frac{3}{n+1}\\longrightarrow0.
+$$
+
+Como el límite es menor que uno, la serie converge absolutamente. El dato decisivo no es que aparezca un factorial: es mostrar que ese factorial crece más rápido que la potencia.
+
+## Ejemplo: una serie alternada no siempre converge absolutamente
+
+Para
+
+$$
+\\sum_{n=1}^{\\infty}\\frac{(-1)^{n+1}}{n},
+$$
+
+los términos $1/n$ disminuyen y tienden a cero, así que la serie converge por Leibniz. Sin embargo, al quitar los signos queda la serie armónica, que diverge. Por eso se dice que la convergencia es condicional, no absoluta.
+
+En un examen, diferenciar esos dos casos suele ser más importante que escribir una definición larga.
+
+## Errores frecuentes al estudiar convergencia
+
+- Concluir que una serie converge solo porque $a_n\\to0$.
+- Aplicar un criterio sin comprobar sus hipótesis.
+- Olvidar que el cociente o la raíz no decide nada cuando el límite vale uno.
+- Confundir la convergencia de una serie con la de una sucesión.
+- No justificar la comparación elegida.
+
+Un buen entrenamiento consiste en clasificar diez series antes de resolverlas por completo. Escribe primero “p-serie”, “factorial”, “alternada” o “comparación”, y después calcula. Así conviertes la elección de criterio en una decisión rápida y razonada.
+
+Las series se conectan con integrales impropias, desarrollos de Taylor y modelos de aproximación. Si necesitas preparar Análisis Matemático con ejercicios de tu facultad, consulta las [clases de Cálculo universitario](/clases-particulares/calculo-universitario/) o envía tu temario y fecha de examen mediante [contacto](/contacto/).
+`,_r=`---
 title: "Series de Taylor y Maclaurin: ejercicios resueltos para Ciencias e Ingeniería"
 seoTitle: "Series de Taylor y Maclaurin: ejercicios resueltos | Universidad"
 date: "2026-10-12"
@@ -50836,7 +55450,7 @@ Una aproximación sin control del error es una estimación; con una cota se conv
 - Dar muchos decimales sin decir qué orden de Taylor se ha usado ni cuánto puede fallar.
 
 El [campus virtual de Método Nebula](/contacto/) reúne explicaciones visuales de Cálculo, hojas de ejercicios con dificultad progresiva y problemas de examen desarrollados. Así puedes practicar no solo el desarrollo, sino la elección del modelo y la estimación de su error.
-`,Ni=`---
+`,Er=`---
 title: "Sistemas de ecuaciones en 3º ESO: problemas resueltos paso a paso"
 seoTitle: "Sistemas de ecuaciones 3º ESO: problemas resueltos"
 date: 2026-11-05
@@ -50994,7 +55608,249 @@ No debes dividir entre una expresión que puede valer cero sin haberlo comprobad
 4. Si \\(g+c=18\\) y \\(2g+4c=50\\), entonces \\(c=7\\) y \\(g=11\\).
 
 Para repasar el sentido de los pasos antes de usar métodos más rápidos, consulta la guía de [ecuaciones y sistemas en ESO](/blog/eso-matematicas-ecuaciones-sistemas-estudiar/). Si necesitas una práctica adaptada a tu curso, consulta las [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
-`,Fi=`---
+`,Cr=`---
+title: "SQL GROUP BY y HAVING: ejercicios con COUNT, SUM y filtros de agregados"
+seoTitle: "SQL GROUP BY y HAVING: ejercicios resueltos"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "Ejercicios de SQL GROUP BY y HAVING: diferencia con WHERE, COUNT, SUM, NULL y consultas de agregación explicadas paso a paso."
+tag: "SQL y datos"
+category: "Programación y datos"
+relatedService: "/formacion-it/python-sql-data-engineering/"
+relatedPosts: "sql-joins-inner-left-ejercicios-resueltos,normalizacion-bases-datos-1fn-2fn-3fn,python-y-sql-para-empezar-en-datos"
+image: "/favicon.svg"
+---
+
+La diferencia entre WHERE y HAVING se vuelve sencilla si recuerdas el orden lógico de una consulta: WHERE decide qué filas llegan al agrupamiento; HAVING decide qué grupos se conservan después de calcular agregados.
+
+> **Respuesta directa.** Usa WHERE para filtrar filas individuales y HAVING para filtrar resultados de COUNT, SUM, AVG u otras funciones agregadas. GROUP BY crea un resultado por cada combinación de columnas agrupadas.
+
+## Una tabla de pedidos
+
+| pedido_id | cliente | categoria | importe |
+| --- | --- | --- | ---: |
+| 1 | Ana | Libros | 25 |
+| 2 | Ana | Libros | 40 |
+| 3 | Bruno | Material | 15 |
+| 4 | Carla | Libros | 30 |
+
+Para obtener ventas por cliente:
+
+~~~sql
+SELECT cliente, SUM(importe) AS total_ventas
+FROM pedidos
+GROUP BY cliente;
+~~~
+
+Cada cliente aparece una sola vez porque el agrupamiento reúne sus filas.
+
+## WHERE antes de agrupar
+
+Si quieres ventas por cliente solo de la categoría Libros:
+
+~~~sql
+SELECT cliente, SUM(importe) AS total_ventas
+FROM pedidos
+WHERE categoria = 'Libros'
+GROUP BY cliente;
+~~~
+
+WHERE elimina antes las filas de Material. Es correcto porque categoria pertenece a una fila concreta.
+
+## HAVING después de agrupar
+
+Si ahora quieres conservar solo clientes cuyas ventas de Libros superan 50:
+
+~~~sql
+SELECT cliente, SUM(importe) AS total_ventas
+FROM pedidos
+WHERE categoria = 'Libros'
+GROUP BY cliente
+HAVING SUM(importe) > 50;
+~~~
+
+La condición no puede ir en WHERE porque total_ventas todavía no existe mientras se filtran filas. HAVING trabaja con el grupo ya formado.
+
+## COUNT: qué estás contando realmente
+
+Para contar pedidos de cada cliente:
+
+~~~sql
+SELECT cliente, COUNT(*) AS pedidos
+FROM pedidos
+GROUP BY cliente;
+~~~
+
+COUNT(*) cuenta filas. COUNT(columna) cuenta solo valores no nulos de esa columna. Esta diferencia es relevante cuando usas LEFT JOIN: una fila conservada sin coincidencia puede existir, pero su identificador relacionado será NULL.
+
+## Error de examen: seleccionar una columna no agrupada
+
+Esta consulta no es válida en SQL estándar:
+
+~~~sql
+SELECT cliente, categoria, SUM(importe)
+FROM pedidos
+GROUP BY cliente;
+~~~
+
+Un mismo cliente puede tener varias categorías. Debes agrupar también por categoria o decidir una agregación que responda a la pregunta:
+
+~~~sql
+SELECT cliente, categoria, SUM(importe) AS total
+FROM pedidos
+GROUP BY cliente, categoria;
+~~~
+
+## Ejercicio final: categorías con tres o más pedidos
+
+~~~sql
+SELECT categoria, COUNT(*) AS total_pedidos
+FROM pedidos
+GROUP BY categoria
+HAVING COUNT(*) >= 3;
+~~~
+
+La salida es una fila por categoría que supera el criterio. No devuelves cada pedido individual: devuelves un resumen.
+
+## Checklist antes de ejecutar
+
+1. ¿El resultado debe tener una fila por cliente, categoría o mes?
+2. ¿Qué columnas definen ese grupo?
+3. ¿El filtro se aplica a filas o a totales?
+4. ¿COUNT(*) y COUNT(columna) representan lo mismo en este caso?
+5. ¿Todas las columnas seleccionadas están agrupadas o agregadas?
+
+Para combinar primero varias tablas y después resumir resultados, repasa [INNER JOIN y LEFT JOIN con ejercicios](/blog/sql-joins-inner-left-ejercicios-resueltos/). Puedes practicar SQL aplicado a datos en la ruta de [Python, SQL y Data Engineering](/formacion-it/python-sql-data-engineering/).
+`,jr=`---
+title: "SQL JOIN: INNER JOIN y LEFT JOIN con ejercicios resueltos"
+seoTitle: "SQL JOIN: INNER JOIN y LEFT JOIN con ejemplos resueltos"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "Aprende a elegir INNER JOIN o LEFT JOIN en SQL con tablas de ejemplo, consultas explicadas y errores habituales en ejercicios de universidad y datos."
+tag: "SQL y datos"
+category: "Programación y datos"
+relatedService: "/formacion-it/python-sql-data-engineering/"
+relatedPosts: "normalizacion-bases-datos-1fn-2fn-3fn,python-y-sql-para-empezar-en-datos,primer-proyecto-python-principiantes-datos"
+image: "/favicon.svg"
+---
+
+Los JOIN no se dominan memorizando una sintaxis. La pregunta importante es qué filas quieres conservar cuando no existe una coincidencia. Si sabes responder eso antes de escribir SQL, elegir entre INNER JOIN y LEFT JOIN se vuelve mecánico.
+
+> **Respuesta directa.** INNER JOIN conserva solo las filas que tienen pareja en ambas tablas. LEFT JOIN conserva todas las filas de la tabla situada a la izquierda y muestra NULL cuando no encuentra pareja en la derecha.
+
+## Dos tablas para pensar el problema
+
+Supón estas tablas:
+
+alumnos
+
+| alumno_id | nombre |
+| --- | --- |
+| 1 | Alba |
+| 2 | Bruno |
+| 3 | Carla |
+
+matriculas
+
+| matricula_id | alumno_id | asignatura |
+| --- | --- | --- |
+| 10 | 1 | SQL |
+| 11 | 1 | Python |
+| 12 | 2 | Estadística |
+
+Carla no tiene matrícula. Esa única diferencia permite entender ambos tipos de unión.
+
+## INNER JOIN: solo coincidencias
+
+~~~sql
+SELECT a.nombre, m.asignatura
+FROM alumnos AS a
+INNER JOIN matriculas AS m
+  ON a.alumno_id = m.alumno_id;
+~~~
+
+El resultado incluye a Alba dos veces, porque tiene dos matrículas, y a Bruno una vez. Carla no aparece: no hay fila de matriculas que coincida con su identificador.
+
+Usa INNER JOIN cuando el resultado no tenga sentido sin el dato relacionado. Por ejemplo, una lista de matrículas con el nombre de su alumno.
+
+## LEFT JOIN: conserva la tabla principal
+
+~~~sql
+SELECT a.nombre, m.asignatura
+FROM alumnos AS a
+LEFT JOIN matriculas AS m
+  ON a.alumno_id = m.alumno_id;
+~~~
+
+Ahora Carla sí aparece, con NULL en asignatura. La tabla de la izquierda, alumnos, marca el conjunto que debe sobrevivir completo.
+
+Es la consulta adecuada si preguntas «¿qué alumnos no tienen matrícula?»:
+
+~~~sql
+SELECT a.nombre
+FROM alumnos AS a
+LEFT JOIN matriculas AS m
+  ON a.alumno_id = m.alumno_id
+WHERE m.matricula_id IS NULL;
+~~~
+
+## El error más frecuente: anular tu LEFT JOIN
+
+Esta consulta parece conservar alumnos sin matrícula, pero no lo hace:
+
+~~~sql
+SELECT a.nombre, m.asignatura
+FROM alumnos AS a
+LEFT JOIN matriculas AS m
+  ON a.alumno_id = m.alumno_id
+WHERE m.asignatura = 'SQL';
+~~~
+
+La condición en WHERE elimina las filas con NULL, así que el resultado se comporta como un INNER JOIN para ese filtro. Si quieres conservar todos los alumnos y mostrar SQL cuando exista, pon la condición en ON:
+
+~~~sql
+SELECT a.nombre, m.asignatura
+FROM alumnos AS a
+LEFT JOIN matriculas AS m
+  ON a.alumno_id = m.alumno_id
+ AND m.asignatura = 'SQL';
+~~~
+
+## Ejercicio: contar sin perder filas
+
+Para contar cuántas asignaturas tiene cada alumno, incluido quien tiene cero:
+
+~~~sql
+SELECT a.nombre, COUNT(m.matricula_id) AS total_asignaturas
+FROM alumnos AS a
+LEFT JOIN matriculas AS m
+  ON a.alumno_id = m.alumno_id
+GROUP BY a.alumno_id, a.nombre;
+~~~
+
+Utiliza COUNT(m.matricula_id), no COUNT(*). El segundo cuenta la fila de Carla que el LEFT JOIN conserva, aunque no tenga matrícula. El primero cuenta solo identificadores de matrícula reales.
+
+## Antes de hacer JOIN, revisa la cardinalidad
+
+La unión no crea errores por sí sola; revela la estructura de los datos. Pregúntate si la relación es:
+
+- Uno a uno.
+- Uno a muchos, como alumno y matrículas.
+- Muchos a muchos, que necesita una tabla intermedia.
+
+Si unes dos tablas con varias filas por la misma clave, los resultados se multiplican. No es un fallo de SQL: debes decidir si esa multiplicación representa la pregunta que quieres responder.
+
+## Checklist para resolver ejercicios de SQL
+
+1. Escribe en una frase qué entidad quieres conservar completa.
+2. Identifica las claves que conectan las tablas.
+3. Decide si las filas sin coincidencia deben aparecer.
+4. Elige INNER JOIN o LEFT JOIN.
+5. Comprueba si el filtro debe ir en ON o en WHERE.
+6. Revisa si un COUNT cuenta filas o valores reales.
+
+Los JOIN se vuelven mucho más claros cuando tus tablas ya tienen claves y dependencias bien diseñadas. Empieza por [normalización de bases de datos](/blog/normalizacion-bases-datos-1fn-2fn-3fn/) y, si preparas SQL o Python para universidad o datos, consulta la ruta de [Python, SQL y Data Engineering](/formacion-it/python-sql-data-engineering/).
+`,Sr=`---
 title: "Subir nota en Selectividad 2027: estrategia para ganar puntos sin estudiar al azar"
 seoTitle: "Cómo subir nota en Selectividad 2027: estrategia y plan de PAU"
 date: "2026-11-10"
@@ -51042,7 +55898,7 @@ Anota también qué sí funcionó. Saber qué estrategia te permitió resolver u
 El [Campus](/campus/) ofrece una ruta de teoría, práctica y exámenes resueltos para que el esfuerzo entre simulacros tenga dirección. Si tu objetivo está especialmente ligado a Matemáticas, revisa la [preparación de Matemáticas para PAU](/preparacion-examenes/matematicas-selectividad/).
 
 Los requisitos de acceso, ponderaciones y condiciones de la convocatoria 2027 deben confirmarse con las fuentes oficiales de tu universidad y comunidad autónoma. La estrategia de estudio sí puede empezar ya: diagnosticar, priorizar, practicar y corregir de forma repetible.
-`,Vi=`---
+`,Ar=`---
 title: "t de Student en Psicología: ejercicios resueltos e interpretación"
 seoTitle: "t de Student en Psicología: ejercicios resueltos"
 date: 2026-11-05
@@ -51157,12 +56013,12 @@ Si los supuestos son débiles, no saltes directamente a una conclusión. Conside
 4. No. Solo indica que el análisis no encontró evidencia suficiente de diferencia con esos datos y supuestos.
 
 En el [Campus de Método Nebula](/campus/) este tema se conecta con elección de contrastes, p-valor, intervalos de confianza y ejercicios graduados, para practicar la decisión antes de memorizar el nombre de una prueba.
-`,Gi=`---
-title: Teorema fundamental del cálculo: ejemplos y ejercicios
-seoTitle: "Teorema fundamental del cálculo: fórmula, ejemplos y ejercicios"
+`,zr=`---
+title: Teorema fundamental del cálculo explicado fácil
+seoTitle: "Teorema fundamental del cálculo explicado fácil (con ejemplos)"
 date: 2026-08-13
-updated: 2026-11-09
-description: Teorema fundamental del cálculo explicado con fórmula, ejemplos y ejercicios. Aprende a derivar integrales y calcular integrales definidas paso a paso.
+updated: 2026-11-30
+description: Entiende las dos partes del teorema fundamental del cálculo y aprende a derivar y evaluar integrales con ejemplos resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
@@ -51894,7 +56750,7 @@ La primera parte del teorema deriva acumulaciones: $\\frac{d}{dx}\\int_a^x f(t)d
 La comprobación esencial consiste en derivar la primitiva, respetar la orientación de los límites y revisar el dominio completo. En problemas de acumulación, interpreta además el signo y las unidades: una integral definida mide cambio neto, mientras que el área o la distancia total pueden exigir dividir el intervalo.
 
 Antes de operar, identifica si buscas una derivada o una acumulación numérica, revisa continuidad y dominio, y separa cualquier singularidad. Si necesitas practicar estas decisiones con ejercicios de tu asignatura, puedes consultar las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
-`,Qi=`---
+`,Pr=`---
 title: "Termodinámica en Ingeniería: ejercicios resueltos del primer principio y ciclos"
 seoTitle: "Termodinámica: primer principio y ciclos | Ejercicios resueltos"
 date: "2026-10-15"
@@ -51996,7 +56852,7 @@ Nunca escribas una eficiencia mayor que $100\\%$: vulneraría el balance energé
 5. Interpreta el signo final: ¿entra o sale energía?, ¿quién realiza el trabajo?
 
 En el [campus virtual de Método Nebula](/contacto/) encontrarás problemas de Física y Termodinámica resueltos desde el diagrama hasta la comprobación de unidades. Practicar esa secuencia evita que la termodinámica se reduzca a un formulario desconectado del sistema físico.
-`,Ki=`---
+`,Lr=`---
 title: Transición al sector IT en 6 meses: una ruta realista
 date: 2026-06-04
 updated: 2026-06-04
@@ -52056,7 +56912,112 @@ En una entrevista no basta con enseñar código. Tienes que explicar cómo pensa
 La parte dura no es solo el temario. Es mantener continuidad cuando aparecen dudas, cansancio o comparación con perfiles más avanzados. Por eso conviene revisar progreso cada semana y cerrar entregables pequeños.
 
 Si estás empezando desde cero, puedes leer [Python y SQL para empezar en datos](/blog/python-y-sql-para-empezar-en-datos/) o revisar [clases de programación universitaria y fundamentos](/clases-particulares/programacion-universidad/).
-`,Wi=`---
+`,wr=`---
+title: "TWR y MWR: cómo calcular rentabilidad ponderada por tiempo y por dinero"
+seoTitle: "TWR y MWR: diferencias, cálculo y ejemplo resuelto"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "TWR y MWR explicados con un ejemplo resuelto: cómo separar el rendimiento de una cartera del efecto de las aportaciones y retiradas de dinero."
+tag: "Finanzas"
+category: "Economía y ADE"
+relatedService: "/clases-particulares/economia-ade/"
+relatedPosts: "van-tir-ejercicio-inversion-finanzas-ade,contabilidad-financiera-ade-asientos-libro-diario-balance,microeconomia-i-tipos-problemas-examen"
+image: "/favicon.svg"
+---
+
+Dos inversores pueden tener la misma cartera y obtener una rentabilidad distinta si aportan o retiran dinero en fechas diferentes. Por eso TWR y MWR no son dos nombres para el mismo porcentaje: responden a preguntas distintas sobre el rendimiento.
+
+> **Respuesta directa.** TWR mide cómo ha rendido la estrategia de inversión aislando los flujos externos. MWR mide la rentabilidad que ha experimentado el inversor, incorporando el importe y el momento de sus aportaciones y retiradas.
+
+## La pregunta determina la medida
+
+Usa TWR, time-weighted return o rentabilidad ponderada por tiempo, cuando quieres evaluar la gestión de una cartera o comparar fondos sin que las decisiones de entrada y salida del cliente distorsionen el resultado.
+
+Usa MWR, money-weighted return o rentabilidad ponderada por dinero, cuando quieres saber qué rendimiento efectivo obtuvo un inversor concreto. Matemáticamente, MWR suele calcularse como la tasa interna de retorno de sus flujos de caja.
+
+No digas que una es «más correcta» que la otra: cada una contesta una pregunta distinta.
+
+## TWR: dividir en subperiodos
+
+Cuando hay un flujo externo, la TWR divide la vida de la cartera en subperiodos. Para cada periodo calcula el rendimiento sin mezclar una aportación o retirada con el rendimiento del mercado:
+
+$$
+r_t=\\frac{V_t-V_{t-1}-CF_t}{V_{t-1}},
+$$
+
+donde $V_t$ es el valor final del subperiodo y $CF_t$ es el flujo externo neto ocurrido al final del periodo, según la convención aplicada.
+
+Después encadena los rendimientos:
+
+$$
+TWR=\\prod_{t=1}^{n}(1+r_t)-1.
+$$
+
+El producto es importante: no sumes porcentajes de periodos consecutivos salvo como una aproximación muy limitada.
+
+## Ejemplo de TWR con una aportación
+
+Una cartera comienza con 10.000 euros y, antes de la aportación, vale 11.000. El inversor añade 5.000 euros. Al final del segundo periodo, la cartera vale 16.800 euros.
+
+El rendimiento del primer periodo es:
+
+$$
+r_1=\\frac{11\\,000}{10\\,000}-1=10\\%.
+$$
+
+Tras aportar, el valor de partida económico para el segundo periodo es 16.000 euros. Por tanto:
+
+$$
+r_2=\\frac{16\\,800}{16\\,000}-1=5\\%.
+$$
+
+La TWR total es:
+
+$$
+(1{,}10)(1{,}05)-1=15{,}5\\%.
+$$
+
+La aportación no se interpreta como beneficio: solo permite separar ambos periodos de mercado.
+
+## MWR: la TIR de los flujos del inversor
+
+Desde el punto de vista del inversor, los flujos del ejemplo son:
+
+| Momento | Flujo |
+| --- | ---: |
+| Inicio | -10.000 |
+| Aportación intermedia | -5.000 |
+| Final, valor de la cartera | +16.800 |
+
+La MWR es la tasa $r$ que hace que el valor actual neto sea cero. Si la aportación sucede a mitad de año, una formulación simplificada es:
+
+$$
+0=-10\\,000-\\frac{5\\,000}{(1+r)^{0.5}}+\\frac{16\\,800}{1+r}.
+$$
+
+Este cálculo pondera más o menos cada rendimiento según cuánto dinero había invertido en ese momento. Si el inversor aporta justo antes de una mala fase, su MWR puede quedar por debajo de la TWR aunque la gestión de la cartera no haya cambiado.
+
+## Por qué TWR y MWR pueden alejarse mucho
+
+La diferencia es especialmente visible cuando:
+
+- Hay aportaciones o retiradas grandes.
+- Los flujos ocurren cerca de periodos de alta volatilidad.
+- La cartera tiene poco valor antes de recibir una aportación grande.
+- El inversor decide el momento de los flujos.
+
+Si no hay flujos externos, ambas medidas coinciden. Si los hay, no esperes que lo hagan.
+
+## Errores frecuentes
+
+- Tratar una aportación como si fuera rentabilidad.
+- Calcular MWR con valores de cartera pero sin incluir todos los flujos.
+- Sumar rendimientos de subperiodos en lugar de capitalizarlos.
+- Comparar la MWR de un cliente con la TWR de un fondo sin explicar que miden cosas diferentes.
+- Mezclar el signo de los flujos: para el inversor, una aportación es salida de dinero y el valor final es entrada.
+
+En Finanzas, la interpretación vale tanto como el cálculo. Si preparas evaluación de carteras, inversiones o cálculo financiero, puedes practicar ejercicios de flujos y tasas con [clases particulares de Economía y ADE](/clases-particulares/economia-ade/).
+`,Hr=`---
 title: "Valores propios y vectores propios: ejercicios resueltos de diagonalización"
 seoTitle: "Valores propios y vectores propios: ejercicios resueltos | Ingeniería"
 date: "2026-10-09"
@@ -52179,5 +57140,90 @@ No es necesario multiplicar $A$ por sí misma $n$ veces. Esta idea explica por q
 - Haz una verificación rápida: $AP=PD$ suele ser más limpia que desarrollar $PDP^{-1}$.
 
 En el [campus virtual de Método Nebula](/contacto/) puedes trabajar álgebra lineal con teoría corta, ejercicios graduados y correcciones que explican por qué cada paso es válido. Es la forma más segura de convertir un procedimiento mecánico en una herramienta para resolver problemas reales de Ingeniería.
-`;function Ji(e){const n=/^---\s*\n([\s\S]*?)\n---\s*\n?/.exec(e);if(!n)return{data:{},body:e.trim()};const o={};for(const a of n[1].split(`
-`)){const s=a.indexOf(":");if(s===-1)continue;const i=a.slice(0,s).trim();let r=a.slice(s+1).trim();(r.startsWith('"')&&r.endsWith('"')||r.startsWith("'")&&r.endsWith("'"))&&(r=r.slice(1,-1)),i&&(o[i]=r)}return{data:o,body:e.slice(n[0].length).trim()}}function Xi(e){const n=e.trim().split(/\s+/).filter(Boolean).length;return Math.max(1,Math.round(n/200))}const Zi=Object.assign({"../content/blog/ajuste-ecuaciones-quimicas-3-eso-ejercicios.md":c,"../content/blog/algebra-lineal-nucleo-imagen-rango-ejercicios.md":l,"../content/blog/algebra-lineal-universidad-que-estudiar-primero-errores.md":d,"../content/blog/area-entre-dos-curvas-ejercicios-resueltos.md":u,"../content/blog/bachillerato-fisica-momento-choques.md":m,"../content/blog/bachillerato-fisica-quimica-mol-estequiometria.md":$,"../content/blog/bachillerato-fisica-tiro-parabolico.md":p,"../content/blog/bachillerato-matematicas-ecuaciones-trigonometricas.md":g,"../content/blog/bachillerato-matematicas-funciones-representacion.md":f,"../content/blog/bachillerato-matematicas-logaritmos-exponenciales-ecuaciones.md":x,"../content/blog/bachillerato-matematicas-sucesiones-progresiones.md":b,"../content/blog/bachillerato-matematicas-trigonometria-triangulos.md":v,"../content/blog/bachillerato-quimica-gases-ideales.md":y,"../content/blog/bachillerato-quimica-periodicidad-configuracion.md":h,"../content/blog/bachillerato-quimica-reactivo-limitante-rendimiento-pureza.md":q,"../content/blog/caida-libre-lanzamiento-vertical-4-eso-problemas.md":_,"../content/blog/cambio-variables-jacobiano-integrales-dobles.md":E,"../content/blog/chi-cuadrado-psicologia-tablas-contingencia.md":C,"../content/blog/cinetica-quimica-orden-reaccion-arrhenius-ejercicios-resueltos.md":j,"../content/blog/circuitos-corriente-continua-problemas-resueltos-universidad.md":S,"../content/blog/clases-fisica-quimica-selectividad-2027.md":P,"../content/blog/clases-matematicas-ii-selectividad-2027.md":z,"../content/blog/clases-selectividad-2027-online-plan-personalizado.md":A,"../content/blog/como-aprobar-calculo-i-ingenieria-seis-semanas.md":L,"../content/blog/como-aprobar-estadistica-psicologia-sin-base-matematica.md":w,"../content/blog/como-aprobar-fisica-i-ingenieria-sin-memorizar-formulas.md":H,"../content/blog/como-aprobar-matematicas-i-ade-economia.md":M,"../content/blog/como-estudiar-matematicas-sin-memorizar.md":D,"../content/blog/como-preparar-ib-mathematics-aa-ai.md":R,"../content/blog/como-preparar-pau-matematicas-ii.md":B,"../content/blog/como-resolver-limites-indeterminaciones-ejercicios.md":O,"../content/blog/continuidad-derivabilidad-diferencias-problemas.md":U,"../content/blog/derivacion-implicita-ejercicios-resueltos.md":I,"../content/blog/derivadas-2-bachillerato-ejercicios-examen.md":T,"../content/blog/derivadas-integrales-universitarias-prueba-nivel-ejercicios-resueltos.md":k,"../content/blog/derivadas-parciales-gradiente-ejercicios.md":N,"../content/blog/derivadas-producto-cociente-ejercicios.md":F,"../content/blog/diagonalizacion-matrices-autovalores-autovectores-ejercicios.md":V,"../content/blog/diagramas-cuerpo-libre-metodo-errores-frecuentes.md":G,"../content/blog/disoluciones-tampon-henderson-hasselbalch-ejercicios-resueltos.md":Q,"../content/blog/econometria-desde-cero-interpretar-regresion.md":K,"../content/blog/economia-ade-matematicas-sin-perderse.md":W,"../content/blog/ecuaciones-bicuadradas-4-eso-ejercicios.md":J,"../content/blog/ecuaciones-diferenciales-identificar-metodo-correcto.md":X,"../content/blog/ecuaciones-segundo-grado-3-eso-ejercicios-resueltos.md":Z,"../content/blog/energia-mecanica-rozamiento-4-eso-problemas.md":Y,"../content/blog/errores-comunes-inferencia-estadistica.md":ee,"../content/blog/eso-fisica-quimica-calor-temperatura-cambios-estado.md":ae,"../content/blog/eso-fisica-quimica-densidad-presion-flotacion.md":ne,"../content/blog/eso-fisica-quimica-electricidad-circuitos.md":oe,"../content/blog/eso-fisica-quimica-energia-mecanica.md":ie,"../content/blog/eso-fisica-quimica-formulacion-inorganica.md":re,"../content/blog/eso-fisica-quimica-leyes-newton-dinamica.md":se,"../content/blog/eso-fisica-quimica-mezclas-disoluciones-separacion.md":te,"../content/blog/eso-fisica-quimica-modelos-atomicos-tabla-periodica.md":ce,"../content/blog/eso-fisica-quimica-reacciones-ajuste-conservacion.md":le,"../content/blog/eso-fisica-quimica-sonido-ondas.md":de,"../content/blog/eso-fisica-quimica-trabajo-potencia-rendimiento.md":ue,"../content/blog/eso-matematicas-ecuaciones-sistemas-estudiar.md":me,"../content/blog/eso-matematicas-fracciones-operaciones-problemas.md":$e,"../content/blog/eso-matematicas-inecuaciones-sistemas-regiones.md":pe,"../content/blog/eso-matematicas-pitagoras-thales-geometria.md":ge,"../content/blog/eso-matematicas-polinomios-factorizacion.md":fe,"../content/blog/eso-matematicas-porcentajes-interes-compuesto.md":xe,"../content/blog/eso-matematicas-potencias-radicales.md":be,"../content/blog/eso-matematicas-probabilidad-estudiar.md":ve,"../content/blog/estadistica-descriptiva-eso-cuartiles-rango-diagrama-caja.md":ye,"../content/blog/estadistica-descriptiva-eso-media-mediana-moda.md":he,"../content/blog/estadistica-desde-cero-para-elegir-contrastes.md":qe,"../content/blog/estequiometria-universitaria-ejercicios-resueltos.md":_e,"../content/blog/estudio-completo-funcion-paso-a-paso.md":Ee,"../content/blog/examen-calculo-1-ingenieria-simulacro-resuelto.md":Ce,"../content/blog/examen-matematicas-2-eso-modelo-resuelto.md":je,"../content/blog/examen-matematicas-3-eso-modelo-resuelto.md":Se,"../content/blog/factores-conversion-3-eso-ejercicios-resueltos.md":Pe,"../content/blog/fisica-pau-2022-comunidad-valenciana-julio.md":ze,"../content/blog/fisica-pau-2022-comunidad-valenciana.md":Ae,"../content/blog/fisica-pau-2022-madrid.md":Le,"../content/blog/fisica-pau-2023-cantabria.md":we,"../content/blog/fisica-pau-2023-madrid-coi.md":He,"../content/blog/fisica-pau-2023-madrid.md":Me,"../content/blog/fisica-pau-2024-andalucia-a.md":De,"../content/blog/fisica-pau-2024-andalucia-b.md":Re,"../content/blog/fisica-pau-2024-cantabria.md":Be,"../content/blog/fisica-pau-2024-murcia.md":Oe,"../content/blog/fisica-pau-2025-andalucia-extraordinaria.md":Ue,"../content/blog/fisica-pau-2025-madrid-coi.md":Ie,"../content/blog/fisica-pau-2025-madrid.md":Te,"../content/blog/fisica-pau-2026-andalucia.md":ke,"../content/blog/fisica-pau-2026-cantabria.md":Ne,"../content/blog/fisica-pau-2026-madrid.md":Fe,"../content/blog/fisica-y-quimica-como-plantear-problemas.md":Ve,"../content/blog/fracciones-algebraicas-4-eso-ejercicios.md":Ge,"../content/blog/funciones-cuadraticas-parabolas-4-eso-ejercicios.md":Qe,"../content/blog/funciones-lineales-afines-3-eso-ejercicios.md":Ke,"../content/blog/gcse-chemistry-acids-bases-salts-en.md":We,"../content/blog/gcse-chemistry-acids-bases-salts.md":Je,"../content/blog/gcse-chemistry-bonding-revision-en.md":Xe,"../content/blog/gcse-chemistry-bonding-revision.md":Ze,"../content/blog/gcse-chemistry-chemical-analysis-worked-examples-en.md":Ye,"../content/blog/gcse-chemistry-chemical-analysis-worked-examples.md":ea,"../content/blog/gcse-chemistry-electrolysis-electrode-products-en.md":aa,"../content/blog/gcse-chemistry-electrolysis-electrode-products.md":na,"../content/blog/gcse-chemistry-energy-changes-reaction-profiles-en.md":oa,"../content/blog/gcse-chemistry-energy-changes-reaction-profiles.md":ia,"../content/blog/gcse-chemistry-equations-moles-revision-en.md":ra,"../content/blog/gcse-chemistry-equations-moles-revision.md":sa,"../content/blog/gcse-chemistry-periodic-table-groups-trends-en.md":ta,"../content/blog/gcse-chemistry-periodic-table-groups-trends.md":ca,"../content/blog/gcse-chemistry-rates-collision-theory-en.md":la,"../content/blog/gcse-chemistry-rates-collision-theory.md":da,"../content/blog/gcse-maths-algebra-graphs-revision-en.md":ua,"../content/blog/gcse-maths-algebra-graphs-revision.md":ma,"../content/blog/gcse-maths-circle-theorems-proof-en.md":$a,"../content/blog/gcse-maths-circle-theorems-proof.md":pa,"../content/blog/gcse-maths-histograms-cumulative-frequency-en.md":ga,"../content/blog/gcse-maths-histograms-cumulative-frequency.md":fa,"../content/blog/gcse-maths-probability-trees-conditional-en.md":xa,"../content/blog/gcse-maths-probability-trees-conditional.md":ba,"../content/blog/gcse-maths-quadratic-equations-completing-square-en.md":va,"../content/blog/gcse-maths-resit-14-day-plan-en.md":ya,"../content/blog/gcse-maths-resit-14-day-plan.md":ha,"../content/blog/gcse-maths-revision-plan-foundation-higher-en.md":qa,"../content/blog/gcse-maths-revision-plan-foundation-higher.md":_a,"../content/blog/gcse-maths-similarity-area-volume-scale-factors-en.md":Ea,"../content/blog/gcse-maths-similarity-area-volume-scale-factors.md":Ca,"../content/blog/gcse-maths-simultaneous-equations-worked-examples-en.md":ja,"../content/blog/gcse-maths-simultaneous-equations-worked-examples.md":Sa,"../content/blog/gcse-maths-transformations-vectors-en.md":Pa,"../content/blog/gcse-maths-transformations-vectors.md":za,"../content/blog/gcse-maths-trigonometry-bearings-en.md":Aa,"../content/blog/gcse-maths-trigonometry-bearings.md":La,"../content/blog/gcse-mock-exams-six-week-revision-plan-en.md":wa,"../content/blog/gcse-mock-exams-six-week-revision-plan.md":Ha,"../content/blog/gcse-past-papers-mark-schemes-method-en.md":Ma,"../content/blog/gcse-past-papers-mark-schemes-method.md":Da,"../content/blog/gcse-physics-density-pressure-gas-laws-worked-examples-en.md":Ra,"../content/blog/gcse-physics-density-pressure-gas-laws-worked-examples.md":Ba,"../content/blog/gcse-physics-electricity-revision-en.md":Oa,"../content/blog/gcse-physics-electricity-revision.md":Ua,"../content/blog/gcse-physics-energy-work-power-efficiency-en.md":Ia,"../content/blog/gcse-physics-energy-work-power-efficiency.md":Ta,"../content/blog/gcse-physics-forces-exam-questions-en.md":ka,"../content/blog/gcse-physics-forces-exam-questions.md":Na,"../content/blog/gcse-physics-magnetism-motors-generators-en.md":Fa,"../content/blog/gcse-physics-magnetism-motors-generators.md":Va,"../content/blog/gcse-physics-motion-graphs-stopping-distance-en.md":Ga,"../content/blog/gcse-physics-motion-graphs-stopping-distance.md":Qa,"../content/blog/gcse-physics-radioactivity-half-life-en.md":Ka,"../content/blog/gcse-physics-radioactivity-half-life.md":Wa,"../content/blog/gcse-physics-space-stars-life-cycle-en.md":Ja,"../content/blog/gcse-physics-space-stars-life-cycle.md":Xa,"../content/blog/gcse-physics-thermal-heating-curves-en.md":Za,"../content/blog/gcse-physics-thermal-heating-curves.md":Ya,"../content/blog/gcse-physics-waves-refraction-en.md":en,"../content/blog/gcse-physics-waves-refraction.md":an,"../content/blog/gcse-revision-resources-maths-physics-chemistry-en.md":nn,"../content/blog/gcse-tutor-metodo-nebula-campus-en.md":on,"../content/blog/geometria-analitica-4-eso-rectas-ejercicios.md":rn,"../content/blog/graficas-mru-mrua-4-eso-ejercicios.md":sn,"../content/blog/gravitacion-eso-ley-universal-peso-ejercicios.md":tn,"../content/blog/ib-chemistry-acids-bases-ph-titration-en.md":cn,"../content/blog/ib-chemistry-equilibrium-kc-le-chatelier-en.md":ln,"../content/blog/ib-chemistry-organic-reaction-mechanisms-en.md":dn,"../content/blog/ib-chemistry-stoichiometry-moles-limiting-reagent-en.md":un,"../content/blog/ib-gcse-como-preparar-examenes-internacionales.md":mn,"../content/blog/ib-mathematics-aa-differential-equations-modelling-en.md":$n,"../content/blog/ib-mathematics-aa-integration-applications-en.md":pn,"../content/blog/ib-mathematics-aa-numeros-complejos-forma-polar.md":gn,"../content/blog/ib-mathematics-ai-binomial-normal-distribution-en.md":fn,"../content/blog/ib-mathematics-ai-regression-correlation-technology-en.md":xn,"../content/blog/ib-mathematics-internal-assessment-metodo-ideas.md":bn,"../content/blog/ib-physics-data-booklet-waves-fields-electricity-en.md":vn,"../content/blog/ib-physics-formula-booklet-mechanics-units-worked-problems-en.md":yn,"../content/blog/ib-physics-uncertainties-graphs-data-analysis-en.md":hn,"../content/blog/ib-study-resources-mathematics-physics-chemistry-en.md":qn,"../content/blog/ib-tutor-metodo-nebula-campus-en.md":_n,"../content/blog/integracion-por-partes-formula-ejercicios-resueltos.md":En,"../content/blog/integracion-por-sustitucion-cambio-variable-ejercicios.md":Cn,"../content/blog/integral-definida-e-indefinida-diferencias-ejemplos.md":jn,"../content/blog/integrales-dobles-ejercicios-resueltos.md":Sn,"../content/blog/integrales-funciones-racionales-fracciones-parciales.md":Pn,"../content/blog/integrales-impropias-convergencia-ejercicios.md":zn,"../content/blog/integrales-inmediatas-ejercicios-resueltos.md":An,"../content/blog/integrales-trigonometricas-ejercicios-resueltos.md":Ln,"../content/blog/ley-hooke-muelles-4-eso-ejercicios.md":wn,"../content/blog/ley-ohm-4-eso-ejercicios-resueltos.md":Hn,"../content/blog/limites-trigonometricos-ejercicios-resueltos.md":Mn,"../content/blog/matematicas-ccss-pau-2022-pais-vasco.md":Dn,"../content/blog/matematicas-ccss-pau-2023-comunidad-valenciana.md":Rn,"../content/blog/matematicas-ccss-pau-2024-comunidad-valenciana.md":Bn,"../content/blog/matematicas-ccss-pau-2024-navarra.md":On,"../content/blog/matematicas-ccss-pau-2024-pais-vasco.md":Un,"../content/blog/matematicas-ccss-pau-2025-comunidad-valenciana-extraordinaria.md":In,"../content/blog/matematicas-ccss-pau-2025-madrid.md":Tn,"../content/blog/matematicas-ccss-pau-2025-murcia.md":kn,"../content/blog/matematicas-ccss-pau-2026-andalucia.md":Nn,"../content/blog/matematicas-ccss-pau-2026-aragon.md":Fn,"../content/blog/matematicas-ccss-pau-2026-asturias.md":Vn,"../content/blog/matematicas-ccss-pau-2026-cataluna.md":Gn,"../content/blog/matematicas-ccss-pau-2026-comunidad-valenciana.md":Qn,"../content/blog/matematicas-ccss-pau-2026-madrid.md":Kn,"../content/blog/matematicas-ii-pau-2025-andalucia.md":Wn,"../content/blog/matematicas-ii-pau-2025-aragon.md":Jn,"../content/blog/matematicas-ii-pau-2025-cantabria.md":Xn,"../content/blog/matematicas-ii-pau-2025-comunidad-valenciana.md":Zn,"../content/blog/matematicas-ii-pau-2025-madrid.md":Yn,"../content/blog/matematicas-ii-pau-2025-murcia.md":eo,"../content/blog/matematicas-ii-pau-2025-navarra.md":ao,"../content/blog/matematicas-ii-pau-2026-andalucia.md":no,"../content/blog/matematicas-ii-pau-2026-aragon.md":oo,"../content/blog/matematicas-ii-pau-2026-asturias.md":io,"../content/blog/matematicas-ii-pau-2026-cantabria.md":ro,"../content/blog/matematicas-ii-pau-2026-cataluna.md":so,"../content/blog/matematicas-ii-pau-2026-comunidad-valenciana.md":to,"../content/blog/matematicas-ii-pau-2026-madrid.md":co,"../content/blog/matematicas-ii-pau-2026-murcia.md":lo,"../content/blog/matematicas-ii-pau-2026-pais-vasco.md":uo,"../content/blog/matrices-determinantes-sistemas-ecuaciones-guia.md":mo,"../content/blog/maximos-minimos-varias-variables-ejercicios.md":$o,"../content/blog/mecanica-fluidos-bernoulli-continuidad-ejercicios-resueltos.md":po,"../content/blog/metodos-de-integracion-como-elegir.md":go,"../content/blog/microeconomia-i-tipos-problemas-examen.md":fo,"../content/blog/molaridad-disoluciones-1-bachillerato-ejercicios.md":xo,"../content/blog/movimiento-circular-uniforme-1-bachillerato-ejercicios.md":bo,"../content/blog/mru-eso-movimiento-rectilineo-uniforme-ejercicios.md":vo,"../content/blog/mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios.md":yo,"../content/blog/multiplicadores-lagrange-extremos-restricciones-ejercicios.md":ho,"../content/blog/normalizacion-bases-datos-1fn-2fn-3fn.md":qo,"../content/blog/notacion-cientifica-4-eso-ejercicios-resueltos.md":_o,"../content/blog/p-valor-intervalo-confianza-tamano-efecto-ejemplo.md":Eo,"../content/blog/pau-ccss-derivadas-optimizacion-economia.md":Co,"../content/blog/pau-ccss-inferencia-intervalos-confianza.md":jo,"../content/blog/pau-ccss-integrales-area-acumulacion.md":So,"../content/blog/pau-ccss-matrices-modelos-economicos.md":Po,"../content/blog/pau-ccss-programacion-lineal-problemas.md":zo,"../content/blog/pau-convocatoria-extraordinaria-plan-30-dias.md":Ao,"../content/blog/pau-corregir-simulacros-plan-estudio.md":Lo,"../content/blog/pau-ebau-evau-selectividad-modelo-oficial.md":wo,"../content/blog/pau-fisica-campo-electrico-potencial-condensadores.md":Ho,"../content/blog/pau-fisica-campo-gravitatorio-satelites.md":Mo,"../content/blog/pau-fisica-cuantica-efecto-fotoelectrico.md":Do,"../content/blog/pau-fisica-electromagnetismo-estudiar.md":Ro,"../content/blog/pau-fisica-formulario-unidades-comprobaciones.md":Bo,"../content/blog/pau-fisica-graficas-datos-incertidumbre.md":Oo,"../content/blog/pau-fisica-movimiento-armonico-simple.md":Uo,"../content/blog/pau-fisica-nuclear-defecto-masa.md":Io,"../content/blog/pau-fisica-ondas-resolver-problemas.md":To,"../content/blog/pau-fisica-optica-lentes-espejos.md":ko,"../content/blog/pau-fisica-relatividad-especial.md":No,"../content/blog/pau-matematicas-ccss-probabilidad-bayes.md":Fo,"../content/blog/pau-matematicas-derivabilidad-parametros-tangentes.md":Vo,"../content/blog/pau-matematicas-geometria-metrica-distancias-angulos.md":Go,"../content/blog/pau-matematicas-ii-90-minutos-elegir-ejercicios.md":Qo,"../content/blog/pau-matematicas-ii-errores-restan-puntos.md":Ko,"../content/blog/pau-matematicas-ii-vectores-rectas-planos.md":Wo,"../content/blog/pau-matematicas-integrales-areas.md":Jo,"../content/blog/pau-matematicas-limites-asintotas.md":Xo,"../content/blog/pau-matematicas-matrices-determinantes-gauss.md":Zo,"../content/blog/pau-matematicas-probabilidad-distribuciones.md":Yo,"../content/blog/pau-matematicas-sistemas-parametro-rouche-frobenius.md":ei,"../content/blog/pau-quimica-acido-base-ph-calculos.md":ai,"../content/blog/pau-quimica-cinetica-arrhenius-velocidad.md":ni,"../content/blog/pau-quimica-enlace-geometria-molecular.md":oi,"../content/blog/pau-quimica-equilibrio-quimico-estudiar.md":ii,"../content/blog/pau-quimica-estequiometria-gases-disoluciones.md":ri,"../content/blog/pau-quimica-estructura-atomica-configuracion.md":si,"../content/blog/pau-quimica-laboratorio-rendimiento-pureza-errores.md":ti,"../content/blog/pau-quimica-organica-mapa-reacciones.md":ci,"../content/blog/pau-quimica-pilas-electroquimica-redox.md":li,"../content/blog/pau-quimica-solubilidad-kps-precipitacion.md":di,"../content/blog/pau-quimica-termoquimica-hess-entalpia.md":ui,"../content/blog/pau-quimica-volumetrias-acido-base-redox.md":mi,"../content/blog/plano-inclinado-1-bachillerato-ejercicios-resueltos.md":$i,"../content/blog/preparar-pau-2027-desde-enero-calendario.md":pi,"../content/blog/preparar-pau-desde-verano-plan-septiembre.md":gi,"../content/blog/preparar-selectividad-con-calendario.md":fi,"../content/blog/primer-proyecto-python-principiantes-datos.md":xi,"../content/blog/probabilidad-condicionada-bayes-problemas-resueltos.md":bi,"../content/blog/problemas-optimizacion-derivadas-ejercicios-resueltos.md":vi,"../content/blog/proporcionalidad-directa-inversa-2-eso-ejercicios.md":yi,"../content/blog/python-y-sql-para-empezar-en-datos.md":hi,"../content/blog/que-prueba-estadistica-utilizar-guia-test-correcto.md":qi,"../content/blog/que-son-las-derivadas-y-para-que-se-utilizan.md":_i,"../content/blog/que-son-las-integrales-y-para-que-se-utilizan.md":Ei,"../content/blog/quimica-examen-resuelto-junio-2023-modelo-1.md":Ci,"../content/blog/quimica-examen-resuelto-junio-2023-modelo-2.md":ji,"../content/blog/quimica-examen-resuelto-junio-2023-modelo-3.md":Si,"../content/blog/quimica-examen-resuelto-junio-2023-modelo-4.md":Pi,"../content/blog/quimica-examen-resuelto-septiembre-2018-modelo-1.md":zi,"../content/blog/quimica-examen-resuelto-septiembre-2022-modelo-1.md":Ai,"../content/blog/quimica-examen-resuelto-septiembre-2023-modelo-1.md":Li,"../content/blog/quimica-examen-resuelto-septiembre-2023-modelo-2.md":wi,"../content/blog/quimica-examen-resuelto-septiembre-2023-modelo-3.md":Hi,"../content/blog/quimica-examen-resuelto-septiembre-2023-modelo-4.md":Mi,"../content/blog/r-spss-jamovi-python-programa-estadistico-universidad.md":Di,"../content/blog/regla-cadena-ejercicios-resueltos.md":Ri,"../content/blog/regla-lhopital-cuando-usarla-ejercicios.md":Bi,"../content/blog/regresion-lineal-anova-cuando-utilizar-interpretar-resultados.md":Oi,"../content/blog/regresion-logistica-odds-ratio-interpretacion.md":Ui,"../content/blog/regresion-multiple-r2-ajustado-multicolinealidad.md":Ii,"../content/blog/semejanza-escalas-2-eso-problemas-resueltos.md":Ti,"../content/blog/series-taylor-maclaurin-ejercicios-resueltos.md":ki,"../content/blog/sistemas-ecuaciones-3-eso-problemas-resueltos.md":Ni,"../content/blog/subir-nota-selectividad-2027-estrategia.md":Fi,"../content/blog/t-student-psicologia-ejercicios-resueltos.md":Vi,"../content/blog/teorema-fundamental-calculo-ejemplos-ejercicios.md":Gi,"../content/blog/termodinamica-primer-principio-ciclos-ejercicios-resueltos.md":Qi,"../content/blog/transicion-al-sector-it-en-6-meses.md":Ki,"../content/blog/valores-propios-vectores-propios-diagonalizacion-ejercicios-resueltos.md":Wi}),t=Object.entries(Zi).map(([e,n])=>{const o=e.split("/").pop().replace(/\.md$/,""),{data:a,body:s}=Ji(n);return{slug:o,title:a.title??o,seoTitle:a.seoTitle??"",date:a.date??"",updated:a.updated??a.date??"",description:a.description??"",tag:a.tag??"Blog",category:a.category??a.tag??"Blog",image:a.image??"/favicon.svg",language:a.language==="en"?"en":"es",translation:a.translation??"",relatedService:a.relatedService??"/contacto/",relatedPosts:a.relatedPosts?a.relatedPosts.split(",").map(i=>i.trim()).filter(Boolean):[],readingMinutes:Xi(s),body:s}}).sort((e,n)=>e.date<n.date?1:e.date>n.date?-1:0);function er(){return t}function ar(e,n=12){return Math.max(1,Math.ceil(e.length/n))}function nr(e,n,o=12){const a=(n-1)*o;return e.slice(a,a+o)}function Yi(e){return t.find(n=>n.slug===e)}function or(e){return t.filter(n=>n.category===e)}function ir(e,n=3){const o=e.relatedPosts.map(i=>Yi(i)).filter(i=>!!i),s=[...t.filter(i=>i.language===e.language),...t].filter(i=>i.slug!==e.slug&&!o.some(r=>r.slug===i.slug));return[...o,...s].slice(0,n)}function rr(e,n="es"){if(!e)return"";const o=new Date(e);return Number.isNaN(o.getTime())?e:o.toLocaleDateString(n==="en"?"en-GB":"es-ES",{day:"numeric",month:"long",year:"numeric"})}export{ar as a,Yi as b,nr as c,er as d,ir as e,rr as f,or as g};
+`,Mr=`---
+title: "VAN y TIR: cómo resolver un ejercicio de inversión en Finanzas para ADE"
+seoTitle: "VAN y TIR: ejercicio resuelto de Finanzas para ADE"
+date: "2026-11-25"
+updated: "2026-11-25"
+description: "Ejercicio resuelto de VAN y TIR para Finanzas en ADE: flujos de caja, tasa de descuento, decisión de inversión y errores habituales."
+tag: "Finanzas"
+category: "Economía y ADE"
+relatedService: "/clases-particulares/economia-ade/"
+relatedPosts: "contabilidad-financiera-ade-asientos-libro-diario-balance,microeconomia-i-tipos-problemas-examen,como-aprobar-matematicas-i-ade-economia"
+image: "/favicon.svg"
+---
+
+En un ejercicio de VAN y TIR, la calculadora no toma la decisión por ti. Primero hay que construir correctamente los flujos de caja: una inversión inicial no es un gasto operativo, la amortización no es una salida de caja y el valor residual solo aparece cuando corresponde.
+
+> **Respuesta directa.** Acepta un proyecto aislado si su VAN es positivo a la tasa exigida. La TIR es la tasa que hace el VAN igual a cero; compárala con la rentabilidad mínima requerida, pero no la uses sin revisar los flujos.
+
+## El VAN: traer cada flujo al presente
+
+Para una inversión inicial $I_0$ y flujos $FC_t$:
+
+$$
+VAN=-I_0+\\sum_{t=1}^{n}\\frac{FC_t}{(1+k)^t}.
+$$
+
+La tasa $k$ refleja la rentabilidad mínima exigida o coste de capital del proyecto. No es un porcentaje decorativo: cambiarla modifica el valor actual de los flujos futuros.
+
+## Ejercicio con tres años
+
+Un proyecto exige 10.000 euros hoy y genera 4.000 euros al final de cada uno de los tres años. La tasa exigida es 8 %.
+
+$$
+VAN=-10\\,000+\\frac{4\\,000}{1.08}+\\frac{4\\,000}{1.08^2}+\\frac{4\\,000}{1.08^3}.
+$$
+
+Los valores actualizados son aproximadamente 3.704, 3.429 y 3.175 euros. Por tanto:
+
+$$
+VAN\\approx-10\\,000+10\\,308=308\\text{ euros}.
+$$
+
+El proyecto añade valor al criterio del 8 %, aunque el margen es pequeño. Una buena respuesta escribe la decisión y el criterio, no solo el número final.
+
+## TIR: qué calcula y qué no
+
+La TIR es el valor $r$ que cumple:
+
+$$
+0=-I_0+\\sum_{t=1}^{n}\\frac{FC_t}{(1+r)^t}.
+$$
+
+En el ejemplo, la TIR será algo superior al 8 %, porque el VAN a 8 % es positivo. Puedes calcularla con la función financiera de una hoja de cálculo, una calculadora o interpolación si el examen lo pide.
+
+La regla simple es:
+
+- TIR mayor que $k$: proyecto aceptable.
+- TIR menor que $k$: proyecto no aceptable.
+
+## Cuando VAN y TIR pueden discrepar
+
+En proyectos mutuamente excluyentes, con distinta escala o distinta distribución temporal de flujos, VAN y TIR pueden recomendar proyectos distintos. Si el objetivo es maximizar valor a la tasa de descuento pertinente, el VAN tiene prioridad.
+
+También puede haber varias TIR o ninguna interpretación clara cuando los flujos cambian de signo más de una vez. No ignores esa señal: describe el problema y vuelve al VAN.
+
+## Flujo de caja no es resultado contable
+
+Para construir $FC_t$, distingue:
+
+- Desembolso inicial de maquinaria, instalación o capital circulante.
+- Cobros y pagos operativos.
+- Impuestos.
+- Recuperación de capital circulante al final, si procede.
+- Valor residual y efecto fiscal, cuando el enunciado lo incluya.
+
+La amortización afecta al impuesto, pero no es una salida de caja por sí misma. En ejercicios completos, su efecto llega a través del ahorro fiscal.
+
+## Errores frecuentes
+
+- Descontar la inversión inicial como si ocurriera al final del primer año.
+- Sumar beneficio contable en lugar de flujo de caja.
+- Aceptar un VAN negativo porque la TIR «parece alta» sin compararla con $k$.
+- Usar una tasa mensual para flujos anuales.
+- Olvidar el signo negativo del desembolso inicial.
+
+Si en tu asignatura aparecen valoraciones, presupuestos de capital o decisiones financieras, trabaja primero la línea temporal de los flujos. Puedes reforzarlo con [clases particulares de Economía y ADE](/clases-particulares/economia-ade/) adaptadas al método de tu universidad.
+`;function Rr(e){const n=/^---\s*\n([\s\S]*?)\n---\s*\n?/.exec(e);if(!n)return{data:{},body:e.trim()};const i={};for(const a of n[1].split(`
+`)){const s=a.indexOf(":");if(s===-1)continue;const o=a.slice(0,s).trim();let r=a.slice(s+1).trim();(r.startsWith('"')&&r.endsWith('"')||r.startsWith("'")&&r.endsWith("'"))&&(r=r.slice(1,-1)),o&&(i[o]=r)}return{data:i,body:e.slice(n[0].length).trim()}}function Dr(e){const n=e.trim().split(/\s+/).filter(Boolean).length;return Math.max(1,Math.round(n/200))}const Ir=Object.assign({"../content/blog/acidos-bases-ph-titulaciones-ejercicios-universidad.md":c,"../content/blog/ajuste-ecuaciones-quimicas-3-eso-ejercicios.md":l,"../content/blog/algebra-lineal-nucleo-imagen-rango-ejercicios.md":d,"../content/blog/algebra-lineal-universidad-que-estudiar-primero-errores.md":u,"../content/blog/anova-un-factor-post-hoc-ejercicios-universidad.md":m,"../content/blog/area-entre-dos-curvas-ejercicios-resueltos.md":p,"../content/blog/bachillerato-fisica-momento-choques.md":$,"../content/blog/bachillerato-fisica-quimica-mol-estequiometria.md":g,"../content/blog/bachillerato-fisica-tiro-parabolico.md":f,"../content/blog/bachillerato-matematicas-ecuaciones-trigonometricas.md":b,"../content/blog/bachillerato-matematicas-funciones-representacion.md":x,"../content/blog/bachillerato-matematicas-logaritmos-exponenciales-ecuaciones.md":v,"../content/blog/bachillerato-matematicas-sucesiones-progresiones.md":y,"../content/blog/bachillerato-matematicas-trigonometria-triangulos.md":h,"../content/blog/bachillerato-quimica-gases-ideales.md":q,"../content/blog/bachillerato-quimica-periodicidad-configuracion.md":_,"../content/blog/bachillerato-quimica-reactivo-limitante-rendimiento-pureza.md":E,"../content/blog/caida-libre-lanzamiento-vertical-4-eso-problemas.md":C,"../content/blog/cambio-variables-jacobiano-integrales-dobles.md":j,"../content/blog/cerchas-estatica-metodo-nudos-secciones-ingenieria.md":S,"../content/blog/chi-cuadrado-psicologia-tablas-contingencia.md":A,"../content/blog/cinetica-quimica-orden-reaccion-arrhenius-ejercicios-resueltos.md":z,"../content/blog/circuitos-corriente-continua-problemas-resueltos-universidad.md":P,"../content/blog/circuitos-rlc-fasores-resonancia-ingenieria.md":L,"../content/blog/clases-calculo-analisis-matematico-universidad.md":w,"../content/blog/clases-didactica-matematicas-magisterio.md":H,"../content/blog/clases-fisica-quimica-selectividad-2027.md":M,"../content/blog/clases-matematicas-ii-selectividad-2027.md":R,"../content/blog/clases-selectividad-2027-online-plan-personalizado.md":D,"../content/blog/como-aprobar-calculo-i-ingenieria-seis-semanas.md":I,"../content/blog/como-aprobar-estadistica-psicologia-sin-base-matematica.md":O,"../content/blog/como-aprobar-fisica-i-ingenieria-sin-memorizar-formulas.md":U,"../content/blog/como-aprobar-matematicas-i-ade-economia.md":B,"../content/blog/como-estudiar-matematicas-sin-memorizar.md":T,"../content/blog/como-preparar-ib-mathematics-aa-ai.md":k,"../content/blog/como-preparar-pau-matematicas-ii.md":N,"../content/blog/como-resolver-limites-indeterminaciones-ejercicios.md":F,"../content/blog/contabilidad-financiera-ade-asientos-libro-diario-balance.md":V,"../content/blog/continuidad-derivabilidad-diferencias-problemas.md":G,"../content/blog/cpp-eliminacion-gauss-pivoteo-circuitos-estructuras.md":Q,"../content/blog/cpp-integracion-numerica-trapecio-simpson-datos-experimentales.md":K,"../content/blog/cpp-rk4-oscilador-amortiguado-ingenieria.md":W,"../content/blog/derivacion-implicita-ejercicios-resueltos.md":J,"../content/blog/derivadas-2-bachillerato-ejercicios-examen.md":X,"../content/blog/derivadas-integrales-universitarias-prueba-nivel-ejercicios-resueltos.md":Z,"../content/blog/derivadas-parciales-gradiente-ejercicios.md":Y,"../content/blog/derivadas-producto-cociente-ejercicios.md":ee,"../content/blog/diagonalizacion-matrices-autovalores-autovectores-ejercicios.md":ae,"../content/blog/diagramas-cuerpo-libre-metodo-errores-frecuentes.md":ne,"../content/blog/disoluciones-tampon-henderson-hasselbalch-ejercicios-resueltos.md":ie,"../content/blog/econometria-desde-cero-interpretar-regresion.md":oe,"../content/blog/economia-ade-matematicas-sin-perderse.md":re,"../content/blog/ecuaciones-bicuadradas-4-eso-ejercicios.md":se,"../content/blog/ecuaciones-diferenciales-identificar-metodo-correcto.md":te,"../content/blog/ecuaciones-segundo-grado-3-eso-ejercicios-resueltos.md":ce,"../content/blog/elasticidad-demanda-ingreso-total-ejercicios-microeconomia.md":le,"../content/blog/electromagnetismo-universidad-campo-potencial-circuitos.md":de,"../content/blog/energia-mecanica-rozamiento-4-eso-problemas.md":ue,"../content/blog/equilibrio-quimico-kc-kp-le-chatelier-ejercicios-universidad.md":me,"../content/blog/errores-comunes-inferencia-estadistica.md":pe,"../content/blog/eso-fisica-quimica-calor-temperatura-cambios-estado.md":$e,"../content/blog/eso-fisica-quimica-densidad-presion-flotacion.md":ge,"../content/blog/eso-fisica-quimica-electricidad-circuitos.md":fe,"../content/blog/eso-fisica-quimica-energia-mecanica.md":be,"../content/blog/eso-fisica-quimica-formulacion-inorganica.md":xe,"../content/blog/eso-fisica-quimica-leyes-newton-dinamica.md":ve,"../content/blog/eso-fisica-quimica-mezclas-disoluciones-separacion.md":ye,"../content/blog/eso-fisica-quimica-modelos-atomicos-tabla-periodica.md":he,"../content/blog/eso-fisica-quimica-reacciones-ajuste-conservacion.md":qe,"../content/blog/eso-fisica-quimica-sonido-ondas.md":_e,"../content/blog/eso-fisica-quimica-trabajo-potencia-rendimiento.md":Ee,"../content/blog/eso-matematicas-ecuaciones-sistemas-estudiar.md":Ce,"../content/blog/eso-matematicas-fracciones-operaciones-problemas.md":je,"../content/blog/eso-matematicas-inecuaciones-sistemas-regiones.md":Se,"../content/blog/eso-matematicas-pitagoras-thales-geometria.md":Ae,"../content/blog/eso-matematicas-polinomios-factorizacion.md":ze,"../content/blog/eso-matematicas-porcentajes-interes-compuesto.md":Pe,"../content/blog/eso-matematicas-potencias-radicales.md":Le,"../content/blog/eso-matematicas-probabilidad-estudiar.md":we,"../content/blog/estadistica-descriptiva-eso-cuartiles-rango-diagrama-caja.md":He,"../content/blog/estadistica-descriptiva-eso-media-mediana-moda.md":Me,"../content/blog/estadistica-desde-cero-para-elegir-contrastes.md":Re,"../content/blog/estequiometria-universitaria-ejercicios-resueltos.md":De,"../content/blog/estudio-completo-funcion-paso-a-paso.md":Ie,"../content/blog/examen-calculo-1-ingenieria-simulacro-resuelto.md":Oe,"../content/blog/examen-matematicas-2-eso-modelo-resuelto.md":Ue,"../content/blog/examen-matematicas-3-eso-modelo-resuelto.md":Be,"../content/blog/factores-conversion-3-eso-ejercicios-resueltos.md":Te,"../content/blog/fisica-pau-2022-comunidad-valenciana-julio.md":ke,"../content/blog/fisica-pau-2022-comunidad-valenciana.md":Ne,"../content/blog/fisica-pau-2022-madrid.md":Fe,"../content/blog/fisica-pau-2023-cantabria.md":Ve,"../content/blog/fisica-pau-2023-madrid-coi.md":Ge,"../content/blog/fisica-pau-2023-madrid.md":Qe,"../content/blog/fisica-pau-2024-andalucia-a.md":Ke,"../content/blog/fisica-pau-2024-andalucia-b.md":We,"../content/blog/fisica-pau-2024-cantabria.md":Je,"../content/blog/fisica-pau-2024-murcia.md":Xe,"../content/blog/fisica-pau-2025-andalucia-extraordinaria.md":Ze,"../content/blog/fisica-pau-2025-madrid-coi.md":Ye,"../content/blog/fisica-pau-2025-madrid.md":ea,"../content/blog/fisica-pau-2026-andalucia.md":aa,"../content/blog/fisica-pau-2026-cantabria.md":na,"../content/blog/fisica-pau-2026-madrid.md":ia,"../content/blog/fisica-y-quimica-como-plantear-problemas.md":oa,"../content/blog/fracciones-algebraicas-4-eso-ejercicios.md":ra,"../content/blog/funciones-cuadraticas-parabolas-4-eso-ejercicios.md":sa,"../content/blog/funciones-lineales-afines-3-eso-ejercicios.md":ta,"../content/blog/gcse-biology-enzymes-required-practical-en.md":ca,"../content/blog/gcse-biology-osmosis-required-practical-en.md":la,"../content/blog/gcse-chemistry-acids-bases-salts-en.md":da,"../content/blog/gcse-chemistry-acids-bases-salts.md":ua,"../content/blog/gcse-chemistry-bonding-revision-en.md":ma,"../content/blog/gcse-chemistry-bonding-revision.md":pa,"../content/blog/gcse-chemistry-chemical-analysis-worked-examples-en.md":$a,"../content/blog/gcse-chemistry-chemical-analysis-worked-examples.md":ga,"../content/blog/gcse-chemistry-electrolysis-electrode-products-en.md":fa,"../content/blog/gcse-chemistry-electrolysis-electrode-products.md":ba,"../content/blog/gcse-chemistry-energy-changes-reaction-profiles-en.md":xa,"../content/blog/gcse-chemistry-energy-changes-reaction-profiles.md":va,"../content/blog/gcse-chemistry-equations-moles-revision-en.md":ya,"../content/blog/gcse-chemistry-equations-moles-revision.md":ha,"../content/blog/gcse-chemistry-periodic-table-groups-trends-en.md":qa,"../content/blog/gcse-chemistry-periodic-table-groups-trends.md":_a,"../content/blog/gcse-chemistry-rates-collision-theory-en.md":Ea,"../content/blog/gcse-chemistry-rates-collision-theory.md":Ca,"../content/blog/gcse-ib-tutor-spain-questions-parents-en.md":ja,"../content/blog/gcse-maths-algebra-graphs-revision-en.md":Sa,"../content/blog/gcse-maths-algebra-graphs-revision.md":Aa,"../content/blog/gcse-maths-circle-theorems-proof-en.md":za,"../content/blog/gcse-maths-circle-theorems-proof.md":Pa,"../content/blog/gcse-maths-histograms-cumulative-frequency-en.md":La,"../content/blog/gcse-maths-histograms-cumulative-frequency.md":wa,"../content/blog/gcse-maths-probability-trees-conditional-en.md":Ha,"../content/blog/gcse-maths-probability-trees-conditional.md":Ma,"../content/blog/gcse-maths-quadratic-equations-completing-square-en.md":Ra,"../content/blog/gcse-maths-ratio-proportion-percentages-exam-questions-en.md":Da,"../content/blog/gcse-maths-resit-14-day-plan-en.md":Ia,"../content/blog/gcse-maths-resit-14-day-plan.md":Oa,"../content/blog/gcse-maths-revision-plan-foundation-higher-en.md":Ua,"../content/blog/gcse-maths-revision-plan-foundation-higher.md":Ba,"../content/blog/gcse-maths-similarity-area-volume-scale-factors-en.md":Ta,"../content/blog/gcse-maths-similarity-area-volume-scale-factors.md":ka,"../content/blog/gcse-maths-simultaneous-equations-worked-examples-en.md":Na,"../content/blog/gcse-maths-simultaneous-equations-worked-examples.md":Fa,"../content/blog/gcse-maths-transformations-vectors-en.md":Va,"../content/blog/gcse-maths-transformations-vectors.md":Ga,"../content/blog/gcse-maths-trigonometry-bearings-en.md":Qa,"../content/blog/gcse-maths-trigonometry-bearings.md":Ka,"../content/blog/gcse-mock-exams-six-week-revision-plan-en.md":Wa,"../content/blog/gcse-mock-exams-six-week-revision-plan.md":Ja,"../content/blog/gcse-past-papers-mark-schemes-method-en.md":Xa,"../content/blog/gcse-past-papers-mark-schemes-method.md":Za,"../content/blog/gcse-physics-density-pressure-gas-laws-worked-examples-en.md":Ya,"../content/blog/gcse-physics-density-pressure-gas-laws-worked-examples.md":en,"../content/blog/gcse-physics-electricity-revision-en.md":an,"../content/blog/gcse-physics-electricity-revision.md":nn,"../content/blog/gcse-physics-energy-work-power-efficiency-en.md":on,"../content/blog/gcse-physics-energy-work-power-efficiency.md":rn,"../content/blog/gcse-physics-forces-exam-questions-en.md":sn,"../content/blog/gcse-physics-forces-exam-questions.md":tn,"../content/blog/gcse-physics-magnetism-motors-generators-en.md":cn,"../content/blog/gcse-physics-magnetism-motors-generators.md":ln,"../content/blog/gcse-physics-motion-graphs-stopping-distance-en.md":dn,"../content/blog/gcse-physics-motion-graphs-stopping-distance.md":un,"../content/blog/gcse-physics-radioactivity-half-life-en.md":mn,"../content/blog/gcse-physics-radioactivity-half-life.md":pn,"../content/blog/gcse-physics-space-stars-life-cycle-en.md":$n,"../content/blog/gcse-physics-space-stars-life-cycle.md":gn,"../content/blog/gcse-physics-thermal-heating-curves-en.md":fn,"../content/blog/gcse-physics-thermal-heating-curves.md":bn,"../content/blog/gcse-physics-waves-refraction-en.md":xn,"../content/blog/gcse-physics-waves-refraction.md":vn,"../content/blog/gcse-revision-resources-maths-physics-chemistry-en.md":yn,"../content/blog/gcse-tutor-metodo-nebula-campus-en.md":hn,"../content/blog/geometria-analitica-4-eso-rectas-ejercicios.md":qn,"../content/blog/graficas-mru-mrua-4-eso-ejercicios.md":_n,"../content/blog/gravitacion-eso-ley-universal-peso-ejercicios.md":En,"../content/blog/ib-chemistry-acids-bases-ph-titration-en.md":Cn,"../content/blog/ib-chemistry-equilibrium-kc-le-chatelier-en.md":jn,"../content/blog/ib-chemistry-organic-reaction-mechanisms-en.md":Sn,"../content/blog/ib-chemistry-stoichiometry-moles-limiting-reagent-en.md":An,"../content/blog/ib-gcse-como-preparar-examenes-internacionales.md":zn,"../content/blog/ib-mathematics-2027-curriculum-what-changes-en.md":Pn,"../content/blog/ib-mathematics-aa-differential-equations-modelling-en.md":Ln,"../content/blog/ib-mathematics-aa-integration-applications-en.md":wn,"../content/blog/ib-mathematics-aa-numeros-complejos-forma-polar.md":Hn,"../content/blog/ib-mathematics-ai-binomial-normal-distribution-en.md":Mn,"../content/blog/ib-mathematics-ai-regression-correlation-technology-en.md":Rn,"../content/blog/ib-mathematics-internal-assessment-metodo-ideas.md":Dn,"../content/blog/ib-physics-data-booklet-waves-fields-electricity-en.md":In,"../content/blog/ib-physics-formula-booklet-mechanics-units-worked-problems-en.md":On,"../content/blog/ib-physics-uncertainties-graphs-data-analysis-en.md":Un,"../content/blog/ib-study-resources-mathematics-physics-chemistry-en.md":Bn,"../content/blog/ib-tutor-metodo-nebula-campus-en.md":Tn,"../content/blog/integracion-por-partes-formula-ejercicios-resueltos.md":kn,"../content/blog/integracion-por-sustitucion-cambio-variable-ejercicios.md":Nn,"../content/blog/integral-definida-e-indefinida-diferencias-ejemplos.md":Fn,"../content/blog/integrales-dobles-ejercicios-resueltos.md":Vn,"../content/blog/integrales-funciones-racionales-fracciones-parciales.md":Gn,"../content/blog/integrales-impropias-convergencia-ejercicios.md":Qn,"../content/blog/integrales-inmediatas-ejercicios-resueltos.md":Kn,"../content/blog/integrales-linea-teorema-green-ingenieria-ejercicios.md":Wn,"../content/blog/integrales-trigonometricas-ejercicios-resueltos.md":Jn,"../content/blog/kps-precipitacion-selectiva-ion-comun-ejercicios.md":Xn,"../content/blog/ley-hooke-muelles-4-eso-ejercicios.md":Zn,"../content/blog/ley-ohm-4-eso-ejercicios-resueltos.md":Yn,"../content/blog/limites-trigonometricos-ejercicios-resueltos.md":ei,"../content/blog/mann-whitney-wilcoxon-psicologia-ejercicios.md":ai,"../content/blog/matematicas-ccss-pau-2022-pais-vasco.md":ni,"../content/blog/matematicas-ccss-pau-2023-comunidad-valenciana.md":ii,"../content/blog/matematicas-ccss-pau-2024-comunidad-valenciana.md":oi,"../content/blog/matematicas-ccss-pau-2024-navarra.md":ri,"../content/blog/matematicas-ccss-pau-2024-pais-vasco.md":si,"../content/blog/matematicas-ccss-pau-2025-comunidad-valenciana-extraordinaria.md":ti,"../content/blog/matematicas-ccss-pau-2025-madrid.md":ci,"../content/blog/matematicas-ccss-pau-2025-murcia.md":li,"../content/blog/matematicas-ccss-pau-2026-andalucia.md":di,"../content/blog/matematicas-ccss-pau-2026-aragon.md":ui,"../content/blog/matematicas-ccss-pau-2026-asturias.md":mi,"../content/blog/matematicas-ccss-pau-2026-cataluna.md":pi,"../content/blog/matematicas-ccss-pau-2026-comunidad-valenciana.md":$i,"../content/blog/matematicas-ccss-pau-2026-madrid.md":gi,"../content/blog/matematicas-ii-pau-2025-andalucia.md":fi,"../content/blog/matematicas-ii-pau-2025-aragon.md":bi,"../content/blog/matematicas-ii-pau-2025-cantabria.md":xi,"../content/blog/matematicas-ii-pau-2025-comunidad-valenciana.md":vi,"../content/blog/matematicas-ii-pau-2025-madrid.md":yi,"../content/blog/matematicas-ii-pau-2025-murcia.md":hi,"../content/blog/matematicas-ii-pau-2025-navarra.md":qi,"../content/blog/matematicas-ii-pau-2026-andalucia.md":_i,"../content/blog/matematicas-ii-pau-2026-aragon.md":Ei,"../content/blog/matematicas-ii-pau-2026-asturias.md":Ci,"../content/blog/matematicas-ii-pau-2026-cantabria.md":ji,"../content/blog/matematicas-ii-pau-2026-cataluna.md":Si,"../content/blog/matematicas-ii-pau-2026-comunidad-valenciana.md":Ai,"../content/blog/matematicas-ii-pau-2026-madrid.md":zi,"../content/blog/matematicas-ii-pau-2026-murcia.md":Pi,"../content/blog/matematicas-ii-pau-2026-pais-vasco.md":Li,"../content/blog/matlab-fzero-integral-trapz-ingenieria.md":wi,"../content/blog/matlab-ode45-oscilador-amortiguado-ingenieria.md":Hi,"../content/blog/matlab-sistemas-lineales-condicionamiento-ingenieria.md":Mi,"../content/blog/matrices-determinantes-sistemas-ecuaciones-guia.md":Ri,"../content/blog/maxima-algebra-lineal-matrices-autovalores-ingenieria.md":Di,"../content/blog/maxima-calculo-limites-derivadas-integrales-ingenieria.md":Ii,"../content/blog/maxima-ecuaciones-diferenciales-ode2-rk-ingenieria.md":Oi,"../content/blog/maximos-minimos-varias-variables-ejercicios.md":Ui,"../content/blog/mecanica-fluidos-bernoulli-continuidad-ejercicios-resueltos.md":Bi,"../content/blog/metodos-de-integracion-como-elegir.md":Ti,"../content/blog/microeconomia-i-tipos-problemas-examen.md":ki,"../content/blog/minimos-cuadrados-proyeccion-ortogonal-algebra-lineal.md":Ni,"../content/blog/molaridad-disoluciones-1-bachillerato-ejercicios.md":Fi,"../content/blog/momento-inercia-eje-paralelo-ingenieria.md":Vi,"../content/blog/movimiento-circular-uniforme-1-bachillerato-ejercicios.md":Gi,"../content/blog/mru-eso-movimiento-rectilineo-uniforme-ejercicios.md":Qi,"../content/blog/mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios.md":Ki,"../content/blog/multiplicadores-lagrange-extremos-restricciones-ejercicios.md":Wi,"../content/blog/normalizacion-bases-datos-1fn-2fn-3fn.md":Ji,"../content/blog/notacion-cientifica-4-eso-ejercicios-resueltos.md":Xi,"../content/blog/oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria.md":Zi,"../content/blog/p-valor-intervalo-confianza-tamano-efecto-ejemplo.md":Yi,"../content/blog/pau-ccss-derivadas-optimizacion-economia.md":eo,"../content/blog/pau-ccss-inferencia-intervalos-confianza.md":ao,"../content/blog/pau-ccss-integrales-area-acumulacion.md":no,"../content/blog/pau-ccss-matrices-modelos-economicos.md":io,"../content/blog/pau-ccss-programacion-lineal-problemas.md":oo,"../content/blog/pau-convocatoria-extraordinaria-plan-30-dias.md":ro,"../content/blog/pau-corregir-simulacros-plan-estudio.md":so,"../content/blog/pau-ebau-evau-selectividad-modelo-oficial.md":to,"../content/blog/pau-fisica-campo-electrico-potencial-condensadores.md":co,"../content/blog/pau-fisica-campo-gravitatorio-satelites.md":lo,"../content/blog/pau-fisica-cuantica-efecto-fotoelectrico.md":uo,"../content/blog/pau-fisica-electromagnetismo-estudiar.md":mo,"../content/blog/pau-fisica-formulario-unidades-comprobaciones.md":po,"../content/blog/pau-fisica-graficas-datos-incertidumbre.md":$o,"../content/blog/pau-fisica-movimiento-armonico-simple.md":go,"../content/blog/pau-fisica-nuclear-defecto-masa.md":fo,"../content/blog/pau-fisica-ondas-resolver-problemas.md":bo,"../content/blog/pau-fisica-optica-lentes-espejos.md":xo,"../content/blog/pau-fisica-relatividad-especial.md":vo,"../content/blog/pau-matematicas-ccss-probabilidad-bayes.md":yo,"../content/blog/pau-matematicas-derivabilidad-parametros-tangentes.md":ho,"../content/blog/pau-matematicas-geometria-metrica-distancias-angulos.md":qo,"../content/blog/pau-matematicas-ii-90-minutos-elegir-ejercicios.md":_o,"../content/blog/pau-matematicas-ii-errores-restan-puntos.md":Eo,"../content/blog/pau-matematicas-ii-vectores-rectas-planos.md":Co,"../content/blog/pau-matematicas-integrales-areas.md":jo,"../content/blog/pau-matematicas-limites-asintotas.md":So,"../content/blog/pau-matematicas-matrices-determinantes-gauss.md":Ao,"../content/blog/pau-matematicas-probabilidad-distribuciones.md":zo,"../content/blog/pau-matematicas-sistemas-parametro-rouche-frobenius.md":Po,"../content/blog/pau-quimica-acido-base-ph-calculos.md":Lo,"../content/blog/pau-quimica-cinetica-arrhenius-velocidad.md":wo,"../content/blog/pau-quimica-enlace-geometria-molecular.md":Ho,"../content/blog/pau-quimica-equilibrio-quimico-estudiar.md":Mo,"../content/blog/pau-quimica-estequiometria-gases-disoluciones.md":Ro,"../content/blog/pau-quimica-estructura-atomica-configuracion.md":Do,"../content/blog/pau-quimica-laboratorio-rendimiento-pureza-errores.md":Io,"../content/blog/pau-quimica-organica-mapa-reacciones.md":Oo,"../content/blog/pau-quimica-pilas-electroquimica-redox.md":Uo,"../content/blog/pau-quimica-solubilidad-kps-precipitacion.md":Bo,"../content/blog/pau-quimica-termoquimica-hess-entalpia.md":To,"../content/blog/pau-quimica-volumetrias-acido-base-redox.md":ko,"../content/blog/plano-inclinado-1-bachillerato-ejercicios-resueltos.md":No,"../content/blog/potencia-estadistica-tamano-muestral-como-interpretar.md":Fo,"../content/blog/preparar-pau-2027-desde-enero-calendario.md":Vo,"../content/blog/preparar-pau-desde-verano-plan-septiembre.md":Go,"../content/blog/preparar-selectividad-con-calendario.md":Qo,"../content/blog/primer-proyecto-python-principiantes-datos.md":Ko,"../content/blog/probabilidad-condicionada-bayes-problemas-resueltos.md":Wo,"../content/blog/problemas-optimizacion-derivadas-ejercicios-resueltos.md":Jo,"../content/blog/proporcionalidad-directa-inversa-2-eso-ejercicios.md":Xo,"../content/blog/python-listas-diccionarios-funciones-ejercicios-universidad.md":Zo,"../content/blog/python-y-sql-para-empezar-en-datos.md":Yo,"../content/blog/que-prueba-estadistica-utilizar-guia-test-correcto.md":er,"../content/blog/que-son-las-derivadas-y-para-que-se-utilizan.md":ar,"../content/blog/que-son-las-integrales-y-para-que-se-utilizan.md":nr,"../content/blog/quimica-examen-resuelto-junio-2023-modelo-1.md":ir,"../content/blog/quimica-examen-resuelto-junio-2023-modelo-2.md":or,"../content/blog/quimica-examen-resuelto-junio-2023-modelo-3.md":rr,"../content/blog/quimica-examen-resuelto-junio-2023-modelo-4.md":sr,"../content/blog/quimica-examen-resuelto-septiembre-2018-modelo-1.md":tr,"../content/blog/quimica-examen-resuelto-septiembre-2022-modelo-1.md":cr,"../content/blog/quimica-examen-resuelto-septiembre-2023-modelo-1.md":lr,"../content/blog/quimica-examen-resuelto-septiembre-2023-modelo-2.md":dr,"../content/blog/quimica-examen-resuelto-septiembre-2023-modelo-3.md":ur,"../content/blog/quimica-examen-resuelto-septiembre-2023-modelo-4.md":mr,"../content/blog/r-analisis-datos-economia-regresion-diagnostico.md":pr,"../content/blog/r-series-temporales-economia-arima-prevision.md":$r,"../content/blog/r-spss-jamovi-python-programa-estadistico-universidad.md":gr,"../content/blog/regla-cadena-ejercicios-resueltos.md":fr,"../content/blog/regla-lhopital-cuando-usarla-ejercicios.md":br,"../content/blog/regresion-lineal-anova-cuando-utilizar-interpretar-resultados.md":xr,"../content/blog/regresion-logistica-odds-ratio-interpretacion.md":vr,"../content/blog/regresion-multiple-r2-ajustado-multicolinealidad.md":yr,"../content/blog/semejanza-escalas-2-eso-problemas-resueltos.md":hr,"../content/blog/series-numericas-criterios-convergencia-universidad.md":qr,"../content/blog/series-taylor-maclaurin-ejercicios-resueltos.md":_r,"../content/blog/sistemas-ecuaciones-3-eso-problemas-resueltos.md":Er,"../content/blog/sql-group-by-having-count-sum-ejercicios.md":Cr,"../content/blog/sql-joins-inner-left-ejercicios-resueltos.md":jr,"../content/blog/subir-nota-selectividad-2027-estrategia.md":Sr,"../content/blog/t-student-psicologia-ejercicios-resueltos.md":Ar,"../content/blog/teorema-fundamental-calculo-ejemplos-ejercicios.md":zr,"../content/blog/termodinamica-primer-principio-ciclos-ejercicios-resueltos.md":Pr,"../content/blog/transicion-al-sector-it-en-6-meses.md":Lr,"../content/blog/twr-mwr-rentabilidad-ponderada-tiempo-dinero.md":wr,"../content/blog/valores-propios-vectores-propios-diagonalizacion-ejercicios-resueltos.md":Hr,"../content/blog/van-tir-ejercicio-inversion-finanzas-ade.md":Mr}),t=Object.entries(Ir).map(([e,n])=>{const i=e.split("/").pop().replace(/\.md$/,""),{data:a,body:s}=Rr(n);return{slug:i,title:a.title??i,seoTitle:a.seoTitle??"",date:a.date??"",updated:a.updated??a.date??"",description:a.description??"",tag:a.tag??"Blog",category:a.category??a.tag??"Blog",image:a.image??"/favicon.svg",language:a.language==="en"?"en":"es",translation:a.translation??"",relatedService:a.relatedService??"/contacto/",relatedPosts:a.relatedPosts?a.relatedPosts.split(",").map(o=>o.trim()).filter(Boolean):[],readingMinutes:Dr(s),body:s}}).sort((e,n)=>e.date<n.date?1:e.date>n.date?-1:0);function Ur(){return t}function Br(e,n=12){return Math.max(1,Math.ceil(e.length/n))}function Tr(e,n,i=12){const a=(n-1)*i;return e.slice(a,a+i)}function Or(e){return t.find(n=>n.slug===e)}function kr(e){return t.filter(n=>n.category===e)}function Nr(e,n=3){const i=e.relatedPosts.map(o=>Or(o)).filter(o=>!!o),s=[...t.filter(o=>o.language===e.language),...t].filter(o=>o.slug!==e.slug&&!i.some(r=>r.slug===o.slug));return[...i,...s].slice(0,n)}function Fr(e,n="es"){if(!e)return"";const i=new Date(e);return Number.isNaN(i.getTime())?e:i.toLocaleDateString(n==="en"?"en-GB":"es-ES",{day:"numeric",month:"long",year:"numeric"})}export{Br as a,Or as b,Tr as c,Ur as d,Nr as e,Fr as f,kr as g};

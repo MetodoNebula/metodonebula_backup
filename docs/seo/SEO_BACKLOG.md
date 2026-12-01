@@ -1,6 +1,6 @@
 # Backlog SEO operativo
 
-Última actualización: 1 de diciembre de 2026.
+Última actualización: 2 de diciembre de 2026.
 
 ## Estado de continuidad
 
@@ -12,15 +12,40 @@
 
 ## Últimos bloques completados
 
+### P1-UNI-04 — Directorio y hubs por universidad
+
+Estado: **Validated local**.
+
+- Añadido `/clases-particulares/universidades/` como directorio para la cobertura universitaria de UA, UCA, UMU, UMA, UNIZAR, UPV y UV.
+- Cada universidad dispone de una página propia enlazada desde el directorio, la portada de Clases y el sitemap; su contenido se limita a asignaturas y titulaciones que ya figuran en el catálogo del Campus.
+- Los hubs no presentan las universidades como colaboradoras ni prometen cobertura universal: el alumno confirma universidad, grado y asignatura en `/campus/universidad/` antes de iniciar la preparación.
+- Las fichas académicas detalladas siguen reservadas a asignaturas con guía docente vigente contrastada; se mantiene el estándar P1-UNI-03 para futuras expansiones de contenido específico.
+
+### P1-UNI-03 — Clúster Universidad de Alicante
+
+Estado: **Validated local**.
+
+- Hub universitario específico y cuatro fichas contrastadas: tres de Ingeniería Aeroespacial y Matemáticas I de ADE.
+- Las nuevas fichas usan guías docentes UA 2026–27 y plan de estudios cuando procede; las fuentes permanecen internas y la página pública no muestra códigos.
+- El Campus, el hub UA y el hub de Ingeniería mantienen enlaces verificables hacia las fichas correspondientes.
+- El siguiente clúster no debe abrirse por volumen: se seleccionará entre UPV, Universitat de València, Murcia, Málaga, Zaragoza o Cádiz solo después de comprobar demanda y guía oficial vigente.
+
+### Presentación comercial y privacidad de la evidencia — Validated local
+
+- `/clases-particulares/` presenta seis rutas principales en dos bloques, sin convertir la portada en un listado de todas las fichas de asignatura.
+- Las fichas específicas permanecen indexables y accesibles desde sus hubs comerciales, el Campus y el enlazado contextual existente.
+- La evidencia universitaria conserva internamente fuentes HTTPS y el código de la asignatura, pero no los expone en la interfaz ni en el HTML de la ficha pública.
+- `npm run check` ha terminado en verde; queda pendiente la publicación autorizada antes de volver a comprobar el entorno de producción.
+
 ### P1-UNI-01 — Piloto universitario con evidencia diferencial
 
 Estado: **Validated** para un único piloto.
 
-- Publicada en el build la URL `/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/` para Fundamentos Matemáticos de la Ingeniería 1 (33803), 9 ECTS, primer curso y primer semestre del Grado en Ingeniería Aeroespacial de la Universidad de Alicante.
-- Temario, evaluación y contexto académico se contrastaron con la guía docente y el plan de estudios oficiales 2026–27; las fuentes, fecha de consulta y aclaración de no afiliación son visibles.
+- Publicada en el build la URL `/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/` para Fundamentos Matemáticos de la Ingeniería 1, 9 ECTS, primer curso y primer semestre del Grado en Ingeniería Aeroespacial de la Universidad de Alicante.
+- Temario, evaluación y contexto académico se contrastaron con la guía docente y el plan de estudios oficiales 2026–27; las fuentes y el código se conservan internamente y la aclaración de no afiliación es visible.
 - La página diferencia ocho temas, dos bloques de cálculo del 47,5 % y el bloque de prácticas con Python del 5 %, sin prometer calificaciones ni realizar entregas evaluables.
-- El Campus muestra un enlace específico cuando se selecciona exactamente la asignatura 33803 y el hub de Ingeniería refuerza el acceso al piloto.
-- El validador exige evidencia completa, dos fuentes oficiales HTTPS, aclaración de independencia y enlaces internos desde Campus e Ingeniería.
+- El Campus muestra un enlace específico cuando se selecciona la coincidencia académica exacta y el hub de Ingeniería refuerza el acceso al piloto.
+- El validador exige evidencia completa, dos fuentes oficiales HTTPS internas, aclaración de independencia y enlaces internos desde Campus e Ingeniería.
 - Revisión visual a 1.440 y 375 px sin desbordamientos ni errores de consola; auditoría automatizada adicional a 320 px.
 - `npm run check`, `npm run seo:a11y` y `npm run seo:browser` están en verde; el último rastreo reconstruyó 391 URLs indexables.
 - No se ha habilitado generación masiva: una nueva URL exige el mismo contraste manual y contenido diferencial.
@@ -106,7 +131,7 @@ Estado: **Validated**.
 
 Prioridad: **Alta**. Estado: **Blocked by deployment and Search Console**.
 
-La tarea pendiente de mayor prioridad es publicar el piloto con autorización, solicitar su indexación y observar consultas, impresiones, clics y conversión antes de replicar el patrón. No debe abrirse una segunda combinación universidad/asignatura solo para aumentar el número de URLs.
+La tarea pendiente de mayor prioridad es publicar los hubs universitarios con autorización, solicitar su indexación y observar consultas, impresiones, clics y conversión antes de abrir nuevas fichas específicas. No debe crearse una ficha por asignatura solo para aumentar el número de URLs.
 
 Mientras ese bloque externo siga cerrado, el siguiente trabajo funcional independiente es **P3-UNI-02**: añadir estados editoriales y guardas para que futuras fichas universitarias solo entren en sitemap y navegación cuando estén revisadas y publicadas.
 
@@ -114,7 +139,7 @@ Mientras ese bloque externo siga cerrado, el siguiente trabajo funcional indepen
 
 | ID          | Prioridad | Estado                   | Tarea                                                                                          | Dependencias                                      |
 | ----------- | --------- | ------------------------ | ---------------------------------------------------------------------------------------------- | ------------------------------------------------- |
-| P1-UNI-02   | Alta      | Blocked external         | Medir el piloto indexado y decidir con datos si procede una segunda ficha contrastada.         | Despliegue autorizado y acceso a Search Console.  |
+| P1-UNI-02   | Alta      | Blocked external         | Medir los hubs universitarios indexados y priorizar la siguiente ficha específica con datos.   | Despliegue autorizado y acceso a Search Console.  |
 | P2-GEO-01   | Media     | Blocked editorial        | Completar soporte internacional solo para páginas equivalentes con inglés académico natural.   | Verificación editorial humana.                    |
 | P2-LOCAL-01 | Baja      | Pending                  | Evaluar Alicante/Benidorm solo cuando exista información local específica del servicio.        | No crear páginas geográficas intercambiables.     |
 | P3-UNI-02   | Baja      | Pending, next executable | Estados `draft`, `pending_review`, `published`, `archived` para futuras fichas universitarias. | P1-UNI-01 ya aporta el modelo y las validaciones. |
@@ -126,4 +151,4 @@ Mientras ese bloque externo siga cerrado, el siguiente trabajo funcional indepen
 - Textos legales: identidad fiscal, responsable del tratamiento, proveedores y revisión jurídica.
 - Casos de éxito o testimonios: solo con autorización y datos verificables.
 
-P1-UNI-01 queda validado con un solo piloto. P1-UNI-02 es la prioridad externa; P3-UNI-02 es el siguiente punto de implementación local mientras no exista autorización de despliegue ni acceso a Search Console.
+P1-UNI-03 y P1-UNI-04 dejan la arquitectura universitaria conectada al catálogo. P1-UNI-02 es la prioridad externa; P3-UNI-02 es el siguiente punto de implementación local mientras no exista autorización de despliegue ni acceso a Search Console.

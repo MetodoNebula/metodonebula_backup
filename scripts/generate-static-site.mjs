@@ -1219,6 +1219,13 @@ function serviceOverviewPage() {
 
 function commercialHubPage(page, posts) {
   const entryForPath = (route) => {
+    if (route === "/campus/universidad/") {
+      return {
+        title: "Comprobar asignaturas disponibles en el Campus",
+        description:
+          "Selecciona universidad, grado y asignatura para confirmar la cobertura actual.",
+      };
+    }
     const service = findService(route);
     if (service) return { title: service.h1, description: service.description };
     const hub = findHub(route);
@@ -1237,7 +1244,7 @@ function commercialHubPage(page, posts) {
         .filter(([, entry]) => Boolean(entry))
         .map(
           ([route, entry]) =>
-            `<li><a href="${route}">${escapeHtml(entry.title)}</a><span class="mt-1 block text-xs text-muted-foreground">${escapeHtml(entry.description)}</span></li>`,
+            `<li><a href="${route}" class="flex min-h-14 items-center justify-between gap-4 rounded-2xl border border-white/8 px-5 py-4 font-semibold"><span>${escapeHtml(entry.title)}</span><span aria-hidden="true">→</span></a></li>`,
         )
         .join("");
       return `<section class="rounded-3xl border border-white/8 bg-white/[0.02] p-7"><h2>${escapeHtml(section.title)}</h2><p>${escapeHtml(section.description)}</p><ul class="mt-5 space-y-4">${links}</ul></section>`;
@@ -1271,7 +1278,7 @@ function commercialHubPage(page, posts) {
       h1: page.h1,
       intro: page.intro,
       breadcrumbs: [{ label: page.label, href: page.path }],
-      children: `<div class="grid gap-6 lg:grid-cols-3">${sections}</div><h2>Preguntas frecuentes</h2><div class="rounded-2xl border border-white/8">${faq}</div><p class="mt-8"><a href="${buildDiagnosisHref({ source: "hub", ref: pathReference(page.path), level: inferDiagnosisLevel(page.path, page.label, page.h1), subject: page.label })}">Solicitar diagnóstico inicial</a></p>`,
+      children: `<div class="grid gap-6 ${page.sections.length === 2 ? "lg:grid-cols-2" : "lg:grid-cols-3"}">${sections}</div><h2>Preguntas frecuentes</h2><div class="rounded-2xl border border-white/8">${faq}</div><p class="mt-8"><a href="${buildDiagnosisHref({ source: "hub", ref: pathReference(page.path), level: inferDiagnosisLevel(page.path, page.label, page.h1), subject: page.label })}">Solicitar diagnóstico inicial</a></p>`,
     }),
   };
 }
@@ -1281,7 +1288,6 @@ function academicEvidenceHtml(evidence) {
   const facts = [
     ["Universidad", evidence.university],
     ["Titulación", evidence.degree],
-    ["Código", evidence.subjectCode],
     ["Curso académico", evidence.academicYear],
     ["Créditos", evidence.credits],
     ["Ubicación en el plan", `${evidence.course} · ${evidence.semester}`],
@@ -1291,21 +1297,13 @@ function academicEvidenceHtml(evidence) {
         `<div class="rounded-2xl border border-white/8 bg-background/35 p-4"><dt class="text-muted-foreground">${escapeHtml(label)}</dt><dd class="mt-1 font-medium text-foreground">${escapeHtml(value)}</dd></div>`,
     )
     .join("");
-  const sources = evidence.sources
-    .map(
-      (source) =>
-        `<li><a class="text-link underline underline-offset-4" href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label)}</a></li>`,
-    )
-    .join("");
   return `
     <section data-academic-evidence="verified" class="rounded-3xl border border-spark/25 bg-spark/[0.05] p-6 md:p-7">
       <p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">Guía docente contrastada</p>
       <h2>Ficha académica oficial</h2>
       <dl class="mt-6 grid gap-4 text-sm sm:grid-cols-2">${facts}</dl>
       <div class="mt-6 border-t border-spark/20 pt-5 text-sm">
-        <p class="font-medium text-foreground">Fuentes oficiales consultadas el ${escapeHtml(evidence.verifiedOn)}</p>
-        <ul class="mt-3 space-y-2">${sources}</ul>
-        <p class="mt-4 leading-relaxed text-muted-foreground">${escapeHtml(evidence.disclaimer)}</p>
+        <p class="leading-relaxed text-muted-foreground">${escapeHtml(evidence.disclaimer)}</p>
       </div>
     </section>`;
 }
@@ -1745,12 +1743,12 @@ function universityCoveragePage() {
         </section>
         <section class="mt-16"><h2>Explora el apoyo por rama universitaria</h2><p>Cada hub reúne asignaturas, problemas habituales y recursos relacionados para valorar el encaje antes de solicitar un diagnóstico.</p><div class="mt-7 grid gap-5 md:grid-cols-3"><a class="rounded-3xl border border-white/10 bg-white/[0.02] p-6" href="/clases-particulares/ingenieria/"><h3>Ingeniería</h3><p>Cálculo, Álgebra, Física, EDO, métodos numéricos y programación científica.</p></a><a class="rounded-3xl border border-white/10 bg-white/[0.02] p-6" href="/clases-particulares/ciencias/"><h3>Ciencias</h3><p>Física, Matemáticas, Química y materias cuantitativas de Biología, Bioquímica y Biotecnología.</p></a><a class="rounded-3xl border border-white/10 bg-white/[0.02] p-6" href="/clases-particulares/economicas/"><h3>Económicas</h3><p>ADE, Economía, Finanzas, Estadística, Econometría, Contabilidad y Microeconomía.</p></a></div></section>
         <script>(() => {
-          const catalog = ${payload}; const universitySelect = document.getElementById("coverage-university"); const degreeSelect = document.getElementById("coverage-degree"); const queryInput = document.getElementById("coverage-query"); const results = document.getElementById("coverage-results"); const status = document.getElementById("coverage-status"); const announcement = document.getElementById("coverage-announcement"); const aerospaceMathUaPath = "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/";
+          const catalog = ${payload}; const universitySelect = document.getElementById("coverage-university"); const degreeSelect = document.getElementById("coverage-degree"); const queryInput = document.getElementById("coverage-query"); const results = document.getElementById("coverage-results"); const status = document.getElementById("coverage-status"); const announcement = document.getElementById("coverage-announcement"); const uaAerospaceDetails = { "33802": "/clases-particulares/fundamentos-fisicos-ingenieria-aeroespacial-ua/", "33803": "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/", "33804": "/clases-particulares/fundamentos-matematicos-2-ingenieria-aeroespacial-ua/" }; const uaAdeDetails = { "22000": "/clases-particulares/matematicas-1-ade-ua/" };
           const normalise = (value) => String(value).normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase(); const escapeHtml = (value) => String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\"/g, "&quot;"); const diagnosisUrl = (subject) => { const params = new URLSearchParams({ source: "campus", level: "universidad", subject: subject.asignatura, degree: subject.degree, university: subject.university }); return "/contacto/?" + params.toString(); };
           universitySelect.insertAdjacentHTML("beforeend", catalog.map((item) => '<option value="' + escapeHtml(item.universidad) + '">' + escapeHtml(item.universidad) + "</option>").join(""));
           const currentUniversity = () => catalog.find((item) => item.universidad === universitySelect.value); const currentDegree = () => { const university = currentUniversity(); return university && university.carreras.find((item) => item.nombre === degreeSelect.value); };
           const subjectPool = () => { const university = currentUniversity(); const degree = currentDegree(); if (university && degree) return degree.asignaturas.map((subject) => ({ ...subject, university: university.universidad, degree: degree.nombre })); return catalog.flatMap((item) => item.carreras.flatMap((degree) => degree.asignaturas.map((subject) => ({ ...subject, university: item.universidad, degree: degree.nombre })))); };
-          function showStatus(subject) { const detailPath = subject.codigo === "33803" && subject.university === "Universidad de Alicante" && subject.degree === "Grado en Ingeniería Aeroespacial" ? aerospaceMathUaPath : ""; announcement.textContent = 'Asignatura seleccionada: ' + subject.asignatura + ', ' + subject.degree + ', ' + subject.university + '.'; status.innerHTML = '<p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">Asignatura cubierta</p><h2 class="mt-4">' + escapeHtml(subject.asignatura) + '</h2><p class="mt-3 text-sm text-muted-foreground">Esta asignatura figura en el catálogo actual del Campus universitario.</p><dl class="mt-6 space-y-3 text-sm"><div><dt class="text-muted-foreground">Universidad</dt><dd class="mt-1 font-medium">' + escapeHtml(subject.university) + '</dd></div><div><dt class="text-muted-foreground">Grado</dt><dd class="mt-1 font-medium">' + escapeHtml(subject.degree) + '</dd></div>' + (subject.codigo ? '<div><dt class="text-muted-foreground">Código</dt><dd class="mt-1 font-medium">' + escapeHtml(subject.codigo) + '</dd></div>' : '') + (subject.ects ? '<div><dt class="text-muted-foreground">Créditos</dt><dd class="mt-1 font-medium">' + escapeHtml(subject.ects) + ' ECTS</dd></div>' : '') + '</dl>' + (detailPath ? '<p class="mt-6"><a class="inline-flex min-h-11 w-full items-center justify-center rounded-full border border-spark/35 px-5 py-3 text-center text-sm font-semibold" href="' + detailPath + '">Ver preparación específica de la 33803</a></p>' : '') + '<div class="mt-8 border-t border-spark/20 pt-6"><p class="text-sm text-muted-foreground">¿Necesitas confirmar el encaje o revisar el plan de estudio?</p><p class="mt-5"><a class="inline-flex rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground no-underline" href="' + escapeHtml(diagnosisUrl(subject)) + '">Solicitar revisión</a></p></div>'; }
+          function showStatus(subject) { const detailPath = subject.university === "Universidad de Alicante" ? (subject.degree === "Grado en Ingeniería Aeroespacial" ? uaAerospaceDetails[subject.codigo] : subject.degree === "Grado en Administración y Dirección de Empresas" ? uaAdeDetails[subject.codigo] : "") : ""; announcement.textContent = 'Asignatura seleccionada: ' + subject.asignatura + ', ' + subject.degree + ', ' + subject.university + '.'; status.innerHTML = '<p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">Asignatura cubierta</p><h2 class="mt-4">' + escapeHtml(subject.asignatura) + '</h2><p class="mt-3 text-sm text-muted-foreground">Esta asignatura figura en el catálogo actual del Campus universitario.</p><dl class="mt-6 space-y-3 text-sm"><div><dt class="text-muted-foreground">Universidad</dt><dd class="mt-1 font-medium">' + escapeHtml(subject.university) + '</dd></div><div><dt class="text-muted-foreground">Grado</dt><dd class="mt-1 font-medium">' + escapeHtml(subject.degree) + '</dd></div>' + (subject.ects ? '<div><dt class="text-muted-foreground">Créditos</dt><dd class="mt-1 font-medium">' + escapeHtml(subject.ects) + ' ECTS</dd></div>' : '') + '</dl>' + (detailPath ? '<p class="mt-6"><a class="inline-flex min-h-11 w-full items-center justify-center rounded-full border border-spark/35 px-5 py-3 text-center text-sm font-semibold" href="' + detailPath + '">Ver preparación específica</a></p>' : '') + '<div class="mt-8 border-t border-spark/20 pt-6"><p class="text-sm text-muted-foreground">¿Necesitas confirmar el encaje o revisar el plan de estudio?</p><p class="mt-5"><a class="inline-flex rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground no-underline" href="' + escapeHtml(diagnosisUrl(subject)) + '">Solicitar revisión</a></p></div>'; }
           function renderResults() { const term = normalise(queryInput.value).trim(); const degree = currentDegree(); if (term.length < 2) { queryInput.setAttribute("aria-expanded", "false"); announcement.textContent = 'Escribe al menos dos letras para buscar una asignatura.'; results.innerHTML = '<p class="text-sm text-muted-foreground">' + (degree ? 'Ahora escribe al menos dos letras de la asignatura.' : 'Escribe al menos dos letras de la asignatura para buscar.') + '</p>'; return; } const matches = subjectPool().filter((subject) => normalise(subject.asignatura).includes(term)).slice(0, 8); queryInput.setAttribute("aria-expanded", String(matches.length > 0)); announcement.textContent = matches.length ? matches.length + ' coincidencias disponibles.' : 'No hay coincidencias con los filtros actuales.'; if (!matches.length) { results.innerHTML = '<p class="text-sm text-muted-foreground">No hay coincidencias en el catálogo con esos filtros.</p>'; return; } results.innerHTML = '<div class="max-h-80 overflow-y-auto rounded-2xl border border-white/8"><ul class="divide-y divide-white/8" aria-label="Asignaturas encontradas">' + matches.map((subject, index) => '<li><button type="button" data-index="' + index + '" class="w-full px-4 py-4 text-left transition-colors hover:bg-spark/10 focus-visible:bg-spark/10 focus-visible:outline-offset-[-3px]"><span class="block font-medium text-foreground">' + escapeHtml(subject.asignatura) + '</span><span class="mt-1 block text-xs text-muted-foreground">' + escapeHtml(subject.degree) + ' · ' + escapeHtml(subject.university) + '</span></button></li>').join("") + '</ul></div>'; results.querySelectorAll("button[data-index]").forEach((button) => button.addEventListener("click", () => { const subject = matches[Number(button.dataset.index)]; queryInput.value = subject.asignatura; showStatus(subject); })); }
           universitySelect.addEventListener("change", () => { const university = currentUniversity(); degreeSelect.disabled = !university; degreeSelect.innerHTML = '<option value="">' + (university ? 'Selecciona un grado' : 'Elige antes universidad') + '</option>' + (university ? university.carreras.map((degree) => '<option value="' + escapeHtml(degree.nombre) + '">' + escapeHtml(degree.nombre) + '</option>').join("") : ""); renderResults(); }); degreeSelect.addEventListener("change", renderResults); queryInput.addEventListener("input", renderResults);
         })();</script>

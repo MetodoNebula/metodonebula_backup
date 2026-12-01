@@ -170,31 +170,22 @@
       "priority": "0.9",
       "sections": [
         {
-          "title": "Matemáticas y ciencias",
-          "description": "Razonamiento, práctica guiada y preparación de exámenes cuantitativos.",
+          "title": "Áreas de estudio",
+          "description": "Elige la rama para consultar asignaturas y recorridos específicos.",
           "paths": [
-            "/clases-particulares/matematicas-universidad/",
-            "/clases-particulares/calculo-universitario/",
-            "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/",
-            "/clases-particulares/algebra-lineal-universidad/",
-            "/clases-particulares/fisica-ingenieria/",
-            "/clases-particulares/quimica/"
+            "/clases-particulares/ingenieria/",
+            "/clases-particulares/ciencias/",
+            "/clases-particulares/economicas/"
           ]
         },
         {
-          "title": "Estadística, Economía y Programación",
-          "description": "Asignaturas aplicadas para Universidad, ADE, Psicología, FP y titulaciones técnicas.",
+          "title": "Nivel y objetivo",
+          "description": "Accede al recorrido que mejor encaja con tu programa o examen.",
           "paths": [
-            "/clases-particulares/estadistica-universidad/",
-            "/clases-particulares/estadistica-psicologia-ade/",
-            "/clases-particulares/economia-ade/",
-            "/clases-particulares/programacion-universidad/"
+            "/clases-particulares/gcse-ib/",
+            "/clases-particulares/universidades/",
+            "/preparacion-examenes/"
           ]
-        },
-        {
-          "title": "Preparación universitaria",
-          "description": "Organización de parciales, recuperaciones y finales con materiales de la asignatura.",
-          "paths": ["/clases-particulares/universidad/", "/preparacion-examenes/"]
         }
       ],
       "faq": [
@@ -205,6 +196,339 @@
         {
           "q": "¿Se trabaja con el temario de mi centro?",
           "a": "Sí. El diagnóstico parte de la guía, apuntes, exámenes y fechas que aporte el alumno."
+        }
+      ]
+    },
+    {
+      "path": "/clases-particulares/universidad-alicante/",
+      "kind": "commercial-hub",
+      "label": "Universidad de Alicante",
+      "title": "Clases particulares Universidad de Alicante (UA) | Método Nebula",
+      "description": "Clases online para asignaturas de la Universidad de Alicante: Ingeniería Aeroespacial, ADE y materias cuantitativas, con apoyo ajustado a la guía docente.",
+      "h1": "Clases particulares para estudiantes de la Universidad de Alicante",
+      "intro": "Apoyo individual para asignaturas cuantitativas de la UA. El recorrido parte de la guía vigente, los materiales del grupo y la próxima evaluación; no de un temario genérico.",
+      "priority": "0.8",
+      "sections": [
+        {
+          "title": "Ingeniería Aeroespacial",
+          "description": "Primer curso: cálculo, álgebra lineal, mecánica, termodinámica y electromagnetismo.",
+          "paths": [
+            "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/",
+            "/clases-particulares/fundamentos-fisicos-ingenieria-aeroespacial-ua/",
+            "/clases-particulares/fundamentos-matematicos-2-ingenieria-aeroespacial-ua/"
+          ]
+        },
+        {
+          "title": "ADE y Economía",
+          "description": "Matemáticas, estadística y herramientas cuantitativas aplicadas a problemas económicos.",
+          "paths": [
+            "/clases-particulares/matematicas-1-ade-ua/",
+            "/clases-particulares/economicas/"
+          ]
+        },
+        {
+          "title": "Más asignaturas de la UA",
+          "description": "Comprueba tu grado y asignatura antes de solicitar una preparación específica.",
+          "paths": [
+            "/clases-particulares/universidades/",
+            "/clases-particulares/universidad/",
+            "/clases-particulares/ingenieria/",
+            "/clases-particulares/ciencias/"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Preparáis asignaturas de cualquier grado de la UA?",
+          "a": "La cobertura se confirma antes de empezar. Se revisan la guía docente, el programa del grupo, la convocatoria y el tipo de problemas para comprobar el encaje real."
+        },
+        {
+          "q": "¿Seguís los criterios de la Universidad de Alicante?",
+          "a": "Se toman como referencia la guía docente vigente y los materiales que aporte el alumno. Método Nebula es un servicio educativo independiente, no afiliado ni respaldado por la UA."
+        },
+        {
+          "q": "¿Podéis ayudar con prácticas o entregas?",
+          "a": "Se enseñan herramientas, procedimientos y criterios de revisión para que el alumno realice y pueda defender su propio trabajo. No se realizan entregas evaluables en su nombre."
+        }
+      ]
+    },
+    {
+      "path": "/clases-particulares/universidades/",
+      "kind": "commercial-hub",
+      "label": "Universidades",
+      "title": "Clases particulares para universitarios por universidad | Método Nebula",
+      "description": "Consulta el apoyo universitario disponible para estudiantes de la UA, UCA, UMU, UMA, UNIZAR, UPV y UV en Matemáticas, Física, Estadística, Economía y programación.",
+      "h1": "Clases particulares para universitarios, por universidad",
+      "intro": "El Campus reúne cobertura de varias universidades. Cada hub orienta por áreas presentes en el catálogo; la asignatura, el grupo y la convocatoria se confirman antes de empezar.",
+      "priority": "0.8",
+      "sections": [
+        {
+          "title": "Alicante y Valencia",
+          "description": "Ingeniería, ciencias, datos y materias cuantitativas de tres universidades con recorridos distintos.",
+          "paths": [
+            "/clases-particulares/universidad-alicante/",
+            "/clases-particulares/universitat-politecnica-valencia/",
+            "/clases-particulares/universitat-valencia/"
+          ]
+        },
+        {
+          "title": "Andalucía y Murcia",
+          "description": "Cobertura para ADE, ciencias experimentales, ingeniería y análisis de datos.",
+          "paths": [
+            "/clases-particulares/universidad-cadiz/",
+            "/clases-particulares/universidad-murcia/",
+            "/clases-particulares/universidad-malaga/"
+          ]
+        },
+        {
+          "title": "Zaragoza",
+          "description": "Asignaturas cuantitativas de ciencias e ingenierías, desde cálculo hasta física aplicada.",
+          "paths": ["/clases-particulares/universidad-zaragoza/", "/campus/universidad/"]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿La cobertura depende de mi universidad?",
+          "a": "Sí. Selecciona universidad, grado y asignatura en el Campus. La confirmación final parte además de la guía vigente, los materiales del grupo y el tipo de evaluación."
+        },
+        {
+          "q": "¿Estas páginas representan a las universidades?",
+          "a": "No. Método Nebula es un servicio educativo independiente. Las páginas describen el encaje de las asignaturas presentes en el catálogo del Campus."
+        }
+      ]
+    },
+    {
+      "path": "/clases-particulares/universidad-cadiz/",
+      "kind": "commercial-hub",
+      "label": "Universidad de Cádiz",
+      "title": "Clases particulares Universidad de Cádiz (UCA) | Método Nebula",
+      "description": "Apoyo online para estudiantes de la Universidad de Cádiz en Econometría, Estadística, Matemáticas, Cálculo Numérico y materias cuantitativas de Ciencias y ADE.",
+      "h1": "Clases particulares para estudiantes de la Universidad de Cádiz",
+      "intro": "Recorridos de apoyo para materias cuantitativas de la UCA presentes en el Campus, con el trabajo ajustado a los ejercicios, prácticas y evaluación de cada grupo.",
+      "priority": "0.7",
+      "sections": [
+        {
+          "title": "Economía, ADE y análisis de datos",
+          "description": "El catálogo incluye Econometría, Estadística, Estadística Avanzada, Microeconomía y Macroeconomía.",
+          "paths": [
+            "/clases-particulares/economicas/",
+            "/clases-particulares/estadistica-universidad/"
+          ]
+        },
+        {
+          "title": "Ciencias y cálculo aplicado",
+          "description": "También aparecen Matemáticas I y II, ecuaciones diferenciales, cálculo numérico e informática en titulaciones científicas.",
+          "paths": [
+            "/clases-particulares/calculo-universitario/",
+            "/clases-particulares/ciencias/",
+            "/campus/universidad/"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Podéis preparar Econometría de la UCA?",
+          "a": "Se confirma con la asignatura seleccionada, el programa del grupo y la convocatoria. El Campus incluye Econometría y otras materias cuantitativas de ADE."
+        },
+        {
+          "q": "¿Cómo se comprueba una materia concreta?",
+          "a": "En el Campus selecciona Universidad de Cádiz, el grado y el nombre de la asignatura. Así se evita asumir equivalencias por el título."
+        }
+      ]
+    },
+    {
+      "path": "/clases-particulares/universidad-murcia/",
+      "kind": "commercial-hub",
+      "label": "Universidad de Murcia",
+      "title": "Clases particulares Universidad de Murcia (UMU) | Método Nebula",
+      "description": "Clases online para estudiantes de la Universidad de Murcia en Bioestadística, Bioinformática, Cálculo, Electromagnetismo, Física y Matemáticas.",
+      "h1": "Clases particulares para estudiantes de la Universidad de Murcia",
+      "intro": "Apoyo orientado a las materias cuantitativas y experimentales presentes en el catálogo de la UMU: ciencias de la vida, Física, cálculo y análisis de datos.",
+      "priority": "0.7",
+      "sections": [
+        {
+          "title": "Ciencias de la vida y datos",
+          "description": "Biología, Bioquímica, Biotecnología, Farmacia y Salud comparten materias como Bioestadística, Bioinformática, Física y Matemáticas.",
+          "paths": [
+            "/clases-particulares/ciencias/",
+            "/clases-particulares/estadistica-universidad/"
+          ]
+        },
+        {
+          "title": "Física y matemáticas",
+          "description": "En el catálogo figuran Cálculo, Electromagnetismo I, Física General y herramientas matemáticas de distintos grados.",
+          "paths": [
+            "/clases-particulares/calculo-universitario/",
+            "/clases-particulares/fisica-ingenieria/",
+            "/campus/universidad/"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Trabajáis Bioestadística de la UMU?",
+          "a": "El catálogo incluye Bioestadística y variantes específicas de Biotecnología. Se revisan programa, software y tipo de práctica antes de diseñar el plan."
+        },
+        {
+          "q": "¿Preparáis Electromagnetismo?",
+          "a": "El encaje se confirma con la asignatura y su convocatoria. El trabajo puede combinar planteamiento físico, desarrollo matemático y corrección de problemas."
+        }
+      ]
+    },
+    {
+      "path": "/clases-particulares/universidad-malaga/",
+      "kind": "commercial-hub",
+      "label": "Universidad de Málaga",
+      "title": "Clases particulares Universidad de Málaga (UMA) | Método Nebula",
+      "description": "Apoyo online para estudiantes de la Universidad de Málaga en Cálculo, Matemáticas, Física, Estadística, Biofísica y materias de Ingeniería e Informática.",
+      "h1": "Clases particulares para estudiantes de la Universidad de Málaga",
+      "intro": "Preparación individual para las materias de la UMA que figuran en el Campus, desde Matemáticas y Física de primer curso hasta cálculo para computación y métodos estadísticos.",
+      "priority": "0.7",
+      "sections": [
+        {
+          "title": "Ingeniería e Informática",
+          "description": "El catálogo reúne Cálculo, Álgebra, Matemática Discreta, métodos estadísticos y física de las ingenierías.",
+          "paths": [
+            "/clases-particulares/ingenieria/",
+            "/clases-particulares/algebra-lineal-universidad/",
+            "/clases-particulares/programacion-universidad/"
+          ]
+        },
+        {
+          "title": "Ciencias y ciencias de la salud",
+          "description": "Incluye Física, Matemáticas, Estadística, Biofísica y Bioestadística en Biología, Bioquímica, Ambientales y Salud.",
+          "paths": [
+            "/clases-particulares/ciencias/",
+            "/clases-particulares/estadistica-universidad/",
+            "/campus/universidad/"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Preparáis Cálculo para la Computación de la UMA?",
+          "a": "El Campus lo incluye en Ingeniería Informática. La preparación se concreta tras revisar temario, lenguaje de trabajo y formato de evaluación."
+        },
+        {
+          "q": "¿Se puede combinar teoría y problemas?",
+          "a": "Sí. El plan se ajusta al punto de partida: definición y método, resolución razonada y práctica de examen cuando corresponde."
+        }
+      ]
+    },
+    {
+      "path": "/clases-particulares/universidad-zaragoza/",
+      "kind": "commercial-hub",
+      "label": "Universidad de Zaragoza",
+      "title": "Clases particulares Universidad de Zaragoza (UNIZAR) | Método Nebula",
+      "description": "Clases online para estudiantes de la Universidad de Zaragoza en Análisis Matemático, Cálculo, Ecuaciones Diferenciales, Álgebra, Física y Estadística.",
+      "h1": "Clases particulares para estudiantes de la Universidad de Zaragoza",
+      "intro": "Apoyo para los recorridos cuantitativos presentes en el catálogo de UNIZAR, especialmente en Física, Biotecnología e ingenierías biomédica, civil, electrónica, informática y mecánica.",
+      "priority": "0.7",
+      "sections": [
+        {
+          "title": "Análisis, cálculo y álgebra",
+          "description": "El catálogo incluye Análisis Matemático, Cálculo Diferencial, Cálculo, Álgebra y Ecuaciones Diferenciales.",
+          "paths": [
+            "/clases-particulares/calculo-universitario/",
+            "/clases-particulares/algebra-lineal-universidad/"
+          ]
+        },
+        {
+          "title": "Física e ingeniería",
+          "description": "Fundamentos de Física, Física I y II, Electrotecnia y Estadística aparecen en varias titulaciones técnicas.",
+          "paths": [
+            "/clases-particulares/fisica-ingenieria/",
+            "/clases-particulares/ingenieria/",
+            "/campus/universidad/"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Preparáis Cálculo o Ecuaciones Diferenciales de UNIZAR?",
+          "a": "Estas materias aparecen en el catálogo de varias ingenierías. La asignatura concreta se confirma con grado, grupo y convocatoria."
+        },
+        {
+          "q": "¿Es apoyo solo para ingenierías?",
+          "a": "No. También se revisan materias de Física, Biotecnología y otras ciencias incluidas en el Campus."
+        }
+      ]
+    },
+    {
+      "path": "/clases-particulares/universitat-politecnica-valencia/",
+      "kind": "commercial-hub",
+      "label": "Universitat Politècnica de València",
+      "title": "Clases particulares Universitat Politècnica de València (UPV) | Método Nebula",
+      "description": "Apoyo online para estudiantes de la UPV en Matemáticas, Física, Ciencia de Datos, Ingeniería, Informática y asignaturas técnicas disponibles en el Campus.",
+      "h1": "Clases particulares para estudiantes de la Universitat Politècnica de València",
+      "intro": "Un punto de entrada para estudiantes de la UPV que necesitan confirmar una asignatura técnica y organizar una preparación ligada al material de su grupo y a su evaluación.",
+      "priority": "0.75",
+      "sections": [
+        {
+          "title": "Ingeniería y tecnología",
+          "description": "El catálogo incorpora titulaciones de Ingeniería Aeroespacial, Biomédica, Informática Industrial y Robótica, Arquitectura Técnica e Informática.",
+          "paths": [
+            "/clases-particulares/ingenieria/",
+            "/clases-particulares/programacion-universidad/"
+          ]
+        },
+        {
+          "title": "Matemáticas, física y datos",
+          "description": "Se puede comprobar la cobertura de Mathematics I y II, Discrete Mathematics, Physics, aprendizaje automático y materias de Ciencia de Datos.",
+          "paths": [
+            "/clases-particulares/calculo-universitario/",
+            "/clases-particulares/algebra-lineal-universidad/",
+            "/campus/universidad/"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Podéis ayudar con una asignatura de la UPV aunque esté en inglés?",
+          "a": "Se revisan la materia, documentación y objetivos académicos antes de confirmar el encaje. El Campus es el punto de partida para localizarla."
+        },
+        {
+          "q": "¿La página cubre todas las titulaciones de la UPV?",
+          "a": "No presupone cobertura universal. El catálogo contiene titulaciones técnicas y la disponibilidad se confirma por asignatura, no solo por universidad."
+        }
+      ]
+    },
+    {
+      "path": "/clases-particulares/universitat-valencia/",
+      "kind": "commercial-hub",
+      "label": "Universitat de València",
+      "title": "Clases particulares Universitat de València (UV) | Método Nebula",
+      "description": "Clases online para estudiantes de la Universitat de València en Econometría, Estadística, Matemática Financiera, Análisis, Álgebra, Optimización y ciencias.",
+      "h1": "Clases particulares para estudiantes de la Universitat de València",
+      "intro": "Apoyo para materias cuantitativas de la UV presentes en el Campus: Economía y ADE, Ciencia de Datos, ciencias experimentales y asignaturas de salud.",
+      "priority": "0.75",
+      "sections": [
+        {
+          "title": "Economía, ADE y Finanzas",
+          "description": "El catálogo recoge Econometria, Estadística, Macroeconomia, Matemàtica Financera y Matemàtiques I y II.",
+          "paths": [
+            "/clases-particulares/economicas/",
+            "/clases-particulares/estadistica-universidad/"
+          ]
+        },
+        {
+          "title": "Datos, ciencias y salud",
+          "description": "En Ciencia de Datos figuran Anàlisi Matemàtica, Matemàtica Discreta, Optimització, Probabilitat i Simulació y Àlgebra; el catálogo también incluye Física y Bioestadística.",
+          "paths": [
+            "/clases-particulares/ciencias/",
+            "/clases-particulares/algebra-lineal-universidad/",
+            "/campus/universidad/"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Preparáis Econometria o Matemàtica Financera de la UV?",
+          "a": "Ambas materias figuran en el catálogo de la Universitat de València. El trabajo se organiza al confirmar asignatura, materiales y evaluación."
+        },
+        {
+          "q": "¿Podéis trabajar con el nombre oficial de la asignatura en valencià?",
+          "a": "Sí. Selecciona la universidad y el grado en el Campus para comprobar la coincidencia exacta del catálogo."
         }
       ]
     },
@@ -1139,6 +1463,8 @@
       ],
       "relatedServices": [
         "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/",
+        "/clases-particulares/fundamentos-fisicos-ingenieria-aeroespacial-ua/",
+        "/clases-particulares/fundamentos-matematicos-2-ingenieria-aeroespacial-ua/",
         "/clases-particulares/calculo-universitario/",
         "/clases-particulares/algebra-lineal-universidad/",
         "/clases-particulares/fisica-ingenieria/"
@@ -1147,15 +1473,15 @@
     },
     {
       "path": "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/",
-      "parentPath": "/clases-particulares/ingenieria/",
-      "parentLabel": "Clases de Ingeniería",
+      "parentPath": "/clases-particulares/universidad-alicante/",
+      "parentLabel": "Universidad de Alicante",
       "title": "Clases de Fundamentos Matemáticos Aeroespacial UA | Nebula",
       "description": "Clases para Fundamentos Matemáticos de Ingeniería Aeroespacial en la UA: cálculo, EDO, varias variables, integrales múltiples y Python.",
       "h1": "Clases de Fundamentos Matemáticos para Ingeniería Aeroespacial en la UA",
       "heroLabel": "Ingeniería Aeroespacial · UA",
-      "quickAnswer": "Apoyo específico para Fundamentos Matemáticos de la Ingeniería 1 (33803), asignatura básica de 9 ECTS del primer semestre de Ingeniería Aeroespacial en la Universidad de Alicante. El plan de trabajo sigue sus ocho temas y sus tres bloques de evaluación del curso 2026–27.",
+      "quickAnswer": "Apoyo específico para Fundamentos Matemáticos de la Ingeniería 1, asignatura básica de 9 ECTS del primer semestre de Ingeniería Aeroespacial en la Universidad de Alicante. El plan de trabajo sigue sus ocho temas y sus tres bloques de evaluación del curso 2026–27.",
       "audience": "Para estudiantes de primer curso de Ingeniería Aeroespacial de la Universidad de Alicante que necesitan ordenar el salto desde el cálculo de Bachillerato hasta ecuaciones diferenciales, cálculo multivariable, integración múltiple y operadores diferenciales.",
-      "problemsHeading": "Dónde suele atascarse la asignatura 33803",
+      "problemsHeading": "Dónde suele atascarse la asignatura",
       "problems": [
         "Resolver límites o derivadas de forma mecánica y no saber justificar continuidad, extremos o una aproximación de Taylor.",
         "Llegar a integración sin dominar el álgebra previa, la elección del método o la interpretación de áreas y volúmenes.",
@@ -1200,18 +1526,18 @@
         "Registro del error y siguiente práctica priorizada."
       ],
       "profile": "El acompañamiento combina formación matemática, experiencia docente universitaria y herramientas de programación para conectar demostración, cálculo e interpretación sin convertir Python en una caja negra.",
-      "differentiator": "Esta página no describe unas clases genéricas de Cálculo I. El recorrido distingue los dos controles de la asignatura 33803, sus ocho temas y la práctica computacional que figura en la evaluación oficial 2026–27.",
+      "differentiator": "Esta página no describe unas clases genéricas de Cálculo I. El recorrido distingue los dos controles de la asignatura, sus ocho temas y la práctica computacional que figura en la evaluación oficial 2026–27.",
       "studentInput": "Guía y materiales del grupo, temas ya impartidos, fecha de control, ejercicios intentados, restricciones de la prueba y cualquier indicación sobre las prácticas de Python.",
       "reasonableOutcomes": "Un planteamiento más seguro, mejor conexión entre una y varias variables y menos errores al elegir límites, métodos y condiciones. No se garantiza una calificación: el resultado depende del punto de partida, el tiempo y la práctica realizada.",
       "nextStep": "Indica si estás preparando el control de una variable, el de varias variables, las prácticas de Python o una convocatoria final. Con un ejercicio reciente se puede localizar el primer bloqueo y proponer un plan realista.",
-      "diagnosisHeading": "Revisar tu situación en la 33803",
+      "diagnosisHeading": "Revisar tu situación en la asignatura",
       "ctaLabel": "Solicitar diagnóstico",
       "ctaPath": "/contacto/",
       "secondaryCtaLabel": "Consultar el Campus universitario",
       "secondaryCtaPath": "/campus/universidad/",
       "faq": [
         {
-          "q": "¿Estas clases siguen la guía de la asignatura 33803?",
+          "q": "¿Estas clases siguen la guía oficial de la asignatura?",
           "a": "Sí. La página se ha contrastado con la guía docente oficial 2026–27 y el plan de estudios de Ingeniería Aeroespacial de la Universidad de Alicante. En clase se confirma además el material del grupo del alumno."
         },
         {
@@ -1251,7 +1577,7 @@
         "disclaimer": "Método Nebula es un servicio educativo independiente. No está afiliado, patrocinado ni respaldado por la Universidad de Alicante; la guía oficial prevalece ante cualquier cambio.",
         "sources": [
           {
-            "label": "Guía docente oficial 2026–27 · asignatura 33803",
+            "label": "Guía docente oficial 2026–27",
             "url": "https://cvnet.cpd.ua.es/Guia-Docente/GuiaDocente/Index?scaca=2026-27&wcodasi=33803&wcodest=C214&wlengua=es"
           },
           {
@@ -1261,6 +1587,289 @@
         ]
       },
       "priority": "0.8"
+    },
+    {
+      "path": "/clases-particulares/fundamentos-fisicos-ingenieria-aeroespacial-ua/",
+      "parentPath": "/clases-particulares/universidad-alicante/",
+      "parentLabel": "Universidad de Alicante",
+      "title": "Clases de Fundamentos Físicos Aeroespacial UA | Método Nebula",
+      "description": "Clases de Fundamentos Físicos de Ingeniería Aeroespacial 1 en la UA: mecánica, termodinámica, electrostática, magnetismo y laboratorio.",
+      "h1": "Clases de Fundamentos Físicos para Ingeniería Aeroespacial en la UA",
+      "heroLabel": "Ingeniería Aeroespacial · UA",
+      "quickAnswer": "Apoyo específico para Fundamentos Físicos de la Ingeniería Aeroespacial 1, materia básica de 9 ECTS del primer semestre. El trabajo conecta mecánica, termodinámica y electromagnetismo con los problemas y prácticas de laboratorio del curso 2026–27.",
+      "audience": "Para estudiantes de primer curso de Ingeniería Aeroespacial de la Universidad de Alicante que necesitan pasar de aplicar fórmulas aisladas a modelar con unidades, diagramas, hipótesis y comprobaciones físicas.",
+      "problemsHeading": "Bloqueos típicos en Física de primero",
+      "problems": [
+        "Empezar un problema de dinámica sin fijar sistema, ejes, fuerzas y signos antes de escribir ecuaciones.",
+        "Confundir trabajo, energía, potencia, calor y variación de energía interna al cambiar de contexto.",
+        "Usar ecuaciones de gas ideal sin revisar el proceso, las unidades o qué magnitud permanece constante.",
+        "Mezclar campo, potencial, fuerza y energía eléctrica en electrostática.",
+        "Aplicar reglas de mano o fórmulas de inducción sin justificar dirección, flujo ni orientación.",
+        "Tratar una práctica como una tabla de datos, sin incertidumbre, modelo ni lectura física del resultado."
+      ],
+      "topicsHeading": "Qué se trabaja según la guía 2026–27",
+      "topics": [
+        "Cinemática y dinámica de la partícula y de sistemas de partículas",
+        "Trabajo, energía, momento lineal y selección coherente de leyes de conservación",
+        "Magnitudes termodinámicas, primer y segundo principio y aplicaciones del gas ideal",
+        "Electrostática: carga, campo, potencial y energía",
+        "Corriente, distribuciones de corriente y magnetismo",
+        "Flujo magnético e inducción electromagnética",
+        "Medida experimental, propagación razonada de resultados e informe de laboratorio"
+      ],
+      "resourcesHeading": "Material útil para el diagnóstico",
+      "resources": [
+        "Guía docente y calendario del grupo",
+        "Boletines de problemas y controles ya realizados",
+        "Guiones, datos o borradores de prácticas de laboratorio",
+        "Una selección de ejercicios en los que se haya perdido el planteamiento",
+        "Criterios indicados por el profesorado para la convocatoria"
+      ],
+      "methodHeading": "Cómo se prepara una materia de Física aplicada",
+      "method": [
+        "Separar el planteamiento físico de la sustitución numérica: sistema, hipótesis, diagrama, ecuaciones y unidades.",
+        "Construir problemas de mecánica y termodinámica con una comprobación de orden de magnitud al final.",
+        "Relacionar campo, potencial, fuerza, energía y flujo mediante mapas conceptuales antes de resolver electromagnetismo.",
+        "Trabajar las prácticas con lectura de datos, incertidumbre y argumento técnico, no como una entrega delegada.",
+        "Ensayar problemas completos con el tiempo y la notación de la asignatura."
+      ],
+      "profile": "El acompañamiento une razonamiento matemático, modelización física y comunicación técnica para que cada resultado pueda explicarse y comprobarse.",
+      "differentiator": "No es un repaso genérico de Física: el recorrido se centra en el primer cuatrimestre de Aeroespacial UA, sus 9 ECTS y la transición entre teoría, problemas y laboratorio.",
+      "studentInput": "Guía vigente, tema actual, ejercicios corregidos, guiones de prácticas, fecha de evaluación y dudas concretas sobre el planteamiento.",
+      "reasonableOutcomes": "Más seguridad al elegir el modelo físico, menos errores de signo y unidades y una preparación más coherente entre problemas y prácticas. La calificación depende del punto de partida, el tiempo y la práctica del alumno.",
+      "nextStep": "Indica si el bloqueo principal está en mecánica, termodinámica, electromagnetismo o laboratorio y aporta un problema reciente para localizar el primer paso que falla.",
+      "diagnosisHeading": "Preparar Fundamentos Físicos de Aeroespacial",
+      "ctaLabel": "Solicitar diagnóstico",
+      "ctaPath": "/contacto/",
+      "secondaryCtaLabel": "Ver asignaturas de la UA",
+      "secondaryCtaPath": "/clases-particulares/universidad-alicante/",
+      "faq": [
+        {
+          "q": "¿Se preparan también las prácticas de laboratorio?",
+          "a": "Se explica cómo interpretar datos, relacionarlos con el modelo y redactar el propio informe. No se realizan prácticas ni entregas evaluables en nombre del alumno."
+        },
+        {
+          "q": "¿Qué parte de la asignatura se puede priorizar?",
+          "a": "El plan se ajusta al bloque activo: mecánica, termodinámica o electromagnetismo. Se confirma con la guía y las indicaciones del grupo."
+        },
+        {
+          "q": "¿Método Nebula está vinculado a la UA?",
+          "a": "No. Es un servicio educativo independiente y no está afiliado, patrocinado ni respaldado por la Universidad de Alicante."
+        }
+      ],
+      "relatedPosts": [
+        "momento-inercia-eje-paralelo-ingenieria",
+        "termodinamica-primer-principio-ciclos-ejercicios-resueltos",
+        "electromagnetismo-universidad-campo-potencial-circuitos",
+        "circuitos-rlc-fasores-resonancia-ingenieria"
+      ],
+      "relatedServices": [
+        "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/",
+        "/clases-particulares/fisica-ingenieria/"
+      ],
+      "academicEvidence": {
+        "academicYear": "2026–27",
+        "university": "Universidad de Alicante",
+        "degree": "Grado en Ingeniería Aeroespacial",
+        "subjectCode": "33802",
+        "credits": "9 ECTS",
+        "course": "1.º",
+        "semester": "primer semestre",
+        "verifiedOn": "1 de diciembre de 2026",
+        "disclaimer": "Método Nebula es un servicio educativo independiente. No está afiliado, patrocinado ni respaldado por la Universidad de Alicante; la guía oficial prevalece ante cualquier cambio.",
+        "sources": [
+          {
+            "label": "Guía docente oficial 2026–27",
+            "url": "https://cvnet.cpd.ua.es/Guia-Docente/GuiaDocente/Index?scaca=2026-27&wCodEst=C214&wcodasi=33802&wlengua=es"
+          },
+          {
+            "label": "Plan de estudios oficial 2026–27 · Ingeniería Aeroespacial",
+            "url": "https://cvnet.cpd.ua.es/webcvnet/PlanEstudio/planestudioPDF.aspx?caca=2026-27&lengua=C&plan=C214"
+          }
+        ]
+      },
+      "priority": "0.75"
+    },
+    {
+      "path": "/clases-particulares/fundamentos-matematicos-2-ingenieria-aeroespacial-ua/",
+      "parentPath": "/clases-particulares/universidad-alicante/",
+      "parentLabel": "Universidad de Alicante",
+      "title": "Clases de Fundamentos Matemáticos 2 Aeroespacial UA | Método Nebula",
+      "description": "Clases de Fundamentos Matemáticos de la Ingeniería 2 en Aeroespacial UA: matrices, sistemas, espacios vectoriales, diagonalización y geometría.",
+      "h1": "Clases de Fundamentos Matemáticos 2 para Ingeniería Aeroespacial UA",
+      "heroLabel": "Ingeniería Aeroespacial · UA",
+      "quickAnswer": "Preparación específica de Fundamentos Matemáticos de la Ingeniería 2: Álgebra Lineal y geometría para primer curso de Ingeniería Aeroespacial en la UA, con 6 ECTS y guía 2026–27 contrastada.",
+      "audience": "Para quien domina operaciones sueltas con matrices pero se bloquea al decidir si debe usar rango, determinante, base, aplicación lineal, autovalores o una transformación geométrica.",
+      "problemsHeading": "Dificultades que conviene resolver antes del examen",
+      "problems": [
+        "Hacer Gauss mecánicamente sin interpretar rango, compatibilidad o número de soluciones.",
+        "Confundir coordenadas, base, dimensión, independencia lineal e imagen de una aplicación.",
+        "Calcular autovalores sin comprobar si la diagonalización es posible o útil.",
+        "Perder la estructura geométrica al trabajar con productos escalares, ortogonalidad o isometrías.",
+        "Mezclar ecuaciones de rectas, planos, cónicas y cuádricas sin elegir una representación conveniente."
+      ],
+      "topicsHeading": "Álgebra y geometría del programa",
+      "topics": [
+        "Matrices, determinantes y sistemas de ecuaciones lineales",
+        "Espacios vectoriales y euclídeos, bases, coordenadas y aplicaciones lineales",
+        "Autovalores, autovectores, diagonalización e interpretación de endomorfismos",
+        "Ortogonalidad, isometrías lineales y diagonalización ortogonal",
+        "Espacios afines, movimientos rígidos, cónicas y cuádricas"
+      ],
+      "methodHeading": "Un recorrido que evita estudiar por recetas",
+      "method": [
+        "Relacionar cada técnica de cálculo matricial con una pregunta: existencia, unicidad, cambio de base o transformación.",
+        "Usar ejemplos pequeños para fijar concepto y pasar después a ejercicios representativos de la asignatura.",
+        "Comprobar autovalores, dimensiones y ortogonalidad antes de dar por terminado un resultado.",
+        "Alternar resolución algebraica y lectura geométrica para que la notación no esconda el objeto matemático.",
+        "Practicar desarrollos completos con la presentación exigible en un examen universitario."
+      ],
+      "profile": "La preparación se centra en decidir el método y justificarlo, no solo en obtener una matriz final.",
+      "differentiator": "La guía oficial sitúa la asignatura como herramienta para gran parte de la titulación; por eso el trabajo une Álgebra Lineal, geometría y comunicación de resultados.",
+      "studentInput": "Apuntes, boletines, controles previos, lista de teoremas o métodos permitidos y fecha de la evaluación.",
+      "reasonableOutcomes": "Mejor lectura de enunciados, menos errores al organizar el cálculo y mayor control sobre matrices, espacios vectoriales y diagonalización. No se garantizan calificaciones.",
+      "nextStep": "Indica si la prioridad es sistemas, espacios vectoriales, diagonalización o geometría y comparte un ejercicio que no hayas podido cerrar.",
+      "diagnosisHeading": "Ordenar Álgebra Lineal y geometría",
+      "ctaLabel": "Solicitar diagnóstico",
+      "ctaPath": "/contacto/",
+      "secondaryCtaLabel": "Ver asignaturas de la UA",
+      "secondaryCtaPath": "/clases-particulares/universidad-alicante/",
+      "faq": [
+        {
+          "q": "¿Se trabaja diagonalización ortogonal?",
+          "a": "Sí, cuando forma parte del bloque del alumno. Se construye desde producto escalar, bases ortogonales y propiedades de la matriz, no como una regla aislada."
+        },
+        {
+          "q": "¿Se usan herramientas de cálculo?",
+          "a": "Pueden emplearse para comprobar resultados, pero el foco está en el razonamiento y desarrollo que el alumno debe poder defender."
+        },
+        {
+          "q": "¿Es una página oficial de la UA?",
+          "a": "No. Método Nebula es independiente; la guía oficial vigente prevalece siempre."
+        }
+      ],
+      "relatedPosts": [
+        "algebra-lineal-universidad-que-estudiar-primero-errores",
+        "diagonalizacion-matrices-autovalores-autovectores-ejercicios",
+        "algebra-lineal-nucleo-imagen-rango-ejercicios",
+        "minimos-cuadrados-proyeccion-ortogonal-algebra-lineal"
+      ],
+      "relatedServices": [
+        "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/",
+        "/clases-particulares/algebra-lineal-universidad/"
+      ],
+      "academicEvidence": {
+        "academicYear": "2026–27",
+        "university": "Universidad de Alicante",
+        "degree": "Grado en Ingeniería Aeroespacial",
+        "subjectCode": "33804",
+        "credits": "6 ECTS",
+        "course": "1.º",
+        "semester": "segundo semestre",
+        "verifiedOn": "1 de diciembre de 2026",
+        "disclaimer": "Método Nebula es un servicio educativo independiente. No está afiliado, patrocinado ni respaldado por la Universidad de Alicante; la guía oficial prevalece ante cualquier cambio.",
+        "sources": [
+          {
+            "label": "Guía docente oficial 2026–27",
+            "url": "https://cvnet.cpd.ua.es/Guia-Docente/GuiaDocente/Index?scaca=2026-27&wCodEst=C214&wcodasi=33804&wlengua=es"
+          },
+          {
+            "label": "Plan de estudios oficial 2026–27 · Ingeniería Aeroespacial",
+            "url": "https://cvnet.cpd.ua.es/webcvnet/PlanEstudio/planestudioPDF.aspx?caca=2026-27&lengua=C&plan=C214"
+          }
+        ]
+      },
+      "priority": "0.75"
+    },
+    {
+      "path": "/clases-particulares/matematicas-1-ade-ua/",
+      "parentPath": "/clases-particulares/universidad-alicante/",
+      "parentLabel": "Universidad de Alicante",
+      "title": "Clases de Matemáticas I ADE UA | Método Nebula",
+      "description": "Clases de Matemáticas I para ADE en la Universidad de Alicante: álgebra lineal, funciones, derivadas, integrales, sucesiones y series aplicadas.",
+      "h1": "Clases de Matemáticas I para ADE en la Universidad de Alicante",
+      "heroLabel": "ADE · Universidad de Alicante",
+      "quickAnswer": "Apoyo específico para Matemáticas I de ADE UA: asignatura básica de 6 ECTS de primer curso que combina Álgebra Lineal y Cálculo de una variable con interpretación económica y empresarial.",
+      "audience": "Para estudiantes de ADE, TADE y DADE que necesitan recuperar base de Bachillerato y aprender a traducir un modelo económico a funciones, matrices, derivadas o integrales con sentido.",
+      "problemsHeading": "Por qué Matemáticas I se atasca en ADE",
+      "problems": [
+        "Resolver una matriz o un sistema sin saber qué representa el resultado en un problema de empresa.",
+        "Calcular límites y derivadas sin leer crecimiento, extremos, elasticidad o coste marginal.",
+        "Confundir derivada media y marginal, o usar una integral sin identificar qué magnitud se acumula.",
+        "Estudiar sucesiones y series como un apéndice aislado sin dominar la notación y la convergencia.",
+        "Acumular errores de álgebra que impiden llegar al análisis económico del resultado."
+      ],
+      "topicsHeading": "El recorrido de Matemáticas I en ADE UA",
+      "topics": [
+        "Álgebra lineal: matrices, sistemas y lectura de modelos lineales",
+        "Funciones de una variable: dominio, límites, continuidad y representación",
+        "Derivadas, optimización e interpretación de variaciones marginales",
+        "Integración y acumulación en problemas económicos y empresariales",
+        "Sucesiones y series: notación, comportamiento y criterios básicos"
+      ],
+      "methodHeading": "Preparar la asignatura con interpretación",
+      "method": [
+        "Revisar el prerequisito algebraico que bloquea cada problema antes de añadir más fórmulas.",
+        "Separar cálculo, lectura de gráfica e interpretación económica en cada ejercicio.",
+        "Construir plantillas de examen que indiquen qué se pide, qué hipótesis se usan y cómo se comunica el resultado.",
+        "Practicar optimización con dominio, puntos críticos, comparación y conclusión escrita.",
+        "Usar herramientas informáticas solo como contraste de un procedimiento que el alumno puede explicar."
+      ],
+      "profile": "La preparación combina cálculo riguroso y lenguaje económico para que las técnicas no aparezcan desconectadas de su aplicación.",
+      "differentiator": "La guía 2026–27 sitúa Matemáticas I al inicio de ADE y vincula Álgebra Lineal y Cálculo con problemas económicos y empresariales; el plan conserva esa unión.",
+      "studentInput": "Guía de la asignatura, material del grupo, ejercicios o controles corregidos, fecha de examen y temas pendientes.",
+      "reasonableOutcomes": "Más control al plantear y comunicar problemas cuantitativos de ADE, y menos errores al elegir técnicas de álgebra o cálculo. El resultado depende de la base y práctica del alumno.",
+      "nextStep": "Indica si el bloqueo está en matrices, derivadas, optimización, integrales o series y comparte un problema representativo.",
+      "diagnosisHeading": "Preparar Matemáticas I de ADE",
+      "ctaLabel": "Solicitar diagnóstico",
+      "ctaPath": "/contacto/",
+      "secondaryCtaLabel": "Ver asignaturas de la UA",
+      "secondaryCtaPath": "/clases-particulares/universidad-alicante/",
+      "faq": [
+        {
+          "q": "¿Sirve para estudiantes de DADE o TADE?",
+          "a": "Sí, la guía identifica Matemáticas I en ADE y titulaciones conjuntas. Antes de empezar se confirma el grupo, programa y formato de evaluación."
+        },
+        {
+          "q": "¿Trabajáis la interpretación económica?",
+          "a": "Sí. El desarrollo matemático se acompaña de lectura de variables, dominio y sentido del resultado; no solo de operaciones."
+        },
+        {
+          "q": "¿Método Nebula es parte de la Universidad de Alicante?",
+          "a": "No. Es un servicio educativo independiente; la guía oficial y las indicaciones del profesorado prevalecen."
+        }
+      ],
+      "relatedPosts": [
+        "como-aprobar-matematicas-i-ade-economia",
+        "microeconomia-i-tipos-problemas-examen",
+        "van-tir-ejercicio-inversion-finanzas-ade"
+      ],
+      "relatedServices": [
+        "/clases-particulares/economicas/",
+        "/clases-particulares/calculo-universitario/"
+      ],
+      "academicEvidence": {
+        "academicYear": "2026–27",
+        "university": "Universidad de Alicante",
+        "degree": "Grado en Administración y Dirección de Empresas",
+        "subjectCode": "22000",
+        "credits": "6 ECTS",
+        "course": "1.º",
+        "semester": "primer semestre",
+        "verifiedOn": "1 de diciembre de 2026",
+        "disclaimer": "Método Nebula es un servicio educativo independiente. No está afiliado, patrocinado ni respaldado por la Universidad de Alicante; la guía oficial prevalece ante cualquier cambio.",
+        "sources": [
+          {
+            "label": "Guía docente oficial 2026–27",
+            "url": "https://cvnet.cpd.ua.es/Guia-Docente/GuiaDocente/Index?scaca=2026-27&wCodEst=C152&wcodasi=22000&wlengua=es"
+          },
+          {
+            "label": "Plan de estudios oficial 2026–27 · ADE",
+            "url": "https://cvnet.cpd.ua.es/webcvnet/PlanEstudio/planestudioPDF.aspx?caca=2026-27&lengua=C&plan=C152"
+          }
+        ]
+      },
+      "priority": "0.75"
     },
     {
       "path": "/clases-particulares/calculo-universitario/",

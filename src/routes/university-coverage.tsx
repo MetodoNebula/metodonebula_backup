@@ -19,15 +19,27 @@ type Degree = { nombre: string; asignaturas: Subject[] };
 type University = { universidad: string; carreras: Degree[] };
 type CourseMatch = Subject & { university: string; degree: string };
 
-const AEROSPACE_MATH_UA_PATH =
-  "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/";
+const UA_AEROSPACE_DETAIL_PATHS: Record<string, string> = {
+  "33802": "/clases-particulares/fundamentos-fisicos-ingenieria-aeroespacial-ua/",
+  "33803": "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/",
+  "33804": "/clases-particulares/fundamentos-matematicos-2-ingenieria-aeroespacial-ua/",
+};
 
-const detailPathForSubject = (subject: CourseMatch | null) =>
-  subject?.codigo === "33803" &&
-  subject.university === "Universidad de Alicante" &&
-  subject.degree === "Grado en Ingeniería Aeroespacial"
-    ? AEROSPACE_MATH_UA_PATH
-    : undefined;
+const UA_ADE_DETAIL_PATHS: Record<string, string> = {
+  "22000": "/clases-particulares/matematicas-1-ade-ua/",
+};
+
+const detailPathForSubject = (subject: CourseMatch | null) => {
+  if (!subject || subject.university !== "Universidad de Alicante") return undefined;
+  if (!subject.codigo) return undefined;
+  if (subject.degree === "Grado en Ingeniería Aeroespacial") {
+    return UA_AEROSPACE_DETAIL_PATHS[subject.codigo];
+  }
+  if (subject.degree === "Grado en Administración y Dirección de Empresas") {
+    return UA_ADE_DETAIL_PATHS[subject.codigo];
+  }
+  return undefined;
+};
 
 const normalise = (value: string) =>
   value
@@ -326,12 +338,6 @@ export default function UniversityCoveragePage() {
                     <dt className="text-muted-foreground">Grado</dt>
                     <dd className="mt-1 font-medium">{selected.degree}</dd>
                   </div>
-                  {selected.codigo ? (
-                    <div>
-                      <dt className="text-muted-foreground">Código</dt>
-                      <dd className="mt-1 font-medium">{selected.codigo}</dd>
-                    </div>
-                  ) : null}
                   {selected.ects ? (
                     <div>
                       <dt className="text-muted-foreground">Créditos</dt>
@@ -344,7 +350,7 @@ export default function UniversityCoveragePage() {
                     to={selectedDetailPath}
                     className="mt-6 inline-flex min-h-11 w-full items-center justify-center rounded-full border border-spark/35 px-5 py-3 text-center text-sm font-semibold text-link transition-colors hover:border-spark/60 hover:bg-spark/10"
                   >
-                    Ver preparación específica de la 33803
+                    Ver preparación específica
                   </Link>
                 ) : null}
               </>

@@ -243,6 +243,13 @@ export function ServiceOverviewPage() {
 export function CommercialHubPage({ page }: { page: CommercialHub }) {
   usePageMeta({ title: page.title, description: page.description, path: page.path });
   const entryForPath = (path: string) => {
+    if (path === "/campus/universidad/") {
+      return {
+        title: "Comprobar asignaturas disponibles en el Campus",
+        description:
+          "Selecciona universidad, grado y asignatura para confirmar la cobertura actual.",
+      };
+    }
     const service = siteData.servicePages.find((item) => item.path === path);
     if (service) return { title: service.h1, description: service.description };
     const hub = siteData.commercialHubs.find((item) => item.path === path);
@@ -285,7 +292,9 @@ export function CommercialHubPage({ page }: { page: CommercialHub }) {
       />
       <section className="py-16 md:py-20">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="grid gap-6 lg:grid-cols-3">
+          <div
+            className={`grid gap-6 ${page.sections.length === 2 ? "lg:grid-cols-2" : "lg:grid-cols-3"}`}
+          >
             {page.sections.map((section) => (
               <section key={section.title} className="nebula-card rounded-3xl p-7">
                 <h2 className="font-display text-2xl font-semibold nebula-heading-text">
@@ -302,14 +311,12 @@ export function CommercialHubPage({ page }: { page: CommercialHub }) {
                       <li key={path}>
                         <Link
                           to={path}
-                          className="group block rounded-2xl border border-white/8 p-4 hover:border-action/35"
+                          className="group flex min-h-14 items-center justify-between gap-4 rounded-2xl border border-white/8 px-5 py-4 transition-colors hover:border-action/35 hover:bg-action/5"
                         >
                           <span className="font-semibold text-link group-hover:underline">
                             {entry.title}
                           </span>
-                          <span className="mt-1 block text-xs leading-relaxed text-muted-foreground">
-                            {entry.description}
-                          </span>
+                          <ArrowRight className="h-4 w-4 shrink-0 text-link transition-transform group-hover:translate-x-1" />
                         </Link>
                       </li>
                     );
@@ -426,7 +433,6 @@ export function ServiceDetailPage({ page }: { page: ServicePage }) {
                   {[
                     ["Universidad", page.academicEvidence.university],
                     ["Titulación", page.academicEvidence.degree],
-                    ["Código", page.academicEvidence.subjectCode],
                     ["Curso académico", page.academicEvidence.academicYear],
                     ["Créditos", page.academicEvidence.credits],
                     [
@@ -444,24 +450,7 @@ export function ServiceDetailPage({ page }: { page: ServicePage }) {
                   ))}
                 </dl>
                 <div className="mt-6 border-t border-spark/20 pt-5 text-sm">
-                  <p className="font-medium text-foreground">
-                    Fuentes oficiales consultadas el {page.academicEvidence.verifiedOn}
-                  </p>
-                  <ul className="mt-3 space-y-2">
-                    {page.academicEvidence.sources.map((source) => (
-                      <li key={source.url}>
-                        <a
-                          href={source.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-link underline underline-offset-4"
-                        >
-                          {source.label}
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                  <p className="mt-4 leading-relaxed text-muted-foreground">
+                  <p className="leading-relaxed text-muted-foreground">
                     {page.academicEvidence.disclaimer}
                   </p>
                 </div>

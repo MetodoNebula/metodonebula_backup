@@ -475,9 +475,9 @@ try {
       return {
         evidenceCount: document.querySelectorAll('[data-academic-evidence="verified"]').length,
         sourceCount: sources.length,
-        sourcesAreOfficialHttps: sources.every((link) => link.href.startsWith('https://cvnet.cpd.ua.es/')),
+        hasPublicSourceLinks: sources.length > 0,
         hasAcademicYear: text.includes('2026–27'),
-        hasSubjectCode: text.includes('33803'),
+        hasPublicSubjectCode: bodyText.includes('33803'),
         hasCredits: text.includes('9 ECTS'),
         hasNoAffiliation: text.toLocaleLowerCase('es').includes('no está afiliado'),
         hasEvaluationDetail: bodyText.includes('47,5 %') && bodyText.includes('memorias de prácticas con Python')
@@ -488,10 +488,10 @@ try {
   const universityPilot = universityPilotResult.result.value;
   if (
     universityPilot.evidenceCount !== 1 ||
-    universityPilot.sourceCount !== 2 ||
-    !universityPilot.sourcesAreOfficialHttps ||
+    universityPilot.sourceCount !== 0 ||
+    universityPilot.hasPublicSourceLinks ||
     !universityPilot.hasAcademicYear ||
-    !universityPilot.hasSubjectCode ||
+    universityPilot.hasPublicSubjectCode ||
     !universityPilot.hasCredits ||
     !universityPilot.hasNoAffiliation ||
     !universityPilot.hasEvaluationDetail

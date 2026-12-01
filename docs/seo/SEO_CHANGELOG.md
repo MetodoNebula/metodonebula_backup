@@ -1,15 +1,41 @@
 # Changelog SEO
 
+## 2 de diciembre de 2026
+
+### Cobertura universitaria por universidad
+
+- Añadido el directorio `/clases-particulares/universidades/` y hubs independientes para Universidad de Alicante, Universidad de Cádiz, Universidad de Murcia, Universidad de Málaga, Universidad de Zaragoza, Universitat Politècnica de València y Universitat de València.
+- La portada de Clases enlaza ahora el directorio en lugar de limitar el recorrido universitario a una sola institución.
+- Cada hub enlaza áreas ya existentes y el comprobador del Campus; sus referencias a grados y materias proceden del catálogo cargado en la web, sin atribuirse una guía docente no revisada.
+- El enlazado hacia el comprobador universitario se resuelve también en la salida estática, evitando tarjetas vacías y manteniendo el mismo recorrido sin JavaScript.
+- No se afirma afiliación a ninguna universidad ni cobertura automática: la coincidencia se valida por universidad, grado y asignatura en el Campus.
+
 ## 1 de diciembre de 2026
+
+### Clúster Universidad de Alicante
+
+- Añadido el hub `/clases-particulares/universidad-alicante/` para concentrar la intención de búsqueda de clases particulares en la UA sin sustituir el Campus de cobertura.
+- Incorporadas tres fichas contrastadas con guías oficiales 2026–27: Fundamentos Físicos de la Ingeniería Aeroespacial 1, Fundamentos Matemáticos de la Ingeniería 2 y Matemáticas I de ADE.
+- Cada ficha conserva contexto, bloques de trabajo, límites de la ayuda, evidencia interna y un enlace de diagnóstico; no expone códigos ni fuentes externas en la página pública.
+- El Campus reconoce las cuatro coincidencias exactas de este clúster y enlaza su preparación específica solo tras seleccionar una asignatura del catálogo.
+- La validación exige que el hub UA y el Campus enlacen todas las fichas contrastadas, y que Ingeniería conserve las de Aeroespacial.
+
+### Presentación de la oferta y evidencia universitaria
+
+- La portada de Clases se ha reducido a seis rutas de decisión: Ingeniería, Ciencias, Económicas, GCSE/IB, Universidad y preparación de exámenes.
+- Las páginas de asignatura se conservan indexables y enlazadas desde sus hubs; la portada deja de competir con ellas mediante un listado exhaustivo.
+- La ficha universitaria muestra solo datos académicos útiles y la aclaración de independencia; no publica códigos de asignatura ni enlaces externos.
+- Las fuentes HTTPS y el código se conservan como evidencia interna, y las validaciones estáticas y de navegador fallan si se exponen en la ficha pública.
+- La misma regla se aplica al resultado del buscador universitario: usa el código internamente para vincular el piloto, sin mostrarlo al alumno.
 
 ### Piloto universitario contrastado
 
-- Añadida una única página específica para Fundamentos Matemáticos de la Ingeniería 1 (33803) del Grado en Ingeniería Aeroespacial de la Universidad de Alicante.
+- Añadida una única página específica para Fundamentos Matemáticos de la Ingeniería 1 del Grado en Ingeniería Aeroespacial de la Universidad de Alicante.
 - El contenido usa la guía docente y el plan oficial 2026–27 para describir 9 ECTS, ubicación en el plan, ocho temas, evaluación y prácticas con Python.
-- La ficha académica muestra fuentes oficiales, fecha de verificación y una aclaración expresa de independencia y no afiliación.
+- La ficha académica mantiene datos verificados y una aclaración expresa de independencia y no afiliación.
 - El Campus enlaza la página únicamente al seleccionar la coincidencia exacta y el hub de Ingeniería incorpora el piloto a su recorrido.
 - Las guardas de build rechazan fichas con evidencia incompleta, fuentes no HTTPS o sin aclaración de no afiliación.
-- La auditoría de navegador verifica la evidencia, los porcentajes de evaluación, las fuentes oficiales y el diseño sin desbordamiento a 320 px.
+- La auditoría de navegador verifica la evidencia, los porcentajes de evaluación, la ausencia de fuentes y códigos públicos y el diseño sin desbordamiento a 320 px.
 - No se habilitó generación masiva ni se realizó commit, push o despliegue.
 
 ### Accesibilidad de navegación, Campus y diagnóstico

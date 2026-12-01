@@ -1,6 +1,6 @@
 # Reporte de pruebas SEO
 
-Fecha: 1 de diciembre de 2026.
+Fecha: 2 de diciembre de 2026.
 
 ## Resultado final
 
@@ -17,21 +17,21 @@ La cadena completa ejecutó correctamente:
 
 ## Evidencias
 
-| Prueba                            | Resultado | Evidencia                                                                                                                  |
-| --------------------------------- | --------- | -------------------------------------------------------------------------------------------------------------------------- |
-| `npm run test:editorial`          | Passed    | Fechas reales, corte inclusivo, entrada futura excluida y `updated < date` rechazado.                                      |
-| Build normal                      | Passed    | 445 páginas estáticas; 349 artículos publicados; 0 programados; corte `2026-12-01`, `Europe/Madrid`.                       |
-| `npm run seo:validate`            | Passed    | 445 HTML; metadatos, canonicals, enlaces, JSON-LD, fechas, sitemap, RSS, hreflang y manifiesto válidos.                    |
-| `npm run seo:http`                | Passed    | Todas las URLs del sitemap, rutas internas descubiertas y activos respondieron correctamente.                              |
-| Prueba negativa de programación   | Passed    | Con corte temporal `2026-11-29`: 439 páginas, 346 artículos publicados y 3 programados excluidos; validación SEO en verde. |
-| Manifiesto de activos editoriales | Passed    | 349 slugs vigentes con un chunk de cuerpo único; ningún artículo programado presente.                                      |
-| `npm run seo:browser`             | Passed    | 391 URLs indexables reconstruidas sin errores de consola, incluidos el piloto y los escenarios de accesibilidad.           |
-| `npm run seo:a11y`                | Passed    | Teclado, foco, anuncios accesibles, landmark principal, enlace de salto y desbordamiento móvil.                            |
-| `npm run test:diagnosis`          | Passed    | Contrato de Campus, servicios y artículos; fuentes inválidas y claves ajenas descartadas.                                  |
-| Diagnóstico contextual            | Passed    | Cálculo II, grado y universidad precargados; canonical limpio y `email` ignorado.                                          |
-| Edición local                     | Passed    | La convocatoria actualiza el mensaje sin añadirse a `window.location.search`.                                              |
-| Evidencia universitaria           | Passed    | Dos fuentes oficiales HTTPS, guía 2026–27, código 33803, 9 ECTS, evaluación y no afiliación visibles.                      |
-| Revisión visual                   | Passed    | Piloto a 1.440 y 375 px; jerarquía y ficha académica sin solapamientos, desbordamiento ni errores de consola.              |
+| Prueba                            | Resultado | Evidencia                                                                                                                                   |
+| --------------------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run test:editorial`          | Passed    | Fechas reales, corte inclusivo, entrada futura excluida y `updated < date` rechazado.                                                       |
+| Build normal                      | Passed    | 456 páginas estáticas; 349 artículos publicados; 0 programados; corte `2026-12-02`, `Europe/Madrid`.                                        |
+| `npm run seo:validate`            | Passed    | 456 HTML; metadatos, canonicals, enlaces, JSON-LD, fechas, sitemap, RSS, hreflang y manifiesto válidos.                                     |
+| `npm run seo:http`                | Passed    | Todas las URLs del sitemap, rutas internas descubiertas y activos respondieron correctamente.                                               |
+| Prueba negativa de programación   | Passed    | Con corte temporal `2026-11-29`: 439 páginas, 346 artículos publicados y 3 programados excluidos; validación SEO en verde.                  |
+| Manifiesto de activos editoriales | Passed    | 349 slugs vigentes con un chunk de cuerpo único; ningún artículo programado presente.                                                       |
+| `npm run seo:browser`             | Passed    | 391 URLs indexables reconstruidas sin errores de consola, incluidos el piloto y los escenarios de accesibilidad.                            |
+| `npm run seo:a11y`                | Passed    | Teclado, foco, anuncios accesibles, landmark principal, enlace de salto y desbordamiento móvil.                                             |
+| `npm run test:diagnosis`          | Passed    | Contrato de Campus, servicios y artículos; fuentes inválidas y claves ajenas descartadas.                                                   |
+| Diagnóstico contextual            | Passed    | Cálculo II, grado y universidad precargados; canonical limpio y `email` ignorado.                                                           |
+| Edición local                     | Passed    | La convocatoria actualiza el mensaje sin añadirse a `window.location.search`.                                                               |
+| Evidencia universitaria           | Passed    | Fuentes oficiales HTTPS conservadas internamente; curso, 9 ECTS, evaluación y no afiliación visibles sin exponer códigos.                   |
+| Revisión visual                   | Passed    | Hub de Clases y piloto revisados localmente; jerarquía, tarjetas y ficha académica sin solapamientos, desbordamiento ni errores de consola. |
 
 ## Rendimiento editorial
 
@@ -58,7 +58,7 @@ La validación impide superar 120 KiB gzip en el índice común o 96 KiB gzip en
 
 ## Accesibilidad funcional
 
-- Las 445 páginas generadas contienen exactamente un `<main id="contenido" tabindex="-1">`.
+- Las 456 páginas generadas contienen exactamente un `<main id="contenido" tabindex="-1">`.
 - El enlace de salto recibe el primer Tab y Enter lleva el foco al contenido.
 - El menú móvil enfoca su primera opción, responde a Escape y restaura el foco al control de apertura.
 - El buscador universitario se opera con teclado y anuncia coincidencias, selección y contexto del CTA.
@@ -74,4 +74,4 @@ La validación impide superar 120 KiB gzip en el índice común o 96 KiB gzip en
 
 - KaTeX registra avisos de métricas para `€` y `ª` al generar ciertos gráficos; el build, las fórmulas accesibles y los SVG resultantes se validan correctamente.
 
-P1-UNI-01 queda validado con un piloto. El siguiente punto prioritario, P1-UNI-02, requiere despliegue autorizado y Search Console; P3-UNI-02 queda como siguiente implementación local independiente.
+P1-UNI-03 y P1-UNI-04 amplían la navegación universitaria sin relajar la validación de fichas específicas. El siguiente punto prioritario, P1-UNI-02, requiere despliegue autorizado y Search Console; P3-UNI-02 queda como siguiente implementación local independiente.

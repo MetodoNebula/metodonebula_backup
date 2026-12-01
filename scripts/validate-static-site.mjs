@@ -550,24 +550,40 @@ for (const page of evidencePages) {
   if (!html.includes(evidence.disclaimer)) {
     fail(`${page.path}: generated page is missing the affiliation disclaimer`);
   }
+  if (html.includes(evidence.subjectCode)) {
+    fail(`${page.path}: generated page exposes the internal subject code`);
+  }
   for (const source of evidence.sources ?? []) {
-    if (!html.includes(source.url.replaceAll("&", "&amp;"))) {
-      fail(`${page.path}: generated page is missing official source ${source.label}`);
+    if (html.includes(source.url) || html.includes(source.url.replaceAll("&", "&amp;"))) {
+      fail(`${page.path}: generated page exposes internal source ${source.label}`);
     }
   }
 }
 
-const aerospaceMathPilotPath =
-  "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/";
+const uaUniversityHubPath = "/clases-particulares/universidad-alicante/";
 for (const [route, label] of [
   ["/campus/universidad/", "Campus universitario"],
-  ["/clases-particulares/ingenieria/", "hub de Ingeniería"],
+  [uaUniversityHubPath, "hub de Universidad de Alicante"],
 ]) {
   const htmlPath = routeToFile(route);
   if (!fs.existsSync(htmlPath)) {
     fail(`${label}: generated page is missing`);
-  } else if (!fs.readFileSync(htmlPath, "utf8").includes(aerospaceMathPilotPath)) {
-    fail(`${label}: missing link to the verified university pilot`);
+    continue;
+  }
+  const html = fs.readFileSync(htmlPath, "utf8");
+  for (const page of evidencePages) {
+    if (!html.includes(page.path)) {
+      fail(`${label}: missing link to ${page.path}`);
+    }
+  }
+}
+
+const engineeringHubHtml = fs.readFileSync(routeToFile("/clases-particulares/ingenieria/"), "utf8");
+for (const page of evidencePages.filter(
+  (page) => page.academicEvidence?.degree === "Grado en Ingeniería Aeroespacial",
+)) {
+  if (!engineeringHubHtml.includes(page.path)) {
+    fail(`hub de Ingeniería: missing link to ${page.path}`);
   }
 }
 

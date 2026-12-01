@@ -11,8 +11,11 @@
     "seo:validate": "node scripts/validate-static-site.mjs",
     "seo:http": "node scripts/audit-http-site.mjs",
     "seo:browser": "node --experimental-websocket scripts/browser-site-audit.mjs",
+    "seo:a11y": "node --experimental-websocket scripts/browser-site-audit.mjs --a11y-only",
     "seo:inventory": "node scripts/generate-seo-inventory.mjs --baseline docs/seo-live-baseline.json --output docs/seo-url-inventory.csv",
-    "check": "tsc --noEmit && eslint . && npm run build && npm run seo:validate && npm run seo:http",
+    "test:editorial": "node scripts/test-editorial-content.mjs",
+    "test:diagnosis": "node scripts/test-diagnosis-context.mjs",
+    "check": "tsc --noEmit && eslint . && npm run test:editorial && npm run test:diagnosis && npm run build && npm run seo:validate && npm run seo:http",
     "blog:visual": "node --experimental-websocket scripts/visual-blog-audit.mjs",
     "lint": "eslint .",
     "format": "prettier --write ."

@@ -1,12 +1,12 @@
 ---
-title: Integración por partes: fórmula y ejercicios resueltos
-seoTitle: "Fórmula de integración por partes: elegir u y dv + ejercicios"
+title: Integración por partes: regla ALPES y ejercicios resueltos
+seoTitle: "Fórmula de integración por partes: regla ALPES y 10 ejercicios resueltos"
 date: 2026-08-06
-updated: 2026-11-09
-description: Fórmula de integración por partes explicada paso a paso: cómo elegir u y dv, cuándo usarla, ejemplos resueltos e integrales definidas.
+updated: 2026-11-30
+description: Domina la fórmula de integración por partes y la regla ALPES para elegir u y dv con diez ejercicios resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: metodos-de-integracion-como-elegir,integracion-por-sustitucion-cambio-variable-ejercicios,que-son-las-integrales-y-para-que-se-utilizan
 image: /favicon.svg
 ---
@@ -15,7 +15,23 @@ La integración por partes transforma una integral \(\int u\,dv\) en \(uv-\int v
 
 La fórmula no decide por sí sola qué parte será \(u\) y cuál \(dv\). Esa elección es el centro del método: la nueva integral debe ser más sencilla que la original o formar con ella una ecuación que podamos despejar.
 
-> **Respuesta directa.** La fórmula es \(\int u\,dv=uv-\int v\,du\). Elige como \(u\) el factor que se simplifica al derivarlo y como \(dv\) el que puede integrarse sin dificultad. Si la nueva integral no es más sencilla, cambia la elección o utiliza otra técnica.
+## Fórmula de la integración por partes
+
+La integración por partes transforma la integral de un producto en otra integral que debe ser más sencilla. Su fórmula es $\int u\,dv=uv-\int v\,du$. Se elige como $u$ el factor que mejora al derivarlo y como $dv$ el que se integra de forma directa.
+
+$$
+\boxed{\int u\,dv=uv-\int v\,du}
+$$
+
+| Prioridad ALPES para elegir $u$ | Ejemplos | Motivo |
+| --- | --- | --- |
+| **A**rcotangente y funciones inversas | $\arctan x$, $\arcsin x$ | Su derivada suele ser algebraica |
+| **L**ogaritmos | $\ln x$, $\log x$ | No tienen una primitiva inmediata como factor aislado |
+| **P**olinomios | $x$, $x^2$, $3x-1$ | Pierden grado al derivar |
+| **E**xponenciales | $e^x$, $2^x$ | Se mantienen al derivar e integrar |
+| **S**eno y coseno | $\sin x$, $\cos x$ | Se alternan sin simplificarse |
+
+ALPES es una guía, no una regla automática: después de elegir, comprueba que $du$ sea más simple y que $dv$ se pueda integrar sin crear un problema peor.
 
 ## De dónde sale la fórmula
 
@@ -682,4 +698,4 @@ Después de aplicar la fórmula, pueden ocurrir tres cosas útiles: la nueva int
 
 Para una pregunta de Selectividad, escribe primero qué vas a tomar como \(u\) y qué parte integrarás como \(dv\). Esa línea hace visible tu decisión y ayuda a detectar un mal planteamiento antes de arrastrar signos. Alterna ejercicios cortos con problemas de modelo y revisa siempre derivando el resultado. El [Campus](/campus/) y la [preparación de Matemáticas para Selectividad](/preparacion-examenes/matematicas-selectividad/) ofrecen una ruta de práctica y corrección para convertir ese método en autonomía.
 
-Si quieres practicar el método con ejercicios de tu grado y recibir corrección sobre la elección de \(u\), los signos y la presentación, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).
+Si quieres practicar integración por partes con ejercicios de Cálculo I o Análisis Matemático y recibir corrección sobre la elección de \(u\), los signos y la presentación, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).

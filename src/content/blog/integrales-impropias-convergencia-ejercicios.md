@@ -1,8 +1,9 @@
 ---
 title: Integrales impropias: convergencia y ejercicios resueltos
+seoTitle: "Integrales impropias: criterios de convergencia con ejercicios resueltos"
 date: 2026-08-15
-updated: 2026-08-15
-description: Aprende a clasificar integrales impropias, plantear los límites correctos y decidir su convergencia con criterios y ejercicios resueltos.
+updated: 2026-11-30
+description: Clasifica integrales impropias y decide su convergencia con límites, comparación e integrales p mediante ejercicios resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/

@@ -61,6 +61,18 @@ export type ServicePage = {
   sessionStructure?: string[];
   sessionHeading?: string;
   relatedServices?: string[];
+  academicEvidence?: {
+    academicYear: string;
+    university: string;
+    degree: string;
+    subjectCode: string;
+    credits: string;
+    course: string;
+    semester: string;
+    verifiedOn: string;
+    disclaimer: string;
+    sources: Array<{ label: string; url: string }>;
+  };
   priority: string;
 };
 

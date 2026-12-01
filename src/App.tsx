@@ -1,7 +1,7 @@
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, useEffect } from "react";
 
 import NebulaLanding from "./routes";
-import { usePathname } from "./lib/navigation";
+import { shouldRestoreRouteFocus, usePathname } from "./lib/navigation";
 import { findCommercialHub, findServicePage } from "./lib/site-data";
 
 const BlogCategoryPage = lazy(() =>
@@ -31,10 +31,34 @@ const ServiceOverviewPage = lazy(() =>
   pagesModule().then((module) => ({ default: module.ServiceOverviewPage })),
 );
 const SitemapPage = lazy(() => pagesModule().then((module) => ({ default: module.SitemapPage })));
+const UniversityCoveragePage = lazy(() => import("./routes/university-coverage"));
 
 export default function App() {
   const pathname = usePathname();
   const path = pathname.replace(/\/+$/, "") || "/";
+
+  useEffect(() => {
+    if (!shouldRestoreRouteFocus(pathname)) return;
+
+    let cancelled = false;
+    let attempt = 0;
+    let timer = 0;
+    const focusMain = () => {
+      if (cancelled) return;
+      const main = document.getElementById("contenido");
+      if (main) {
+        main.focus({ preventScroll: true });
+        if (document.activeElement === main) return;
+      }
+      attempt += 1;
+      if (attempt <= 20) timer = window.setTimeout(focusMain, 50);
+    };
+    timer = window.setTimeout(focusMain, 0);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+    };
+  }, [path, pathname]);
 
   const content = (() => {
     if (path === "/blog") return <BlogIndex />;
@@ -59,6 +83,7 @@ export default function App() {
       return <BlogPost slug={decodeURIComponent(path.slice("/blog/".length))} />;
     }
     if (path === "/clases-particulares/universidad") return <ServiceOverviewPage />;
+    if (path === "/campus/universidad") return <UniversityCoveragePage />;
     if (path === "/campus") return <CampusPage />;
     const hub = findCommercialHub(path);
     if (hub) return <CommercialHubPage page={hub} />;

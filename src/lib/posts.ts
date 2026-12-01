@@ -11,9 +11,11 @@
  *
  *   Cuerpo en **Markdown**...
  *
- * The files are bundled at build time (no runtime fetch), so adding a post is
- * just dropping a new `.md` file in that folder and rebuilding.
+ * Metadata is bundled with the blog UI. Each published Markdown body is emitted
+ * as its own lazy chunk so an article does not download the rest of the archive.
  */
+
+import { postLoaders, postMetadata } from "virtual:nebula-published-posts";
 
 export type Post = {
   slug: string;
@@ -35,68 +37,15 @@ export type Post = {
 
 export const BLOG_PAGE_SIZE = 12;
 
-type Frontmatter = Record<string, string>;
-
-function parseFrontmatter(raw: string): { data: Frontmatter; body: string } {
-  const match = /^---\s*\n([\s\S]*?)\n---\s*\n?/.exec(raw);
-  if (!match) return { data: {}, body: raw.trim() };
-
-  const data: Frontmatter = {};
-  for (const line of match[1].split("\n")) {
-    const idx = line.indexOf(":");
-    if (idx === -1) continue;
-    const key = line.slice(0, idx).trim();
-    let value = line.slice(idx + 1).trim();
-    if (
-      (value.startsWith('"') && value.endsWith('"')) ||
-      (value.startsWith("'") && value.endsWith("'"))
-    ) {
-      value = value.slice(1, -1);
-    }
-    if (key) data[key] = value;
-  }
-  return { data, body: raw.slice(match[0].length).trim() };
+function markdownBody(raw: string): string {
+  const match = /^---\s*\r?\n[\s\S]*?\r?\n---\s*\r?\n?/.exec(raw);
+  return match ? raw.slice(match[0].length).trim() : raw.trim();
 }
 
-function readingMinutes(body: string): number {
-  const words = body.trim().split(/\s+/).filter(Boolean).length;
-  return Math.max(1, Math.round(words / 200));
-}
-
-const modules = import.meta.glob("../content/blog/*.md", {
-  query: "?raw",
-  import: "default",
-  eager: true,
-}) as Record<string, string>;
-
-const posts: Post[] = Object.entries(modules)
-  .map(([filePath, raw]) => {
-    const slug = filePath.split("/").pop()!.replace(/\.md$/, "");
-    const { data, body } = parseFrontmatter(raw);
-    return {
-      slug,
-      title: data.title ?? slug,
-      seoTitle: data.seoTitle ?? "",
-      date: data.date ?? "",
-      updated: data.updated ?? data.date ?? "",
-      description: data.description ?? "",
-      tag: data.tag ?? "Blog",
-      category: data.category ?? data.tag ?? "Blog",
-      image: data.image ?? "/favicon.svg",
-      language: (data.language === "en" ? "en" : "es") as Post["language"],
-      translation: data.translation ?? "",
-      relatedService: data.relatedService ?? "/contacto/",
-      relatedPosts: data.relatedPosts
-        ? data.relatedPosts
-            .split(",")
-            .map((slug) => slug.trim())
-            .filter(Boolean)
-        : [],
-      readingMinutes: readingMinutes(body),
-      body,
-    };
-  })
+const posts: Post[] = postMetadata
+  .map((metadata) => ({ ...metadata, body: "" }))
   .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+const loadedPosts = new Map<string, Promise<Post | undefined>>();
 
 export function getAllPosts(): Post[] {
   return posts;
@@ -113,6 +62,24 @@ export function getPageItems<T>(items: T[], page: number, pageSize = BLOG_PAGE_S
 
 export function getPost(slug: string): Post | undefined {
   return posts.find((post) => post.slug === slug);
+}
+
+export function loadPost(slug: string): Promise<Post | undefined> {
+  const existing = loadedPosts.get(slug);
+  if (existing) return existing;
+
+  const metadata = getPost(slug);
+  const loader = postLoaders[slug];
+  if (!metadata || !loader) return Promise.resolve(undefined);
+
+  const request = loader()
+    .then((raw) => ({ ...metadata, body: markdownBody(raw) }))
+    .catch((error) => {
+      loadedPosts.delete(slug);
+      throw error;
+    });
+  loadedPosts.set(slug, request);
+  return request;
 }
 
 export function getPostsByCategory(categoryName: string): Post[] {

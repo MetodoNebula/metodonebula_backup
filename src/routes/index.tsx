@@ -86,7 +86,7 @@ export default function NebulaLanding() {
         Saltar al contenido
       </a>
       <Navbar />
-      <main id="contenido">
+      <main id="contenido" tabIndex={-1}>
         <section className="landing-hero">
           <div className="landing-wrap hero-layout">
             <div className="hero-copy">
@@ -146,17 +146,17 @@ export default function NebulaLanding() {
           </div>
         </section>
 
-        <a className="campus-promo landing-wrap" href="/campus/gcse-ib/">
+        <a className="campus-promo landing-wrap" href="/campus/">
           <BookOpen size={24} />
           <div>
-            <span className="editorial-label">NOVEDAD · GCSE E IB EN EL CAMPUS</span>
+            <span className="editorial-label">NOVEDAD · CAMPUS PARA GCSE, IB Y UNIVERSIDAD</span>
             <p>
-              Rutas de Maths, Physics y Chemistry para GCSE, IGCSE e IB: teoría, práctica y
-              preguntas de examen conectadas.
+              Rutas de Maths, Physics y Chemistry para GCSE, IGCSE e IB, y nuevos recorridos
+              universitarios de Ciencias, Ingeniería, Economía y ADE.
             </p>
           </div>
           <span className="campus-promo-link">
-            Ver el Campus internacional <ArrowUpRight size={18} />
+            Ver el Campus <ArrowUpRight size={18} />
           </span>
         </a>
 
@@ -192,12 +192,18 @@ export default function NebulaLanding() {
           </div>
           <div className="subject-more">
             <p>
-              Clases de <a href="/clases-particulares/matematicas-universidad/">Matemáticas</a>,{" "}
+              Clases para <a href="/clases-particulares/ingenieria/">Ingeniería</a>,{" "}
+              <a href="/clases-particulares/ciencias/">Ciencias</a> y{" "}
+              <a href="/clases-particulares/economicas/">ADE, Economía y Finanzas</a>, además de{" "}
+              <a href="/clases-particulares/matematicas-universidad/">Matemáticas</a>,{" "}
               <a href="/clases-particulares/fisica-ingenieria/">Física</a>,{" "}
               <a href="/clases-particulares/estadistica-universidad/">Estadística</a>,{" "}
               <a href="/clases-particulares/quimica/">Química</a>,{" "}
               <a href="/clases-particulares/economia-ade/">Economía</a> y{" "}
               <a href="/clases-particulares/programacion-universidad/">Programación</a>.
+              <br />
+              ¿Quieres saber si cubrimos la tuya?{" "}
+              <a href="/campus/universidad/">Consulta las asignaturas disponibles en el Campus</a>.
             </p>
             <a className="editorial-link" href="/clases-particulares/">
               Ver todos los niveles <ArrowRight size={16} />
@@ -488,13 +494,21 @@ export default function NebulaLanding() {
             <p className="editorial-label">EL APRENDIZAJE SIGUE AQUÍ</p>
             <h2>Un campus para seguir practicando.</h2>
             <p>
-              Teoría, ejercicios y exámenes resueltos de Matemáticas, Física y Química. También
-              disponible para GCSE e IB.
+              Teoría, ejercicios y exámenes resueltos de Matemáticas, Física y Química. Disponible
+              para GCSE, IB y Universidad: Ciencias, Ingeniería, Economía y ADE.
             </p>
           </div>
-          <a className="editorial-link" href="/campus/">
-            Explorar el campus <ArrowRight size={16} />
-          </a>
+          <div className="resource-actions">
+            <a className="editorial-link" href="/campus/">
+              Explorar el Campus <ArrowRight size={16} />
+            </a>
+            <a className="resource-secondary-link" href="/campus/gcse-ib/">
+              Campus GCSE e IB
+            </a>
+            <a className="resource-secondary-link" href="/campus/universidad/">
+              Campus Universidad · consultar asignaturas
+            </a>
+          </div>
         </section>
 
         <section className="landing-section landing-wrap faq-layout">

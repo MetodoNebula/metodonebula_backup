@@ -1,12 +1,12 @@
 ---
-title: Qué son las integrales y para qué se utilizan
-seoTitle: "Qué son las integrales: para qué sirven, tipos y ejemplos"
+title: Qué son las integrales: explicación fácil con ejemplos y dibujos
+seoTitle: "Qué son las integrales: explicación fácil con ejemplos y dibujos (2026)"
 date: 2026-06-21
-updated: 2026-11-09
-description: Aprende qué son las integrales y para qué sirven con ejemplos. Diferencia entre integral definida e indefinida, área bajo la curva y acumulación.
+updated: 2026-11-30
+description: Entiende qué son las integrales, qué acumulan y cómo se interpretan con dibujos, aplicaciones y ejemplos resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: integrales-trigonometricas-ejercicios-resueltos,teorema-fundamental-calculo-ejemplos-ejercicios,integral-definida-e-indefinida-diferencias-ejemplos
 image: /favicon.svg
 ---
@@ -15,7 +15,7 @@ Una integral mide **acumulación**. Si la derivada responde a "a qué ritmo camb
 
 Por eso las integrales aparecen cuando queremos calcular áreas, distancias recorridas, trabajo, masa, probabilidad acumulada, consumo total o cualquier cantidad que se obtiene sumando pequeñas contribuciones.
 
-> **Respuesta directa.** Una integral suma contribuciones infinitesimales para obtener una cantidad total. Sirve para calcular áreas, desplazamientos, trabajo, masa o probabilidad acumulada. La integral indefinida busca primitivas; la definida evalúa una acumulación entre dos límites.
+> **Respuesta directa.** Una integral suma contribuciones infinitesimales para obtener una cantidad total. Sirve para calcular áreas, desplazamientos, trabajo, masa o probabilidad acumulada. La integral indefinida busca primitivas; la definida evalúa una acumulación entre dos límites. Es una idea central en Cálculo I y Análisis Matemático.
 
 ## La idea geométrica
 
@@ -105,10 +105,14 @@ Antes de resolver, pregúntate:
 
 Cuando entiendes la integral como acumulación, las técnicas de cálculo dejan de parecer recetas sueltas y empiezan a tener sentido.
 
+## Pregunta frecuente: ¿la cantidad acumulada es siempre posición?
+
+No. Si integras velocidad respecto del tiempo, obtienes **desplazamiento**, no necesariamente posición. Para calcular la posición hay que sumar la posición inicial: $x(t)=x(t_0)+\int_{t_0}^{t}v(s)\,ds$. En otros contextos, la cantidad acumulada puede ser trabajo, carga, masa, probabilidad, coste o cualquier magnitud compatible con las unidades del integrando y del diferencial.
+
 ## Integrales en Matemáticas de Selectividad
 
 En PAU, una integral puede pedir una primitiva, un área o la interpretación de una cantidad acumulada. Antes de elegir una técnica, dibuja o describe qué representa el integrando, marca los límites si los hay y comprueba las unidades al final. Si necesitas ordenar ese trabajo con modelos y simulacros, revisa la [preparación online de Matemáticas para Selectividad 2027](/preparacion-examenes/matematicas-selectividad/).
 
 El paso siguiente es distinguir con claridad la [integral definida de la indefinida](/blog/integral-definida-e-indefinida-diferencias-ejemplos/) y aprender a reconocer la estructura del integrando. La guía de [métodos de integración y elección de técnica](/blog/metodos-de-integracion-como-elegir/) organiza ese diagnóstico; después puedes profundizar en [fracciones parciales](/blog/integrales-funciones-racionales-fracciones-parciales/) y aplicar la integral definida al [área entre dos curvas](/blog/area-entre-dos-curvas-ejercicios-resueltos/).
 
-Puedes leer también [qué son las derivadas y para qué se utilizan](/blog/que-son-las-derivadas-y-para-que-se-utilizan/) o revisar [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
+Puedes leer también [qué son las derivadas y para qué se utilizan](/blog/que-son-las-derivadas-y-para-que-se-utilizan/) y comprobar cómo se combinan límites, derivadas e integrales en un [simulacro de examen de Cálculo I para Ingeniería](/blog/examen-calculo-1-ingenieria-simulacro-resuelto/). Si preparas Cálculo I o Análisis Matemático y necesitas practicar integrales con el formato de tu examen, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).

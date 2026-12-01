@@ -30,3 +30,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local agent attachments and one-off generation material.
+# Published content remains under src/content/ and is intentionally not ignored.
+.codex-remote-attachments/
+.tmp-quimica-exams/
+tmp/
+
+# Local output generated when running the C++ oscillation example.
+oscilador.csv

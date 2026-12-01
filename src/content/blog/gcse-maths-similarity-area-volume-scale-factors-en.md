@@ -1,9 +1,9 @@
 ---
-title: "GCSE Maths: similarity and length, area and volume scale factors without mixing them up"
-seoTitle: "Similarity and Scale Factors GCSE: Length, Area and Volume"
+title: "GCSE Maths Similarity: length, area and volume scale factors with worked questions"
+seoTitle: "Similarity and Scale Factors GCSE: Worked Questions and Answers"
 date: "2026-08-16"
-updated: "2026-11-09"
-description: "Similarity and scale factors for GCSE: length, area and volume calculations, similar triangles, missing lengths and inverse questions."
+updated: "2026-11-30"
+description: "GCSE Maths similarity and scale factors: worked questions on length, area and volume, similar triangles, missing lengths and inverse problems."
 tag: "GCSE"
 category: "Exámenes internacionales"
 relatedService: "/clases-particulares/gcse-ib/"
@@ -112,6 +112,30 @@ k^3=\frac{125}{64}.
 $$
 
 If the small container holds 640 mL, the large one holds 1250 mL.
+
+## GCSE worked question: use the area ratio first
+
+Two similar triangles have areas of $18\ \mathrm{cm^2}$ and $98\ \mathrm{cm^2}$. A side on the smaller triangle measures $9\ \mathrm{cm}$. Find the corresponding side on the larger triangle.
+
+The area ratio from small to large is:
+
+$$
+\frac{98}{18}=\frac{49}{9}.
+$$
+
+Area uses the square of the length factor, so recover the linear factor before scaling the side:
+
+$$
+k=\sqrt{\frac{49}{9}}=\frac73.
+$$
+
+Therefore the required side is:
+
+$$
+9\times\frac73=21\ \mathrm{cm}.
+$$
+
+In an exam, show the square root step. Writing $9\times49/9$ would use an area factor as if it were a length factor and loses the method marks.
 
 ## Common mistakes
 

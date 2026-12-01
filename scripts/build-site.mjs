@@ -2,12 +2,18 @@ import { spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 
+import { resolvePublicationDate } from "./editorial-content.mjs";
+
 const root = process.cwd();
 const indexPath = path.join(root, "index.html");
 const sourcePath = path.join(root, "index.source.html");
 const originalIndex = fs.existsSync(indexPath) ? fs.readFileSync(indexPath, "utf8") : "";
 const visualSourceDir = path.join(root, "assets", "latex");
 const visualPublicDir = path.join(root, "public", "assets", "latex");
+const publicationDate = resolvePublicationDate();
+
+process.env.NEBULA_BUILD_DATE = publicationDate;
+process.env.VITE_NEBULA_BUILD_DATE = publicationDate;
 
 function run(command, args) {
   const result = spawnSync(command, args, {

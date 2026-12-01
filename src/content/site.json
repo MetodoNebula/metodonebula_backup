@@ -6,11 +6,11 @@
     "language": "es-ES",
     "logo": "/favicon.svg",
     "socialImage": "/og-nebula.png",
-    "social": ["https://instagram.com/nebula.lambda"],
+    "social": ["https://instagram.com/metodonebula"],
     "contact": {
       "whatsapp": "+34 684 73 17 62",
       "email": "admisionesnebula@gmail.com",
-      "instagram": "https://instagram.com/nebula.lambda"
+      "instagram": "https://instagram.com/metodonebula"
     },
     "author": {
       "name": "Método Nebula",
@@ -52,10 +52,10 @@
     {
       "path": "/campus/",
       "kind": "campus",
-      "title": "Campus GCSE e IB de Matemáticas y Ciencias | Método Nebula",
-      "description": "Campus online para GCSE, IGCSE e IB con teoría, ejemplos resueltos y rutas de Matemáticas, Física y Química adaptadas a programa, nivel y examen.",
-      "h1": "Campus virtual para GCSE, IGCSE e IB",
-      "intro": "Teoría estructurada, ejercicios razonados y práctica de examen para Matemáticas, Física y Química. Cada ruta parte del programa, nivel y fecha reales.",
+      "title": "Campus para GCSE, IB y Universidad | Método Nebula",
+      "description": "Campus online para GCSE, IGCSE, IB y Universidad con teoría, ejemplos resueltos y rutas de Matemáticas, Ciencias, Ingeniería, Economía y ADE.",
+      "h1": "Campus para GCSE, IB y Universidad",
+      "intro": "Teoría, ejemplos y práctica en rutas adaptadas a cada etapa.",
       "priority": "0.8"
     },
     {
@@ -175,6 +175,7 @@
           "paths": [
             "/clases-particulares/matematicas-universidad/",
             "/clases-particulares/calculo-universitario/",
+            "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/",
             "/clases-particulares/algebra-lineal-universidad/",
             "/clases-particulares/fisica-ingenieria/",
             "/clases-particulares/quimica/"
@@ -488,47 +489,52 @@
     },
     {
       "path": "/clases-particulares/programacion-universidad/",
-      "title": "Clases particulares de Programación desde cero | Método Nebula",
-      "description": "Clases de programación desde cero para ESO, Bachillerato, FP, Universidad, Python, SQL, fundamentos, proyectos y asignaturas de informática.",
-      "h1": "Clases particulares de Programación desde cero",
-      "audience": "Para alumnos de ESO, Bachillerato, FP o Universidad que se atascan al pasar de ver ejemplos a escribir código propio, depurar errores y explicar decisiones técnicas.",
+      "title": "Clases de Programación universitaria: C++, Python y fundamentos | Método Nebula",
+      "description": "Clases de programación para Universidad: C++, Python, algoritmos, estructuras de datos, depuración, prácticas de Ingeniería e Informática.",
+      "h1": "Clases de Programación universitaria: C++, Python y fundamentos",
+      "audience": "Para alumnos universitarios de Ingeniería, Física, Informática o asignaturas cuantitativas que necesitan pasar de ver ejemplos a escribir, depurar y justificar código propio.",
       "problems": [
-        "Copiar código sin entender el flujo.",
-        "Bloquearse ante errores de compilación o ejecución.",
-        "No saber dividir un problema en funciones.",
-        "Llegar a prácticas sin hábito de depuración."
+        "Copiar código sin entender el flujo ni las estructuras de datos.",
+        "Bloquearse ante errores de compilación, enlazado o ejecución en C++.",
+        "No saber dividir un problema físico o algorítmico en funciones y datos.",
+        "Llegar a prácticas sin hábito de depuración ni pruebas."
       ],
       "topics": [
+        "C++: funciones, referencias, `std::vector`, ficheros y compilación",
+        "Algoritmos, complejidad y estructuras de datos",
+        "Programación numérica para Física e Ingeniería",
         "Python y fundamentos",
-        "SQL",
-        "Estructuras de datos",
-        "APIs y Git",
-        "Proyectos pequeños completos",
-        "Preparación de entrevistas básicas"
+        "SQL y tratamiento de datos",
+        "Prácticas, proyectos y depuración guiada"
       ],
       "method": [
-        "Diagnóstico de nivel y lenguaje.",
-        "Problemas pequeños con feedback inmediato.",
-        "Lectura de errores y depuración guiada.",
-        "Refactorización para mejorar claridad.",
-        "Proyecto o práctica defendible por el alumno."
+        "Diagnóstico del lenguaje, compilador y enunciado de la asignatura.",
+        "Problemas pequeños antes de integrar una práctica completa.",
+        "Lectura de errores de compilación, ejecución y resultados numéricos.",
+        "Pruebas con casos límite y refactorización para mejorar claridad.",
+        "Práctica defendible y explicada por el alumno."
       ],
-      "profile": "La programación se trabaja como pensamiento estructurado, no como colección de sintaxis.",
-      "differentiator": "Se trabaja leyendo errores, separando problemas en piezas pequeñas y justificando decisiones. La línea tecnológica se presenta como itinerario propio, no mezclada con las clases académicas principales.",
-      "studentInput": "Lenguaje, entorno, enunciado de práctica, errores reproducibles y objetivo: aprobar asignatura, construir base o preparar una transición profesional.",
-      "reasonableOutcomes": "Más autonomía para escribir, depurar y explicar código sencillo. En perfiles profesionales, una ruta técnica realista y un proyecto defendible si el alcance lo permite.",
-      "nextStep": "Solicitar diagnóstico con lenguaje, nivel actual, práctica o proyecto y objetivo concreto.",
+      "profile": "La programación se trabaja como razonamiento estructurado: modelo, algoritmo, casos de prueba y explicación del resultado, no como colección de sintaxis.",
+      "differentiator": "Se trabaja leyendo errores, separando problemas en piezas pequeñas y justificando decisiones. En C++ se conecta el código con la práctica de Álgebra, Física, Métodos Numéricos o Informática del alumno.",
+      "studentInput": "Lenguaje, compilador o entorno, enunciado de práctica, errores reproducibles, código propio y objetivo: aprobar asignatura, construir base o preparar una transición profesional.",
+      "reasonableOutcomes": "Más autonomía para escribir, compilar, depurar y explicar código universitario. En prácticas de Ingeniería, una mejor conexión entre el modelo, el algoritmo y sus resultados.",
+      "nextStep": "Solicitar diagnóstico con lenguaje, grado, nivel actual, práctica o proyecto y objetivo concreto.",
       "faq": [
         {
-          "q": "¿Puedo empezar sin base?",
-          "a": "Sí. Se empieza por variables, control de flujo, funciones y lectura de errores."
+          "q": "¿Puedo empezar sin base en C++?",
+          "a": "Sí. Se empieza por variables, control de flujo, funciones, compilación y lectura de errores antes de abordar punteros, clases o prácticas largas."
         },
         {
-          "q": "¿Preparáis prácticas o proyectos?",
-          "a": "Se explica el enfoque y se revisan dudas, pero no se entrega trabajo que deba realizar el alumno."
+          "q": "¿Ayudáis con prácticas de C++ para Ingeniería?",
+          "a": "Sí: se explica el enfoque, se depura código propio y se revisan pruebas y resultados, pero no se entrega trabajo que deba realizar el alumno."
         }
       ],
-      "relatedPosts": ["python-y-sql-para-empezar-en-datos", "transicion-al-sector-it-en-6-meses"],
+      "relatedPosts": [
+        "cpp-rk4-oscilador-amortiguado-ingenieria",
+        "cpp-eliminacion-gauss-pivoteo-circuitos-estructuras",
+        "cpp-integracion-numerica-trapecio-simpson-datos-experimentales",
+        "python-y-sql-para-empezar-en-datos"
+      ],
       "priority": "0.7"
     },
     {
@@ -797,7 +803,11 @@
           "a": "No. Se puede orientar el planteamiento, explicar técnicas y dar feedback para que el trabajo, las decisiones y la redacción sigan siendo del estudiante."
         }
       ],
-      "relatedPosts": ["ib-tutor-metodo-nebula-campus-en", "gcse-tutor-metodo-nebula-campus-en", "ib-gcse-como-preparar-examenes-internacionales"],
+      "relatedPosts": [
+        "ib-tutor-metodo-nebula-campus-en",
+        "gcse-tutor-metodo-nebula-campus-en",
+        "ib-gcse-como-preparar-examenes-internacionales"
+      ],
       "relatedServices": ["/campus/", "/preparacion-examenes/ib-mathematics/"],
       "priority": "0.8"
     },
@@ -872,17 +882,393 @@
           "a": "Sí. Las clases se usan para diagnosticar y corregir; el Campus deja una ruta de práctica concreta entre sesiones."
         }
       ],
-      "relatedPosts": ["ib-study-resources-mathematics-physics-chemistry-en", "gcse-revision-resources-maths-physics-chemistry-en", "ib-mathematics-2027-curriculum-what-changes-en"],
+      "relatedPosts": [
+        "ib-study-resources-mathematics-physics-chemistry-en",
+        "gcse-revision-resources-maths-physics-chemistry-en",
+        "ib-mathematics-2027-curriculum-what-changes-en"
+      ],
       "relatedServices": ["/clases-particulares/gcse-ib/", "/preparacion-examenes/ib-mathematics/"],
       "priority": "0.9"
+    },
+    {
+      "path": "/clases-particulares/ciencias/",
+      "parentPath": "/clases-particulares/",
+      "parentLabel": "Clases particulares",
+      "heroLabel": "Ciencias universitarias",
+      "title": "Clases particulares de Ciencias online | Método Nebula",
+      "description": "Clases online para grados de Física, Matemáticas, Química, Biología, Bioquímica y Biotecnología con preparación adaptada a cada asignatura.",
+      "h1": "Clases particulares online para grados de Ciencias",
+      "quickAnswer": "Apoyo universitario para asignaturas de Física, Matemáticas, Química, Biología, Bioquímica y Biotecnología. Antes de proponer un plan se revisan la guía docente, el temario, los problemas y el tipo de evaluación de la asignatura concreta.",
+      "audience": "Para estudiantes de grados científicos que necesitan reforzar bases cuantitativas, comprender modelos y procesos, preparar prácticas de problemas o llegar con un plan claro a parciales, finales y recuperaciones.",
+      "problems": [
+        "Arrastrar lagunas matemáticas que bloquean Física, Química o análisis de datos.",
+        "Memorizar procesos y fórmulas sin conectar variables, unidades y mecanismos.",
+        "No saber traducir un enunciado científico a un modelo o procedimiento comprobable.",
+        "Estudiar con materiales dispersos que no siguen el programa ni la evaluación real."
+      ],
+      "topics": [
+        "Matemáticas y Cálculo para grados científicos",
+        "Física general, mecánica, campos, ondas y termodinámica",
+        "Química general, orgánica, equilibrio, cinética y electroquímica",
+        "Estadística, probabilidad y análisis de datos científicos",
+        "Fundamentos cuantitativos para Biología y Bioquímica",
+        "Modelización y tratamiento de datos en Biotecnología",
+        "Programación científica con R, Python, MATLAB o Maxima",
+        "Preparación de parciales, finales y recuperaciones"
+      ],
+      "method": [
+        "Revisión de la guía docente, los apuntes y los exámenes anteriores.",
+        "Diagnóstico de prerrequisitos matemáticos y científicos.",
+        "Explicación del modelo, proceso o mecanismo antes del cálculo.",
+        "Problema guiado, variante autónoma y comprobación con unidades o datos.",
+        "Plan de práctica priorizado según la fecha y el peso de cada bloque."
+      ],
+      "modality": "Sesiones online individuales con pizarra compartida, representaciones gráficas, datos y ejercicios del programa real del alumno.",
+      "sessionStructure": [
+        "Revisión del bloqueo y de los errores anteriores.",
+        "Conexión entre concepto, representación y procedimiento.",
+        "Resolución guiada de un problema representativo.",
+        "Variante autónoma, comprobación y siguiente tarea."
+      ],
+      "profile": "El enfoque combina formación matemática, razonamiento científico y herramientas de datos para que el alumno pueda justificar el procedimiento y no limitarse a reproducir una solución.",
+      "differentiator": "La cobertura no se presupone por el nombre del grado: se comprueba la asignatura concreta y se trabaja con su notación, profundidad, prácticas y criterios de evaluación.",
+      "studentInput": "Grado y universidad, guía docente, apuntes, listas de problemas, prácticas no evaluables cuando proceda, exámenes anteriores y fecha del próximo examen.",
+      "reasonableOutcomes": "Mejor conexión entre teoría y problemas, menos errores de base y una preparación alineada con la asignatura. La mejora depende del nivel inicial, el calendario y la práctica entre sesiones.",
+      "nextStep": "Consulta el buscador del Campus y, si aparece tu asignatura o necesitas confirmar el alcance, solicita un diagnóstico con el temario y la fecha.",
+      "diagnosisHeading": "Comprueba tu asignatura de Ciencias",
+      "ctaLabel": "Solicitar diagnóstico",
+      "ctaPath": "/contacto/",
+      "secondaryCtaLabel": "Consultar asignaturas disponibles",
+      "secondaryCtaPath": "/campus/universidad/",
+      "faq": [
+        {
+          "q": "¿Qué grados de Ciencias cubrís?",
+          "a": "Trabajamos asignaturas de Física, Matemáticas, Química y materias cuantitativas de Biología, Bioquímica y Biotecnología, siempre tras revisar el programa concreto."
+        },
+        {
+          "q": "¿También ayudáis con Estadística y análisis de datos?",
+          "a": "Sí, cuando forman parte del grado: probabilidad, inferencia, regresión, diseño de análisis e interpretación con R, Python u otro software requerido."
+        },
+        {
+          "q": "¿Trabajáis con las prácticas de mi universidad?",
+          "a": "Se pueden explicar conceptos, métodos, cálculos y resultados para que el alumno realice y defienda su propio trabajo; no se sustituyen prácticas evaluables."
+        },
+        {
+          "q": "¿Cómo sé si mi asignatura está disponible?",
+          "a": "El buscador del Campus permite consultar universidad, grado y asignatura. Si no aparece, se puede enviar la guía docente para revisar la cobertura."
+        }
+      ],
+      "relatedPosts": [
+        "fisica-y-quimica-como-plantear-problemas",
+        "clases-calculo-analisis-matematico-universidad",
+        "electromagnetismo-universidad-campo-potencial-circuitos",
+        "acidos-bases-ph-titulaciones-ejercicios-universidad",
+        "equilibrio-quimico-kc-kp-le-chatelier-ejercicios-universidad",
+        "cinetica-quimica-orden-reaccion-arrhenius-ejercicios-resueltos",
+        "que-prueba-estadistica-utilizar-guia-test-correcto",
+        "potencia-estadistica-tamano-muestral-como-interpretar"
+      ],
+      "relatedServices": [
+        "/clases-particulares/matematicas-universidad/",
+        "/clases-particulares/fisica-ingenieria/",
+        "/clases-particulares/quimica/",
+        "/clases-particulares/estadistica-universidad/"
+      ],
+      "priority": "0.9"
+    },
+    {
+      "path": "/clases-particulares/economicas/",
+      "parentPath": "/clases-particulares/",
+      "parentLabel": "Clases particulares",
+      "heroLabel": "Economía y empresa",
+      "title": "Clases particulares de ADE, Economía y Finanzas | Método Nebula",
+      "description": "Clases online para ADE, Economía y Finanzas: matemáticas, estadística, econometría, microeconomía, contabilidad y valoración de inversiones.",
+      "h1": "Clases particulares online para ADE, Economía y Finanzas",
+      "quickAnswer": "Apoyo universitario en las asignaturas cuantitativas de ADE, Economía y Finanzas: Matemáticas, Estadística, Econometría, Microeconomía, Contabilidad y Finanzas. El plan se adapta al programa, al software y al examen de cada universidad.",
+      "audience": "Para estudiantes de ADE, Economía, Finanzas, dobles grados y titulaciones de empresa que necesitan comprender los modelos, ordenar los cálculos y preparar exámenes con interpretación económica.",
+      "problems": [
+        "Aplicar fórmulas sin entender qué representa cada variable.",
+        "Perderse en derivadas, optimización, probabilidad o álgebra matricial.",
+        "Interpretar una regresión o una salida de software sin revisar supuestos.",
+        "Confundir criterios de inversión, rentabilidad, costes y resultados contables."
+      ],
+      "topics": [
+        "Matemáticas para ADE y Economía",
+        "Estadística, probabilidad e inferencia",
+        "Econometría y regresión con R",
+        "Microeconomía, elasticidad y optimización",
+        "Contabilidad financiera y análisis de estados",
+        "Matemática financiera, VAN y TIR",
+        "Rentabilidad TWR y MWR",
+        "Series temporales y previsión económica"
+      ],
+      "method": [
+        "Revisión de la guía docente, el formulario y los modelos de examen.",
+        "Diagnóstico de la base matemática, estadística o contable.",
+        "Conexión entre fórmula, gráfica, tabla e interpretación económica.",
+        "Resolución guiada y variante autónoma con comprobaciones.",
+        "Simulacro o práctica final ajustada al tiempo de examen."
+      ],
+      "modality": "Sesiones online individuales con pizarra, hojas de cálculo o el software exigido por la asignatura, como R, SPSS, Jamovi o Excel.",
+      "sessionStructure": [
+        "Planteamiento de la pregunta económica o empresarial.",
+        "Elección razonada del modelo o procedimiento.",
+        "Cálculo ordenado e interpretación del resultado.",
+        "Comprobación, errores típicos y siguiente práctica."
+      ],
+      "profile": "El enfoque une Matemáticas, Estadística y herramientas de datos con la interpretación económica, para que cada resultado pueda explicarse y defenderse.",
+      "differentiator": "No se separa el cálculo del significado: cada derivada, contraste, asiento o indicador financiero se conecta con la decisión y las unidades que representa.",
+      "studentInput": "Grado y universidad, guía docente, apuntes, ejercicios, exámenes anteriores, software requerido, fecha y una muestra de los errores recientes.",
+      "reasonableOutcomes": "Más criterio para elegir procedimientos, cálculos más claros y mejores interpretaciones. El alcance real depende de la base, la fecha y la práctica entre sesiones.",
+      "nextStep": "Consulta el buscador del Campus o solicita un diagnóstico indicando grado, asignatura, temas, software y fecha del próximo examen.",
+      "diagnosisHeading": "Comprueba tu asignatura de Económicas",
+      "ctaLabel": "Solicitar diagnóstico",
+      "ctaPath": "/contacto/",
+      "secondaryCtaLabel": "Consultar asignaturas disponibles",
+      "secondaryCtaPath": "/campus/universidad/",
+      "faq": [
+        {
+          "q": "¿Qué asignaturas de ADE y Economía preparáis?",
+          "a": "Matemáticas, Estadística, Econometría, Microeconomía, Contabilidad, Matemática Financiera y Finanzas, según el programa concreto de la universidad."
+        },
+        {
+          "q": "¿También trabajáis Finanzas y valoración de inversiones?",
+          "a": "Sí: interés, rentas, préstamos, VAN, TIR, flujos de caja y medidas de rentabilidad como TWR y MWR cuando formen parte de la asignatura."
+        },
+        {
+          "q": "¿Podemos usar R, Excel, SPSS o Jamovi?",
+          "a": "Sí. Se trabaja con el entorno exigido por la asignatura y se interpreta cada salida en lugar de limitarse a ejecutar comandos o clics."
+        },
+        {
+          "q": "¿Cómo sé si mi asignatura está cubierta?",
+          "a": "Puedes buscarla por universidad y grado en el Campus. Si no aparece, envía la guía docente para revisar el encaje."
+        }
+      ],
+      "relatedPosts": [
+        "economia-ade-matematicas-sin-perderse",
+        "como-aprobar-matematicas-i-ade-economia",
+        "microeconomia-i-tipos-problemas-examen",
+        "elasticidad-demanda-ingreso-total-ejercicios-microeconomia",
+        "van-tir-ejercicio-inversion-finanzas-ade",
+        "twr-mwr-rentabilidad-ponderada-tiempo-dinero",
+        "contabilidad-financiera-ade-asientos-libro-diario-balance",
+        "econometria-desde-cero-interpretar-regresion",
+        "r-analisis-datos-economia-regresion-diagnostico",
+        "r-series-temporales-economia-arima-prevision"
+      ],
+      "relatedServices": [
+        "/clases-particulares/economia-ade/",
+        "/clases-particulares/estadistica-psicologia-ade/",
+        "/clases-particulares/calculo-universitario/"
+      ],
+      "priority": "0.9"
+    },
+    {
+      "path": "/clases-particulares/ingenieria/",
+      "parentPath": "/clases-particulares/",
+      "parentLabel": "Clases particulares",
+      "title": "Clases particulares para Ingeniería online | Método Nebula",
+      "description": "Clases online para Ingeniería en Cálculo, Álgebra Lineal, Física, Ecuaciones Diferenciales, Estadística, Métodos Numéricos y programación.",
+      "h1": "Clases particulares online para Ingeniería",
+      "audience": "Para estudiantes de Ingeniería que necesitan reforzar una asignatura concreta, recuperar bases matemáticas o preparar parciales y finales con los apuntes y el formato de su universidad.",
+      "problems": [
+        "No saber qué herramienta matemática exige cada problema.",
+        "Arrastrar lagunas de Álgebra o Cálculo que bloquean Física y asignaturas posteriores.",
+        "Memorizar procedimientos sin comprender sus condiciones ni poder adaptarlos.",
+        "Llegar al examen sin una estrategia de resolución, comprobación y gestión del tiempo."
+      ],
+      "topics": [
+        "Cálculo I y II: límites, derivadas, integrales y series",
+        "Álgebra Lineal: matrices, espacios vectoriales y diagonalización",
+        "Física: mecánica, electromagnetismo, ondas y termodinámica",
+        "Ecuaciones diferenciales ordinarias",
+        "Probabilidad y Estadística",
+        "Métodos Numéricos",
+        "Programación científica con C++, MATLAB, Maxima, R o Python",
+        "Preparación de parciales, finales y recuperaciones"
+      ],
+      "method": [
+        "Revisión de la guía docente, los exámenes y la notación del profesor.",
+        "Diagnóstico de prerrequisitos y errores que más puntos cuestan.",
+        "Explicación conceptual conectada con problemas representativos.",
+        "Práctica guiada, variante autónoma y comprobación del resultado.",
+        "Simulacros ajustados al temario y al tiempo real del examen."
+      ],
+      "modality": "Sesiones online individuales con pizarra compartida, materiales de la universidad y una ruta de práctica entre clases.",
+      "sessionStructure": [
+        "Revisión breve de dudas y errores anteriores.",
+        "Concepto o técnica prioritaria del bloque.",
+        "Problema guiado y problema autónomo equivalente.",
+        "Comprobación, síntesis y siguiente tarea."
+      ],
+      "profile": "El acompañamiento conecta el lenguaje matemático, el modelo físico y la implementación computacional cuando la asignatura lo requiere.",
+      "differentiator": "No se trabaja con una colección genérica de ejercicios: el plan parte del programa, los exámenes anteriores, la notación y los criterios de evaluación de cada asignatura.",
+      "studentInput": "Grado y universidad, guía docente, apuntes, listas de problemas, exámenes anteriores, fecha del próximo examen y una muestra de errores recientes.",
+      "reasonableOutcomes": "Mejor criterio para plantear problemas, menos errores de base y una preparación alineada con la evaluación real. El alcance depende del nivel inicial, el calendario y la práctica entre sesiones.",
+      "nextStep": "Solicita un diagnóstico indicando grado, universidad, asignatura, temas y fecha. Antes de empezar se confirma si la materia está cubierta y qué plan resulta realista.",
+      "diagnosisHeading": "Comprueba si cubrimos tu asignatura",
+      "ctaLabel": "Solicitar diagnóstico",
+      "ctaPath": "/contacto/",
+      "secondaryCtaLabel": "Comprobar asignatura en el Campus",
+      "secondaryCtaPath": "/campus/universidad/",
+      "faq": [
+        {
+          "q": "¿Qué asignaturas de Ingeniería preparáis?",
+          "a": "Cálculo, Álgebra Lineal, Física, Ecuaciones Diferenciales, Probabilidad y Estadística, Métodos Numéricos y programación científica, siempre tras revisar el programa concreto."
+        },
+        {
+          "q": "¿Trabajáis con el temario de mi universidad?",
+          "a": "Sí. El plan se construye con la guía docente, los apuntes, las colecciones de problemas y los exámenes de la asignatura del alumno."
+        },
+        {
+          "q": "¿Puedo preparar una recuperación con poco tiempo?",
+          "a": "Se puede priorizar el temario y los tipos de problema con mayor peso, pero el diagnóstico inicial debe confirmar qué objetivo es realista con el tiempo disponible."
+        }
+      ],
+      "relatedPosts": [
+        "como-aprobar-calculo-i-ingenieria-seis-semanas",
+        "examen-calculo-1-ingenieria-simulacro-resuelto",
+        "algebra-lineal-universidad-que-estudiar-primero-errores",
+        "diagonalizacion-matrices-autovalores-autovectores-ejercicios",
+        "momento-inercia-eje-paralelo-ingenieria",
+        "electromagnetismo-universidad-campo-potencial-circuitos",
+        "ecuaciones-diferenciales-identificar-metodo-correcto",
+        "cpp-integracion-numerica-trapecio-simpson-datos-experimentales",
+        "cpp-rk4-oscilador-amortiguado-ingenieria",
+        "matlab-fzero-integral-trapz-ingenieria"
+      ],
+      "relatedServices": [
+        "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/",
+        "/clases-particulares/calculo-universitario/",
+        "/clases-particulares/algebra-lineal-universidad/",
+        "/clases-particulares/fisica-ingenieria/"
+      ],
+      "priority": "0.9"
+    },
+    {
+      "path": "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/",
+      "parentPath": "/clases-particulares/ingenieria/",
+      "parentLabel": "Clases de Ingeniería",
+      "title": "Clases de Fundamentos Matemáticos Aeroespacial UA | Nebula",
+      "description": "Clases para Fundamentos Matemáticos de Ingeniería Aeroespacial en la UA: cálculo, EDO, varias variables, integrales múltiples y Python.",
+      "h1": "Clases de Fundamentos Matemáticos para Ingeniería Aeroespacial en la UA",
+      "heroLabel": "Ingeniería Aeroespacial · UA",
+      "quickAnswer": "Apoyo específico para Fundamentos Matemáticos de la Ingeniería 1 (33803), asignatura básica de 9 ECTS del primer semestre de Ingeniería Aeroespacial en la Universidad de Alicante. El plan de trabajo sigue sus ocho temas y sus tres bloques de evaluación del curso 2026–27.",
+      "audience": "Para estudiantes de primer curso de Ingeniería Aeroespacial de la Universidad de Alicante que necesitan ordenar el salto desde el cálculo de Bachillerato hasta ecuaciones diferenciales, cálculo multivariable, integración múltiple y operadores diferenciales.",
+      "problemsHeading": "Dónde suele atascarse la asignatura 33803",
+      "problems": [
+        "Resolver límites o derivadas de forma mecánica y no saber justificar continuidad, extremos o una aproximación de Taylor.",
+        "Llegar a integración sin dominar el álgebra previa, la elección del método o la interpretación de áreas y volúmenes.",
+        "Confundir familias de ecuaciones diferenciales de primer orden o perder las condiciones al resolver una EDO lineal de segundo orden.",
+        "Aplicar derivadas parciales sin comprobar dominio, diferenciabilidad, dirección o restricciones en un problema de optimización.",
+        "Plantear integrales dobles y triples sin describir bien la región ni ajustar límites y cambio de variable.",
+        "Usar Python para obtener un resultado sin poder explicar el modelo, el procedimiento y las comprobaciones matemáticas."
+      ],
+      "topicsHeading": "Los ocho temas de la guía 2026–27",
+      "topics": [
+        "Funciones de una variable: límites, indeterminaciones, infinitésimos equivalentes y continuidad",
+        "Derivación: derivadas de orden superior, extremos y polinomio de Taylor",
+        "Integración: primitivas, integral definida, áreas y volúmenes",
+        "Ecuaciones diferenciales: EDO de primer orden y lineales de segundo orden con coeficientes constantes",
+        "Funciones de varias variables: límites y continuidad",
+        "Derivación multivariable: direccionales, parciales, diferenciabilidad, cadena, Taylor y extremos condicionados",
+        "Integración múltiple: integrales dobles y triples con cambios de variable",
+        "Curvas y superficies: gradiente, divergencia y rotacional"
+      ],
+      "resourcesHeading": "Evidencias que conviene traer",
+      "resources": [
+        "Apuntes y listas de problemas del grupo actual",
+        "Controles anteriores o modelos facilitados por la asignatura",
+        "Resultados recientes con errores marcados",
+        "Indicaciones de las prácticas y librerías de Python utilizadas",
+        "Calendario real hasta las semanas de control o la convocatoria final"
+      ],
+      "methodHeading": "Preparación alineada con los tres bloques",
+      "method": [
+        "Diagnosticar por separado cálculo de una variable y cálculo multivariable para localizar el primer prerrequisito que falla.",
+        "Construir el Bloque 1 con problemas acumulativos de límites, derivación, integración y EDO, no como cuatro listas aisladas.",
+        "Entrenar el Bloque 2 desde la representación geométrica: dominio, dirección, región de integración, curva o superficie antes de calcular.",
+        "Reproducir la estructura de una prueba objetiva con selección de método, desarrollo legible y comprobación del resultado.",
+        "Preparar el Bloque 3 con Python como herramienta de cálculo y contraste, manteniendo la explicación matemática y la autoría del alumno."
+      ],
+      "modality": "Sesiones online individuales con pizarra compartida, problemas de la asignatura y, cuando corresponde, ejecución comentada de Python. El trabajo se organiza según el bloque que tenga la evaluación más próxima.",
+      "sessionStructure": [
+        "Revisión de un error real del último control, boletín o práctica.",
+        "Reconstrucción del concepto y de las condiciones del método.",
+        "Resolución guiada de un problema del bloque activo.",
+        "Variante autónoma con comprobación algebraica, gráfica o computacional.",
+        "Registro del error y siguiente práctica priorizada."
+      ],
+      "profile": "El acompañamiento combina formación matemática, experiencia docente universitaria y herramientas de programación para conectar demostración, cálculo e interpretación sin convertir Python en una caja negra.",
+      "differentiator": "Esta página no describe unas clases genéricas de Cálculo I. El recorrido distingue los dos controles de la asignatura 33803, sus ocho temas y la práctica computacional que figura en la evaluación oficial 2026–27.",
+      "studentInput": "Guía y materiales del grupo, temas ya impartidos, fecha de control, ejercicios intentados, restricciones de la prueba y cualquier indicación sobre las prácticas de Python.",
+      "reasonableOutcomes": "Un planteamiento más seguro, mejor conexión entre una y varias variables y menos errores al elegir límites, métodos y condiciones. No se garantiza una calificación: el resultado depende del punto de partida, el tiempo y la práctica realizada.",
+      "nextStep": "Indica si estás preparando el control de una variable, el de varias variables, las prácticas de Python o una convocatoria final. Con un ejercicio reciente se puede localizar el primer bloqueo y proponer un plan realista.",
+      "diagnosisHeading": "Revisar tu situación en la 33803",
+      "ctaLabel": "Solicitar diagnóstico",
+      "ctaPath": "/contacto/",
+      "secondaryCtaLabel": "Consultar el Campus universitario",
+      "secondaryCtaPath": "/campus/universidad/",
+      "faq": [
+        {
+          "q": "¿Estas clases siguen la guía de la asignatura 33803?",
+          "a": "Sí. La página se ha contrastado con la guía docente oficial 2026–27 y el plan de estudios de Ingeniería Aeroespacial de la Universidad de Alicante. En clase se confirma además el material del grupo del alumno."
+        },
+        {
+          "q": "¿Cómo se organiza la evaluación en 2026–27?",
+          "a": "La guía oficial asigna un 47,5 % al bloque de cálculo en una variable, un 47,5 % al bloque de cálculo en varias variables y un 5 % al informe y las memorias de prácticas con Python. Las condiciones y fechas deben comprobarse siempre en la guía vigente."
+        },
+        {
+          "q": "¿También se trabajan las prácticas de Python?",
+          "a": "Se explican las librerías, el cálculo y la interpretación para que el alumno pueda elaborar y defender su propia práctica. No se realizan entregas evaluables en su nombre."
+        },
+        {
+          "q": "¿Método Nebula está vinculado a la Universidad de Alicante?",
+          "a": "No. Método Nebula es un servicio educativo independiente y no está afiliado, patrocinado ni respaldado por la Universidad de Alicante."
+        }
+      ],
+      "relatedPosts": [
+        "como-aprobar-calculo-i-ingenieria-seis-semanas",
+        "como-resolver-limites-indeterminaciones-ejercicios",
+        "integracion-por-sustitucion-cambio-variable-ejercicios",
+        "ecuaciones-diferenciales-identificar-metodo-correcto",
+        "derivadas-parciales-gradiente-ejercicios",
+        "integrales-dobles-ejercicios-resueltos"
+      ],
+      "relatedServices": [
+        "/clases-particulares/ingenieria/",
+        "/clases-particulares/calculo-universitario/"
+      ],
+      "academicEvidence": {
+        "academicYear": "2026–27",
+        "university": "Universidad de Alicante",
+        "degree": "Grado en Ingeniería Aeroespacial",
+        "subjectCode": "33803",
+        "credits": "9 ECTS",
+        "course": "1.º",
+        "semester": "primer semestre",
+        "verifiedOn": "1 de diciembre de 2026",
+        "disclaimer": "Método Nebula es un servicio educativo independiente. No está afiliado, patrocinado ni respaldado por la Universidad de Alicante; la guía oficial prevalece ante cualquier cambio.",
+        "sources": [
+          {
+            "label": "Guía docente oficial 2026–27 · asignatura 33803",
+            "url": "https://cvnet.cpd.ua.es/Guia-Docente/GuiaDocente/Index?scaca=2026-27&wcodasi=33803&wcodest=C214&wlengua=es"
+          },
+          {
+            "label": "Plan de estudios oficial 2026–27 · Ingeniería Aeroespacial",
+            "url": "https://cvnet.cpd.ua.es/toolsnet/ClasePDF/generaPDF.aspx?Cuerpo=%2Fwebcvnet%2FPlanEstudio%2FplanestudioPDF.aspx%3Fplan%3DC214%26caca%3D2026-27%26lengua%3DC"
+          }
+        ]
+      },
+      "priority": "0.8"
     },
     {
       "path": "/clases-particulares/calculo-universitario/",
       "parentPath": "/clases-particulares/",
       "parentLabel": "Clases particulares",
-      "title": "Clases particulares de Cálculo universitario online | Método Nebula",
-      "description": "Clases online de Cálculo universitario: límites, derivadas, integrales, series, cálculo multivariable y preparación de exámenes.",
-      "h1": "Clases particulares de Cálculo universitario online",
+      "title": "Clases de Cálculo I y Análisis Matemático online | Método Nebula",
+      "description": "Clases online de Cálculo I y Análisis Matemático: límites, derivadas, integrales, series, cálculo multivariable y preparación de exámenes.",
+      "h1": "Clases particulares de Cálculo I y Análisis Matemático online",
       "audience": "Para estudiantes de Ingeniería, Ciencias, Economía y grados cuantitativos que necesitan ordenar el temario de Cálculo y resolver problemas sin depender de recetas.",
       "problems": [
         "No reconocer qué técnica aplicar ante un límite o una integral.",
@@ -934,6 +1320,8 @@
         }
       ],
       "relatedPosts": [
+        "que-son-las-derivadas-y-para-que-se-utilizan",
+        "que-son-las-integrales-y-para-que-se-utilizan",
         "metodos-de-integracion-como-elegir",
         "integracion-por-sustitucion-cambio-variable-ejercicios",
         "integracion-por-partes-formula-ejercicios-resueltos",
@@ -954,6 +1342,7 @@
         "cambio-variables-jacobiano-integrales-dobles"
       ],
       "relatedServices": [
+        "/clases-particulares/ingenieria/",
         "/clases-particulares/matematicas-universidad/",
         "/clases-particulares/algebra-lineal-universidad/",
         "/clases-particulares/fisica-ingenieria/"

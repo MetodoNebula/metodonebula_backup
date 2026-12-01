@@ -1,5 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
+import zlib from "node:zlib";
+
+import { isIsoDate, loadEditorialPosts } from "./editorial-content.mjs";
 
 const ROOT = process.cwd();
 const DIST = path.join(ROOT, "dist");
@@ -69,6 +72,34 @@ const generatedRoutes = new Set(["/404/"]);
 const linkedRoutes = new Set(["/"]);
 const pagesWithKatex = [];
 const indexableCanonicals = new Set();
+const contextualDiagnosisSources = new Set();
+const diagnosisQueryKeys = new Set(["source", "level", "ref", "subject", "degree", "university"]);
+const alternatesByCanonical = new Map();
+const htmlLanguageByCanonical = new Map();
+const editorialBuildPath = path.join(DIST, "editorial-build.json");
+const editorialAssetsPath = path.join(DIST, "editorial-assets.json");
+let editorialBuild;
+let editorialCatalog = { published: [], scheduled: [] };
+
+if (!fs.existsSync(editorialBuildPath)) {
+  fail("missing editorial-build.json");
+} else {
+  try {
+    editorialBuild = JSON.parse(fs.readFileSync(editorialBuildPath, "utf8"));
+    if (editorialBuild.timeZone !== "Europe/Madrid") {
+      fail(`editorial build must use Europe/Madrid; found ${editorialBuild.timeZone}`);
+    }
+    if (!isIsoDate(editorialBuild.publicationDate)) {
+      fail(`editorial build has invalid publicationDate: ${editorialBuild.publicationDate}`);
+    } else {
+      editorialCatalog = loadEditorialPosts(ROOT, {
+        publicationDate: editorialBuild.publicationDate,
+      });
+    }
+  } catch (error) {
+    fail(`invalid editorial build or blog frontmatter (${error.message})`);
+  }
+}
 
 for (const file of htmlFiles) {
   const relative = path.relative(DIST, file).replace(/\\/g, "/");
@@ -97,6 +128,7 @@ for (const file of htmlFiles) {
   const canonical = getFirst(/<link\s+rel=["']canonical["']\s+href=["']([^"']+)["'][^>]*>/i, html);
   const robots = getFirst(/<meta\s+name=["']robots["']\s+content=["']([^"']+)["'][^>]*>/i, html);
   const h1Count = (html.match(/<h1[\s>]/gi) ?? []).length;
+  const mainTags = html.match(/<main[\s>][^>]*>/gi) ?? [];
   const ogTitle = getFirst(
     /<meta\s+property=["']og:title["']\s+content=["']([^"']+)["'][^>]*>/i,
     html,
@@ -122,8 +154,15 @@ for (const file of htmlFiles) {
   const expectedHtmlLang = /-en[\\/]index\.html$/i.test(relative)
     ? "en-GB"
     : SITE_DATA.site.language;
-  const hasVisibleBreadcrumbs = /<nav\s+[^>]*aria-label=["']Migas de pan["']/i.test(html);
+  const hasVisibleBreadcrumbs = /<nav\s+[^>]*aria-label=["'](?:Migas de pan|Breadcrumbs)["']/i.test(
+    html,
+  );
   const hasBreadcrumbJsonLd = /"@type":"BreadcrumbList"/.test(html);
+  const alternates = [
+    ...html.matchAll(
+      /<link\s+rel=["']alternate["']\s+hreflang=["']([^"']+)["']\s+href=["']([^"']+)["'][^>]*>/gi,
+    ),
+  ].map((match) => ({ language: match[1], href: match[2] }));
 
   if (!title) fail(`${relative}: missing title`);
   if (!description) fail(`${relative}: missing meta description`);
@@ -169,6 +208,14 @@ for (const file of htmlFiles) {
     fail(`${relative}: internal page requires visible and structured breadcrumbs`);
   }
   if (h1Count !== 1) fail(`${relative}: expected exactly one H1, found ${h1Count}`);
+  if (mainTags.length !== 1) {
+    fail(`${relative}: expected exactly one main landmark, found ${mainTags.length}`);
+  } else if (
+    !/\sid=["']contenido["']/i.test(mainTags[0]) ||
+    !/\stabindex=["']-1["']/i.test(mainTags[0])
+  ) {
+    fail(`${relative}: main landmark must be the focusable skip-link target`);
+  }
   if (!is404) {
     if (titleMap.has(title))
       fail(`${relative}: duplicate title also used by ${titleMap.get(title)}`);
@@ -180,6 +227,19 @@ for (const file of htmlFiles) {
       fail(`${relative}: incomplete Open Graph or Twitter metadata`);
     }
     if (canonical && !/noindex/i.test(robots)) indexableCanonicals.add(canonical);
+    if (canonical) {
+      alternatesByCanonical.set(canonical, alternates);
+      htmlLanguageByCanonical.set(canonical, htmlLang);
+    }
+  }
+  if (
+    new Set(alternates.map((alternate) => alternate.language.toLowerCase())).size !==
+    alternates.length
+  ) {
+    fail(`${relative}: duplicate hreflang language`);
+  }
+  if (alternates.length && !alternates.some((alternate) => alternate.language === "x-default")) {
+    fail(`${relative}: translated page set is missing x-default`);
   }
 
   for (const match of html.matchAll(
@@ -248,7 +308,18 @@ for (const file of htmlFiles) {
     ) {
       continue;
     }
-    const [targetPath] = target.split("#");
+    const [targetWithoutHash] = target.replace(/&amp;/g, "&").split("#");
+    const targetUrl = targetWithoutHash ? new URL(targetWithoutHash, SITE_URL) : undefined;
+    const targetPath = targetUrl?.pathname ?? "";
+    if (targetUrl?.pathname === "/contacto/" && targetUrl.search) {
+      for (const key of targetUrl.searchParams.keys()) {
+        if (!diagnosisQueryKeys.has(key)) {
+          fail(`${relative}: forbidden diagnosis query parameter ${key}`);
+        }
+      }
+      const source = targetUrl.searchParams.get("source");
+      if (source) contextualDiagnosisSources.add(source);
+    }
     if (!targetPath || targetPath === "/") continue;
     if (targetPath.startsWith("/assets/")) {
       const assetPath = path.join(DIST, targetPath.replace(/^\//, ""));
@@ -276,25 +347,227 @@ for (const file of htmlFiles) {
   }
 }
 
+for (const source of ["campus", "service", "article"]) {
+  if (!contextualDiagnosisSources.has(source)) {
+    fail(`missing contextual diagnosis link from ${source}`);
+  }
+}
+
 for (const route of generatedRoutes) {
   if (route !== "/404/" && !linkedRoutes.has(route)) fail(`orphan generated page: ${route}`);
 }
 
-const blogSourceDir = path.join(ROOT, "src/content/blog");
-for (const file of findFilesByExtension(blogSourceDir, ".md")) {
-  const source = fs.readFileSync(file, "utf8");
-  if (!/(\\\(|\\\[|\$\$|\$[^$\n]+\$)/.test(source)) continue;
-  const slug = path.basename(file, ".md");
-  const htmlPath = routeToFile(`/blog/${slug}/`);
+for (const [sourceUrl, alternates] of alternatesByCanonical) {
+  if (!alternates.length) continue;
+  const languageAlternates = alternates.filter((alternate) => alternate.language !== "x-default");
+  const xDefault = alternates.find((alternate) => alternate.language === "x-default");
+  if (xDefault && !languageAlternates.some((alternate) => alternate.href === xDefault.href)) {
+    fail(`${sourceUrl}: x-default must match one of the translated URLs`);
+  }
+
+  const sourceLanguage = (htmlLanguageByCanonical.get(sourceUrl) ?? "").toLowerCase().split("-")[0];
+  for (const alternate of languageAlternates) {
+    if (!indexableCanonicals.has(alternate.href)) {
+      fail(`${sourceUrl}: hreflang ${alternate.language} targets a non-indexable URL`);
+      continue;
+    }
+    if (alternate.href === sourceUrl) continue;
+    const targetAlternates = alternatesByCanonical.get(alternate.href) ?? [];
+    const hasReturnLink = targetAlternates.some(
+      (candidate) =>
+        candidate.href === sourceUrl &&
+        candidate.language !== "x-default" &&
+        candidate.language.toLowerCase().split("-")[0] === sourceLanguage,
+    );
+    if (!hasReturnLink) {
+      fail(`${sourceUrl}: hreflang ${alternate.language} has no reciprocal return link`);
+    }
+  }
+}
+
+if (editorialBuild) {
+  if (editorialBuild.publishedPosts !== editorialCatalog.published.length) {
+    fail(
+      `editorial build publishedPosts mismatch: ${editorialBuild.publishedPosts} != ${editorialCatalog.published.length}`,
+    );
+  }
+  if (editorialBuild.scheduledPosts !== editorialCatalog.scheduled.length) {
+    fail(
+      `editorial build scheduledPosts mismatch: ${editorialBuild.scheduledPosts} != ${editorialCatalog.scheduled.length}`,
+    );
+  }
+}
+
+if (!fs.existsSync(editorialAssetsPath)) {
+  fail("missing editorial-assets.json");
+} else {
+  try {
+    const editorialAssets = JSON.parse(fs.readFileSync(editorialAssetsPath, "utf8"));
+    if (editorialAssets.publicationDate !== editorialBuild?.publicationDate) {
+      fail("editorial asset manifest publicationDate does not match the editorial build");
+    }
+    const sharedPath = path.join(DIST, editorialAssets.sharedMetadataFile ?? "");
+    if (!editorialAssets.sharedMetadataFile || !fs.existsSync(sharedPath)) {
+      fail("editorial asset manifest is missing the shared metadata chunk");
+    } else {
+      const sharedGzipBytes = zlib.gzipSync(fs.readFileSync(sharedPath)).length;
+      if (sharedGzipBytes > 120 * 1024) {
+        fail(`shared editorial metadata exceeds 120 KiB gzip (${sharedGzipBytes} bytes)`);
+      }
+    }
+
+    const bodyFiles = new Set();
+    for (const post of editorialCatalog.published) {
+      const asset = editorialAssets.posts?.[post.slug];
+      if (!asset) {
+        fail(`${post.file}: missing lazy body chunk in editorial asset manifest`);
+        continue;
+      }
+      bodyFiles.add(asset);
+      const assetPath = path.join(DIST, asset);
+      if (!fs.existsSync(assetPath)) {
+        fail(`${post.file}: lazy body chunk does not exist (${asset})`);
+        continue;
+      }
+      const gzipBytes = zlib.gzipSync(fs.readFileSync(assetPath)).length;
+      if (gzipBytes > 96 * 1024) {
+        fail(`${post.file}: lazy body chunk exceeds 96 KiB gzip (${gzipBytes} bytes)`);
+      }
+    }
+    if (bodyFiles.size !== editorialCatalog.published.length) {
+      fail(
+        `expected one lazy body chunk per published post; found ${bodyFiles.size} for ${editorialCatalog.published.length}`,
+      );
+    }
+    for (const post of editorialCatalog.scheduled) {
+      if (editorialAssets.posts?.[post.slug]) {
+        fail(`${post.file}: scheduled post leaked into editorial asset manifest`);
+      }
+    }
+  } catch (error) {
+    fail(`invalid editorial asset manifest (${error.message})`);
+  }
+}
+
+for (const post of editorialCatalog.published) {
+  const source = fs.readFileSync(post.absolutePath, "utf8");
+  const htmlPath = routeToFile(`/blog/${post.slug}/`);
   if (!fs.existsSync(htmlPath)) {
-    fail(`${path.relative(ROOT, file)}: math source has no generated HTML`);
+    fail(`${path.relative(ROOT, post.absolutePath)}: published post has no generated HTML`);
     continue;
   }
   const html = fs.readFileSync(htmlPath, "utf8");
-  if (!html.includes('class="katex')) {
-    fail(`${path.relative(DIST, htmlPath).replace(/\\/g, "/")}: math was not rendered with KaTeX`);
+  const jsonLdNodes = [];
+  for (const match of html.matchAll(
+    /<script\s+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi,
+  )) {
+    try {
+      jsonLdNodes.push(JSON.parse(match[1]));
+    } catch {
+      // The general JSON-LD validation above reports the parsing error.
+    }
+  }
+  const blogPosting = jsonLdNodes.find((node) => node?.["@type"] === "BlogPosting");
+  if (!blogPosting) {
+    fail(`${path.relative(DIST, htmlPath).replace(/\\/g, "/")}: missing BlogPosting JSON-LD`);
   } else {
-    pagesWithKatex.push(htmlPath);
+    if (blogPosting.datePublished !== post.data.date) {
+      fail(`${post.file}: JSON-LD datePublished does not match frontmatter date`);
+    }
+    if (blogPosting.dateModified !== post.data.updated) {
+      fail(`${post.file}: JSON-LD dateModified does not match frontmatter updated`);
+    }
+  }
+
+  if (/(\\\(|\\\[|\$\$|\$[^$\n]+\$)/.test(source)) {
+    if (!html.includes('class="katex')) {
+      fail(
+        `${path.relative(DIST, htmlPath).replace(/\\/g, "/")}: math was not rendered with KaTeX`,
+      );
+    } else {
+      pagesWithKatex.push(htmlPath);
+    }
+  }
+}
+
+const generatedHtml = htmlFiles.map((file) => fs.readFileSync(file, "utf8")).join("\n");
+const generatedJavaScript = findFilesByExtension(path.join(DIST, "assets"), ".js")
+  .map((file) => fs.readFileSync(file, "utf8"))
+  .join("\n");
+for (const post of editorialCatalog.scheduled) {
+  const route = `/blog/${post.slug}/`;
+  if (fs.existsSync(routeToFile(route))) fail(`${post.file}: scheduled post generated HTML`);
+  if (generatedHtml.includes(route))
+    fail(`${post.file}: scheduled post is linked from generated HTML`);
+  const privateContentProbes = [
+    post.data.description,
+    post.body.split(/\r?\n/).find((line) => line.trim().length >= 80),
+  ].filter((probe) => probe?.length >= 40);
+  if (privateContentProbes.some((probe) => generatedJavaScript.includes(probe))) {
+    fail(`${post.file}: scheduled post content leaked into JS assets`);
+  }
+}
+
+const evidencePages = SITE_DATA.servicePages.filter((page) => page.academicEvidence);
+for (const page of evidencePages) {
+  const evidence = page.academicEvidence;
+  const requiredFields = [
+    "academicYear",
+    "university",
+    "degree",
+    "subjectCode",
+    "credits",
+    "course",
+    "semester",
+    "verifiedOn",
+    "disclaimer",
+  ];
+  for (const field of requiredFields) {
+    if (!String(evidence[field] ?? "").trim()) {
+      fail(`${page.path}: academic evidence is missing ${field}`);
+    }
+  }
+  if (!/no est[aá] afiliado/i.test(evidence.disclaimer)) {
+    fail(`${page.path}: academic evidence must state that Método Nebula is not affiliated`);
+  }
+  if (!Array.isArray(evidence.sources) || evidence.sources.length < 2) {
+    fail(`${page.path}: academic evidence needs at least two official sources`);
+  }
+  for (const source of evidence.sources ?? []) {
+    if (!source.label || !/^https:\/\//.test(source.url ?? "")) {
+      fail(`${page.path}: academic evidence has an invalid source`);
+    }
+  }
+  const htmlPath = routeToFile(page.path);
+  if (!fs.existsSync(htmlPath)) {
+    fail(`${page.path}: academic evidence page was not generated`);
+    continue;
+  }
+  const html = fs.readFileSync(htmlPath, "utf8");
+  if (!html.includes('data-academic-evidence="verified"')) {
+    fail(`${page.path}: generated page is missing its verified evidence block`);
+  }
+  if (!html.includes(evidence.disclaimer)) {
+    fail(`${page.path}: generated page is missing the affiliation disclaimer`);
+  }
+  for (const source of evidence.sources ?? []) {
+    if (!html.includes(source.url.replaceAll("&", "&amp;"))) {
+      fail(`${page.path}: generated page is missing official source ${source.label}`);
+    }
+  }
+}
+
+const aerospaceMathPilotPath =
+  "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/";
+for (const [route, label] of [
+  ["/campus/universidad/", "Campus universitario"],
+  ["/clases-particulares/ingenieria/", "hub de Ingeniería"],
+]) {
+  const htmlPath = routeToFile(route);
+  if (!fs.existsSync(htmlPath)) {
+    fail(`${label}: generated page is missing`);
+  } else if (!fs.readFileSync(htmlPath, "utf8").includes(aerospaceMathPilotPath)) {
+    fail(`${label}: missing link to the verified university pilot`);
   }
 }
 
@@ -305,6 +578,7 @@ if (pagesWithKatex.length) {
 }
 
 const sitemapPath = path.join(DIST, "sitemap.xml");
+const sitemapLastmodByUrl = new Map();
 if (!fs.existsSync(sitemapPath)) {
   fail("missing sitemap.xml");
 } else {
@@ -319,7 +593,9 @@ if (!fs.existsSync(sitemapPath)) {
     fail("sitemap contains duplicate URLs");
   }
   for (const block of sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
+    const loc = getFirst(/<loc>([^<]+)<\/loc>/i, block[1]);
     const lastmod = getFirst(/<lastmod>([^<]+)<\/lastmod>/i, block[1]);
+    if (loc) sitemapLastmodByUrl.set(loc, lastmod);
     if (lastmod && !/^\d{4}-\d{2}-\d{2}$/.test(lastmod)) {
       fail(`sitemap contains invalid lastmod: ${lastmod}`);
     }
@@ -332,12 +608,36 @@ if (!fs.existsSync(sitemapPath)) {
   }
 }
 
+const rssPath = path.join(DIST, "rss.xml");
+const rss = fs.existsSync(rssPath) ? fs.readFileSync(rssPath, "utf8") : "";
+for (const post of editorialCatalog.published) {
+  const url = `${SITE_URL}/blog/${post.slug}/`;
+  if (!rss.includes(`<link>${url}</link>`)) fail(`${post.file}: published post missing from RSS`);
+  const expectedPubDate = new Date(`${post.data.date}T00:00:00Z`).toUTCString();
+  const item = [...rss.matchAll(/<item>([\s\S]*?)<\/item>/g)].find((match) =>
+    match[1].includes(`<link>${url}</link>`),
+  )?.[1];
+  if (!item || !item.includes(`<pubDate>${expectedPubDate}</pubDate>`)) {
+    fail(`${post.file}: RSS pubDate does not match frontmatter date`);
+  }
+  if (sitemapLastmodByUrl.get(url) !== post.data.updated) {
+    fail(`${post.file}: sitemap lastmod does not match frontmatter updated`);
+  }
+}
+for (const post of editorialCatalog.scheduled) {
+  const url = `${SITE_URL}/blog/${post.slug}/`;
+  if (rss.includes(url)) fail(`${post.file}: scheduled post leaked into RSS`);
+  if (sitemapLastmodByUrl.has(url)) fail(`${post.file}: scheduled post leaked into sitemap`);
+}
+
 for (const required of [
   "CNAME",
   ".nojekyll",
   ".static-output-manifest",
   "robots.txt",
   "rss.xml",
+  "editorial-build.json",
+  "editorial-assets.json",
   "404.html",
   "og-nebula.png",
 ]) {

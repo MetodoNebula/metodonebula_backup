@@ -9,6 +9,7 @@ const DIST = path.join(ROOT, "dist");
 const SITE_URL = "https://metodonebula.es";
 const DEBUG_PORT = 14000 + Math.floor(Math.random() * 1000);
 const failures = [];
+const a11yOnly = process.argv.includes("--a11y-only");
 
 const chromeCandidates = [
   process.env.CHROME_PATH,
@@ -119,6 +120,23 @@ function waitForLoad(ws) {
   );
 }
 
+async function pressKey(ws, key, code = key) {
+  const virtualKeyCodes = { Enter: 13, Tab: 9, Escape: 27 };
+  const windowsVirtualKeyCode = virtualKeyCodes[key] ?? 0;
+  const shared = {
+    key,
+    code,
+    windowsVirtualKeyCode,
+    nativeVirtualKeyCode: windowsVirtualKeyCode,
+  };
+  await send(ws, "Input.dispatchKeyEvent", {
+    type: "keyDown",
+    ...shared,
+    ...(key === "Enter" ? { text: "\r", unmodifiedText: "\r" } : {}),
+  });
+  await send(ws, "Input.dispatchKeyEvent", { type: "keyUp", ...shared });
+}
+
 const sitemap = fs.readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
 const routes = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(
   (match) => new URL(match[1]).pathname,
@@ -180,7 +198,7 @@ try {
     }
   });
 
-  for (const route of routes) {
+  for (const route of a11yOnly ? [] : routes) {
     activeRoute = route;
     const loaded = waitForLoad(ws);
     await send(ws, "Page.navigate", { url: `http://127.0.0.1:${sitePort}${route}` });
@@ -190,6 +208,7 @@ try {
       expression: `({
         title: document.title,
         h1Count: document.querySelectorAll("h1").length,
+        mainCount: document.querySelectorAll("main").length,
         canonical: document.querySelector('link[rel="canonical"]')?.href || "",
         robots: document.querySelector('meta[name="robots"]')?.content || "",
         bodyText: document.body.innerText.trim().length,
@@ -201,9 +220,9 @@ try {
     });
     const page = result.result.value;
     const expectedCanonical = `${SITE_URL}${route}`;
-    if (!page.title || page.h1Count !== 1 || page.bodyText < 100) {
+    if (!page.title || page.h1Count !== 1 || page.mainCount !== 1 || page.bodyText < 100) {
       failures.push(
-        `${route}: incomplete client render (title=${Boolean(page.title)}, h1=${page.h1Count}, text=${page.bodyText})`,
+        `${route}: incomplete client render (title=${Boolean(page.title)}, h1=${page.h1Count}, main=${page.mainCount}, text=${page.bodyText})`,
       );
     }
     if (page.canonical !== expectedCanonical) {
@@ -213,6 +232,341 @@ try {
     if (page.brokenImages.length) {
       failures.push(`${route}: broken client images ${page.brokenImages.join(", ")}`);
     }
+  }
+
+  activeRoute = "/contacto/ (context contract)";
+  const contextualLoad = waitForLoad(ws);
+  await send(ws, "Page.navigate", {
+    url: `http://127.0.0.1:${sitePort}/contacto/?source=campus&level=universidad&subject=C%C3%A1lculo%20II&degree=Ingenier%C3%ADa%20Mec%C3%A1nica&university=Universidad%20de%20Alicante&email=student%40example.com`,
+  });
+  await contextualLoad;
+  await wait(700);
+  const contextualResult = await send(ws, "Runtime.evaluate", {
+    expression: `({
+      level: document.querySelector('#diagnosis-level')?.value || '',
+      subject: document.querySelector('#diagnosis-subject')?.value || '',
+      degree: document.querySelector('#diagnosis-degree')?.value || '',
+      university: document.querySelector('#diagnosis-university')?.value || '',
+      message: document.querySelector('#diagnosis-message')?.textContent || '',
+      bodyContainsIgnoredEmail: document.body.innerText.includes('student@example.com'),
+      canonical: document.querySelector('link[rel="canonical"]')?.href || ''
+    })`,
+    returnByValue: true,
+  });
+  const contextual = contextualResult.result.value;
+  if (
+    contextual.level !== "universidad" ||
+    contextual.subject !== "Cálculo II" ||
+    contextual.degree !== "Ingeniería Mecánica" ||
+    contextual.university !== "Universidad de Alicante" ||
+    !contextual.message.includes("Asignatura o tema: Cálculo II") ||
+    contextual.bodyContainsIgnoredEmail ||
+    contextual.canonical !== `${SITE_URL}/contacto/`
+  ) {
+    failures.push(`/contacto/: contextual diagnosis state was not reconstructed safely`);
+  }
+
+  await send(ws, "Runtime.evaluate", {
+    expression: `(() => {
+      const input = document.querySelector('#diagnosis-goal');
+      const setter = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set;
+      setter.call(input, 'Convocatoria de enero');
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+    })()`,
+  });
+  await wait(100);
+  const localEditResult = await send(ws, "Runtime.evaluate", {
+    expression: `({
+      message: document.querySelector('#diagnosis-message')?.textContent || '',
+      search: window.location.search
+    })`,
+    returnByValue: true,
+  });
+  const localEdit = localEditResult.result.value;
+  if (
+    !localEdit.message.includes("Objetivo o convocatoria: Convocatoria de enero") ||
+    localEdit.search.includes("Convocatoria") ||
+    localEdit.search.includes("goal=")
+  ) {
+    failures.push(
+      `/contacto/: local diagnosis edits leaked into the URL or message did not update`,
+    );
+  }
+
+  activeRoute = "/contacto/ (keyboard order and copy status)";
+  await send(ws, "Runtime.evaluate", {
+    expression: `document.querySelector('#diagnosis-level').focus()`,
+  });
+  const expectedContactOrder = [
+    "diagnosis-subject",
+    "diagnosis-degree",
+    "diagnosis-university",
+    "diagnosis-goal",
+    "diagnosis-date",
+  ];
+  for (const expectedId of expectedContactOrder) {
+    await pressKey(ws, "Tab");
+    const focusResult = await send(ws, "Runtime.evaluate", {
+      expression: `({
+        id: document.activeElement?.id || '',
+        outline: getComputedStyle(document.activeElement).outlineStyle
+      })`,
+      returnByValue: true,
+    });
+    const focusState = focusResult.result.value;
+    if (focusState.id !== expectedId || focusState.outline === "none") {
+      failures.push(
+        `/contacto/: keyboard order or visible focus failed at ${expectedId} (active=${focusState.id}, outline=${focusState.outline})`,
+      );
+      break;
+    }
+  }
+  await send(ws, "Runtime.evaluate", {
+    expression: `Array.from(document.querySelectorAll('button')).find((button) => button.textContent.includes('Copiar mensaje'))?.focus()`,
+  });
+  await pressKey(ws, "Enter");
+  await wait(500);
+  const copyStatusResult = await send(ws, "Runtime.evaluate", {
+    expression: `({
+      text: document.querySelector('[role="status"][aria-live="polite"]')?.textContent.trim() || '',
+      count: document.querySelectorAll('[role="status"][aria-live="polite"]').length
+    })`,
+    returnByValue: true,
+  });
+  if (!copyStatusResult.result.value.text || copyStatusResult.result.value.count < 1) {
+    failures.push(`/contacto/: copy result is not announced through a polite status region`);
+  }
+
+  activeRoute = "/campus/universidad/ (mobile menu and keyboard search)";
+  await send(ws, "Emulation.setDeviceMetricsOverride", {
+    width: 390,
+    height: 844,
+    deviceScaleFactor: 1,
+    mobile: true,
+  });
+  const campusLoad = waitForLoad(ws);
+  await send(ws, "Page.navigate", {
+    url: `http://127.0.0.1:${sitePort}/campus/universidad/`,
+  });
+  await campusLoad;
+  await wait(700);
+  await send(ws, "Runtime.evaluate", {
+    expression: `document.querySelector('button[aria-controls="mobile-navigation"]').focus()`,
+  });
+  await pressKey(ws, "Enter");
+  await wait(100);
+  const openMenuResult = await send(ws, "Runtime.evaluate", {
+    expression: `({
+      expanded: document.querySelector('button[aria-controls="mobile-navigation"]')?.getAttribute('aria-expanded'),
+      activeInside: Boolean(document.activeElement?.closest('#mobile-navigation')),
+      outline: getComputedStyle(document.activeElement).outlineStyle
+    })`,
+    returnByValue: true,
+  });
+  const openMenu = openMenuResult.result.value;
+  if (openMenu.expanded !== "true" || !openMenu.activeInside || openMenu.outline === "none") {
+    failures.push(
+      `/campus/universidad/: mobile menu did not move visible focus inside (expanded=${openMenu.expanded}, inside=${openMenu.activeInside}, outline=${openMenu.outline})`,
+    );
+  }
+  await pressKey(ws, "Escape");
+  await wait(100);
+  const closedMenuResult = await send(ws, "Runtime.evaluate", {
+    expression: `({
+      expanded: document.querySelector('button[aria-controls="mobile-navigation"]')?.getAttribute('aria-expanded'),
+      activeIsToggle: document.activeElement === document.querySelector('button[aria-controls="mobile-navigation"]')
+    })`,
+    returnByValue: true,
+  });
+  const closedMenu = closedMenuResult.result.value;
+  if (closedMenu.expanded !== "false" || !closedMenu.activeIsToggle) {
+    failures.push(`/campus/universidad/: Escape did not close the menu and restore focus`);
+  }
+
+  await send(ws, "Runtime.evaluate", {
+    expression: `document.querySelector('#coverage-query').focus()`,
+  });
+  await send(ws, "Input.insertText", { text: "calculo" });
+  await wait(150);
+  await pressKey(ws, "Tab");
+  const searchFocusResult = await send(ws, "Runtime.evaluate", {
+    expression: `({
+      inResults: Boolean(document.activeElement?.closest('#coverage-results')),
+      tag: document.activeElement?.tagName || '',
+      outline: getComputedStyle(document.activeElement).outlineStyle,
+      announcement: document.querySelector('#coverage-announcement')?.textContent.trim() || ''
+    })`,
+    returnByValue: true,
+  });
+  const searchFocus = searchFocusResult.result.value;
+  if (
+    !searchFocus.inResults ||
+    searchFocus.tag !== "BUTTON" ||
+    searchFocus.outline === "none" ||
+    !/coincidencias disponibles/.test(searchFocus.announcement)
+  ) {
+    failures.push(
+      `/campus/universidad/: search results are not reachable and announced by keyboard`,
+    );
+  }
+  await pressKey(ws, "Enter");
+  await wait(150);
+  const selectedSubjectResult = await send(ws, "Runtime.evaluate", {
+    expression: `({
+      announcement: document.querySelector('#coverage-announcement')?.textContent.trim() || '',
+      heading: document.querySelector('#coverage-selection-heading')?.textContent.trim() || '',
+      diagnosisHref: Array.from(document.querySelectorAll('a')).find((link) => link.textContent.includes('Solicitar revisión'))?.getAttribute('href') || ''
+    })`,
+    returnByValue: true,
+  });
+  const selectedSubject = selectedSubjectResult.result.value;
+  if (
+    !selectedSubject.announcement.startsWith("Asignatura seleccionada:") ||
+    !selectedSubject.heading ||
+    !selectedSubject.diagnosisHref.includes("source=campus") ||
+    !selectedSubject.diagnosisHref.includes("subject=")
+  ) {
+    failures.push(
+      `/campus/universidad/: keyboard selection did not update status and CTA context (announcement=${selectedSubject.announcement}, heading=${selectedSubject.heading}, href=${selectedSubject.diagnosisHref})`,
+    );
+  }
+
+  await send(ws, "Runtime.evaluate", {
+    expression: `(() => {
+      const link = document.querySelector('a[href="/clases-particulares/ingenieria/"]');
+      link.focus();
+      return link === document.activeElement;
+    })()`,
+  });
+  await pressKey(ws, "Enter");
+  await wait(400);
+  const navigationFocusResult = await send(ws, "Runtime.evaluate", {
+    expression: `({
+      path: window.location.pathname,
+      activeId: document.activeElement?.id || ''
+    })`,
+    returnByValue: true,
+  });
+  const navigationFocus = navigationFocusResult.result.value;
+  if (
+    navigationFocus.path !== "/clases-particulares/ingenieria/" ||
+    navigationFocus.activeId !== "contenido"
+  ) {
+    failures.push(
+      `/clases-particulares/ingenieria/: internal navigation did not focus main content (path=${navigationFocus.path}, active=${navigationFocus.activeId})`,
+    );
+  }
+
+  const universityPilotRoute =
+    "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/";
+  activeRoute = `${universityPilotRoute} (academic evidence)`;
+  const universityPilotLoad = waitForLoad(ws);
+  await send(ws, "Page.navigate", {
+    url: `http://127.0.0.1:${sitePort}${universityPilotRoute}`,
+  });
+  await universityPilotLoad;
+  await wait(700);
+  const universityPilotResult = await send(ws, "Runtime.evaluate", {
+    expression: `(() => {
+      const evidence = document.querySelector('[data-academic-evidence="verified"]');
+      const sources = Array.from(evidence?.querySelectorAll('a[href]') || []);
+      const text = evidence?.textContent || '';
+      const bodyText = document.body.textContent || '';
+      return {
+        evidenceCount: document.querySelectorAll('[data-academic-evidence="verified"]').length,
+        sourceCount: sources.length,
+        sourcesAreOfficialHttps: sources.every((link) => link.href.startsWith('https://cvnet.cpd.ua.es/')),
+        hasAcademicYear: text.includes('2026–27'),
+        hasSubjectCode: text.includes('33803'),
+        hasCredits: text.includes('9 ECTS'),
+        hasNoAffiliation: text.toLocaleLowerCase('es').includes('no está afiliado'),
+        hasEvaluationDetail: bodyText.includes('47,5 %') && bodyText.includes('memorias de prácticas con Python')
+      };
+    })()`,
+    returnByValue: true,
+  });
+  const universityPilot = universityPilotResult.result.value;
+  if (
+    universityPilot.evidenceCount !== 1 ||
+    universityPilot.sourceCount !== 2 ||
+    !universityPilot.sourcesAreOfficialHttps ||
+    !universityPilot.hasAcademicYear ||
+    !universityPilot.hasSubjectCode ||
+    !universityPilot.hasCredits ||
+    !universityPilot.hasNoAffiliation ||
+    !universityPilot.hasEvaluationDetail
+  ) {
+    failures.push(
+      `${universityPilotRoute}: official academic evidence is incomplete (${JSON.stringify(universityPilot)})`,
+    );
+  }
+
+  for (const route of [
+    "/campus/universidad/",
+    "/contacto/?source=campus&level=universidad&subject=C%C3%A1lculo%20II",
+    universityPilotRoute,
+  ]) {
+    activeRoute = `${route} (320px overflow)`;
+    await send(ws, "Emulation.setDeviceMetricsOverride", {
+      width: 320,
+      height: 900,
+      deviceScaleFactor: 1,
+      mobile: true,
+    });
+    const mobileLoad = waitForLoad(ws);
+    await send(ws, "Page.navigate", { url: `http://127.0.0.1:${sitePort}${route}` });
+    await mobileLoad;
+    await wait(700);
+    const overflowResult = await send(ws, "Runtime.evaluate", {
+      expression: `({
+        clientWidth: document.documentElement.clientWidth,
+        scrollWidth: document.documentElement.scrollWidth,
+        bodyScrollWidth: document.body.scrollWidth
+      })`,
+      returnByValue: true,
+    });
+    const overflow = overflowResult.result.value;
+    if (
+      overflow.scrollWidth > overflow.clientWidth + 1 ||
+      overflow.bodyScrollWidth > overflow.clientWidth + 1
+    ) {
+      failures.push(
+        `${route}: horizontal overflow at 320px (${overflow.scrollWidth}/${overflow.bodyScrollWidth} > ${overflow.clientWidth})`,
+      );
+    }
+  }
+
+  await send(ws, "Emulation.clearDeviceMetricsOverride");
+
+  activeRoute = "/contacto/ (skip link)";
+  const skipLoad = waitForLoad(ws);
+  await send(ws, "Page.navigate", { url: `http://127.0.0.1:${sitePort}/contacto/` });
+  await skipLoad;
+  await wait(700);
+  await send(ws, "Runtime.evaluate", {
+    expression: `document.activeElement?.blur()`,
+  });
+  await pressKey(ws, "Tab");
+  const skipFocusResult = await send(ws, "Runtime.evaluate", {
+    expression: `({
+      isSkipLink: document.activeElement?.classList.contains('skip-link') || false,
+      transform: getComputedStyle(document.activeElement).transform,
+      outline: getComputedStyle(document.activeElement).outlineStyle
+    })`,
+    returnByValue: true,
+  });
+  const skipFocus = skipFocusResult.result.value;
+  if (!skipFocus.isSkipLink || skipFocus.outline === "none") {
+    failures.push(`/contacto/: skip link is not the first visible keyboard target`);
+  }
+  await pressKey(ws, "Enter");
+  await wait(100);
+  const skipTargetResult = await send(ws, "Runtime.evaluate", {
+    expression: `document.activeElement?.id || ''`,
+    returnByValue: true,
+  });
+  if (skipTargetResult.result.value !== "contenido") {
+    failures.push(`/contacto/: skip link did not focus the main content`);
   }
 } finally {
   ws?.close();
@@ -226,4 +580,8 @@ if (failures.length) {
   process.exit(1);
 }
 
-console.log(`Browser SEO audit passed for ${routes.length} indexable URLs with no console errors.`);
+console.log(
+  a11yOnly
+    ? "Browser accessibility audit passed for keyboard, focus and overflow scenarios."
+    : `Browser SEO audit passed for ${routes.length} indexable URLs with no console errors, including accessibility scenarios.`,
+);

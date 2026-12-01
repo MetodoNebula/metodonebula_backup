@@ -1,9 +1,11 @@
-import { useEffect, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import {
   ArrowRight,
   Atom,
   BookOpen,
   CheckCircle2,
+  Clipboard,
+  ClipboardCheck,
   FlaskConical,
   Instagram,
   Mail,
@@ -13,6 +15,13 @@ import {
 
 import { EMAIL, INSTAGRAM_URL, WHATSAPP_NUMBER } from "../lib/contact";
 import { trackEvent } from "../lib/analytics";
+import {
+  buildDiagnosisHref,
+  diagnosisLevelOptions,
+  inferDiagnosisLevel,
+  parseDiagnosisSearch,
+  pathReference,
+} from "../lib/diagnosis-context.mjs";
 import {
   absoluteUrl,
   blogCategoryPath,
@@ -125,6 +134,7 @@ export function ServiceOverviewPage() {
       title: "Matemáticas universitarias",
       text: "Cálculo, Álgebra Lineal y asignaturas matemáticas con problemas del programa real.",
       paths: [
+        "/clases-particulares/ingenieria/",
         "/clases-particulares/matematicas-universidad/",
         "/clases-particulares/calculo-universitario/",
         "/clases-particulares/algebra-lineal-universidad/",
@@ -134,6 +144,7 @@ export function ServiceOverviewPage() {
       title: "Ciencias y Estadística",
       text: "Preparación cuantitativa para Ingeniería, Psicología, ADE y Ciencias Sociales.",
       paths: [
+        "/clases-particulares/ciencias/",
         "/clases-particulares/fisica-ingenieria/",
         "/clases-particulares/estadistica-universidad/",
         "/clases-particulares/estadistica-psicologia-ade/",
@@ -144,6 +155,7 @@ export function ServiceOverviewPage() {
       title: "Economía y Programación académica",
       text: "Apoyo para asignaturas universitarias aplicadas, prácticas y exámenes.",
       paths: [
+        "/clases-particulares/economicas/",
         "/clases-particulares/economia-ade/",
         "/clases-particulares/programacion-universidad/",
       ],
@@ -176,7 +188,15 @@ export function ServiceOverviewPage() {
               ruta tecnológica no compitan por la misma atención. Cada entrada conserva diagnóstico,
               plan y seguimiento.
             </p>
-            <PrimaryCTA href="/contacto/" className="mt-6">
+            <PrimaryCTA
+              href={buildDiagnosisHref({
+                source: "service",
+                level: "universidad",
+                ref: "universidad",
+                subject: "Preparación universitaria",
+              })}
+              className="mt-6"
+            >
               Solicitar diagnóstico
             </PrimaryCTA>
           </div>
@@ -303,7 +323,16 @@ export function CommercialHubPage({ page }: { page: CommercialHub }) {
             <FAQList items={page.faq} />
           </section>
           <div className="mt-12 text-center">
-            <PrimaryCTA href="/contacto/">Solicitar diagnóstico inicial</PrimaryCTA>
+            <PrimaryCTA
+              href={buildDiagnosisHref({
+                source: "hub",
+                ref: pathReference(page.path),
+                level: inferDiagnosisLevel(page.path, page.label, page.h1),
+                subject: page.label,
+              })}
+            >
+              Solicitar diagnóstico inicial
+            </PrimaryCTA>
           </div>
         </div>
       </section>
@@ -319,6 +348,18 @@ export function ServiceDetailPage({ page }: { page: ServicePage }) {
   const relatedServices = (page.relatedServices ?? [])
     .map((path) => siteData.servicePages.find((item) => item.path === path))
     .filter((item): item is ServicePage => Boolean(item));
+  const contextualDiagnosisHref = buildDiagnosisHref({
+    source: "service",
+    ref: pathReference(page.path),
+    level: inferDiagnosisLevel(page.path, page.heroLabel, page.h1),
+    subject: page.heroLabel ?? page.h1,
+  });
+  const primaryCtaPath =
+    page.ctaPath && page.ctaPath !== "/contacto/" ? page.ctaPath : contextualDiagnosisHref;
+  const secondaryCtaPath =
+    page.secondaryCtaPath && page.secondaryCtaPath !== "/contacto/"
+      ? page.secondaryCtaPath
+      : contextualDiagnosisHref;
 
   useEffect(() => {
     trackEvent("view_service_page", { path: page.path });
@@ -370,6 +411,60 @@ export function ServiceDetailPage({ page }: { page: ServicePage }) {
                   Respuesta directa
                 </p>
                 <p className="mt-3 leading-relaxed text-foreground/90">{page.quickAnswer}</p>
+              </section>
+            )}
+            {page.academicEvidence && (
+              <section
+                data-academic-evidence="verified"
+                className="rounded-3xl border border-spark/25 bg-spark/[0.05] p-6 md:p-7"
+              >
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-spark">
+                  Guía docente contrastada
+                </p>
+                <AccentHeading className="mt-3 text-2xl">Ficha académica oficial</AccentHeading>
+                <dl className="mt-6 grid gap-4 text-sm sm:grid-cols-2">
+                  {[
+                    ["Universidad", page.academicEvidence.university],
+                    ["Titulación", page.academicEvidence.degree],
+                    ["Código", page.academicEvidence.subjectCode],
+                    ["Curso académico", page.academicEvidence.academicYear],
+                    ["Créditos", page.academicEvidence.credits],
+                    [
+                      "Ubicación en el plan",
+                      `${page.academicEvidence.course} · ${page.academicEvidence.semester}`,
+                    ],
+                  ].map(([label, value]) => (
+                    <div
+                      key={label}
+                      className="rounded-2xl border border-white/8 bg-background/35 p-4"
+                    >
+                      <dt className="text-muted-foreground">{label}</dt>
+                      <dd className="mt-1 font-medium text-foreground">{value}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <div className="mt-6 border-t border-spark/20 pt-5 text-sm">
+                  <p className="font-medium text-foreground">
+                    Fuentes oficiales consultadas el {page.academicEvidence.verifiedOn}
+                  </p>
+                  <ul className="mt-3 space-y-2">
+                    {page.academicEvidence.sources.map((source) => (
+                      <li key={source.url}>
+                        <a
+                          href={source.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-link underline underline-offset-4"
+                        >
+                          {source.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-4 leading-relaxed text-muted-foreground">
+                    {page.academicEvidence.disclaimer}
+                  </p>
+                </div>
               </section>
             )}
             <ContentBlock
@@ -458,12 +553,12 @@ export function ServiceDetailPage({ page }: { page: ServicePage }) {
                 {page.diagnosisHeading ?? "Diagnóstico inicial"}
               </AccentHeading>
               <p className="mt-3 text-sm text-muted-foreground">{page.nextStep}</p>
-              <PrimaryCTA href={page.ctaPath ?? "/contacto/"} className="mt-5 w-full">
+              <PrimaryCTA href={primaryCtaPath} className="mt-5 w-full">
                 {page.ctaLabel ?? "Solicitar diagnóstico inicial"}
               </PrimaryCTA>
               {page.secondaryCtaLabel && (
                 <Link
-                  to={page.secondaryCtaPath ?? "/contacto/"}
+                  to={secondaryCtaPath}
                   className="mt-4 inline-flex w-full items-center justify-center text-sm font-medium text-link underline-offset-4 hover:underline"
                 >
                   {page.secondaryCtaLabel}
@@ -738,7 +833,7 @@ export function CampusPage() {
     ],
     [
       "Universidad",
-      "Profundiza en Cálculo, Álgebra, Física y Química con desarrollo matemático y método.",
+      "Rutas para Ciencias, Ingeniería, Economía y ADE: Cálculo, Álgebra, Física, Química y Estadística con método.",
     ],
     [
       "GCSE, IGCSE e IB",
@@ -779,17 +874,9 @@ export function CampusPage() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="grid gap-8 lg:grid-cols-[1.08fr_0.92fr]">
             <div>
-              <AccentHeading>Estudia con un recorrido, no con recursos sueltos</AccentHeading>
+              <AccentHeading>Una ruta clara para avanzar</AccentHeading>
               <p className="mt-5 max-w-2xl leading-relaxed text-muted-foreground">
-                El campus reúne explicaciones directas, ejercicios resueltos paso a paso y
-                materiales para preparar exámenes. Está pensado para que puedas entender el
-                procedimiento, practicarlo con orden y comprobar qué idea hay detrás de cada
-                resultado.
-              </p>
-              <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-                Para GCSE, IGCSE e IB, las rutas se organizan por asignatura, programa, nivel y
-                fecha de examen. Puedes trabajar Maths, Physics o Chemistry y añadir clases
-                individuales cuando necesites diagnóstico y feedback.
+                Teoría esencial, ejemplos resueltos y práctica graduada. Elige tu etapa.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <Link
@@ -799,25 +886,24 @@ export function CampusPage() {
                   Ver rutas GCSE e IB
                   <ArrowRight className="h-4 w-4" />
                 </Link>
-                <a
-                  href="tel:+34684731762"
+                <Link
+                  to="/campus/universidad/"
                   className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.03] px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:border-spark/50 hover:bg-spark/10"
                 >
-                  <MessageCircle className="h-4 w-4" />
-                  Llamar al {WHATSAPP_NUMBER}
-                </a>
+                  Consultar asignaturas universitarias
+                </Link>
               </div>
             </div>
             <aside className="nebula-card rounded-3xl p-7">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-spark">
-              Dentro de cada ruta
+                El enfoque
               </p>
               <ul className="mt-6 space-y-5">
                 {[
-                  "Teoría y vocabulario organizados por programa, tema y nivel.",
-                  "Ejemplos resueltos con razonamiento, unidades y comunicación visibles.",
-                  "Práctica graduada antes de pasar a preguntas de examen.",
-                  "Revisión de errores para decidir el siguiente paso de estudio.",
+                  "Conceptos esenciales",
+                  "Ejemplos resueltos",
+                  "Práctica graduada",
+                  "Revisión de errores",
                 ].map((item) => (
                   <li key={item} className="flex gap-3 text-sm leading-relaxed text-foreground/90">
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-spark" />
@@ -863,37 +949,15 @@ export function CampusPage() {
             </div>
           </section>
 
-          <section className="mt-16 rounded-3xl border border-spark/25 bg-spark/[0.06] p-8 md:p-10">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-spark">
-              Campus internacional
-            </p>
-            <h2 className="mt-4 max-w-3xl font-display text-3xl font-semibold md:text-4xl">
-              GCSE, IGCSE e IB: empieza desde tu programa, no desde un temario genérico
-            </h2>
-            <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
-              La ruta específica diferencia GCSE e IGCSE por asignatura y nivel cuando corresponda,
-              y en IB confirma AA o AI y SL o HL antes de recomendar contenidos. Incluye qué enviar
-              para recibir una orientación útil.
-            </p>
-            <Link
-              to="/campus/gcse-ib/"
-              className="mt-7 inline-flex items-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90"
-            >
-              Explorar el Campus GCSE e IB
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-          </section>
-
           <section className="mt-16 rounded-3xl border border-spark/25 bg-spark/[0.06] p-8 text-center md:p-11">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-spark">
-              Acceso e información
+              Orientación
             </p>
             <h2 className="mx-auto mt-4 max-w-2xl font-display text-3xl font-semibold md:text-4xl">
-              Cuéntanos programa, nivel y la asignatura que quieres trabajar
+              ¿No sabes qué ruta elegir?
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground">
-              Si indicas GCSE, IGCSE o IB; asignatura; nivel; exam board si aplica; y fecha del
-              próximo mock o examen, podemos orientarte hacia la ruta más útil.
+              Cuéntanos qué estudias y la fecha de tu próximo examen.
             </p>
             <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
               <a
@@ -910,7 +974,7 @@ export function CampusPage() {
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-semibold transition-colors hover:border-spark/50"
               >
                 <Instagram className="h-4 w-4 text-spark" />
-                @nebula.lambda
+                @metodonebula
               </a>
             </div>
           </section>
@@ -924,6 +988,68 @@ export function ContactPage() {
   const page = siteData.corePages.find((item) => item.kind === "contact")!;
   usePageMeta({ title: page.title, description: page.description, path: page.path });
 
+  const initialContext = useMemo(() => parseDiagnosisSearch(window.location.search), []);
+  const referencedService =
+    initialContext.source === "service" && initialContext.ref
+      ? siteData.servicePages.find((item) => pathReference(item.path) === initialContext.ref)
+      : undefined;
+  const referencedPost =
+    initialContext.source === "article" && initialContext.ref
+      ? getPost(initialContext.ref)
+      : undefined;
+  const referencedHub =
+    initialContext.source === "hub" && initialContext.ref
+      ? siteData.commercialHubs.find((item) => pathReference(item.path) === initialContext.ref)
+      : undefined;
+  const inferredSubject =
+    initialContext.subject ??
+    referencedService?.heroLabel ??
+    referencedPost?.title ??
+    referencedHub?.label ??
+    "";
+  const inferredLevel =
+    initialContext.level ??
+    inferDiagnosisLevel(
+      referencedService?.path,
+      referencedService?.h1,
+      referencedPost?.slug,
+      referencedPost?.category,
+      referencedPost?.title,
+      referencedHub?.path,
+      referencedHub?.label,
+    ) ??
+    "";
+  const [level, setLevel] = useState(inferredLevel);
+  const [subject, setSubject] = useState(inferredSubject);
+  const [degree, setDegree] = useState(initialContext.degree ?? "");
+  const [university, setUniversity] = useState(initialContext.university ?? "");
+  const [goal, setGoal] = useState("");
+  const [date, setDate] = useState("");
+  const [copyState, setCopyState] = useState<"idle" | "copied" | "failed">("idle");
+
+  const diagnosisMessage = useMemo(() => {
+    const levelLabel = diagnosisLevelOptions.find(([value]) => value === level)?.[1];
+    const details = [
+      levelLabel ? `Nivel: ${levelLabel}` : "",
+      subject.trim() ? `Asignatura o tema: ${subject.trim()}` : "",
+      degree.trim() ? `Titulación: ${degree.trim()}` : "",
+      university.trim() ? `Universidad o centro: ${university.trim()}` : "",
+      goal.trim() ? `Objetivo o convocatoria: ${goal.trim()}` : "",
+      date.trim() ? `Fecha: ${date.trim()}` : "",
+    ].filter(Boolean);
+    return ["Hola, quiero solicitar un diagnóstico académico.", ...details].join("\n");
+  }, [date, degree, goal, level, subject, university]);
+
+  const copyDiagnosis = async () => {
+    try {
+      await navigator.clipboard.writeText(diagnosisMessage);
+      setCopyState("copied");
+      window.setTimeout(() => setCopyState("idle"), 2500);
+    } catch {
+      setCopyState("failed");
+    }
+  };
+
   return (
     <PageShell>
       <PageHero
@@ -932,34 +1058,151 @@ export function ContactPage() {
         breadcrumbs={[{ label: "Contacto", href: page.path }]}
       />
       <section className="py-16 md:py-20">
-        <div className="mx-auto max-w-3xl px-6">
-          <AccentHeading>Opciones de contacto</AccentHeading>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Si quieres solicitar un diagnóstico inicial, puedes contactar por WhatsApp o por correo
-            electrónico. Los datos se muestran únicamente como información: no hay formulario ni
-            enlaces de envío automático.
-          </p>
+        <div className="mx-auto grid max-w-6xl gap-8 px-6 lg:grid-cols-[1.15fr_0.85fr]">
+          <section className="nebula-card rounded-3xl p-6 md:p-8">
+            <AccentHeading>Prepara tu consulta</AccentHeading>
+            <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+              Revisa el contexto y completa solo lo necesario. Nada se envía automáticamente ni se
+              añade a la dirección de la página.
+            </p>
 
-          <dl className="mt-8 grid gap-4 sm:grid-cols-2">
-            <div className="nebula-card rounded-2xl p-5">
-              <dt className="flex items-center gap-3 text-sm font-semibold">
-                <MessageCircle className="h-5 w-5 text-action" aria-hidden="true" />
-                WhatsApp
-              </dt>
-              <dd className="mt-3 text-base text-muted-foreground">{WHATSAPP_NUMBER}</dd>
+            <div className="mt-7 grid gap-4 sm:grid-cols-2">
+              <label className="text-sm font-medium text-foreground">
+                Nivel
+                <select
+                  id="diagnosis-level"
+                  value={level}
+                  onChange={(event) => setLevel(event.target.value)}
+                  className="nebula-select mt-2 w-full rounded-xl border border-white/15 bg-background px-3 py-3 text-sm text-foreground"
+                >
+                  <option value="">Selecciona un nivel</option>
+                  {diagnosisLevelOptions.map(([value, label]) => (
+                    <option key={value} value={value}>
+                      {label}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label className="text-sm font-medium text-foreground">
+                Asignatura o tema
+                <input
+                  id="diagnosis-subject"
+                  value={subject}
+                  onChange={(event) => setSubject(event.target.value)}
+                  placeholder="Ej.: Cálculo II"
+                  className="mt-2 w-full rounded-xl border border-white/15 bg-background px-3 py-3 text-sm text-foreground placeholder:text-muted-foreground"
+                />
+              </label>
+              {(level === "universidad" || degree || university) && (
+                <>
+                  <label className="text-sm font-medium text-foreground">
+                    Titulación
+                    <input
+                      id="diagnosis-degree"
+                      value={degree}
+                      onChange={(event) => setDegree(event.target.value)}
+                      placeholder="Ej.: Ingeniería Mecánica"
+                      className="mt-2 w-full rounded-xl border border-white/15 bg-background px-3 py-3 text-sm text-foreground placeholder:text-muted-foreground"
+                    />
+                  </label>
+                  <label className="text-sm font-medium text-foreground">
+                    Universidad o centro
+                    <input
+                      id="diagnosis-university"
+                      value={university}
+                      onChange={(event) => setUniversity(event.target.value)}
+                      placeholder="Opcional"
+                      className="mt-2 w-full rounded-xl border border-white/15 bg-background px-3 py-3 text-sm text-foreground placeholder:text-muted-foreground"
+                    />
+                  </label>
+                </>
+              )}
+              <label className="text-sm font-medium text-foreground">
+                Objetivo o convocatoria
+                <input
+                  id="diagnosis-goal"
+                  value={goal}
+                  onChange={(event) => setGoal(event.target.value)}
+                  placeholder="Ej.: parcial, recuperación…"
+                  className="mt-2 w-full rounded-xl border border-white/15 bg-background px-3 py-3 text-sm text-foreground placeholder:text-muted-foreground"
+                />
+              </label>
+              <label className="text-sm font-medium text-foreground">
+                Fecha
+                <input
+                  id="diagnosis-date"
+                  value={date}
+                  onChange={(event) => setDate(event.target.value)}
+                  placeholder="Ej.: 18 de enero"
+                  className="mt-2 w-full rounded-xl border border-white/15 bg-background px-3 py-3 text-sm text-foreground placeholder:text-muted-foreground"
+                />
+              </label>
             </div>
-            <div className="nebula-card rounded-2xl p-5">
-              <dt className="flex items-center gap-3 text-sm font-semibold">
-                <Mail className="h-5 w-5 text-action" aria-hidden="true" />
-                Correo electrónico
-              </dt>
-              <dd className="mt-3 break-all text-base text-muted-foreground">{EMAIL}</dd>
-            </div>
-          </dl>
 
-          <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-            Copia el dato que prefieras y abre tu aplicación habitual para escribir el mensaje.
-          </p>
+            <div className="mt-7 rounded-2xl border border-white/8 bg-background/45 p-5">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-spark">
+                Mensaje preparado
+              </p>
+              <pre
+                id="diagnosis-message"
+                className="mt-3 whitespace-pre-wrap font-sans text-sm leading-relaxed text-foreground/85"
+              >
+                {diagnosisMessage}
+              </pre>
+              <button
+                type="button"
+                onClick={copyDiagnosis}
+                className="mt-5 inline-flex items-center gap-2 rounded-full bg-action px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90"
+              >
+                {copyState === "copied" ? (
+                  <ClipboardCheck className="h-4 w-4" aria-hidden="true" />
+                ) : (
+                  <Clipboard className="h-4 w-4" aria-hidden="true" />
+                )}
+                {copyState === "copied" ? "Mensaje copiado" : "Copiar mensaje"}
+              </button>
+              <p className="sr-only" role="status" aria-live="polite" aria-atomic="true">
+                {copyState === "copied"
+                  ? "El mensaje se ha copiado al portapapeles."
+                  : copyState === "failed"
+                    ? "No se ha podido copiar el mensaje automáticamente."
+                    : ""}
+              </p>
+              {copyState === "failed" && (
+                <p className="mt-3 text-sm text-spark">
+                  No se pudo copiar automáticamente. Selecciona el texto y cópialo manualmente.
+                </p>
+              )}
+            </div>
+          </section>
+
+          <aside className="rounded-3xl border border-spark/25 bg-spark/[0.05] p-6 md:p-8">
+            <AccentHeading className="text-2xl">Elige el canal</AccentHeading>
+            <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+              Copia el mensaje y envíalo desde tu aplicación habitual. No se abre ninguna
+              conversación ni correo sin tu intervención.
+            </p>
+            <dl className="mt-7 space-y-4">
+              <div className="rounded-2xl border border-white/8 bg-background/35 p-5">
+                <dt className="flex items-center gap-3 text-sm font-semibold">
+                  <MessageCircle className="h-5 w-5 text-action" aria-hidden="true" />
+                  WhatsApp
+                </dt>
+                <dd className="mt-3 text-base text-muted-foreground">{WHATSAPP_NUMBER}</dd>
+              </div>
+              <div className="rounded-2xl border border-white/8 bg-background/35 p-5">
+                <dt className="flex items-center gap-3 text-sm font-semibold">
+                  <Mail className="h-5 w-5 text-action" aria-hidden="true" />
+                  Correo electrónico
+                </dt>
+                <dd className="mt-3 break-all text-base text-muted-foreground">{EMAIL}</dd>
+              </div>
+            </dl>
+            <p className="mt-6 text-xs leading-relaxed text-muted-foreground">
+              No incluyas contraseñas, documentación personal ni datos sensibles en el primer
+              mensaje.
+            </p>
+          </aside>
         </div>
       </section>
     </PageShell>

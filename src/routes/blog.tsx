@@ -1,8 +1,9 @@
-import { useEffect, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { ArrowLeft, ArrowRight, CalendarDays, Clock } from "lucide-react";
 
 import { PageShell, PrimaryCTA } from "../components/site";
 import { trackEvent } from "../lib/analytics";
+import { buildDiagnosisHref, inferDiagnosisLevel } from "../lib/diagnosis-context.mjs";
 import { MarkdownContent } from "../lib/markdown";
 import {
   formatDate,
@@ -12,6 +13,7 @@ import {
   getPostsByCategory,
   getRelatedPosts,
   getTotalPages,
+  loadPost,
   type Post,
 } from "../lib/posts";
 import { Link } from "../lib/router";
@@ -470,13 +472,91 @@ function BlogCategoryView({
 }
 
 export function BlogPost({ slug }: { slug: string }) {
-  const post = getPost(slug);
+  const summary = getPost(slug);
+  const [loadedPost, setLoadedPost] = useState<Post>();
+  const [loadFailed, setLoadFailed] = useState(false);
 
-  if (!post) {
+  useEffect(() => {
+    let active = true;
+    setLoadedPost(undefined);
+    setLoadFailed(false);
+    if (!summary) return () => undefined;
+
+    loadPost(slug)
+      .then((post) => {
+        if (active) setLoadedPost(post);
+      })
+      .catch(() => {
+        if (active) setLoadFailed(true);
+      });
+
+    return () => {
+      active = false;
+    };
+  }, [slug, summary]);
+
+  if (!summary) {
     return <PostNotFound />;
   }
+  if (loadFailed) return <PostLoadError post={summary} />;
+  if (!loadedPost || loadedPost.slug !== slug) return <PostLoading post={summary} />;
 
-  return <PostView post={post} />;
+  return <PostView post={loadedPost} />;
+}
+
+function PostLoading({ post }: { post: Post }) {
+  const isEnglish = post.language === "en";
+  return (
+    <PageShell language={post.language}>
+      <article aria-busy="true" aria-live="polite">
+        <header className="relative overflow-hidden border-b border-white/5">
+          <div className="nebula-aurora pointer-events-none absolute inset-0 opacity-50" />
+          <div className="relative mx-auto max-w-3xl px-6 pt-12 pb-12 md:pt-16">
+            <BlogLabel>{post.category}</BlogLabel>
+            <h1 className="mt-5 font-display text-3xl font-bold leading-[1.1] text-foreground md:text-5xl">
+              {post.title}
+            </h1>
+            <p className="mt-5 text-lg text-muted-foreground">{post.description}</p>
+          </div>
+        </header>
+        <div className="mx-auto max-w-3xl px-6 py-14">
+          <p className="text-sm text-muted-foreground">
+            {isEnglish ? "Loading article…" : "Cargando el artículo…"}
+          </p>
+        </div>
+      </article>
+    </PageShell>
+  );
+}
+
+function PostLoadError({ post }: { post: Post }) {
+  const isEnglish = post.language === "en";
+  return (
+    <PageShell language={post.language}>
+      <main className="mx-auto max-w-3xl px-6 py-20">
+        <BlogLabel>{post.category}</BlogLabel>
+        <h1 className="mt-5 font-display text-3xl font-bold text-foreground">{post.title}</h1>
+        <p className="mt-5 text-muted-foreground">
+          {isEnglish
+            ? "The article could not be loaded. Please refresh the page or return to the blog."
+            : "No se ha podido cargar el artículo. Actualiza la página o vuelve al blog."}
+        </p>
+        <Link to="/blog/" className="mt-8 inline-flex text-link underline-offset-4 hover:underline">
+          {isEnglish ? "Return to the blog" : "Volver al blog"}
+        </Link>
+      </main>
+    </PageShell>
+  );
+}
+
+function splitAfterSecondSection(markdown: string): [string, string] {
+  const lines = markdown.replace(/\r\n/g, "\n").split("\n");
+  const headings = lines
+    .map((line, index) => (/^##\s+/.test(line) ? index : -1))
+    .filter((index) => index >= 0);
+  const splitAt = headings[2];
+  if (splitAt === undefined) return [markdown, ""];
+  return [lines.slice(0, splitAt).join("\n").trim(), lines.slice(splitAt).join("\n").trim()];
 }
 
 function PostView({ post }: { post: Post }) {
@@ -489,6 +569,17 @@ function PostView({ post }: { post: Post }) {
   const headings = getPostHeadings(post.body);
   const translation = post.translation ? getPost(post.translation) : undefined;
   const isEnglish = post.language === "en";
+  const isInternationalPost =
+    post.category.toLowerCase().includes("internacional") ||
+    /(^|-)(gcse|igcse|ib)(-|$)/.test(post.slug);
+  const campusPath = isInternationalPost ? "/campus/gcse-ib/" : "/campus/universidad/";
+  const diagnosisHref = buildDiagnosisHref({
+    source: "article",
+    ref: post.slug,
+    level: inferDiagnosisLevel(post.slug, post.category, post.title),
+    subject: post.title,
+  });
+  const [articleLead, articleRemainder] = splitAfterSecondSection(post.body);
   const blogPosting = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -498,9 +589,12 @@ function PostView({ post }: { post: Post }) {
     keywords: `${post.category}, ${post.tag}`,
     wordCount: post.body.trim().split(/\s+/).filter(Boolean).length,
     author: {
-      "@type": "EducationalOrganization",
-      name: siteData.site.displayName,
-      url: absoluteUrl("/"),
+      "@type": "Person",
+      name: siteData.site.author.name,
+      jobTitle: siteData.site.author.jobTitle,
+      url: absoluteUrl(siteData.site.author.path),
+      sameAs: siteData.site.author.profileUrl ? [siteData.site.author.profileUrl] : undefined,
+      knowsAbout: siteData.site.author.knowsAbout,
     },
     datePublished: post.date,
     dateModified: post.updated,
@@ -529,8 +623,19 @@ function PostView({ post }: { post: Post }) {
           },
           {
             language: "x-default",
-            path: post.language === "es" ? path : `/blog/${translation.slug}/`,
+            path: isInternationalPost
+              ? post.language === "en"
+                ? path
+                : `/blog/${translation.slug}/`
+              : post.language === "es"
+                ? path
+                : `/blog/${translation.slug}/`,
           },
+          ...(post.language === "en"
+            ? [{ language: "en-GB", path }]
+            : translation.language === "en"
+              ? [{ language: "en-GB", path: `/blog/${translation.slug}/` }]
+              : []),
         ]
       : [],
   });
@@ -539,7 +644,7 @@ function PostView({ post }: { post: Post }) {
   }, [post.category, post.slug]);
 
   return (
-    <PageShell>
+    <PageShell language={post.language}>
       <JsonLd data={blogPosting} />
       <JsonLd
         data={{
@@ -608,7 +713,43 @@ function PostView({ post }: { post: Post }) {
               </ol>
             </nav>
           )}
-          <MarkdownContent markdown={post.body} />
+          <MarkdownContent markdown={articleLead} />
+
+          <aside className="my-10 overflow-hidden rounded-3xl border border-action/25 bg-action/[0.06] p-6 md:p-7">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-spark">
+              {isEnglish ? "Guided study route" : "Ruta de estudio guiada"}
+            </p>
+            <h2 className="mt-2 font-display text-xl font-semibold text-foreground md:text-2xl">
+              {isEnglish
+                ? "Practise this topic with a structured campus route"
+                : "Practica este tema con una ruta estructurada en el Campus"}
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              {isEnglish
+                ? "Check the available syllabus coverage and combine clear theory, worked examples and graded practice."
+                : "Comprueba si tu asignatura está cubierta y combina teoría clara, ejemplos resueltos y práctica graduada según tu temario."}
+            </p>
+            <Link
+              to={campusPath}
+              onClick={() =>
+                trackEvent("click_campus_from_post", {
+                  slug: post.slug,
+                  destination: campusPath,
+                  placement: "after_second_section",
+                })
+              }
+              className="mt-5 inline-flex items-center gap-2 rounded-full bg-action px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90"
+            >
+              {isEnglish
+                ? "Explore the campus"
+                : isInternationalPost
+                  ? "Explorar el Campus GCSE e IB"
+                  : "Comprobar mi asignatura"}
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </aside>
+
+          {articleRemainder && <MarkdownContent markdown={articleRemainder} />}
 
           <aside
             className="mt-12 rounded-3xl border border-white/10 bg-white/[0.02] p-6"
@@ -627,7 +768,9 @@ function PostView({ post }: { post: Post }) {
             </p>
             <div className="mt-4 flex flex-wrap gap-4 text-sm">
               <Link to="/sobre-nebula/" className="text-link underline-offset-4 hover:underline">
-                {isEnglish ? "About the method and teacher" : "Conocer el método y el perfil docente"}
+                {isEnglish
+                  ? "About the method and teacher"
+                  : "Conocer el método y el perfil docente"}
               </Link>
               {siteData.site.author.profileUrl && (
                 <a
@@ -654,17 +797,49 @@ function PostView({ post }: { post: Post }) {
                 : "El campus de Método Nebula reúne teoría estructurada, ejercicios graduados y exámenes resueltos dentro de un plan adaptado a tu nivel, tu temario y tu fecha."}
             </p>
             <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
-              <PrimaryCTA href="/campus/">
-                {isEnglish ? "See how the virtual campus works" : "Ver cómo funciona el Campus"}
-              </PrimaryCTA>
+              <Link
+                to={campusPath}
+                onClick={() =>
+                  trackEvent("click_campus_from_post", {
+                    slug: post.slug,
+                    destination: campusPath,
+                  })
+                }
+                className="group inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground shadow-[0_10px_40px_-10px_oklch(0.62_0.22_265/0.7)] transition-all hover:translate-y-[-1px] hover:bg-action/90"
+              >
+                {isEnglish
+                  ? "See how the virtual campus works"
+                  : isInternationalPost
+                    ? "Ver el Campus GCSE e IB"
+                    : "Comprobar mi asignatura en el Campus"}
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+              </Link>
               {relatedService && (
                 <Link
                   to={relatedService.path}
+                  onClick={() =>
+                    trackEvent("click_service_cta", {
+                      path: window.location.pathname,
+                      destination: relatedService.path,
+                    })
+                  }
                   className="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-medium text-link transition-colors hover:border-white/30 hover:bg-white/[0.05]"
                 >
-                  {isEnglish ? "View related support" : "Ver apoyo relacionado"}
+                  {isEnglish ? "View related tutoring" : "Ver clases de la asignatura"}
                 </Link>
               )}
+              <Link
+                to={diagnosisHref}
+                onClick={() =>
+                  trackEvent("request_diagnosis", {
+                    path: window.location.pathname,
+                    source: "article",
+                  })
+                }
+                className="inline-flex items-center justify-center px-3 py-3 text-sm font-medium text-link underline-offset-4 hover:underline"
+              >
+                {isEnglish ? "Request an initial assessment" : "Solicitar diagnóstico"}
+              </Link>
             </div>
           </div>
         </div>

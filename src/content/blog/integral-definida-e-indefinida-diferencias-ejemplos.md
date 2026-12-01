@@ -1,9 +1,9 @@
 ---
 title: Integral definida e indefinida: diferencias y ejemplos
-seoTitle: "Integral definida e indefinida: diferencias, fórmula y ejemplos"
+seoTitle: "Integral definida vs indefinida: diferencias en 1 tabla + ejemplos"
 date: 2026-08-10
-updated: 2026-11-09
-description: Diferencias entre integral definida e indefinida, su fórmula, significado y ejemplos resueltos. Aprende cuándo aparece la constante C y cómo evaluar límites.
+updated: 2026-11-30
+description: Compara integral definida e indefinida en una tabla clara y aprende cuándo usar límites o la constante C con ejemplos resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/

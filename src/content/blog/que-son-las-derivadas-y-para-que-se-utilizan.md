@@ -1,12 +1,12 @@
 ---
-title: Qué son las derivadas y para qué se utilizan
-seoTitle: "Qué son las derivadas: definición, para qué sirven y ejemplos"
+title: Qué son las derivadas: explicación fácil y ejemplos resueltos
+seoTitle: "Qué son las derivadas: explicación fácil + 7 ejemplos resueltos"
 date: 2026-06-19
-updated: 2026-11-09
-description: Descubre qué son las derivadas, qué miden y para qué sirven. Explicación con pendiente, tasa de cambio, ejemplos y aplicaciones paso a paso.
+updated: 2026-11-30
+description: Aprende qué es una derivada, cómo se interpreta y qué reglas usar con siete ejemplos resueltos paso a paso y aplicaciones reales.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: derivadas-2-bachillerato-ejercicios-examen,regla-cadena-ejercicios-resueltos,derivadas-producto-cociente-ejercicios
 image: /favicon.svg
 ---
@@ -15,21 +15,30 @@ Una derivada mide **cómo cambia una magnitud cuando cambia otra**. En una gráf
 
 La dificultad no está solo en aplicar reglas. Está en entender qué pregunta responde la derivada.
 
-> **Respuesta directa.** Una derivada es el ritmo de cambio instantáneo de una función. Sirve para calcular pendientes, velocidades, tasas de crecimiento y puntos máximos o mínimos. Su valor no solo se calcula: debe interpretarse dentro del problema y con las unidades correspondientes.
+> **Respuesta directa.** Una derivada es el ritmo de cambio instantáneo de una función. Sirve para calcular pendientes, velocidades, tasas de crecimiento y puntos máximos o mínimos. Su valor no solo se calcula: debe interpretarse dentro del problema y con las unidades correspondientes. Es una herramienta esencial de Cálculo I, optimización y Análisis Matemático.
+
+## Definición de derivada
+
+La derivada de una función en un punto es el límite de su tasa media de cambio cuando el incremento de la variable tiende a cero. Si existe, representa la pendiente de la recta tangente y la tasa de cambio instantánea de la magnitud estudiada.
+
+$$
+f'(x)=\lim_{h\to 0}\frac{f(x+h)-f(x)}{h}
+$$
+
+| Estructura de la función | Regla que se aplica |
+| --- | --- |
+| $u(x)+v(x)$ | $(u+v)'=u'+v'$ |
+| $u(x)v(x)$ | $(uv)'=u'v+uv'$ |
+| $u(x)/v(x)$ | $(u/v)'=(u'v-uv')/v^2$ |
+| $f(g(x))$ | $(f\circ g)'=f'(g(x))g'(x)$ |
 
 ## Elige la regla según la estructura
 
 Antes de derivar, identifica qué operación domina la función. Si una función está dentro de otra, consulta la [regla de la cadena con ejercicios resueltos](/blog/regla-cadena-ejercicios-resueltos/). Si aparecen dos funciones multiplicadas o divididas, utiliza la guía de [derivadas de producto y cociente](/blog/derivadas-producto-cociente-ejercicios/). Esta decisión inicial evita aplicar una fórmula correcta a una estructura equivocada.
 
-## La idea básica
+## La idea básica y su interpretación
 
 Si una función \(f(x)\) describe una relación entre dos variables, la derivada \(f'(x)\) mide el cambio instantáneo de \(f\) respecto a \(x\).
-
-La definición formal es:
-
-$$
-f'(x)=\lim_{h\to 0}\frac{f(x+h)-f(x)}{h}
-$$
 
 Ese cociente compara cuánto cambia la función cuando \(x\) aumenta una cantidad pequeña \(h\). El límite hace que esa cantidad sea cada vez más pequeña hasta capturar el cambio en un punto. La guía sobre [cómo resolver límites e indeterminaciones](/blog/como-resolver-limites-indeterminaciones-ejercicios/) desarrolla las técnicas algebraicas que sostienen este cálculo.
 
@@ -116,4 +125,4 @@ Si solo practicas reglas, cualquier enunciado nuevo parece distinto. Si entiende
 
 En Matemáticas II, una derivada suele ser el comienzo del razonamiento, no el final: hay que usarla para estudiar crecimiento, extremos, curvatura o una situación de optimización y justificar cada decisión. Cuando la técnica básica ya es segura, practica preguntas de modelo con tiempo y corrige el primer paso que te hizo desviarte. El [itinerario de Matemáticas para Selectividad 2027](/preparacion-examenes/matematicas-selectividad/) reúne esa práctica por bloques, simulacros y exámenes resueltos.
 
-Puedes continuar con [qué son las integrales y para qué se utilizan](/blog/que-son-las-integrales-y-para-que-se-utilizan/) o revisar [clases particulares de Matemáticas](/clases-particulares/matematicas-universidad/).
+Puedes continuar con [qué son las integrales y para qué se utilizan](/blog/que-son-las-integrales-y-para-que-se-utilizan/) y entrenar la elección de método con un [simulacro de examen de Cálculo I para Ingeniería](/blog/examen-calculo-1-ingenieria-simulacro-resuelto/). Si estudias Cálculo I o Análisis Matemático y necesitas convertir reglas en resolución de problemas de examen, consulta las [clases particulares de Cálculo universitario](/clases-particulares/calculo-universitario/).

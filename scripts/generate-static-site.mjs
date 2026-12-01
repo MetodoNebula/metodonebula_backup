@@ -2,12 +2,24 @@ import fs from "node:fs";
 import path from "node:path";
 import katex from "katex";
 
+import { loadEditorialPosts, resolvePublicationDate } from "./editorial-content.mjs";
+import {
+  buildDiagnosisHref,
+  inferDiagnosisLevel,
+  pathReference,
+} from "../src/lib/diagnosis-context.mjs";
+
 const ROOT = process.cwd();
 const DIST = path.join(ROOT, "dist");
 const VISUAL_ASSET_DIR = path.join(ROOT, "assets", "latex");
 const PUBLIC_VISUAL_ASSET_DIR = path.join(ROOT, "public", "assets", "latex");
 const SITE_DATA = JSON.parse(fs.readFileSync(path.join(ROOT, "src/content/site.json"), "utf8"));
+const UNIVERSITY_COVERAGE = JSON.parse(
+  fs.readFileSync(path.join(ROOT, "src/content/university-coverage.json"), "utf8"),
+);
 const SITE_URL = SITE_DATA.site.url;
+const PUBLICATION_DATE = resolvePublicationDate();
+const EDITORIAL_CATALOG = loadEditorialPosts(ROOT, { publicationDate: PUBLICATION_DATE });
 const BLOG_PAGE_SIZE = 12;
 const FEATURED_POST_SLUGS = [
   "que-prueba-estadistica-utilizar-guia-test-correcto",
@@ -32,6 +44,29 @@ function escapeHtml(value = "") {
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
+}
+
+function isFence(line = "") {
+  return /^(\`\`\`|~~~)/.test(line.trim());
+}
+
+function getFenceLanguage(line = "") {
+  return /^(\`\`\`|~~~)\s*([A-Za-z0-9+_.#-]*)/.exec(line.trim())?.[2].toLowerCase() ?? "";
+}
+
+function getCodeLabel(language) {
+  const labels = {
+    c: "C",
+    cpp: "C++",
+    cxx: "C++",
+    matlab: "MATLAB",
+    maxima: "Maxima",
+    output: "Salida comprobada",
+    r: "R",
+    sql: "SQL",
+    text: "Salida",
+  };
+  return labels[language] ?? (language ? language.toUpperCase() : "Código");
 }
 
 function stripTags(html = "") {
@@ -97,40 +132,14 @@ function ensureDir(filePath) {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
 }
 
-function parseFrontmatter(raw) {
-  const match = /^---\s*\n([\s\S]*?)\n---\s*\n?/.exec(raw);
-  if (!match) return { data: {}, body: raw.trim() };
-  const data = {};
-  for (const line of match[1].split("\n")) {
-    const idx = line.indexOf(":");
-    if (idx === -1) continue;
-    const key = line.slice(0, idx).trim();
-    let value = line.slice(idx + 1).trim();
-    if (
-      (value.startsWith('"') && value.endsWith('"')) ||
-      (value.startsWith("'") && value.endsWith("'"))
-    ) {
-      value = value.slice(1, -1);
-    }
-    if (key) data[key] = value;
-  }
-  return { data, body: raw.slice(match[0].length).trim() };
-}
-
 function readingMinutes(body) {
   const words = body.trim().split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.round(words / 200));
 }
 
 function loadPosts() {
-  const dir = path.join(ROOT, "src/content/blog");
-  return fs
-    .readdirSync(dir)
-    .filter((file) => file.endsWith(".md"))
-    .map((file) => {
-      const raw = fs.readFileSync(path.join(dir, file), "utf8");
-      const { data, body } = parseFrontmatter(raw);
-      const slug = file.replace(/\.md$/, "");
+  return EDITORIAL_CATALOG.published
+    .map(({ slug, data, body }) => {
       return {
         slug,
         title: data.title ?? slug,
@@ -157,6 +166,22 @@ function loadPosts() {
     .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
 }
 
+function writeEditorialBuildMetadata(posts) {
+  fs.writeFileSync(
+    path.join(DIST, "editorial-build.json"),
+    `${JSON.stringify(
+      {
+        timeZone: "Europe/Madrid",
+        publicationDate: PUBLICATION_DATE,
+        publishedPosts: posts.length,
+        scheduledPosts: EDITORIAL_CATALOG.scheduled.length,
+      },
+      null,
+      2,
+    )}\n`,
+  );
+}
+
 function findPost(posts, slug) {
   return posts.find((post) => post.slug === slug);
 }
@@ -170,12 +195,9 @@ function findHub(route) {
 }
 
 const INLINE_PATTERN_SOURCE =
-  String.raw`(\\\([\s\S]+?\\\))|(\$[^$\n]+\$)|(!\[[^\]]*\]\([^)]+\))|(\[[^\]]+\]\([^)]+\))|(` +
-  String.raw`[^` +
-  "`" +
-  String.raw`]+` +
-  "`" +
-  String.raw`)|(\*\*[^*]+\*\*)|(__[^_]+__)|(\*[^*]+\*)|(_[^_]+_)`;
+  String.raw`(\\\([\s\S]+?\\\))|(\$[^$\n]+\$)|(!\[[^\]]*\]\([^)]+\))|(\[[^\]]+\]\([^)]+\))|` +
+  "(`[^`]+`)" +
+  String.raw`|(\*\*[^*]+\*\*)|(__[^_]+__)|(\*[^*]+\*)|(_[^_]+_)`;
 
 function renderKatex(tex, displayMode = false) {
   return katex.renderToString(tex, {
@@ -285,16 +307,19 @@ function markdownToHtml(md) {
       i++;
       continue;
     }
-    if (line.trim().startsWith("```")) {
+    if (isFence(line)) {
+      const language = getFenceLanguage(line);
+      const label = getCodeLabel(language);
+      const isOutput = language === "output" || language === "text";
       const code = [];
       i++;
-      while (i < lines.length && !lines[i].trim().startsWith("```")) {
+      while (i < lines.length && !isFence(lines[i])) {
         code.push(lines[i]);
         i++;
       }
       i++;
       out.push(
-        `<pre class="my-6 w-full max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm"><code class="block min-w-0 whitespace-pre-wrap break-words font-mono text-foreground/90">${escapeHtml(code.join("\n"))}</code></pre>`,
+        `<section aria-label="${escapeHtml(label)}" class="my-7 w-full max-w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40"><div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase ${isOutput ? "bg-emerald-400/10 text-emerald-200" : "bg-white/[0.035] text-link"}"><span>${escapeHtml(label)}</span><span class="hidden text-[0.65rem] font-medium tracking-[0.08em] text-muted-foreground sm:inline">Desplaza para leer</span></div><pre tabindex="0" class="max-h-[34rem] max-w-full overflow-auto p-5 text-[0.82rem] leading-relaxed focus:outline-none focus:ring-2 focus:ring-action/50 sm:text-sm"><code class="block w-max min-w-full whitespace-pre font-mono text-foreground/90">${escapeHtml(code.join("\n"))}</code></pre></section>`,
       );
       continue;
     }
@@ -316,7 +341,7 @@ function markdownToHtml(md) {
         i++;
       }
       out.push(
-        `<div role="region" aria-label="Tabla de datos del artículo" tabindex="0" class="my-7 max-w-full overflow-x-auto rounded-2xl border border-white/10"><table class="w-full min-w-[620px] border-collapse text-left text-sm"><thead class="bg-white/[0.07]"><tr>${headers.map((cell) => `<th scope="col" class="border-b border-white/10 px-4 py-3 font-semibold">${inlineMarkdown(cell)}</th>`).join("")}</tr></thead><tbody>${rows.map((row) => `<tr class="border-b border-white/8 last:border-0">${row.map((cell) => `<td class="px-4 py-3 align-top">${inlineMarkdown(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`,
+        `<div role="region" aria-label="Tabla de datos del artículo" tabindex="0" class="my-7 max-w-full overflow-x-auto rounded-2xl border border-white/10 focus:outline-none focus:ring-2 focus:ring-action/50"><table class="w-full min-w-[620px] border-collapse text-left text-sm"><thead class="bg-white/[0.07]"><tr>${headers.map((cell) => `<th scope="col" class="border-b border-white/10 px-4 py-3 font-semibold">${inlineMarkdown(cell)}</th>`).join("")}</tr></thead><tbody>${rows.map((row) => `<tr class="border-b border-white/8 last:border-0">${row.map((cell) => `<td class="px-4 py-3 align-top">${inlineMarkdown(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`,
       );
       continue;
     }
@@ -401,7 +426,7 @@ function markdownToHtml(md) {
       i < lines.length &&
       lines[i].trim() &&
       !/^#{1,6}\s+/.test(lines[i]) &&
-      !lines[i].trim().startsWith("```") &&
+      !isFence(lines[i]) &&
       !lines[i].trim().startsWith("$$") &&
       !lines[i].trim().startsWith("\\[") &&
       !/^\s*[-*]\s+/.test(lines[i]) &&
@@ -418,6 +443,16 @@ function markdownToHtml(md) {
     out.push(`<p>${inlineMarkdown(para.join(" "))}</p>`);
   }
   return out.join("\n");
+}
+
+function splitAfterSecondSection(markdown) {
+  const lines = markdown.replace(/\r\n/g, "\n").split("\n");
+  const headings = lines
+    .map((line, index) => (/^##\s+/.test(line) ? index : -1))
+    .filter((index) => index >= 0);
+  const splitAt = headings[2];
+  if (splitAt === undefined) return [markdown, ""];
+  return [lines.slice(0, splitAt).join("\n").trim(), lines.slice(splitAt).join("\n").trim()];
 }
 
 function headMarkup({
@@ -453,6 +488,7 @@ function headMarkup({
     `<meta name="twitter:title" content="${escapeHtml(title)}">`,
     `<meta name="twitter:description" content="${escapeHtml(description)}">`,
     `<meta name="twitter:image" content="${escapeHtml(imageUrl)}">`,
+    `<link rel="alternate" type="application/rss+xml" title="Método Nebula" href="${escapeHtml(absoluteUrl("/rss.xml"))}">`,
     prev ? `<link rel="prev" href="${escapeHtml(absoluteUrl(prev))}">` : "",
     next ? `<link rel="next" href="${escapeHtml(absoluteUrl(next))}">` : "",
     ...alternates.map(
@@ -501,7 +537,17 @@ function renderPage(template, page) {
   fs.writeFileSync(outFile, withRoot);
 }
 
-function shell({ label, h1, intro, children, breadcrumbs = [], theme = "nebula", h1Class }) {
+function shell({
+  label,
+  h1,
+  intro,
+  children,
+  breadcrumbs = [],
+  theme = "nebula",
+  h1Class,
+  language = "es",
+}) {
+  const isEnglish = language === "en";
   const isBlog = theme === "blog";
   const titleLineClass = isBlog ? "blog-title-line" : "nebula-title-line";
   const labelClass = "border-spark/35 bg-spark/10 text-spark";
@@ -511,7 +557,7 @@ function shell({ label, h1, intro, children, breadcrumbs = [], theme = "nebula",
     breadcrumbs === null
       ? ""
       : [
-          `<a class="${crumbLinkClass}" href="/">Inicio</a>`,
+          `<a class="${crumbLinkClass}" href="/">${isEnglish ? "Home" : "Inicio"}</a>`,
           ...breadcrumbs.map((item, index) =>
             index === breadcrumbs.length - 1
               ? `<span>${escapeHtml(item.label)}</span>`
@@ -521,9 +567,9 @@ function shell({ label, h1, intro, children, breadcrumbs = [], theme = "nebula",
   const breadcrumbMarkup =
     breadcrumbs === null
       ? ""
-      : `<nav aria-label="Migas de pan" class="text-sm text-muted-foreground">${crumbs}</nav>`;
+      : `<nav aria-label="${isEnglish ? "Breadcrumbs" : "Migas de pan"}" class="text-sm text-muted-foreground">${crumbs}</nav>`;
   return `
-    <main class="min-h-screen bg-background text-foreground antialiased">
+    <main id="contenido" tabindex="-1" class="min-h-screen bg-background text-foreground antialiased">
       <section class="relative overflow-hidden border-b border-white/5 px-6 py-16">
         <div class="nebula-aurora pointer-events-none absolute inset-0 opacity-60"></div>
         <div class="pointer-events-none absolute inset-x-0 bottom-0 h-px ${titleLineClass} opacity-70"></div>
@@ -538,12 +584,13 @@ function shell({ label, h1, intro, children, breadcrumbs = [], theme = "nebula",
         <div class="mx-auto max-w-7xl [&_a]:font-medium [&_a]:text-link [&_a]:underline-offset-4 [&_a]:transition-colors [&_a:hover]:text-link">${children}</div>
       </section>
       <footer class="border-t border-white/5 px-6 py-8 text-sm text-muted-foreground">
-        <nav class="mx-auto flex max-w-7xl flex-wrap gap-x-5 gap-y-2" aria-label="Navegación secundaria">
-          <a class="text-link transition-colors hover:text-link" href="/mapa-del-sitio/">Mapa del sitio</a>
-          <a class="text-link transition-colors hover:text-link" href="/campus/">Campus virtual</a>
+        <nav class="mx-auto flex max-w-7xl flex-wrap gap-x-5 gap-y-2" aria-label="${isEnglish ? "Secondary navigation" : "Navegación secundaria"}">
+          <a class="text-link transition-colors hover:text-link" href="/mapa-del-sitio/">${isEnglish ? "Sitemap" : "Mapa del sitio"}</a>
+          <a class="text-link transition-colors hover:text-link" href="/campus/">${isEnglish ? "Virtual campus" : "Campus virtual"}</a>
+          ${isEnglish ? "" : '<a class="text-link transition-colors hover:text-link" href="/campus/gcse-ib/">Campus GCSE e IB</a><a class="text-link transition-colors hover:text-link" href="/campus/universidad/">Campus Universidad · consultar asignaturas</a>'}
           <a class="text-link transition-colors hover:text-link" href="/blog/">Blog</a>
-          <a class="text-link transition-colors hover:text-link" href="/clases-particulares/universidad/">Clases desde ESO</a>
-          <a class="text-link transition-colors hover:text-link" href="/contacto/">Contacto</a>
+          <a class="text-link transition-colors hover:text-link" href="/clases-particulares/gcse-ib/">${isEnglish ? "GCSE and IB tutoring" : "Clases desde ESO"}</a>
+          <a class="text-link transition-colors hover:text-link" href="/contacto/">${isEnglish ? "Contact" : "Contacto"}</a>
         </nav>
       </footer>
     </main>
@@ -691,6 +738,9 @@ function homePage() {
       href: "/clases-particulares/",
       text: "Matemáticas, Física, Estadística, Química, Economía y Programación con diagnóstico y seguimiento.",
       links: [
+        "/clases-particulares/ingenieria/",
+        "/clases-particulares/ciencias/",
+        "/clases-particulares/economicas/",
         "/clases-particulares/matematicas-universidad/",
         "/clases-particulares/fisica-ingenieria/",
         "/clases-particulares/estadistica-universidad/",
@@ -776,7 +826,7 @@ function homePage() {
           <article class="rounded-2xl border border-white/8 p-5"><h3>Seguimiento continuo</h3><p>Revisamos el progreso y ajustamos el plan.</p></article>
         </div>
         ${styledHeading("Un campus para seguir practicando.", 2)}
-        <p>Rutas de Maths, Physics y Chemistry para GCSE, IGCSE e IB: teoría, práctica y preguntas de examen conectadas. <a href="/campus/gcse-ib/">Explorar el Campus internacional</a>.</p>
+        <p>Rutas de Maths, Physics y Chemistry para GCSE, IGCSE e IB, y recorridos universitarios de Ciencias, Ingeniería, Economía y ADE. <a href="/campus/">Explorar el Campus</a>, <a href="/campus/gcse-ib/">ver GCSE e IB</a> o <a href="/campus/universidad/">consultar asignaturas universitarias</a>.</p>
         ${styledHeading("Siguiente paso", 2)}
         <p><a href="/contacto/">Solicitar diagnóstico</a> · <a href="/clases-particulares/">Explorar los programas</a> · <a href="/metodologia/">Ver el método</a></p>
       `,
@@ -965,6 +1015,17 @@ function postPage(post, posts) {
   const relatedService = findService(post.relatedService);
   const translation = post.translation ? findPost(posts, post.translation) : undefined;
   const isEnglish = post.language === "en";
+  const isInternationalPost =
+    post.category.toLowerCase().includes("internacional") ||
+    /(^|-)(gcse|igcse|ib)(-|$)/.test(post.slug);
+  const campusPath = isInternationalPost ? "/campus/gcse-ib/" : "/campus/universidad/";
+  const diagnosisHref = buildDiagnosisHref({
+    source: "article",
+    ref: post.slug,
+    level: inferDiagnosisLevel(post.slug, post.category, post.title),
+    subject: post.title,
+  });
+  const [articleLead, articleRemainder] = splitAfterSecondSection(post.body);
   const authorCopy = isEnglish
     ? "Content reviewed by Método Nebula's lead teacher, a Mathematics graduate with a master's background in Big Data and Artificial Intelligence and experience in education and technology."
     : "Contenido revisado por el responsable docente de Método Nebula, graduado en Matemáticas, con formación de máster en Big Data e Inteligencia Artificial y experiencia docente y tecnológica.";
@@ -987,9 +1048,12 @@ function postPage(post, posts) {
     keywords: `${post.category}, ${post.tag}`,
     wordCount: post.body.trim().split(/\s+/).filter(Boolean).length,
     author: {
-      "@type": "EducationalOrganization",
-      name: SITE_DATA.site.displayName,
-      url: absoluteUrl("/"),
+      "@type": "Person",
+      name: SITE_DATA.site.author.name,
+      jobTitle: SITE_DATA.site.author.jobTitle,
+      url: absoluteUrl(SITE_DATA.site.author.path),
+      sameAs: SITE_DATA.site.author.profileUrl ? [SITE_DATA.site.author.profileUrl] : undefined,
+      knowsAbout: SITE_DATA.site.author.knowsAbout,
     },
     datePublished: post.date,
     dateModified: post.updated,
@@ -1018,8 +1082,19 @@ function postPage(post, posts) {
           { language: translation.language, path: `/blog/${translation.slug}/` },
           {
             language: "x-default",
-            path: post.language === "es" ? route : `/blog/${translation.slug}/`,
+            path: isInternationalPost
+              ? post.language === "en"
+                ? route
+                : `/blog/${translation.slug}/`
+              : post.language === "es"
+                ? route
+                : `/blog/${translation.slug}/`,
           },
+          ...(post.language === "en"
+            ? [{ language: "en-GB", path: route }]
+            : translation.language === "en"
+              ? [{ language: "en-GB", path: `/blog/${translation.slug}/` }]
+              : []),
         ]
       : [],
     jsonLd: [
@@ -1031,6 +1106,7 @@ function postPage(post, posts) {
       ]),
     ],
     body: shell({
+      language: post.language,
       label: isEnglish ? "International exams" : post.category,
       h1: post.title,
       intro: post.description,
@@ -1043,7 +1119,14 @@ function postPage(post, posts) {
         ${blogMetaHtml(post, false)}
         ${translation ? `<p class="mt-5"><a class="inline-flex rounded-full border border-white/15 px-4 py-2 text-sm font-medium" hreflang="${translation.language}" href="/blog/${translation.slug}/">${isEnglish ? "Leer en español" : "Read in English"}</a></p>` : ""}
         ${tocHtml(post)}
-        <article>${markdownToHtml(post.body)}</article>
+        <article>${markdownToHtml(articleLead)}</article>
+        <aside class="my-10 overflow-hidden rounded-3xl border border-action/25 bg-action/[0.06] p-6 md:p-7">
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">${isEnglish ? "Guided study route" : "Ruta de estudio guiada"}</p>
+          <h2 class="mt-2 font-display text-xl font-semibold text-foreground md:text-2xl">${isEnglish ? "Practise this topic with a structured campus route" : "Practica este tema con una ruta estructurada en el Campus"}</h2>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">${isEnglish ? "Check the available syllabus coverage and combine clear theory, worked examples and graded practice." : "Comprueba si tu asignatura está cubierta y combina teoría clara, ejemplos resueltos y práctica graduada según tu temario."}</p>
+          <p class="mt-5"><a class="inline-flex items-center gap-2 rounded-full bg-action px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90" href="${campusPath}">${isEnglish ? "Explore the campus" : isInternationalPost ? "Explorar el Campus GCSE e IB" : "Comprobar mi asignatura"}</a></p>
+        </aside>
+        ${articleRemainder ? `<article>${markdownToHtml(articleRemainder)}</article>` : ""}
         <aside aria-label="${isEnglish ? "Article author" : "Autor del artículo"}" class="mt-12 rounded-3xl border border-white/10 bg-white/[0.02] p-6">
           <p class="text-xs font-medium uppercase tracking-[0.18em] text-spark">${isEnglish ? "Author" : "Autoría"}</p>
           <h2 class="mt-2 font-display text-xl font-semibold">Método Nebula</h2>
@@ -1053,11 +1136,11 @@ function postPage(post, posts) {
         <section class="mt-14 rounded-3xl border border-white/10 bg-white/[0.02] p-8 text-center">
           <h2 class="font-display text-2xl font-semibold text-foreground">${isEnglish ? "Would you like to turn this idea into exam marks?" : "¿Quieres convertir esta idea en puntos de examen?"}</h2>
           <p class="mx-auto mt-3 max-w-xl text-sm text-muted-foreground">${isEnglish ? "Método Nebula combines structured theory, graded exercises and fully worked exam questions in a study plan adapted to your level and deadline." : "El campus de Método Nebula reúne teoría estructurada, ejercicios graduados y exámenes resueltos dentro de un plan adaptado a tu nivel, tu temario y tu fecha."}</p>
-          <p class="mt-6 flex flex-col justify-center gap-3 sm:flex-row"><a class="inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90" href="/campus/">${isEnglish ? "See how the virtual campus works" : "Ver cómo funciona el Campus"}</a>${
+          <p class="mt-6 flex flex-col justify-center gap-3 sm:flex-row"><a class="inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90" href="${campusPath}">${isEnglish ? "See how the virtual campus works" : isInternationalPost ? "Ver el Campus GCSE e IB" : "Comprobar mi asignatura en el Campus"}</a>${
             relatedService
-              ? `<a class="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-medium text-link transition-colors hover:border-white/30 hover:bg-white/[0.05]" href="${relatedService.path}">${isEnglish ? "View related support" : "Ver apoyo relacionado"}</a>`
+              ? `<a class="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-medium text-link transition-colors hover:border-white/30 hover:bg-white/[0.05]" href="${relatedService.path}">${isEnglish ? "View related tutoring" : "Ver clases de la asignatura"}</a>`
               : ""
-          }</p>
+          }<a class="inline-flex items-center justify-center px-3 py-3 text-sm font-medium text-link underline-offset-4 hover:underline" href="${diagnosisHref}">${isEnglish ? "Request an initial assessment" : "Solicitar diagnóstico"}</a></p>
         </section>
         ${
           category
@@ -1077,6 +1160,14 @@ function postPage(post, posts) {
 function serviceOverviewPage() {
   const page = SITE_DATA.serviceOverview;
   const groups = [
+    [
+      "Ramas universitarias",
+      [
+        "/clases-particulares/ingenieria/",
+        "/clases-particulares/ciencias/",
+        "/clases-particulares/economicas/",
+      ],
+    ],
     [
       "Clases particulares",
       [
@@ -1121,7 +1212,7 @@ function serviceOverviewPage() {
       h1: page.h1,
       intro: page.intro,
       breadcrumbs: [{ label: "Clases desde ESO", href: page.path }],
-      children: `<h2>Un mapa para cada objetivo</h2><p>La oferta se separa para que un alumno de asignatura, una preparación con fecha y una ruta tecnológica no compitan por la misma atención.</p>${links}<p><a href="/contacto/">Solicitar diagnóstico</a></p>`,
+      children: `<h2>Un mapa para cada objetivo</h2><p>La oferta se separa para que un alumno de asignatura, una preparación con fecha y una ruta tecnológica no compitan por la misma atención.</p>${links}<p><a href="${buildDiagnosisHref({ source: "service", level: "universidad", ref: "universidad", subject: "Preparación universitaria" })}">Solicitar diagnóstico</a></p>`,
     }),
   };
 }
@@ -1180,15 +1271,56 @@ function commercialHubPage(page, posts) {
       h1: page.h1,
       intro: page.intro,
       breadcrumbs: [{ label: page.label, href: page.path }],
-      children: `<div class="grid gap-6 lg:grid-cols-3">${sections}</div><h2>Preguntas frecuentes</h2><div class="rounded-2xl border border-white/8">${faq}</div><p class="mt-8"><a href="/contacto/">Solicitar diagnóstico inicial</a></p>`,
+      children: `<div class="grid gap-6 lg:grid-cols-3">${sections}</div><h2>Preguntas frecuentes</h2><div class="rounded-2xl border border-white/8">${faq}</div><p class="mt-8"><a href="${buildDiagnosisHref({ source: "hub", ref: pathReference(page.path), level: inferDiagnosisLevel(page.path, page.label, page.h1), subject: page.label })}">Solicitar diagnóstico inicial</a></p>`,
     }),
   };
 }
 
+function academicEvidenceHtml(evidence) {
+  if (!evidence) return "";
+  const facts = [
+    ["Universidad", evidence.university],
+    ["Titulación", evidence.degree],
+    ["Código", evidence.subjectCode],
+    ["Curso académico", evidence.academicYear],
+    ["Créditos", evidence.credits],
+    ["Ubicación en el plan", `${evidence.course} · ${evidence.semester}`],
+  ]
+    .map(
+      ([label, value]) =>
+        `<div class="rounded-2xl border border-white/8 bg-background/35 p-4"><dt class="text-muted-foreground">${escapeHtml(label)}</dt><dd class="mt-1 font-medium text-foreground">${escapeHtml(value)}</dd></div>`,
+    )
+    .join("");
+  const sources = evidence.sources
+    .map(
+      (source) =>
+        `<li><a class="text-link underline underline-offset-4" href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label)}</a></li>`,
+    )
+    .join("");
+  return `
+    <section data-academic-evidence="verified" class="rounded-3xl border border-spark/25 bg-spark/[0.05] p-6 md:p-7">
+      <p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">Guía docente contrastada</p>
+      <h2>Ficha académica oficial</h2>
+      <dl class="mt-6 grid gap-4 text-sm sm:grid-cols-2">${facts}</dl>
+      <div class="mt-6 border-t border-spark/20 pt-5 text-sm">
+        <p class="font-medium text-foreground">Fuentes oficiales consultadas el ${escapeHtml(evidence.verifiedOn)}</p>
+        <ul class="mt-3 space-y-2">${sources}</ul>
+        <p class="mt-4 leading-relaxed text-muted-foreground">${escapeHtml(evidence.disclaimer)}</p>
+      </div>
+    </section>`;
+}
+
 function servicePage(page, posts) {
-  const primaryCtaPath = page.ctaPath ?? "/contacto/";
+  const contextualDiagnosisHref = buildDiagnosisHref({
+    source: "service",
+    ref: pathReference(page.path),
+    level: inferDiagnosisLevel(page.path, page.heroLabel, page.h1),
+    subject: page.heroLabel ?? page.h1,
+  });
+  const primaryCtaPath =
+    page.ctaPath && page.ctaPath !== "/contacto/" ? page.ctaPath : contextualDiagnosisHref;
   const secondaryCta = page.secondaryCtaLabel
-    ? `<a class="ml-4" href="${page.secondaryCtaPath ?? "/contacto/"}">${escapeHtml(page.secondaryCtaLabel)}</a>`
+    ? `<a class="ml-4" href="${page.secondaryCtaPath && page.secondaryCtaPath !== "/contacto/" ? page.secondaryCtaPath : contextualDiagnosisHref}">${escapeHtml(page.secondaryCtaLabel)}</a>`
     : "";
   const related = page.relatedPosts
     .map((slug) => posts.find((post) => post.slug === slug))
@@ -1220,6 +1352,7 @@ function servicePage(page, posts) {
       ],
       children: `
         ${page.quickAnswer ? `<aside class="rounded-3xl border border-action/25 bg-action/5 p-6"><p class="text-xs font-medium uppercase tracking-[0.18em] text-spark">Respuesta directa</p><p class="mt-3">${escapeHtml(page.quickAnswer)}</p></aside>` : ""}
+        ${academicEvidenceHtml(page.academicEvidence)}
         <h2>${escapeHtml(page.problemsHeading ?? "Problemas habituales")}</h2>${cardList(page.problems)}
         <h2>${escapeHtml(page.topicsHeading ?? "Bloques que podemos trabajar")}</h2>${cardList(page.topics)}
         ${page.resources?.length ? `<h2>${escapeHtml(page.resourcesHeading ?? "Materiales y recursos")}</h2>${cardList(page.resources)}` : ""}
@@ -1259,6 +1392,8 @@ function htmlSitemapPage(posts) {
   const mainLinks = [
     ["/", "Inicio"],
     ["/campus/", "Campus virtual"],
+    ["/campus/gcse-ib/", "Campus GCSE e IB"],
+    ["/campus/universidad/", "Comprobar asignatura universitaria"],
     ...SITE_DATA.commercialHubs.map((hub) => [hub.path, hub.label]),
     [SITE_DATA.serviceOverview.path, "Preparación universitaria"],
     ["/metodologia/", "Metodología"],
@@ -1383,6 +1518,25 @@ function corePage(kind) {
   const sections = sectionMap[kind]
     .map(([title, text], index) => coreSectionHtml(title, text, index))
     .join("");
+  const contactContent = `
+    <div class="grid gap-8 lg:grid-cols-[1.15fr_0.85fr]">
+      <section class="nebula-card rounded-3xl p-6 md:p-8">
+        <h2>Prepara tu consulta</h2>
+        <p>Indica nivel, asignatura, objetivo y fecha. Al abrir la página desde un servicio, un artículo o el Campus, el contexto académico conocido aparecerá ya seleccionado.</p>
+        <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+          <li>Nivel académico</li><li>Asignatura o tema</li><li>Objetivo o convocatoria</li><li>Fecha prevista</li>
+        </ul>
+        <p class="mt-6">Los datos que completes permanecen en tu navegador hasta que copies el mensaje. No se envían automáticamente.</p>
+      </section>
+      <aside class="rounded-3xl border border-spark/25 bg-spark/[0.05] p-6 md:p-8">
+        <h2>Opciones de contacto</h2>
+        <dl class="mt-6 space-y-4">
+          <div><dt class="font-semibold">WhatsApp</dt><dd>${escapeHtml(SITE_DATA.site.contact.whatsapp)}</dd></div>
+          <div><dt class="font-semibold">Correo electrónico</dt><dd>${escapeHtml(SITE_DATA.site.contact.email)}</dd></div>
+        </dl>
+        <p class="mt-6">No incluyas contraseñas, documentación personal ni datos sensibles en el primer mensaje.</p>
+      </aside>
+    </div>`;
   const jsonLd = [
     ...(kind === "about"
       ? [
@@ -1414,7 +1568,10 @@ function corePage(kind) {
       h1: page.h1,
       intro: page.intro,
       breadcrumbs: [{ label: page.h1, href: page.path }],
-      children: `<div class="grid gap-5 md:grid-cols-2">${sections}</div>`,
+      children:
+        kind === "contact"
+          ? contactContent
+          : `<div class="grid gap-5 md:grid-cols-2">${sections}</div>`,
     }),
   };
 }
@@ -1449,7 +1606,10 @@ function campusPage() {
   const levelCards = [
     ["ESO", "Construye base, corrige lagunas y aprende a razonar antes de memorizar."],
     ["Bachillerato", "Conecta teoría, problemas tipo y preparación de exámenes."],
-    ["Universidad", "Profundiza con desarrollo matemático y método en asignaturas exigentes."],
+    [
+      "Universidad",
+      "Rutas para Ciencias, Ingeniería, Economía y ADE: Cálculo, Álgebra, Física, Química y Estadística con método.",
+    ],
     ["GCSE e IB", "Materiales y práctica de examen adaptados al programa y nivel."],
   ]
     .map(
@@ -1469,15 +1629,17 @@ function campusPage() {
     '</a><a class="rounded-full border border-white/15 px-6 py-3 text-sm font-semibold no-underline" href="' +
     escapeHtml(instagram) +
     '" target="_blank" rel="noopener noreferrer">Escribir por Instagram</a></p>';
+  const campusEntryButtons =
+    '<p class="mt-7 flex flex-wrap gap-3"><a class="rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground no-underline" href="/campus/gcse-ib/">Ver rutas GCSE e IB</a><a class="rounded-full border border-white/15 px-6 py-3 text-sm font-semibold no-underline" href="/campus/universidad/">Consultar asignaturas universitarias</a></p>';
   const children = [
-    '<div class="grid gap-8 lg:grid-cols-[1.08fr_0.92fr]"><section><h2>Estudia con un recorrido, no con recursos sueltos</h2><p>El campus reúne explicaciones directas, ejercicios resueltos paso a paso y materiales para preparar exámenes. Está pensado para entender el procedimiento, practicarlo con orden y comprobar qué idea hay detrás de cada resultado.</p><p>Para GCSE, IGCSE e IB, las rutas se organizan por asignatura, programa, nivel y fecha de examen. Puedes trabajar Maths, Physics o Chemistry y añadir clases individuales cuando necesites diagnóstico y feedback.</p><p><a href="/campus/gcse-ib/">Ver rutas GCSE e IB</a></p>',
-    contactButtons,
-    '</section><aside class="nebula-card rounded-3xl p-7"><p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">Dentro del campus</p><ul class="mt-6 space-y-4"><li>Teoría clara organizada por temas y niveles.</li><li>Ejercicios resueltos con desarrollo matemático riguroso.</li><li>Problemas de examen para practicar con contexto.</li><li>Una ruta útil para repasar, recuperar base o avanzar.</li></ul></aside></div>',
+    '<div class="grid gap-8 lg:grid-cols-[1.08fr_0.92fr]"><section><h2>Una ruta clara para avanzar</h2><p>Teoría esencial, ejemplos resueltos y práctica graduada. Elige tu etapa.</p>',
+    campusEntryButtons,
+    '</section><aside class="nebula-card rounded-3xl p-7"><p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">El enfoque</p><ul class="mt-6 space-y-4"><li>Conceptos esenciales</li><li>Ejemplos resueltos</li><li>Práctica graduada</li><li>Revisión de errores</li></ul></aside></div>',
     '<h2>Tres áreas, una forma de estudiar</h2><div class="grid gap-5 md:grid-cols-3">',
     subjectCards,
     '</div><h2>Contenido adaptado a tu etapa</h2><div class="grid gap-4 md:grid-cols-2 xl:grid-cols-4">',
     levelCards,
-    '</div><section class="mt-14 rounded-3xl border border-spark/25 bg-spark/5 p-8"><p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">Campus internacional</p><h2 class="mt-4">GCSE, IGCSE e IB: empieza desde tu programa, no desde un temario genérico</h2><p>La ruta específica confirma la asignatura, el nivel y la fecha antes de recomendar contenidos. <a href="/campus/gcse-ib/">Explorar el Campus GCSE e IB</a>.</p></section><section class="mt-14 rounded-3xl border border-spark/25 bg-spark/5 p-8 text-center"><p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">Acceso e información</p><h2 class="mt-4">Cuéntanos programa, nivel y la asignatura que quieres trabajar</h2><p>Si indicas GCSE, IGCSE o IB; asignatura; nivel; exam board si aplica; y fecha del próximo mock o examen, podemos orientarte hacia la ruta más útil.</p>',
+    '</div><section class="mt-14 rounded-3xl border border-spark/25 bg-spark/5 p-8 text-center"><p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">Orientación</p><h2 class="mt-4">¿No sabes qué ruta elegir?</h2><p>Cuéntanos qué estudias y la fecha de tu próximo examen.</p>',
     contactButtons,
     "</section>",
   ].join("");
@@ -1505,6 +1667,94 @@ function campusPage() {
       intro: page.intro,
       breadcrumbs: [{ label: "Campus", href: page.path }],
       children,
+    }),
+  };
+}
+
+function universityCoveragePage() {
+  const catalog = UNIVERSITY_COVERAGE.map((university) => ({
+    universidad: university.universidad,
+    carreras: university.carreras
+      .map((degree) => ({
+        nombre: degree.nombre,
+        asignaturas: degree.asignaturas.filter(
+          (subject) => subject.asignatura && !/^GD_[A-Z]_\d+/.test(subject.asignatura),
+        ),
+      }))
+      .filter((degree) => degree.asignaturas.length),
+  }))
+    .filter((university) => university.carreras.length)
+    .sort((a, b) => a.universidad.localeCompare(b.universidad, "es"));
+  const subjectCount = catalog.reduce(
+    (count, university) =>
+      count + university.carreras.reduce((total, degree) => total + degree.asignaturas.length, 0),
+    0,
+  );
+  const payload = JSON.stringify(catalog).replace(/</g, "\\u003c");
+  return {
+    route: "/campus/universidad/",
+    title: "Comprueba tu asignatura universitaria | Campus Método Nebula",
+    description:
+      "Busca tu universidad, grado y asignatura para comprobar si está cubierta por el Campus universitario de Método Nebula.",
+    h1: "Comprueba si tu asignatura está cubierta",
+    intro:
+      "Busca por universidad, grado o asignatura. El catálogo reúne las materias universitarias disponibles en el Campus de Ciencias, Ingeniería, Economía y ADE.",
+    priority: "0.8",
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        name: "Comprobar asignatura universitaria",
+        description:
+          "Buscador de cobertura del Campus universitario de Método Nebula por universidad, grado y asignatura.",
+        url: absoluteUrl("/campus/universidad/"),
+        inLanguage: "es",
+      },
+      breadcrumbJsonLd([
+        ["Inicio", "/"],
+        ["Campus", "/campus/"],
+        ["Universidad", "/campus/universidad/"],
+      ]),
+    ],
+    body: shell({
+      label: "Campus universitario",
+      h1: "Comprueba si tu asignatura está cubierta",
+      intro:
+        "Busca por universidad, grado o asignatura. El catálogo reúne las materias universitarias disponibles en el Campus de Ciencias, Ingeniería, Economía y ADE.",
+      breadcrumbs: [
+        { label: "Campus", href: "/campus/" },
+        { label: "Universidad", href: "/campus/universidad/" },
+      ],
+      children: `
+        <section class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+          <div class="nebula-card rounded-3xl p-6 md:p-8">
+            <h2>Encuentra tu asignatura</h2>
+            <p>Consulta ${subjectCount} asignaturas catalogadas de ${catalog.length} universidades. Selecciona universidad y grado, o busca directamente por materia.</p>
+            <div class="mt-7 grid gap-4 md:grid-cols-2">
+              <label class="text-sm font-medium">Universidad<select id="coverage-university" class="nebula-select mt-2 w-full rounded-xl border border-white/15 bg-background px-3 py-3 text-sm text-foreground"><option value="">Selecciona una universidad</option></select></label>
+              <label class="text-sm font-medium">Grado<select id="coverage-degree" disabled class="nebula-select mt-2 w-full rounded-xl border border-white/15 bg-background px-3 py-3 text-sm text-foreground disabled:cursor-not-allowed disabled:opacity-50"><option value="">Elige antes universidad</option></select></label>
+            </div>
+            <label class="mt-4 block text-sm font-medium">Asignatura<input id="coverage-query" type="search" placeholder="Ej.: Cálculo, Estadística, Microeconomía…" aria-controls="coverage-results" aria-describedby="coverage-announcement" aria-expanded="false" class="mt-2 w-full rounded-xl border border-white/15 bg-background px-3 py-3 text-sm text-foreground placeholder:text-muted-foreground"></label>
+            <p id="coverage-announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true">Escribe al menos dos letras para buscar una asignatura.</p>
+            <div id="coverage-results" class="mt-6" aria-live="polite"><p class="text-sm text-muted-foreground">Escribe al menos dos letras de la asignatura para buscar.</p></div>
+          </div>
+          <aside id="coverage-status" class="rounded-3xl border border-spark/25 bg-spark/[0.06] p-6 md:p-8">
+            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">Campus universitario</p><h2 class="mt-4">Tu búsqueda, en un clic</h2><p class="mt-3 text-sm text-muted-foreground">Al elegir una asignatura verás si figura en la cobertura actual del Campus y sus datos de referencia.</p>
+            <div class="mt-8 border-t border-spark/20 pt-6"><p class="text-sm text-muted-foreground">¿No aparece tu asignatura o tienes dudas sobre el encaje? Indica grado, materia y convocatoria para revisarlo contigo.</p><p class="mt-5"><a class="inline-flex rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground no-underline" href="${escapeHtml(buildDiagnosisHref({ source: "campus", level: "universidad" }))}">Solicitar revisión</a></p></div>
+          </aside>
+        </section>
+        <section class="mt-16"><h2>Explora el apoyo por rama universitaria</h2><p>Cada hub reúne asignaturas, problemas habituales y recursos relacionados para valorar el encaje antes de solicitar un diagnóstico.</p><div class="mt-7 grid gap-5 md:grid-cols-3"><a class="rounded-3xl border border-white/10 bg-white/[0.02] p-6" href="/clases-particulares/ingenieria/"><h3>Ingeniería</h3><p>Cálculo, Álgebra, Física, EDO, métodos numéricos y programación científica.</p></a><a class="rounded-3xl border border-white/10 bg-white/[0.02] p-6" href="/clases-particulares/ciencias/"><h3>Ciencias</h3><p>Física, Matemáticas, Química y materias cuantitativas de Biología, Bioquímica y Biotecnología.</p></a><a class="rounded-3xl border border-white/10 bg-white/[0.02] p-6" href="/clases-particulares/economicas/"><h3>Económicas</h3><p>ADE, Economía, Finanzas, Estadística, Econometría, Contabilidad y Microeconomía.</p></a></div></section>
+        <script>(() => {
+          const catalog = ${payload}; const universitySelect = document.getElementById("coverage-university"); const degreeSelect = document.getElementById("coverage-degree"); const queryInput = document.getElementById("coverage-query"); const results = document.getElementById("coverage-results"); const status = document.getElementById("coverage-status"); const announcement = document.getElementById("coverage-announcement"); const aerospaceMathUaPath = "/clases-particulares/fundamentos-matematicos-ingenieria-aeroespacial-ua/";
+          const normalise = (value) => String(value).normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase(); const escapeHtml = (value) => String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\"/g, "&quot;"); const diagnosisUrl = (subject) => { const params = new URLSearchParams({ source: "campus", level: "universidad", subject: subject.asignatura, degree: subject.degree, university: subject.university }); return "/contacto/?" + params.toString(); };
+          universitySelect.insertAdjacentHTML("beforeend", catalog.map((item) => '<option value="' + escapeHtml(item.universidad) + '">' + escapeHtml(item.universidad) + "</option>").join(""));
+          const currentUniversity = () => catalog.find((item) => item.universidad === universitySelect.value); const currentDegree = () => { const university = currentUniversity(); return university && university.carreras.find((item) => item.nombre === degreeSelect.value); };
+          const subjectPool = () => { const university = currentUniversity(); const degree = currentDegree(); if (university && degree) return degree.asignaturas.map((subject) => ({ ...subject, university: university.universidad, degree: degree.nombre })); return catalog.flatMap((item) => item.carreras.flatMap((degree) => degree.asignaturas.map((subject) => ({ ...subject, university: item.universidad, degree: degree.nombre })))); };
+          function showStatus(subject) { const detailPath = subject.codigo === "33803" && subject.university === "Universidad de Alicante" && subject.degree === "Grado en Ingeniería Aeroespacial" ? aerospaceMathUaPath : ""; announcement.textContent = 'Asignatura seleccionada: ' + subject.asignatura + ', ' + subject.degree + ', ' + subject.university + '.'; status.innerHTML = '<p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">Asignatura cubierta</p><h2 class="mt-4">' + escapeHtml(subject.asignatura) + '</h2><p class="mt-3 text-sm text-muted-foreground">Esta asignatura figura en el catálogo actual del Campus universitario.</p><dl class="mt-6 space-y-3 text-sm"><div><dt class="text-muted-foreground">Universidad</dt><dd class="mt-1 font-medium">' + escapeHtml(subject.university) + '</dd></div><div><dt class="text-muted-foreground">Grado</dt><dd class="mt-1 font-medium">' + escapeHtml(subject.degree) + '</dd></div>' + (subject.codigo ? '<div><dt class="text-muted-foreground">Código</dt><dd class="mt-1 font-medium">' + escapeHtml(subject.codigo) + '</dd></div>' : '') + (subject.ects ? '<div><dt class="text-muted-foreground">Créditos</dt><dd class="mt-1 font-medium">' + escapeHtml(subject.ects) + ' ECTS</dd></div>' : '') + '</dl>' + (detailPath ? '<p class="mt-6"><a class="inline-flex min-h-11 w-full items-center justify-center rounded-full border border-spark/35 px-5 py-3 text-center text-sm font-semibold" href="' + detailPath + '">Ver preparación específica de la 33803</a></p>' : '') + '<div class="mt-8 border-t border-spark/20 pt-6"><p class="text-sm text-muted-foreground">¿Necesitas confirmar el encaje o revisar el plan de estudio?</p><p class="mt-5"><a class="inline-flex rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground no-underline" href="' + escapeHtml(diagnosisUrl(subject)) + '">Solicitar revisión</a></p></div>'; }
+          function renderResults() { const term = normalise(queryInput.value).trim(); const degree = currentDegree(); if (term.length < 2) { queryInput.setAttribute("aria-expanded", "false"); announcement.textContent = 'Escribe al menos dos letras para buscar una asignatura.'; results.innerHTML = '<p class="text-sm text-muted-foreground">' + (degree ? 'Ahora escribe al menos dos letras de la asignatura.' : 'Escribe al menos dos letras de la asignatura para buscar.') + '</p>'; return; } const matches = subjectPool().filter((subject) => normalise(subject.asignatura).includes(term)).slice(0, 8); queryInput.setAttribute("aria-expanded", String(matches.length > 0)); announcement.textContent = matches.length ? matches.length + ' coincidencias disponibles.' : 'No hay coincidencias con los filtros actuales.'; if (!matches.length) { results.innerHTML = '<p class="text-sm text-muted-foreground">No hay coincidencias en el catálogo con esos filtros.</p>'; return; } results.innerHTML = '<div class="max-h-80 overflow-y-auto rounded-2xl border border-white/8"><ul class="divide-y divide-white/8" aria-label="Asignaturas encontradas">' + matches.map((subject, index) => '<li><button type="button" data-index="' + index + '" class="w-full px-4 py-4 text-left transition-colors hover:bg-spark/10 focus-visible:bg-spark/10 focus-visible:outline-offset-[-3px]"><span class="block font-medium text-foreground">' + escapeHtml(subject.asignatura) + '</span><span class="mt-1 block text-xs text-muted-foreground">' + escapeHtml(subject.degree) + ' · ' + escapeHtml(subject.university) + '</span></button></li>').join("") + '</ul></div>'; results.querySelectorAll("button[data-index]").forEach((button) => button.addEventListener("click", () => { const subject = matches[Number(button.dataset.index)]; queryInput.value = subject.asignatura; showStatus(subject); })); }
+          universitySelect.addEventListener("change", () => { const university = currentUniversity(); degreeSelect.disabled = !university; degreeSelect.innerHTML = '<option value="">' + (university ? 'Selecciona un grado' : 'Elige antes universidad') + '</option>' + (university ? university.carreras.map((degree) => '<option value="' + escapeHtml(degree.nombre) + '">' + escapeHtml(degree.nombre) + '</option>').join("") : ""); renderResults(); }); degreeSelect.addEventListener("change", renderResults); queryInput.addEventListener("input", renderResults);
+        })();</script>
+      `,
     }),
   };
 }
@@ -1664,6 +1914,7 @@ const pages = [
   serviceOverviewPage(),
   ...SITE_DATA.servicePages.map((page) => servicePage(page, posts)),
   campusPage(),
+  universityCoveragePage(),
   htmlSitemapPage(posts),
   corePage("about"),
   corePage("method"),
@@ -1678,8 +1929,9 @@ writeSitemap(pages);
 writeRobots();
 writeRss(posts);
 copyStaticFiles();
+writeEditorialBuildMetadata(posts);
 writeOutputManifest();
 
 console.log(
-  `Generated ${pages.length} static pages, sitemap.xml, rss.xml, robots.txt and 404.html.`,
+  `Generated ${pages.length} static pages with ${posts.length} published posts and ${EDITORIAL_CATALOG.scheduled.length} scheduled posts excluded (cutoff ${PUBLICATION_DATE}, Europe/Madrid).`,
 );

@@ -95,7 +95,9 @@ export function usePageMeta({
     upsertOptionalLink("canonical", canonical ? url : undefined);
     upsertOptionalLink("prev", prevPath ? absoluteUrl(prevPath) : undefined);
     upsertOptionalLink("next", nextPath ? absoluteUrl(nextPath) : undefined);
-    document.head.querySelectorAll('link[rel="alternate"][data-nebula-language]').forEach((el) => el.remove());
+    document.head
+      .querySelectorAll('link[rel="alternate"][data-nebula-language]')
+      .forEach((el) => el.remove());
     for (const alternate of alternates) {
       const el = document.createElement("link");
       el.rel = "alternate";
@@ -104,5 +106,17 @@ export function usePageMeta({
       el.dataset.nebulaLanguage = alternate.language;
       document.head.appendChild(el);
     }
-  }, [alternates, canonical, description, image, language, nextPath, path, prevPath, robots, title, type]);
+  }, [
+    alternates,
+    canonical,
+    description,
+    image,
+    language,
+    nextPath,
+    path,
+    prevPath,
+    robots,
+    title,
+    type,
+  ]);
 }

@@ -1,12 +1,12 @@
 ---
-title: Cómo resolver límites: indeterminaciones y ejercicios
-seoTitle: "Cómo resolver límites: indeterminaciones y ejercicios"
+title: Indeterminaciones: tipos y cómo resolver cada una
+seoTitle: "Indeterminaciones: los 7 tipos y cómo resolver cada una (tabla)"
 date: 2026-08-17
-updated: 2026-11-09
-description: Aprende cómo resolver límites e indeterminaciones con sustitución, factorización, conjugados, límites notables y ejercicios resueltos.
+updated: 2026-11-30
+description: Identifica los siete tipos de indeterminación y elige la técnica correcta con una tabla práctica y ejercicios resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: limites-trigonometricos-ejercicios-resueltos,regla-lhopital-cuando-usarla-ejercicios,continuidad-derivabilidad-diferencias-problemas
 image: /favicon.svg
 ---

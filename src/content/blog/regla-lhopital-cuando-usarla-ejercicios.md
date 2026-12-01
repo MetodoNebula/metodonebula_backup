@@ -1,12 +1,12 @@
 ---
-title: Regla de L'Hôpital: cuándo utilizarla y cuándo no
-seoTitle: "Regla de L'Hôpital: cuándo usarla y ejercicios resueltos"
+title: Regla de L'Hôpital: cuándo usarla y cuándo no
+seoTitle: "Regla de L'Hôpital: cuándo usarla y cuándo no (ejercicios resueltos)"
 date: 2026-08-23
-updated: 2026-11-05
-description: Aprende cuándo usar la regla de L'Hôpital, sus condiciones, cómo transformar indeterminaciones y ejercicios resueltos paso a paso.
+updated: 2026-11-30
+description: Aprende cuándo puedes usar la regla de L'Hôpital, cuándo no y cómo transformar cada indeterminación con ejercicios resueltos paso a paso.
 tag: Cálculo
 category: Matemáticas universitarias
-relatedService: /campus/
+relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: como-resolver-limites-indeterminaciones-ejercicios,que-son-las-derivadas-y-para-que-se-utilizan,como-aprobar-calculo-i-ingenieria-seis-semanas
 image: /favicon.svg
 ---

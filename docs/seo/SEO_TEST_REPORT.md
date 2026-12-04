@@ -1,6 +1,6 @@
 # Reporte de pruebas SEO
 
-Fecha: 4 de diciembre de 2026.
+Fecha: 5 de diciembre de 2026.
 
 ## Resultado final
 
@@ -16,6 +16,14 @@ La cadena completa ejecutó correctamente:
 6. Auditoría HTTP local de rutas y activos.
 
 ## Evidencias
+
+### Lote editorial de 5 de diciembre de 2026
+
+- `npm run check`: **Passed**. TypeScript, ESLint, pruebas editoriales y de diagnóstico, generación estática, validación SEO y auditoría HTTP completaron sin errores.
+- `npm run build`: **Passed**. 476 páginas estáticas, 367 artículos publicados y ningún artículo programado; corte `2026-12-05`, `Europe/Madrid`.
+- `npm run seo:validate`: **Passed** para los 476 HTML generados. Los diez artículos en inglés declaran `language: "en"` y generan correctamente `lang="en-GB"`.
+- `npm run seo:http`: **Passed** para cada URL del sitemap, ruta interna descubierta y activo.
+- Revisión editorial y teórica: **Passed**. El lote cubre métodos y decisiones concretas —no resúmenes genéricos— y sus resultados, unidades, límites y condiciones se expresan de forma coherente con cada disciplina.
 
 ### Lote editorial de 4 de diciembre de 2026
 

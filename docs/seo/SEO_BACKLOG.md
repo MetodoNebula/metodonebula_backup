@@ -1,6 +1,6 @@
 # Backlog SEO operativo
 
-Última actualización: 4 de diciembre de 2026.
+Última actualización: 5 de diciembre de 2026.
 
 ## Estado de continuidad
 
@@ -11,6 +11,16 @@
 - Documentación histórica reutilizada: `docs/seo-roadmap.md`, `SEO_IMPLEMENTATION_REPORT.md`, `SEO_CONTENT_AUDIT.md`, `SEO_KEYWORD_MAP.md`, `INTERNAL_LINKING_MAP.md` y `docs/seo-url-inventory.csv`.
 
 ## Últimos bloques completados
+
+### P1-CONT-07 — Lanzamiento editorial 2027: PAU, GCSE, IB, A-Level y Universidad
+
+Estado: **Validated local; ready for publication**.
+
+- Añadidos doce artículos de intención concreta, con fechas escalonadas entre el 20 de agosto y el 4 de diciembre de 2026: seis piezas A-Level (Maths, Further Maths, Physics, Chemistry, Biology y Economics), dos de GCSE Biology, dos de IB (Biology y Economics), Biología PAU y método de elementos finitos para Ingeniería.
+- El nuevo clúster A-Level cubre por primera vez procedimientos que requieren razonamiento verificable: integración por partes y EDO, números complejos, incertidumbre experimental, tablas ICE, chi-cuadrado y evaluación de elasticidad.
+- GCSE e IB amplían la cobertura de Ciencias y Economía con método de examen, lectura de datos, variables, limitaciones y conclusiones; no duplican resúmenes temáticos existentes.
+- Las piezas españolas y universitarias aportan desarrollo de genética y expresión génica, y la derivación de la rigidez de una barra 1D por elementos finitos.
+- Todas conservan enlaces a servicios y artículos relacionados. `npm run check` validó 476 páginas HTML, 367 artículos publicados y cero publicaciones futuras excluidas.
 
 ### P1-CONT-06 — Clúster técnico de Ingeniería y Economía
 
@@ -140,7 +150,7 @@ Estado: **Validated**.
 
 Prioridad: **Alta**. Estado: **Blocked by deployment and Search Console**.
 
-La tarea pendiente de mayor prioridad es publicar los hubs universitarios con autorización, solicitar su indexación y observar consultas, impresiones, clics y conversión antes de abrir nuevas fichas específicas. No debe crearse una ficha por asignatura solo para aumentar el número de URLs.
+La tarea pendiente de mayor prioridad es solicitar la indexación de los hubs universitarios ya publicados y observar consultas, impresiones, clics y conversión antes de abrir nuevas fichas específicas. No debe crearse una ficha por asignatura solo para aumentar el número de URLs.
 
 Mientras ese bloque externo siga cerrado, el siguiente trabajo funcional independiente es **P3-UNI-02**: añadir estados editoriales y guardas para que futuras fichas universitarias solo entren en sitemap y navegación cuando estén revisadas y publicadas.
 
@@ -160,4 +170,4 @@ Mientras ese bloque externo siga cerrado, el siguiente trabajo funcional indepen
 - Textos legales: identidad fiscal, responsable del tratamiento, proveedores y revisión jurídica.
 - Casos de éxito o testimonios: solo con autorización y datos verificables.
 
-P1-UNI-03 y P1-UNI-04 dejan la arquitectura universitaria conectada al catálogo. P1-UNI-02 es la prioridad externa; P3-UNI-02 es el siguiente punto de implementación local mientras no exista autorización de despliegue ni acceso a Search Console.
+P1-UNI-03 y P1-UNI-04 dejan la arquitectura universitaria conectada al catálogo. P1-UNI-02 es la prioridad externa; P3-UNI-02 es el siguiente punto de implementación local mientras no exista acceso a Search Console.

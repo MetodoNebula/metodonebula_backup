@@ -1,5 +1,16 @@
 # Changelog SEO
 
+## 5 de diciembre de 2026
+
+### Lanzamiento editorial para exámenes 2027
+
+- Añadidas doce guías de valor para PAU, GCSE, IB, A-Level y Universidad; las fechas se distribuyen entre el 20 de agosto y el 4 de diciembre de 2026, sin publicaciones futuras.
+- Se incorpora el primer clúster A-Level completo: integración y EDO, complejos, prácticas de Física, equilibrio químico, chi-cuadrado en Genética y elasticidad aplicada a data response.
+- GCSE Biology gana guías de herencia y práctica de fotosíntesis; IB suma lectura de datos biológicos y externalidades con evaluación económica.
+- Se amplían la preparación de Biología PAU (genética y expresión génica) y de Ingeniería (elementos finitos para una barra unidimensional).
+- Todos los artículos se integran mediante enlaces contextuales con los servicios de Nebula y piezas previas del mismo tema.
+- `npm run check` terminó en verde: TypeScript, ESLint, pruebas editoriales y de diagnóstico, build, validación SEO y auditoría HTTP local.
+
 ## 4 de diciembre de 2026
 
 ### Contenido técnico para Ingeniería y Economía

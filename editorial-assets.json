@@ -1,6 +1,6 @@
 {
-  "publicationDate": "2026-12-02",
-  "sharedMetadataFile": "assets/posts-Dz5f2C6z.js",
+  "publicationDate": "2026-12-04",
+  "sharedMetadataFile": "assets/posts-D0kp1CRu.js",
   "posts": {
     "acidos-bases-ph-titulaciones-ejercicios-universidad": "assets/acidos-bases-ph-titulaciones-ejercicios-universidad-BNSoK448.js",
     "ajuste-ecuaciones-quimicas-3-eso-ejercicios": "assets/ajuste-ecuaciones-quimicas-3-eso-ejercicios-BG23BwIG.js",
@@ -241,6 +241,7 @@
     "matematicas-ii-pau-2026-madrid": "assets/matematicas-ii-pau-2026-madrid-BWYHlQCT.js",
     "matematicas-ii-pau-2026-murcia": "assets/matematicas-ii-pau-2026-murcia-BTINtnxw.js",
     "matematicas-ii-pau-2026-pais-vasco": "assets/matematicas-ii-pau-2026-pais-vasco-B6phU1N5.js",
+    "matlab-fft-analisis-senales-ingenieria": "assets/matlab-fft-analisis-senales-ingenieria-DD2qwDJW.js",
     "matlab-fzero-integral-trapz-ingenieria": "assets/matlab-fzero-integral-trapz-ingenieria-VGhOBWvB.js",
     "matlab-ode45-oscilador-amortiguado-ingenieria": "assets/matlab-ode45-oscilador-amortiguado-ingenieria-ECnqrif4.js",
     "matlab-sistemas-lineales-condicionamiento-ingenieria": "assets/matlab-sistemas-lineales-condicionamiento-ingenieria-DVP_Y1GI.js",
@@ -259,6 +260,7 @@
     "mru-eso-movimiento-rectilineo-uniforme-ejercicios": "assets/mru-eso-movimiento-rectilineo-uniforme-ejercicios-eNNEjZeN.js",
     "mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios": "assets/mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios-BpIbq04d.js",
     "multiplicadores-lagrange-extremos-restricciones-ejercicios": "assets/multiplicadores-lagrange-extremos-restricciones-ejercicios-DMD2FuHk.js",
+    "newton-raphson-raices-error-convergencia-ingenieria": "assets/newton-raphson-raices-error-convergencia-ingenieria-DEy_PVPo.js",
     "normalizacion-bases-datos-1fn-2fn-3fn": "assets/normalizacion-bases-datos-1fn-2fn-3fn-dfYz-l29.js",
     "notacion-cientifica-4-eso-ejercicios-resueltos": "assets/notacion-cientifica-4-eso-ejercicios-resueltos-BpRhUrya.js",
     "oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria": "assets/oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria-BfeDovNZ.js",
@@ -330,6 +332,7 @@
     "quimica-examen-resuelto-septiembre-2023-modelo-3": "assets/quimica-examen-resuelto-septiembre-2023-modelo-3-o39eQt6k.js",
     "quimica-examen-resuelto-septiembre-2023-modelo-4": "assets/quimica-examen-resuelto-septiembre-2023-modelo-4-rpAMCTfn.js",
     "r-analisis-datos-economia-regresion-diagnostico": "assets/r-analisis-datos-economia-regresion-diagnostico-CoBi6U3T.js",
+    "r-datos-panel-efectos-fijos-economia": "assets/r-datos-panel-efectos-fijos-economia-COiJ_y-9.js",
     "r-series-temporales-economia-arima-prevision": "assets/r-series-temporales-economia-arima-prevision-ThxP43Ne.js",
     "r-spss-jamovi-python-programa-estadistico-universidad": "assets/r-spss-jamovi-python-programa-estadistico-universidad-DR5xKEAf.js",
     "regla-cadena-ejercicios-resueltos": "assets/regla-cadena-ejercicios-resueltos-bE7q2LHB.js",
@@ -338,6 +341,7 @@
     "regresion-logistica-odds-ratio-interpretacion": "assets/regresion-logistica-odds-ratio-interpretacion-5SQU3EUr.js",
     "regresion-multiple-r2-ajustado-multicolinealidad": "assets/regresion-multiple-r2-ajustado-multicolinealidad-s_k0qLEz.js",
     "semejanza-escalas-2-eso-problemas-resueltos": "assets/semejanza-escalas-2-eso-problemas-resueltos-DzUQdTEw.js",
+    "series-fourier-funcion-periodica-ingenieria": "assets/series-fourier-funcion-periodica-ingenieria-CTgOXV7S.js",
     "series-numericas-criterios-convergencia-universidad": "assets/series-numericas-criterios-convergencia-universidad-mwuz_g6z.js",
     "series-taylor-maclaurin-ejercicios-resueltos": "assets/series-taylor-maclaurin-ejercicios-resueltos-DyE8tB4_.js",
     "sistemas-ecuaciones-3-eso-problemas-resueltos": "assets/sistemas-ecuaciones-3-eso-problemas-resueltos-YxwIhbJk.js",
@@ -347,9 +351,11 @@
     "t-student-psicologia-ejercicios-resueltos": "assets/t-student-psicologia-ejercicios-resueltos-B-pzr7v5.js",
     "teorema-fundamental-calculo-ejemplos-ejercicios": "assets/teorema-fundamental-calculo-ejemplos-ejercicios-CbWJRrR5.js",
     "termodinamica-primer-principio-ciclos-ejercicios-resueltos": "assets/termodinamica-primer-principio-ciclos-ejercicios-resueltos-ByCtXTq-.js",
+    "transformada-laplace-edo-condiciones-iniciales-ingenieria": "assets/transformada-laplace-edo-condiciones-iniciales-ingenieria-CWgx9w5B.js",
     "transicion-al-sector-it-en-6-meses": "assets/transicion-al-sector-it-en-6-meses-_wSNTXC0.js",
     "twr-mwr-rentabilidad-ponderada-tiempo-dinero": "assets/twr-mwr-rentabilidad-ponderada-tiempo-dinero-DSx5MyH2.js",
     "valores-propios-vectores-propios-diagonalizacion-ejercicios-resueltos": "assets/valores-propios-vectores-propios-diagonalizacion-ejercicios-resueltos-DxusIMBr.js",
-    "van-tir-ejercicio-inversion-finanzas-ade": "assets/van-tir-ejercicio-inversion-finanzas-ade-Bn9qnr6j.js"
+    "van-tir-ejercicio-inversion-finanzas-ade": "assets/van-tir-ejercicio-inversion-finanzas-ade-Bn9qnr6j.js",
+    "van-tir-flujos-no-convencionales-decision-inversion": "assets/van-tir-flujos-no-convencionales-decision-inversion-BBK9DbP_.js"
   }
 }

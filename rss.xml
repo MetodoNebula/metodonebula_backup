@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Blog de Método Nebula</title><link>https://metodonebula.es/blog/</link><description>Guías académicas y de carrera de Método Nebula.</description>
     <item>
+      <title>MATLAB y FFT para Ingeniería: frecuencia, resolución y análisis de una señal</title>
+      <link>https://metodonebula.es/blog/matlab-fft-analisis-senales-ingenieria/</link>
+      <guid>https://metodonebula.es/blog/matlab-fft-analisis-senales-ingenieria/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Tutorial de MATLAB para analizar señales con FFT: frecuencia de muestreo, eje de frecuencias, amplitud de un solo lado, resolución espectral y aliasing.</description>
+    </item>
+    <item>
       <title>C++ para resolver sistemas lineales: eliminación de Gauss con pivoteo en circuitos y estructuras</title>
       <link>https://metodonebula.es/blog/cpp-eliminacion-gauss-pivoteo-circuitos-estructuras/</link>
       <guid>https://metodonebula.es/blog/cpp-eliminacion-gauss-pivoteo-circuitos-estructuras/</guid>
@@ -258,6 +265,13 @@
       <guid>https://metodonebula.es/blog/clases-didactica-matematicas-magisterio/</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <description>Guía para preparar Didáctica de las Matemáticas en Magisterio: análisis de tareas, resolución de problemas, errores habituales, unidades y examen.</description>
+    </item>
+    <item>
+      <title>VAN y TIR con flujos no convencionales: cuándo la TIR puede llevar a una mala decisión</title>
+      <link>https://metodonebula.es/blog/van-tir-flujos-no-convencionales-decision-inversion/</link>
+      <guid>https://metodonebula.es/blog/van-tir-flujos-no-convencionales-decision-inversion/</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Aprende a decidir inversiones con VAN y TIR cuando los flujos cambian de signo varias veces, hay proyectos excluyentes o la tasa interna no es única.</description>
     </item>
     <item>
       <title>GCSE and IB tutor in Spain: seven questions to choose the right online support</title>
@@ -559,6 +573,13 @@
       <guid>https://metodonebula.es/blog/chi-cuadrado-psicologia-tablas-contingencia/</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
       <description>Aprende cuándo usar chi-cuadrado en Psicología, cómo calcular frecuencias esperadas e interpretar una tabla de contingencia con ejemplos resueltos.</description>
+    </item>
+    <item>
+      <title>R para datos de panel en Economía: efectos fijos, efectos aleatorios y errores habituales</title>
+      <link>https://metodonebula.es/blog/r-datos-panel-efectos-fijos-economia/</link>
+      <guid>https://metodonebula.es/blog/r-datos-panel-efectos-fijos-economia/</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Guía de R para datos de panel en Economía: estructura individuo-tiempo, efectos fijos, interpretación de coeficientes, efectos temporales y errores estándar agrupados.</description>
     </item>
     <item>
       <title>Funciones lineales y afines de 3º ESO: gráficas y ejercicios</title>
@@ -888,6 +909,13 @@
       <guid>https://metodonebula.es/blog/examen-calculo-1-ingenieria-simulacro-resuelto/</guid>
       <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
       <description>Simulacro de examen de Cálculo I para Ingeniería con límites, derivadas, integrales y crecimiento: soluciones, errores y criterios de corrección.</description>
+    </item>
+    <item>
+      <title>Método de Newton-Raphson: raíces, convergencia y errores en Cálculo Numérico</title>
+      <link>https://metodonebula.es/blog/newton-raphson-raices-error-convergencia-ingenieria/</link>
+      <guid>https://metodonebula.es/blog/newton-raphson-raices-error-convergencia-ingenieria/</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Aprende Newton-Raphson para Cálculo Numérico: deducción geométrica, criterio de parada, orden de convergencia, elección de semilla y casos en que falla.</description>
     </item>
     <item>
       <title>Trigonometría en Bachillerato: cómo elegir entre seno, coseno y tangente sin probar fórmulas</title>
@@ -1254,6 +1282,13 @@
       <description>Método para trabajar exámenes anteriores GCSE y sus criterios de corrección: intentos, análisis de errores, repetición y simulacros.</description>
     </item>
     <item>
+      <title>Series de Fourier en Ingeniería: de una función periódica a sus coeficientes</title>
+      <link>https://metodonebula.es/blog/series-fourier-funcion-periodica-ingenieria/</link>
+      <guid>https://metodonebula.es/blog/series-fourier-funcion-periodica-ingenieria/</guid>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Guía de series de Fourier para Ingeniería: periodo, simetrías, coeficientes seno y coseno, aproximación por sumas parciales y errores habituales.</description>
+    </item>
+    <item>
       <title>Física nuclear PAU: defecto de masa, energía de enlace y radiactividad con unidades bajo control</title>
       <link>https://metodonebula.es/blog/pau-fisica-nuclear-defecto-masa/</link>
       <guid>https://metodonebula.es/blog/pau-fisica-nuclear-defecto-masa/</guid>
@@ -1420,6 +1455,13 @@
       <guid>https://metodonebula.es/blog/pau-quimica-pilas-electroquimica-redox/</guid>
       <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
       <description>Método riguroso para pilas galvánicas en Química PAU: oxidación, reducción, potencial, notación, electrones y ejemplo resuelto.</description>
+    </item>
+    <item>
+      <title>Transformada de Laplace en Ingeniería: resolver EDO con condiciones iniciales</title>
+      <link>https://metodonebula.es/blog/transformada-laplace-edo-condiciones-iniciales-ingenieria/</link>
+      <guid>https://metodonebula.es/blog/transformada-laplace-edo-condiciones-iniciales-ingenieria/</guid>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Aprende a resolver ecuaciones diferenciales con transformada de Laplace: condiciones iniciales, fracciones simples, escalón de Heaviside y comprobación del resultado.</description>
     </item>
     <item>
       <title>GCSE Chemistry: rates of reaction and collision theory for explaining every graph</title>

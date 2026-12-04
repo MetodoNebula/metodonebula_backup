@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Blog de Método Nebula</title><link>https://metodonebula.es/blog/</link><description>Guías académicas y de carrera de Método Nebula.</description>
     <item>
+      <title>Método de elementos finitos: una barra unidimensional desde rigidez hasta desplazamientos</title>
+      <link>https://metodonebula.es/blog/metodo-elementos-finitos-barra-unidimensional-ingenieria/</link>
+      <guid>https://metodonebula.es/blog/metodo-elementos-finitos-barra-unidimensional-ingenieria/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Introducción rigurosa al método de elementos finitos con una barra 1D: nodos, rigidez elemental, ensamblaje, condiciones de contorno y comprobaciones físicas.</description>
+    </item>
+    <item>
       <title>MATLAB y FFT para Ingeniería: frecuencia, resolución y análisis de una señal</title>
       <link>https://metodonebula.es/blog/matlab-fft-analisis-senales-ingenieria/</link>
       <guid>https://metodonebula.es/blog/matlab-fft-analisis-senales-ingenieria/</guid>
@@ -253,6 +260,13 @@
       <description>Aprende a resolver problemas de momento de inercia en Física e Ingeniería: eje de giro, teorema de ejes paralelos, energía rotacional y errores típicos.</description>
     </item>
     <item>
+      <title>PAU Biología: genética y expresión génica con ejercicios de mutaciones y síntesis proteica</title>
+      <link>https://metodonebula.es/blog/pau-biologia-genetica-expresion-genica-ejercicios/</link>
+      <guid>https://metodonebula.es/blog/pau-biologia-genetica-expresion-genica-ejercicios/</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Guía de PAU Biología para resolver ejercicios de ADN, transcripción, traducción y mutaciones sin confundir hebra molde, codón, anticodón y cambio proteico.</description>
+    </item>
+    <item>
       <title>Series numéricas y criterios de convergencia: guía para Cálculo y Análisis Matemático</title>
       <link>https://metodonebula.es/blog/series-numericas-criterios-convergencia-universidad/</link>
       <guid>https://metodonebula.es/blog/series-numericas-criterios-convergencia-universidad/</guid>
@@ -293,6 +307,13 @@
       <guid>https://metodonebula.es/blog/ib-study-resources-mathematics-physics-chemistry-en/</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
       <description>IB study resources for Mathematics, Physics and Chemistry with original worked reasoning, topic routes and structured practice in the Método Nebula Campus.</description>
+    </item>
+    <item>
+      <title>IB Economics externalities: welfare diagrams and evaluation beyond the tax</title>
+      <link>https://metodonebula.es/blog/ib-economics-externalities-evaluation-en/</link>
+      <guid>https://metodonebula.es/blog/ib-economics-externalities-evaluation-en/</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+      <description>IB Economics guide to negative externalities: marginal social cost, welfare loss, indirect taxes and evaluation using information, administration and equity.</description>
     </item>
     <item>
       <title>GCSE revision resources for Maths, Physics and Chemistry: a structured route</title>
@@ -603,6 +624,13 @@
       <description>Aprende la ley de Ohm en 4º ESO con circuitos, unidades, conversiones y ejercicios resueltos de tensión, intensidad y resistencia.</description>
     </item>
     <item>
+      <title>IB Biology data-based questions: variables, uncertainty and conclusions from evidence</title>
+      <link>https://metodonebula.es/blog/ib-biology-data-based-questions-statistics-en/</link>
+      <guid>https://metodonebula.es/blog/ib-biology-data-based-questions-statistics-en/</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>IB Biology method for data-based questions: identify variables, calculate change, read error bars, choose a statistical test and write conclusions limited by evidence.</description>
+    </item>
+    <item>
       <title>IB Tutor: how Método Nebula supports Mathematics, Physics and Chemistry</title>
       <link>https://metodonebula.es/blog/ib-tutor-metodo-nebula-campus-en/</link>
       <guid>https://metodonebula.es/blog/ib-tutor-metodo-nebula-campus-en/</guid>
@@ -818,6 +846,13 @@
       <guid>https://metodonebula.es/blog/pau-fisica-electromagnetismo-estudiar/</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
       <description>Electromagnetismo para Física PAU: campo, fuerza de Lorentz, movimiento de cargas, flujo, inducción, ejemplo y errores típicos.</description>
+    </item>
+    <item>
+      <title>GCSE Biology photosynthesis required practical: controlling variables and interpreting rate</title>
+      <link>https://metodonebula.es/blog/gcse-biology-photosynthesis-required-practical-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-biology-photosynthesis-required-practical-en/</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+      <description>GCSE Biology guide to the photosynthesis required practical: variables, pondweed or leaf-disc methods, inverse-square reasoning, limitations and graph conclusions.</description>
     </item>
     <item>
       <title>GCSE Physics Density, Pressure and Gas Laws: 5 Worked Questions</title>
@@ -1100,6 +1135,13 @@
       <description>Resuelve problemas de termodinámica universitaria: primer principio, trabajo, calor, procesos isobáricos e isocóricos y ciclos en diagramas p-V.</description>
     </item>
     <item>
+      <title>GCSE Biology inheritance: Punnett squares, probability and genetic-cross errors</title>
+      <link>https://metodonebula.es/blog/gcse-biology-inheritance-punnett-genetic-crosses-en/</link>
+      <guid>https://metodonebula.es/blog/gcse-biology-inheritance-punnett-genetic-crosses-en/</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
+      <description>GCSE Biology revision for inheritance: genotype versus phenotype, Punnett squares, dominant and recessive alleles, probability and common exam mistakes.</description>
+    </item>
+    <item>
       <title>GCSE Maths: master algebra and graphs by seeing one idea three ways</title>
       <link>https://metodonebula.es/blog/gcse-maths-algebra-graphs-revision-en/</link>
       <guid>https://metodonebula.es/blog/gcse-maths-algebra-graphs-revision-en/</guid>
@@ -1296,6 +1338,13 @@
       <description>Resuelve Física nuclear PAU: defecto de masa, energía de enlace por nucleón, desintegraciones, vida media y actividad.</description>
     </item>
     <item>
+      <title>A-Level Economics data response: elasticity, diagrams and evaluation that changes the conclusion</title>
+      <link>https://metodonebula.es/blog/a-level-economics-elasticity-data-response-en/</link>
+      <guid>https://metodonebula.es/blog/a-level-economics-elasticity-data-response-en/</guid>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
+      <description>A-Level Economics guide to elasticity in data-response questions: calculate and interpret PED, choose a diagram, use evidence and build evaluation around conditions.</description>
+    </item>
+    <item>
       <title>Reactivo limitante, pureza y rendimiento: el problema de estequiometría que resume Bachillerato</title>
       <link>https://metodonebula.es/blog/bachillerato-quimica-reactivo-limitante-rendimiento-pureza/</link>
       <guid>https://metodonebula.es/blog/bachillerato-quimica-reactivo-limitante-rendimiento-pureza/</guid>
@@ -1436,6 +1485,13 @@
       <description>Geometría del espacio para PAU: vectores, rectas, planos, posiciones relativas, distancias, ejemplo y estrategia de examen.</description>
     </item>
     <item>
+      <title>A-Level Biology: chi-squared tests for genetic crosses and biological data</title>
+      <link>https://metodonebula.es/blog/a-level-biology-chi-square-genetics-en/</link>
+      <guid>https://metodonebula.es/blog/a-level-biology-chi-square-genetics-en/</guid>
+      <pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Apply chi-squared in A-Level Biology: expected ratios, degrees of freedom, critical values and a conclusion that does not overstate the evidence.</description>
+    </item>
+    <item>
       <title>Enlace químico PAU: geometría molecular, polaridad y fuerzas intermoleculares con una sola lógica</title>
       <link>https://metodonebula.es/blog/pau-quimica-enlace-geometria-molecular/</link>
       <guid>https://metodonebula.es/blog/pau-quimica-enlace-geometria-molecular/</guid>
@@ -1525,6 +1581,13 @@
       <guid>https://metodonebula.es/blog/pau-matematicas-limites-asintotas/</guid>
       <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
       <description>Resuelve límites y asíntotas en Matemáticas II PAU: indeterminaciones, equivalencias, racionalización, laterales y representación.</description>
+    </item>
+    <item>
+      <title>A-Level Chemistry equilibrium: ICE tables, Kc and the direction of change</title>
+      <link>https://metodonebula.es/blog/a-level-chemistry-equilibrium-ice-tables-en/</link>
+      <guid>https://metodonebula.es/blog/a-level-chemistry-equilibrium-ice-tables-en/</guid>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Solve A-Level Chemistry equilibrium problems with ICE tables: construct Kc correctly, use stoichiometry, test an approximation and explain equilibrium shifts.</description>
     </item>
     <item>
       <title>GCSE Chemistry: understand bonding and explain any property</title>
@@ -1618,6 +1681,13 @@
       <description>Domina geometría métrica en Matemáticas II PAU: punto, recta, plano, distancias, ángulos, proyecciones y posiciones relativas.</description>
     </item>
     <item>
+      <title>A-Level Physics required practicals: uncertainty, gradients and defensible conclusions</title>
+      <link>https://metodonebula.es/blog/a-level-physics-required-practical-uncertainty-gradient-en/</link>
+      <guid>https://metodonebula.es/blog/a-level-physics-required-practical-uncertainty-gradient-en/</guid>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
+      <description>A-Level Physics practical guide: uncertainty, repeated measurements, gradient and intercept, error bars and conclusions supported by experimental data.</description>
+    </item>
+    <item>
       <title>Estadística descriptiva en ESO: media, mediana, moda y frecuencias</title>
       <link>https://metodonebula.es/blog/estadistica-descriptiva-eso-media-mediana-moda/</link>
       <guid>https://metodonebula.es/blog/estadistica-descriptiva-eso-media-mediana-moda/</guid>
@@ -1702,6 +1772,13 @@
       <description>Distingue continuidad y derivabilidad, aplica sus teoremas y evita errores en funciones a trozos con problemas resueltos paso a paso.</description>
     </item>
     <item>
+      <title>A-Level Further Maths: complex numbers in polar form and geometric transformations</title>
+      <link>https://metodonebula.es/blog/a-level-further-maths-complex-numbers-geometry-en/</link>
+      <guid>https://metodonebula.es/blog/a-level-further-maths-complex-numbers-geometry-en/</guid>
+      <pubDate>Sat, 29 Aug 2026 00:00:00 GMT</pubDate>
+      <description>Use modulus-argument form in A-Level Further Maths to multiply, divide and interpret complex numbers as rotations and dilations in the Argand diagram.</description>
+    </item>
+    <item>
       <title>GCSE Physics: motion graphs and stopping distance without mixing up gradient and area</title>
       <link>https://metodonebula.es/blog/gcse-physics-motion-graphs-stopping-distance-en/</link>
       <guid>https://metodonebula.es/blog/gcse-physics-motion-graphs-stopping-distance-en/</guid>
@@ -1756,6 +1833,13 @@
       <guid>https://metodonebula.es/blog/regla-lhopital-cuando-usarla-ejercicios/</guid>
       <pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate>
       <description>Aprende cuándo puedes usar la regla de L'Hôpital, cuándo no y cómo transformar cada indeterminación con ejercicios resueltos paso a paso.</description>
+    </item>
+    <item>
+      <title>A-Level Maths: integration by parts and differential equations without losing the model</title>
+      <link>https://metodonebula.es/blog/a-level-maths-integration-by-parts-differential-equations-en/</link>
+      <guid>https://metodonebula.es/blog/a-level-maths-integration-by-parts-differential-equations-en/</guid>
+      <pubDate>Thu, 20 Aug 2026 00:00:00 GMT</pubDate>
+      <description>A-Level Maths guide to integration by parts and first-order differential equations: choosing u and dv, separating variables, initial conditions and checking a model.</description>
     </item>
     <item>
       <title>Gases ideales en Bachillerato: presión, volumen y temperatura con unidades que no sabotean el resultado</title>

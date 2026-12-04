@@ -1,6 +1,6 @@
 # Backlog SEO operativo
 
-Última actualización: 2 de diciembre de 2026.
+Última actualización: 4 de diciembre de 2026.
 
 ## Estado de continuidad
 
@@ -11,6 +11,15 @@
 - Documentación histórica reutilizada: `docs/seo-roadmap.md`, `SEO_IMPLEMENTATION_REPORT.md`, `SEO_CONTENT_AUDIT.md`, `SEO_KEYWORD_MAP.md`, `INTERNAL_LINKING_MAP.md` y `docs/seo-url-inventory.csv`.
 
 ## Últimos bloques completados
+
+### P1-CONT-06 — Clúster técnico de Ingeniería y Economía
+
+Estado: **Validated local**.
+
+- Publicados seis artículos técnicos con fechas escalonadas entre el 24 de septiembre y el 3 de diciembre de 2026: transformada de Laplace, series de Fourier, Newton-Raphson, datos de panel en R, VAN/TIR con flujos no convencionales y FFT en MATLAB.
+- Las piezas completan recorridos ya existentes sin repetir sus intenciones: EDO y simulación, análisis de señales, métodos numéricos, econometría aplicada y decisión financiera.
+- Cada artículo enlaza a su servicio principal y a lecturas previas del mismo clúster. La pieza de VAN/TIR se centra deliberadamente en flujos no convencionales, no en el ejercicio introductorio ya publicado.
+- Se verificaron fechas no futuras, build estático y enlaces SEO sobre 462 páginas generadas.
 
 ### P1-UNI-04 — Directorio y hubs por universidad
 

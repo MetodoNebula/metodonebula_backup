@@ -1,6 +1,6 @@
 # Reporte de pruebas SEO
 
-Fecha: 2 de diciembre de 2026.
+Fecha: 4 de diciembre de 2026.
 
 ## Resultado final
 
@@ -16,6 +16,15 @@ La cadena completa ejecutó correctamente:
 6. Auditoría HTTP local de rutas y activos.
 
 ## Evidencias
+
+### Lote editorial de 4 de diciembre de 2026
+
+- `npm run test:editorial`: **Passed**. Las seis fechas son reales, están escalonadas y no son futuras.
+- `npm run test:diagnosis`: **Passed**.
+- `npm run build`: **Passed**. 462 páginas estáticas, 355 artículos publicados y ningún artículo programado.
+- `npm run seo:validate`: **Passed** para los 462 HTML generados.
+- Revisión teórica: **Passed**. La solución de Laplace satisface la EDO en los puntos comprobados; Newton reproduce $1.347826087$, $1.325200399$, $1.324718174$ y $1.324717957$ desde $x_0=1.5$; la DFT de prueba recupera amplitudes 1,2 y 0,7; y el flujo no convencional de VAN/TIR tiene raíces 10 % y 20 %.
+- Sintaxis de software: **Passed**. `lm` y `vcovCL` se contrastaron con los manuales oficiales de R y CRAN; `fft` y `hann` con la documentación oficial de MATLAB.
 
 | Prueba                            | Resultado | Evidencia                                                                                                                                   |
 | --------------------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------- |

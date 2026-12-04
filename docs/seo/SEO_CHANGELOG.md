@@ -1,5 +1,14 @@
 # Changelog SEO
 
+## 4 de diciembre de 2026
+
+### Contenido técnico para Ingeniería y Economía
+
+- Añadidos seis artículos de intención universitaria: Laplace para EDO, series de Fourier, Newton-Raphson, datos de panel con R, flujos no convencionales de VAN/TIR y FFT en MATLAB.
+- Las fechas editoriales se escalonan entre septiembre y diciembre de 2026; ninguna es posterior a la fecha de publicación.
+- Los artículos enlazan con los hubs de Cálculo, Ingeniería y Económicas, y refuerzan contenido previo de EDO, circuitos, MATLAB, econometría y finanzas.
+- Contrastados los desarrollos de Laplace, Newton, VAN/TIR y FFT con comprobaciones numéricas; las piezas de R y MATLAB incorporan referencias a su documentación oficial.
+
 ## 2 de diciembre de 2026
 
 ### Cobertura universitaria por universidad

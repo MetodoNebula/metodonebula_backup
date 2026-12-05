@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Blog de Método Nebula</title><link>https://metodonebula.es/blog/</link><description>Guías académicas y de carrera de Método Nebula.</description>
     <item>
+      <title>A-Level Maths: parametric differentiation and tangent equations worked examples</title>
+      <link>https://metodonebula.es/blog/a-level-maths-parametric-differentiation-tangents-en/</link>
+      <guid>https://metodonebula.es/blog/a-level-maths-parametric-differentiation-tangents-en/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Differentiate parametric curves, find tangents and stationary points, and recognise when dividing by dx/dt is invalid.</description>
+    </item>
+    <item>
+      <title>A-Level Physics: capacitor discharge, time constant and logarithmic graphs</title>
+      <link>https://metodonebula.es/blog/a-level-physics-capacitors-exponential-discharge-en/</link>
+      <guid>https://metodonebula.es/blog/a-level-physics-capacitors-exponential-discharge-en/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Work through capacitor discharge, calculate the time constant and use a logarithmic graph to estimate resistance or capacitance.</description>
+    </item>
+    <item>
+      <title>Biología PAU: enzimas, inhibición y gráficas de velocidad resueltas</title>
+      <link>https://metodonebula.es/blog/pau-biologia-enzimas-inhibicion-graficas/</link>
+      <guid>https://metodonebula.es/blog/pau-biologia-enzimas-inhibicion-graficas/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Interpreta gráficas de actividad enzimática, saturación e inhibición competitiva y no competitiva con ejemplos para la PAU.</description>
+    </item>
+    <item>
       <title>Método de elementos finitos: una barra unidimensional desde rigidez hasta desplazamientos</title>
       <link>https://metodonebula.es/blog/metodo-elementos-finitos-barra-unidimensional-ingenieria/</link>
       <guid>https://metodonebula.es/blog/metodo-elementos-finitos-barra-unidimensional-ingenieria/</guid>

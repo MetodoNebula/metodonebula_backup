@@ -5,8 +5,8 @@ updated: "2026-10-28"
 description: "Programación lineal para Matemáticas CCSS PAU: variables, restricciones, región factible, vértices, ejemplo y errores típicos."
 tag: "PAU"
 category: "Selectividad"
-relatedService: "/preparacion-examenes/matematicas-selectividad/"
-relatedPosts: "preparar-selectividad-con-calendario,como-preparar-pau-matematicas-ii"
+relatedService: "/preparacion-examenes/matematicas-aplicadas-ccss-selectividad/"
+relatedPosts: "matematicas-ii-o-aplicadas-ccss-cual-elegir-selectividad,preparar-selectividad-con-calendario,como-preparar-pau-matematicas-ii"
 image: "/assets/latex/linear-programming.svg"
 ---
 

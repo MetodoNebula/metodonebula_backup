@@ -6,7 +6,7 @@ updated: "2026-08-13"
 description: "Aplica integrales en Matemáticas CCSS PAU a áreas, funciones marginales, acumulación, costes, ingresos e interpretación contextual."
 tag: "PAU"
 category: "Selectividad"
-relatedService: "/preparacion-examenes/matematicas-selectividad/"
+relatedService: "/preparacion-examenes/matematicas-aplicadas-ccss-selectividad/"
 relatedPosts: "pau-matematicas-integrales-areas,que-son-las-integrales-y-para-que-se-utilizan,pau-ccss-derivadas-optimizacion-economia"
 image: "/assets/latex/integral-area.svg"
 ---

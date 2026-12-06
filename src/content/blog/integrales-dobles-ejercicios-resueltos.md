@@ -417,11 +417,11 @@ $$
 
 cuando $f$ es par en cada variable. Esta reducción será especialmente útil con coordenadas polares.
 
-## Integrales impropias y orden de integración
+## Regiones no acotadas y orden de integración
 
 Fubini permite intercambiar el orden bajo hipótesis adecuadas. Si $f\ge0$, el teorema de Tonelli permite interpretar ambas integrales iteradas, aunque el resultado pueda ser infinito. Si $f$ cambia de signo en una región no acotada, la convergencia absoluta cobra importancia: sin ella, cambiar el orden puede alterar el resultado o hacer que una iterada no exista.
 
-En ejercicios iniciales con funciones continuas sobre regiones cerradas y acotadas no aparece este problema. Pero no conviene extrapolar el intercambio de orden de forma automática a integrales impropias. Primero debe justificarse la integrabilidad.
+En ejercicios iniciales con funciones continuas sobre regiones cerradas y acotadas no aparece este problema. Pero no conviene extrapolar el intercambio de orden de forma automática a una integral impropia: primero debe justificarse la integrabilidad. El tratamiento completo de las [integrales impropias](/blog/integrales-impropias-convergencia-ejercicios/), con sus criterios de convergencia, está en su propio artículo.
 
 ## Coordenadas polares: cuándo aparecen
 

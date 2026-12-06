@@ -443,7 +443,7 @@ $$
 
 El resultado tiene las mismas unidades que \(f\), porque dividimos la acumulación por la longitud del intervalo. Además está entre el mínimo \(0\) y el máximo \(9\).
 
-## Integrales impropias: tener límites no basta
+## Cuando tener límites de integración no basta
 
 Una integral con límites puede ser impropia si el intervalo es infinito o el integrando no está acotado. La guía de [integrales impropias y convergencia](/blog/integrales-impropias-convergencia-ejercicios/) desarrolla su clasificación y los criterios de comparación. Por ejemplo,
 

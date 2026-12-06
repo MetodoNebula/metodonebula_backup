@@ -15,6 +15,28 @@ Una integral impropia aparece cuando el intervalo es infinito o cuando el integr
 
 Si el límite es finito, la integral **converge**. Si no existe o es infinito, **diverge**.
 
+> **Respuesta directa.** Para resolver una integral impropia se siguen siempre tres pasos: **clasificarla** (intervalo infinito, integrando no acotado o las dos cosas), **partirla** en tantos trozos como causas de impropiedad tenga —uno por causa, nunca dos en el mismo límite— y **decidir** cada trozo, calculando el límite si hay primitiva o aplicando un criterio de comparación si no la hay. La integral completa converge solo si convergen todos sus trozos.
+
+### Clasificación en una tabla
+
+| Tipo | Cuándo aparece | Ejemplo | Cómo se escribe |
+| --- | --- | --- | --- |
+| I | El intervalo no está acotado | $\int_1^{\infty}\frac{dx}{x^2}$ | $\lim_{t\to\infty}\int_1^{t}$ |
+| II | El integrando no está acotado en un extremo | $\int_0^{1}\frac{dx}{\sqrt{x}}$ | $\lim_{\varepsilon\to0^+}\int_{\varepsilon}^{1}$ |
+| II interior | La singularidad está dentro del intervalo | $\int_{-1}^{1}\frac{dx}{x^2}$ | Se parte en el punto singular |
+| Mixta | Varias causas a la vez | $\int_0^{\infty}\frac{dx}{\sqrt{x}(1+x)}$ | Un trozo por causa |
+
+### Las integrales p, que resuelven la mayoría de los ejercicios
+
+Dos familias cubren casi todas las comparaciones de un primer curso. Conviene saberlas de memoria, porque la condición es **opuesta** en cada caso y es el error que más se repite:
+
+| Integral | Converge | Diverge |
+| --- | --- | --- |
+| $\int_1^{\infty}\dfrac{dx}{x^p}$ | si $p>1$ | si $p\le 1$ |
+| $\int_0^{1}\dfrac{dx}{x^p}$ | si $p<1$ | si $p\ge 1$ |
+
+En el infinito hace falta que la función decaiga **rápido** ($p$ grande); cerca de una singularidad hace falta que crezca **despacio** ($p$ pequeño). El caso $p=1$ diverge en los dos, y es la frontera que separa ambos comportamientos.
+
 ## Por qué no es una integral definida ordinaria
 
 El [teorema fundamental del cálculo](/blog/teorema-fundamental-calculo-ejemplos-ejercicios/) se aplica directamente a funciones continuas en intervalos cerrados y acotados. En una integral impropia falla al menos una de esas condiciones:

@@ -6,7 +6,7 @@ updated: "2026-10-17"
 description: "Método para resolver probabilidad condicionada, probabilidad total y Bayes en Matemáticas CCSS PAU con árboles y un ejemplo completo."
 tag: "PAU"
 category: "Selectividad"
-relatedService: "/clases-particulares/selectividad/"
+relatedService: "/preparacion-examenes/matematicas-aplicadas-ccss-selectividad/"
 relatedPosts: "probabilidad-condicionada-bayes-problemas-resueltos,preparar-selectividad-con-calendario,como-preparar-pau-matematicas-ii"
 image: "/assets/latex/pau-bayes-tree.svg"
 ---

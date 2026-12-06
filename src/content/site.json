@@ -657,6 +657,7 @@
           "paths": [
             "/clases-particulares/selectividad/",
             "/preparacion-examenes/matematicas-selectividad/",
+            "/preparacion-examenes/matematicas-aplicadas-ccss-selectividad/",
             "/preparacion-examenes/fisica-selectividad/",
             "/preparacion-examenes/quimica-selectividad/"
           ]
@@ -2677,99 +2678,118 @@
       "path": "/preparacion-examenes/matematicas-selectividad/",
       "parentPath": "/preparacion-examenes/",
       "parentLabel": "Preparación de exámenes",
-      "title": "Preparación de Matemáticas para Selectividad 2027 | Método Nebula",
-      "description": "Preparación online de Matemáticas para Selectividad 2027: Matemáticas II o Aplicadas, teoría, ejercicios PAU, simulacros y calendario.",
-      "h1": "Preparación de Matemáticas para Selectividad 2027",
-      "audience": "Un itinerario online del Campus para alumnado de 2º de Bachillerato que busca preparar Matemáticas II o Matemáticas Aplicadas para Selectividad 2027 con modelos, práctica y un plan semanal.",
-      "quickAnswer": "Para preparar Matemáticas de Selectividad hay que diagnosticar primero los bloques débiles, organizar un calendario realista, practicar ejercicios oficiales por tipo, corregir cada error y terminar con simulacros cronometrados. El campus reúne teoría, ejercicios graduados y exámenes resueltos para que cada semana tenga un objetivo medible.",
+      "title": "Preparación de Matemáticas para Selectividad (PAU) | Método Nebula",
+      "description": "Preparación online de Matemáticas II para Selectividad: análisis, álgebra, geometría y probabilidad con los modelos oficiales de tu comunidad y simulacros.",
+      "h1": "Preparación de Matemáticas para Selectividad",
+      "heroLabel": "Matemáticas · PAU",
+      "audience": "Para estudiantes de 2º de Bachillerato que se examinan de Matemáticas II en la Selectividad y necesitan pasar de entender el temario a resolver un examen completo con el tiempo justo.",
+      "quickAnswer": "Preparación online de Matemáticas II para la Prueba de Acceso a la Universidad. La preparación parte de los modelos oficiales de tu comunidad autónoma, porque la estructura, el número de opciones y los criterios de corrección cambian de una a otra. El orden de trabajo es siempre el mismo: diagnóstico con un modelo reciente, calendario inverso desde la fecha de la convocatoria, bloques por peso en el examen y simulacros cronometrados con corrección por tipo de error.",
+      "problemsHeading": "Dónde se pierden los puntos en Matemáticas II",
       "problems": [
-        "No saber priorizar entre bloques.",
-        "Resolver ejercicios sueltos sin practicar modelos completos.",
-        "Perder puntos por signos, notación o tiempo.",
-        "Usar materiales que no corresponden a su comunidad autónoma."
+        "Estudiar por temas en lugar de por peso en el examen: análisis vale mucho más que el resto y casi nadie lo prioriza.",
+        "Saber resolver y no terminar: el examen se juega en 90 minutos y la mayoría no ha cronometrado nunca.",
+        "Elegir mal la opción al abrir el examen, antes de haber leído los dos bloques enteros.",
+        "Resolver ejercicios sueltos y no haber hecho nunca un examen completo de principio a fin.",
+        "Perder puntos de procedimiento: resultados sin justificar, discusiones incompletas, respuestas sin interpretar.",
+        "Mezclar modelos de comunidades distintas, con estructuras y criterios que no coinciden."
       ],
+      "topicsHeading": "Bloques que trabajamos",
       "topics": [
-        "Análisis y funciones",
-        "Álgebra",
-        "Geometría",
-        "Probabilidad",
-        "Estadística",
-        "Modelos oficiales",
-        "Estrategia de resolución",
-        "Gestión del tiempo y errores frecuentes"
+        "Análisis: límites, continuidad, derivabilidad y estudio de funciones con parámetros.",
+        "Optimización y problemas de aplicación con interpretación del resultado.",
+        "Integrales: cálculo de primitivas, áreas y teorema fundamental.",
+        "Álgebra: matrices, determinantes y ecuaciones matriciales.",
+        "Sistemas con parámetro: discusión completa por Rouché-Frobenius.",
+        "Geometría en el espacio: vectores, rectas, planos y posiciones relativas.",
+        "Geometría métrica: distancias, ángulos, áreas y volúmenes.",
+        "Probabilidad: condicionada, total y teorema de Bayes.",
+        "Distribuciones y, en algunas comunidades, inferencia estadística."
       ],
-      "resourcesHeading": "Qué incluye el campus de preparación",
+      "resourcesHeading": "Qué material se usa",
       "resources": [
-        "Teoría estructurada por bloques, con definiciones, métodos y criterios de elección.",
-        "Ejercicios graduados desde la técnica básica hasta preguntas completas de examen.",
-        "Exámenes de Selectividad y PAU resueltos paso a paso, con justificación y comprobaciones.",
-        "Registro de errores para distinguir fallos de concepto, cálculo, lectura y tiempo.",
-        "Calendario semanal adaptado a la comunidad autónoma, la modalidad y la nota objetivo.",
-        "Simulacros cronometrados y corrección con criterios de examen."
+        "Modelos oficiales y exámenes anteriores de tu comunidad, nunca una colección genérica.",
+        "Criterios de corrección publicados, para ver dónde está cada punto antes de estudiar.",
+        "Fichas de decisión: qué técnica de integración toca y cómo se discute un sistema con parámetro.",
+        "Guion de los primeros cinco minutos del examen: cómo leer y cómo elegir la opción.",
+        "Registro de errores por categoría: concepto, cálculo, lectura del enunciado, procedimiento y tiempo.",
+        "Simulacros completos cronometrados con corrección según los criterios reales."
       ],
+      "methodHeading": "Cómo funciona la preparación",
       "method": [
-        "Resolver un modelo reciente para medir el punto de partida.",
-        "Priorizar bloques y construir el calendario hasta la convocatoria.",
-        "Estudiar la teoría imprescindible antes de practicar cada tipo de ejercicio.",
-        "Resolver ejercicios oficiales y corregirlos mediante categorías de error.",
-        "Combinar repasos acumulativos con simulacros cronometrados.",
-        "Revisar resultados y ajustar el plan hasta el examen."
+        "Un modelo reciente de tu comunidad como diagnóstico, con tiempo medido.",
+        "Calendario inverso desde la fecha de la convocatoria, no desde el índice del temario.",
+        "Bloques ordenados por peso en el examen y por distancia respecto a tu nota objetivo.",
+        "Ejercicios oficiales por tipo hasta reconocer el patrón de pregunta.",
+        "Exámenes completos cronometrados, primero por secciones y después enteros.",
+        "Revisión de cada simulacro por categoría de error, con una acción concreta por categoría."
       ],
-      "modality": "Acceso al Campus con una ruta de estudio basada en los modelos y criterios vigentes de la comunidad del alumno.",
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida, planificadas por semanas contra la fecha de la convocatoria y con un objetivo cerrado por sesión.",
+      "sessionHeading": "Cómo se organiza una sesión",
       "sessionStructure": [
-        "Diagnóstico inicial y selección del bloque prioritario.",
-        "Teoría breve seguida de ejercicios graduados.",
-        "Preguntas cronometradas y modelos completos.",
-        "Registro de errores y siguiente bloque de práctica."
+        "Revisión del ejercicio corregido de la sesión anterior y de qué decisión falló.",
+        "El bloque del día, con su criterio de decisión escrito.",
+        "Ejercicio oficial guiado, redactado como se corrige.",
+        "Ejercicio de examen en autonomía y con tiempo medido.",
+        "Cierre: categoría del error, prioridad de la semana y ejercicios concretos."
       ],
-      "profile": "La preparación combina base matemática, estrategia y presentación clara del razonamiento.",
-      "differentiator": "No se mezclan modelos de comunidades sin verificar. El plan se adapta al formato vigente y a la nota objetivo del alumno.",
-      "studentInput": "Comunidad autónoma, modalidad de Matemáticas, modelos oficiales, nota objetivo y fecha de convocatoria.",
-      "reasonableOutcomes": "Más control de los bloques, mejor gestión del tiempo y corrección sistemática de errores. No se garantiza una nota concreta.",
-      "diagnosisHeading": "Plan inicial de Selectividad",
-      "nextStep": "Indica tu comunidad autónoma, modalidad, convocatoria, nota objetivo y último resultado. Con esos datos se puede definir el bloque prioritario y el primer calendario de trabajo.",
-      "ctaLabel": "Conocer el Campus de Selectividad",
-      "ctaPath": "/campus/",
-      "secondaryCtaLabel": "Solicitar diagnóstico",
+      "differentiator": "La Selectividad de Matemáticas no es la misma en todas las comunidades: cambian la estructura, el número de opciones y los criterios de corrección. La preparación parte de tus modelos y de tus criterios, y el trabajo con reloj empieza desde las primeras semanas, no en mayo.",
+      "studentInput": "Comunidad autónoma, modalidad de Matemáticas, fecha de la convocatoria, nota objetivo, el último examen corregido que tengas y los modelos que use tu instituto.",
+      "reasonableOutcomes": "Criterio para elegir la opción y la técnica, procedimiento redactado como se corrige y exámenes completos terminados en el tiempo real. El resultado depende del punto de partida y del trabajo propio; no se garantiza una nota concreta.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime tu comunidad, la fecha de tu convocatoria y tu nota objetivo, y mándame el último examen que hayas hecho.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver preparación completa de Selectividad",
+      "secondaryCtaPath": "/clases-particulares/selectividad/",
       "faq": [
         {
-          "q": "¿Cómo preparar Matemáticas para Selectividad sin estudiar temas al azar?",
-          "a": "Se empieza con un modelo diagnóstico y se transforma el resultado en un calendario por bloques, práctica oficial, repasos acumulativos y simulacros. Cada error queda asociado a una acción concreta."
+          "q": "¿Qué bloque conviene asegurar primero?",
+          "a": "Análisis, sin discusión: límites, derivadas, estudio de funciones e integrales concentran la mayor parte de la puntuación en prácticamente todas las comunidades. Es el bloque con mejor relación entre horas invertidas y puntos ganados."
         },
         {
-          "q": "¿El campus incluye exámenes de Selectividad resueltos?",
-          "a": "Sí. Se trabajan exámenes y preguntas oficiales con desarrollo paso a paso, justificación, comprobaciones y criterios para presentar la solución con claridad."
+          "q": "¿Cómo se decide qué opción hacer el día del examen?",
+          "a": "Leyendo las dos opciones enteras antes de escribir nada, y eligiendo por número de ejercicios que sabes empezar, no por el que te suena mejor. Son tres minutos que suelen valer más de un punto, y se entrena en los simulacros."
         },
         {
-          "q": "¿Preparáis Matemáticas II y Aplicadas?",
-          "a": "Sí, diferenciando el temario y los modelos correspondientes."
+          "q": "Voy bien resolviendo pero no me da tiempo.",
+          "a": "Es el problema más frecuente y no se arregla estudiando más temario. Se arregla con exámenes completos cronometrados y con un reparto de minutos por ejercicio decidido de antemano."
         },
         {
-          "q": "¿Se trabaja por comunidad autónoma?",
-          "a": "Sí, únicamente con materiales y criterios vigentes correctamente identificados."
+          "q": "¿Trabajáis con los modelos de mi comunidad autónoma?",
+          "a": "Sí, y es la base del plan. No se mezclan modelos de comunidades distintas: la estructura, las opciones y los criterios de corrección no son equivalentes."
         },
         {
-          "q": "¿Cuándo empiezan los simulacros?",
-          "a": "Desde que existe base suficiente, primero por secciones y después con modelos completos."
+          "q": "¿Preparáis Matemáticas II y Matemáticas Aplicadas a las Ciencias Sociales?",
+          "a": "Sí, pero son asignaturas distintas con exámenes distintos, y cada una tiene su propia preparación. La de Matemáticas Aplicadas está en su página."
+        },
+        {
+          "q": "Me quedan pocas semanas. ¿Sirve de algo empezar ahora?",
+          "a": "Sí, cambiando el planteamiento: no se repasa todo, se cierra bien lo que más pesa y se trabaja la gestión del examen, que es lo que más sube la nota en poco tiempo."
+        },
+        {
+          "q": "¿Se puede preparar solo para subir nota en la fase voluntaria?",
+          "a": "Sí, y es un escenario distinto: no se trata de aprobar sino de maximizar los puntos de una materia concreta, normalmente con todo el curso disponible para prepararla."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
         }
       ],
       "relatedPosts": [
+        "pau-matematicas-ii-90-minutos-elegir-ejercicios",
+        "pau-matematicas-ii-errores-restan-puntos",
         "como-preparar-pau-matematicas-ii",
-        "preparar-selectividad-con-calendario",
-        "preparar-pau-desde-verano-plan-septiembre",
-        "clases-selectividad-2027-online-plan-personalizado",
-        "preparar-pau-2027-desde-enero-calendario",
-        "clases-matematicas-ii-selectividad-2027",
-        "pau-corregir-simulacros-plan-estudio",
-        "pau-matematicas-matrices-determinantes-gauss",
-        "pau-matematicas-sistemas-parametro-rouche-frobenius",
-        "pau-matematicas-ii-vectores-rectas-planos",
-        "pau-matematicas-probabilidad-distribuciones",
-        "pau-ccss-programacion-lineal-problemas"
+        "nota-admision-selectividad-como-se-calcula-ponderaciones"
       ],
       "relatedServices": [
         "/clases-particulares/selectividad/",
-        "/clases-particulares/matematicas-universidad/"
+        "/preparacion-examenes/matematicas-aplicadas-ccss-selectividad/",
+        "/preparacion-examenes/fisica-selectividad/"
       ],
       "priority": "0.82"
     },
@@ -9056,6 +9076,121 @@
         "/clases-particulares/economia-ade/"
       ],
       "priority": "0.8"
+    },
+    {
+      "path": "/preparacion-examenes/matematicas-aplicadas-ccss-selectividad/",
+      "parentPath": "/preparacion-examenes/",
+      "parentLabel": "Preparación de exámenes",
+      "title": "Preparación de Matemáticas Aplicadas a las CCSS (PAU) | Método Nebula",
+      "description": "Preparación online de Matemáticas Aplicadas a las Ciencias Sociales II para Selectividad: matrices, programación lineal, derivadas, integrales, probabilidad e inferencia.",
+      "h1": "Preparación de Matemáticas Aplicadas a las Ciencias Sociales para Selectividad",
+      "heroLabel": "Mat. CCSS · PAU",
+      "audience": "Para estudiantes de 2º de Bachillerato de la modalidad de Ciencias Sociales que se examinan de Matemáticas Aplicadas II y quieren que esta sea una de las materias que les suba la nota, no la que la frene.",
+      "quickAnswer": "Preparación online de Matemáticas Aplicadas a las Ciencias Sociales II para la Prueba de Acceso a la Universidad. No es una versión reducida de Matemáticas II: tiene bloques propios que allí no existen, como la programación lineal y la inferencia estadística, y en ella casi todos los ejercicios llegan con un enunciado en contexto económico que hay que traducir antes de calcular. El plan se construye sobre los modelos oficiales de tu comunidad autónoma.",
+      "problemsHeading": "Dónde se pierden los puntos en esta asignatura",
+      "problems": [
+        "Tratarla como «las matemáticas fáciles» y llegar a mayo con los bloques propios sin tocar.",
+        "Enunciados largos en contexto económico: el fallo está en la traducción, no en el cálculo.",
+        "Programación lineal: dibujar la región y no saber justificar por qué el óptimo está en un vértice.",
+        "Inferencia: construir el intervalo de confianza y no saber interpretarlo, que es lo que puntúa.",
+        "Confundir las hipótesis de los contrastes y aplicar la fórmula que no corresponde.",
+        "Dar resultados sin unidades ni interpretación en un examen donde cada apartado pide una conclusión."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Matrices y determinantes aplicados a modelos económicos.",
+        "Sistemas de ecuaciones lineales y su discusión.",
+        "Programación lineal: región factible, vértices y función objetivo.",
+        "Funciones: dominio, continuidad y lectura de gráficas en contexto.",
+        "Derivadas y optimización de costes, ingresos y beneficios.",
+        "Integrales: área, acumulación e interpretación económica.",
+        "Probabilidad: condicionada, total y teorema de Bayes.",
+        "Distribución binomial y normal; aproximación.",
+        "Inferencia estadística: intervalos de confianza y contraste de hipótesis."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Modelos oficiales y exámenes anteriores de tu comunidad, con sus criterios de corrección.",
+        "Un cuaderno de traducción de enunciados: qué dice el texto, qué variable es y qué restricción impone.",
+        "Guion de programación lineal paso a paso, del enunciado al vértice óptimo.",
+        "Plantillas de interpretación para intervalos y contrastes, que es donde se decide la nota.",
+        "Tablas de la normal y rutina de uso, porque leerlas mal cuesta apartados enteros.",
+        "Simulacros completos cronometrados con corrección según los criterios reales."
+      ],
+      "methodHeading": "Cómo funciona la preparación",
+      "method": [
+        "Un modelo reciente de tu comunidad como diagnóstico, con tiempo medido.",
+        "Calendario inverso desde la fecha de la convocatoria.",
+        "Prioridad a los bloques propios de la asignatura, que son los que más se descuidan.",
+        "Cada ejercicio entra por la traducción del enunciado y sale por la interpretación del resultado.",
+        "Ejercicios oficiales por tipo hasta reconocer el patrón de pregunta.",
+        "Exámenes completos cronometrados y revisión por categoría de error."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida, planificadas por semanas contra la fecha de la convocatoria y trabajando sobre los modelos oficiales de tu comunidad.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión del ejercicio corregido y de qué parte del enunciado se leyó mal.",
+        "El bloque del día, con su guion de resolución.",
+        "Ejercicio oficial guiado, con la interpretación escrita al final.",
+        "Ejercicio de examen en autonomía y con tiempo medido.",
+        "Cierre: categoría del error y prioridad de la semana."
+      ],
+      "differentiator": "En esta asignatura la mitad del examen es lectura: enunciados largos en contexto económico que hay que convertir en variables, restricciones y preguntas concretas. Por eso aquí se entrena la traducción del enunciado como un bloque propio, y no solo la técnica de cálculo.",
+      "studentInput": "Comunidad autónoma, fecha de la convocatoria, nota objetivo, el último examen corregido que tengas y los modelos que use tu instituto.",
+      "reasonableOutcomes": "Enunciados traducidos con seguridad, programación lineal e inferencia resueltas con su justificación, y exámenes completos terminados en el tiempo real. El resultado depende del punto de partida y del trabajo propio; no se garantiza una nota concreta.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime tu comunidad y tu convocatoria, y mándame el último examen que hayas hecho.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver preparación completa de Selectividad",
+      "secondaryCtaPath": "/clases-particulares/selectividad/",
+      "faq": [
+        {
+          "q": "¿Es más fácil que Matemáticas II?",
+          "a": "Tiene menos carga técnica en análisis y geometría, pero añade bloques propios (programación lineal e inferencia) y enunciados mucho más largos. Lo que cambia es el tipo de dificultad, no su cantidad."
+        },
+        {
+          "q": "¿Qué bloque conviene asegurar primero?",
+          "a": "Programación lineal y probabilidad, porque son muy reconocibles, aparecen casi siempre y se dominan en pocas semanas. Son los apartados con mejor relación entre horas y puntos."
+        },
+        {
+          "q": "La inferencia no la entiendo.",
+          "a": "Suele ser porque se estudia como fórmula. Se trabaja al revés: primero qué pregunta responde un intervalo de confianza y qué significa el nivel, y después el cálculo. La interpretación es lo que se corrige."
+        },
+        {
+          "q": "¿Pondera igual que Matemáticas II para mi grado?",
+          "a": "Depende del grado y de la universidad. Para grados de la rama social suele ponderar 0,2, pero hay que comprobarlo en la tabla oficial de la universidad concreta, que es la única fuente válida."
+        },
+        {
+          "q": "¿Trabajáis con los modelos de mi comunidad?",
+          "a": "Sí, y es la base del plan. La estructura y los criterios de corrección cambian bastante entre comunidades en esta asignatura."
+        },
+        {
+          "q": "Se me van los enunciados largos. ¿Hay forma de arreglarlo?",
+          "a": "Sí, y es entrenable: un procedimiento fijo de lectura que separa datos, variables, restricciones y pregunta antes de escribir nada. Es el trabajo que más nota recupera en esta materia."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "pau-ccss-programacion-lineal-problemas",
+        "pau-ccss-inferencia-intervalos-confianza",
+        "matematicas-ii-o-aplicadas-ccss-cual-elegir-selectividad",
+        "pau-matematicas-ccss-probabilidad-bayes"
+      ],
+      "relatedServices": [
+        "/preparacion-examenes/matematicas-selectividad/",
+        "/clases-particulares/selectividad/",
+        "/clases-particulares/economicas/"
+      ],
+      "priority": "0.82"
     }
   ]
 }

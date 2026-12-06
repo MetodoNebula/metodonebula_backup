@@ -6,7 +6,7 @@ updated: "2026-09-08"
 description: "Resuelve matrices en Matemáticas CCSS PAU: productos, sistemas, inversa, modelos de producción, costes e interpretación de resultados."
 tag: "PAU"
 category: "Selectividad"
-relatedService: "/preparacion-examenes/matematicas-selectividad/"
+relatedService: "/preparacion-examenes/matematicas-aplicadas-ccss-selectividad/"
 relatedPosts: "pau-matematicas-matrices-determinantes-gauss,pau-ccss-programacion-lineal-problemas,pau-ccss-inferencia-intervalos-confianza"
 image: "/assets/latex/matrix-model.svg"
 ---

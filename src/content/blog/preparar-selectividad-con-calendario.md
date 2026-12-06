@@ -1,7 +1,7 @@
 ---
 title: Preparar la Selectividad con un calendario que sí se cumple
 date: 2026-06-07
-updated: 2026-06-07
+updated: 2026-12-06
 description: Cómo convertir el temario de Selectividad o PAU en una hoja de ruta semanal con bloques, simulacros y margen real.
 tag: Exámenes
 category: Selectividad
@@ -23,6 +23,37 @@ Antes de repartir temas, fija tres datos:
 - Semanas disponibles hasta la prueba.
 
 Con eso puedes trabajar hacia atrás desde el día del examen. No todas las asignaturas necesitan el mismo peso y no todos los temas tienen el mismo retorno. El calendario debe reflejarlo.
+
+## El calendario inverso, en 16 semanas
+
+Un calendario que se cumple no reparte temas: reparte **fases**, y cada fase tiene una salida distinta. Esta es la estructura que funciona contando hacia atrás desde la convocatoria ordinaria, y se comprime o se estira según las semanas disponibles.
+
+| Fase | Semanas antes del examen | Qué se hace | Evidencia de que va bien |
+| --- | --- | --- | --- |
+| Diagnóstico | 16 | Un examen completo de tu comunidad, cronometrado | Tienes una lista de bloques ordenada por puntos perdidos |
+| Cimientos | 15 a 10 | Los dos o tres bloques de mayor peso, por tipo de ejercicio | Resuelves cada tipo sin consultar apuntes |
+| Ampliación | 9 a 5 | Bloques restantes y repaso espaciado de los cerrados | Nada queda sin tocar en el examen diagnóstico |
+| Formato | 4 a 2 | Exámenes completos cronometrados, uno o dos por semana | Terminas en el tiempo real, con la revisión incluida |
+| Afinado | última | Repaso de errores recurrentes y formulario propio | No se estudia nada nuevo |
+
+La regla que más planes salva es la de la última semana: **no se introduce contenido nuevo**. Si un bloque sigue abierto a siete días del examen, la decisión correcta es dejarlo y asegurar lo demás, no intentar cerrarlo a costa del resto.
+
+## Cuántas horas y cuántos simulacros
+
+Dos cifras concretas, para no planificar en abstracto:
+
+- **Simulacros completos:** entre cuatro y seis por asignatura antes del examen, con el primero en la semana 16 como diagnóstico. Menos de cuatro no da tiempo a corregir patrones; más de seis consume horas que rinden mejor en bloques concretos.
+- **Reparto del tiempo de estudio:** aproximadamente un 60 % a resolver ejercicios, un 25 % a corregir y un 15 % a leer teoría. Casi todo el mundo invierte esa proporción al revés, y es la causa más común de estudiar mucho y no mejorar.
+
+La corrección es la parte que se recorta primero cuando hay prisa, y es justo la que convierte el tiempo en nota. Un ejercicio hecho y corregido vale más que tres hechos y no revisados.
+
+## El margen no es opcional
+
+Un calendario sin huecos se rompe el primer día que un tema cuesta más de lo previsto, y a partir de ahí se abandona entero. La forma de evitarlo es reservar de antemano:
+
+- **Un día libre a la semana** sin tarea asignada, para absorber retrasos.
+- **Una semana de colchón** antes de la fase de formato, para lo que se haya atascado.
+- **Un plan B escrito** para cada bloque: qué se deja fuera si no hay tiempo. Decidirlo con calma en enero es mucho mejor que improvisarlo en mayo.
 
 ## Bloques pequeños y medibles
 

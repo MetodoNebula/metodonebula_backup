@@ -6,7 +6,7 @@ updated: "2026-08-18"
 description: "Aplica derivadas en Matemáticas CCSS PAU a coste marginal, ingresos, beneficio, crecimiento, elasticidad y optimización económica."
 tag: "PAU"
 category: "Selectividad"
-relatedService: "/preparacion-examenes/matematicas-selectividad/"
+relatedService: "/preparacion-examenes/matematicas-aplicadas-ccss-selectividad/"
 relatedPosts: "que-son-las-derivadas-y-para-que-se-utilizan,problemas-optimizacion-derivadas-ejercicios-resueltos,pau-ccss-programacion-lineal-problemas"
 image: "/assets/latex/marginal-optimization.svg"
 ---

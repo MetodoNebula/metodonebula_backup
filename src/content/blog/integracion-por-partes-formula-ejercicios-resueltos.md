@@ -478,9 +478,9 @@ $$
 
 La derivación de esta expresión confirma simultáneamente la fórmula y los coeficientes.
 
-## Partes en integrales impropias
+## Partes cuando un extremo es infinito
 
-La fórmula sigue siendo útil cuando un extremo es infinito o el integrando no está acotado, pero primero hay que escribir la integral como límite y comprobar que los términos de frontera existen.
+La fórmula sigue siendo útil cuando un extremo es infinito o el integrando no está acotado, pero primero hay que escribir la integral como límite y comprobar que los términos de frontera existen. Los criterios de convergencia de las [integrales impropias](/blog/integrales-impropias-convergencia-ejercicios/) se tratan aparte.
 
 ### Ejemplo 9 — un extremo infinito
 

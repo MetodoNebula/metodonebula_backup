@@ -7,7 +7,7 @@ description: "Cómo elegir las materias de la fase voluntaria de Selectividad: p
 tag: "Selectividad"
 category: "Selectividad"
 relatedService: "/clases-particulares/selectividad/"
-relatedPosts: "nota-admision-selectividad-como-se-calcula-ponderaciones,subir-nota-selectividad-2027-estrategia,preparar-pau-2027-desde-enero-calendario"
+relatedPosts: "matematicas-ii-o-aplicadas-ccss-cual-elegir-selectividad,nota-admision-selectividad-como-se-calcula-ponderaciones,subir-nota-selectividad-2027-estrategia,preparar-pau-2027-desde-enero-calendario"
 image: "/favicon.svg"
 ---
 

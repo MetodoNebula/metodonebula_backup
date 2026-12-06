@@ -6,7 +6,7 @@ description: Plan práctico para preparar Matemáticas II en la PAU: bloques pri
 tag: Selectividad
 category: Selectividad
 relatedService: /preparacion-examenes/matematicas-selectividad/
-relatedPosts: "elegir-asignaturas-fase-voluntaria-selectividad,preparar-selectividad-con-calendario,como-estudiar-matematicas-sin-memorizar,que-son-las-derivadas-y-para-que-se-utilizan"
+relatedPosts: "matematicas-ii-o-aplicadas-ccss-cual-elegir-selectividad,elegir-asignaturas-fase-voluntaria-selectividad,preparar-selectividad-con-calendario,como-estudiar-matematicas-sin-memorizar"
 image: /favicon.svg
 ---
 

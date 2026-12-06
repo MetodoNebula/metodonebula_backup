@@ -426,3 +426,54 @@ Todo el código de los artículos de programación y todos los resultados numér
 examen se han ejecutado y comprobado antes de publicar.
 
 Estado del sitio tras esta tanda: 83 `servicePages`, 583 páginas estáticas y 407 artículos publicados.
+
+### Tercera tanda de diciembre de 2026: Selectividad y consolidación
+
+Cierra los dos puntos abiertos del apartado 4.5 y refuerza el filón de Selectividad.
+
+**Refuerzo de `/preparacion-examenes/matematicas-selectividad/`.** Reescrita al esquema completo que
+usan las páginas nuevas: estaba sin `heroLabel`, sin encabezados de sección, con cinco FAQ genéricas
+y `problems`/`topics` de una línea. Ahora cubre las tres consultas del apartado 4.5
+(«preparacion matematicas selectividad», «preparar selectividad matematicas», «preparar matematicas
+para selectividad») con bloques por peso en el examen, gestión de los 90 minutos, elección de opción
+y trabajo con los modelos de la comunidad. El CTA pasa del Campus al diagnóstico, igual que en sus
+hermanas de Física y Química.
+
+**Nueva página `/preparacion-examenes/matematicas-aplicadas-ccss-selectividad/`.** Era un hueco
+claro: había 14 modelos de examen resueltos de CCSS y 6 artículos de bloque, pero ninguna página
+comercial propia, así que todos apuntaban a la de Matemáticas II o a nada. Se han reapuntado los
+20 artículos: 13 no tenían `relatedService` en absoluto y 6 iban a la página genérica.
+
+**Canibalización de «integrales impropias» resuelta.** El diagnóstico era que nueve artículos tenían
+un H2 encabezado por la consulta exacta, compitiendo con el canónico
+`integrales-impropias-convergencia-ejercicios`. Se han reescrito siete de esos encabezados para que
+no encabecen con la consulta, se han añadido enlaces al canónico desde los dos artículos que no lo
+enlazaban, y el canónico ha recibido bloque de respuesta directa, tabla de clasificación por tipos y
+tabla de las integrales p.
+
+**Artículos.** Uno nuevo (`matematicas-ii-o-aplicadas-ccss-cual-elegir-selectividad`, que conecta las
+dos páginas de Matemáticas) y cuatro ampliados:
+
+| Artículo | Antes | Después |
+|---|---|---|
+| `matematicas-ccss-pau-2026-comunidad-valenciana` | 165 | 1.094 |
+| `subir-nota-selectividad-2027-estrategia` | 392 | 1.057 |
+| `preparar-selectividad-con-calendario` | 426 | 896 |
+| `series-numericas-criterios-convergencia-universidad` | 440 | 1.256 |
+
+El modelo de CCSS de Comunidad Valenciana estaba publicado con un solo ejercicio de los cuatro, lo
+que lo dejaba muy por debajo de sus 13 hermanos; se ha completado con matrices, coste medio,
+ingreso acumulado e inferencia, todos comprobados numéricamente.
+
+Estado del sitio: 84 `servicePages`, 585 páginas estáticas y 408 artículos publicados.
+
+### Riesgos detectados y no tocados
+
+- **Encuadre de la serie de exámenes PAU.** Los más de 50 artículos `*-pau-*` se titulan «examen
+  resuelto» de una convocatoria y comunidad concretas, pero los enunciados están elaborados en ese
+  formato, no transcritos del examen oficial (se ven marcas y contextos inventados). Es una decisión
+  editorial que conviene tomar de forma consciente para toda la serie: o se añade una nota de
+  «modelo en el formato de», o se sustituyen los enunciados por los oficiales.
+- **Dos artículos de Biología PAU muy flojos y fuera de las materias que se imparten:**
+  `pau-biologia-genetica-expresion-genica-ejercicios` (163 palabras) y
+  `pau-biologia-enzimas-inhibicion-graficas` (402). Conviene decidir si se amplían o se retiran.

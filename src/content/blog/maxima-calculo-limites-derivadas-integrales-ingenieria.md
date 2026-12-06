@@ -170,7 +170,7 @@ Un buen flujo de trabajo es:
 4. Simplifica la diferencia con el integrando original.
 5. Añade la constante $C$ al escribir una integral indefinida en la entrega.
 
-## Integral definida e impropia
+## Integral definida y extremos infinitos
 
 La sintaxis de una integral definida es:
 

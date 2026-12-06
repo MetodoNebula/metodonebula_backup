@@ -153,7 +153,7 @@ err2 = abs(I2-Iref);
 
 Una malla diez veces más densa suele reducir el error trapezoidal en una función suave, pero no debes prometer una tasa sin verificar condiciones. Si los datos tienen ruido, una malla más densa no elimina automáticamente el error de medición.
 
-## Integrales impropias y singularidades
+## Intervalos infinitos y singularidades con `integral`
 
 Si aparece un extremo infinito o una singularidad, no ocultes el análisis matemático tras una llamada numérica. Determina primero si la integral debería converger y localiza los puntos problemáticos. Para una función conocida, integral puede trabajar con intervalos finitos y algunas transformaciones internas, pero la interpretación de la convergencia sigue siendo tuya.
 

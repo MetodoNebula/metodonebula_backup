@@ -467,7 +467,7 @@ Una elección está funcionando si ocurre al menos una de estas cosas:
 
 En cambio, detenerse y volver atrás es razonable cuando aparecen más funciones distintas que al principio, permanecen mezcladas dos variables, se introduce una primitiva desconocida o aumenta el grado sin crear una pauta de reducción. Cambiar de intento no es perder trabajo: es parte del diagnóstico matemático.
 
-## Integrales impropias y primitivas no elementales
+## Cuando no hay primitiva elemental o el intervalo no está acotado
 
 Un método algebraico puede encontrar una primitiva y, aun así, no resolver una integral impropia: falta estudiar el límite. La guía de [integrales impropias](/blog/integrales-impropias-convergencia-ejercicios/) explica cómo separar singularidades y decidir convergencia. Por ejemplo,
 

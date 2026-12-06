@@ -7,7 +7,7 @@ description: "Cómo se calcula la nota de acceso y la nota de admisión de Selec
 tag: "Selectividad"
 category: "Selectividad"
 relatedService: "/clases-particulares/selectividad/"
-relatedPosts: "elegir-asignaturas-fase-voluntaria-selectividad,subir-nota-selectividad-2027-estrategia,preparar-selectividad-con-calendario"
+relatedPosts: "matematicas-ii-o-aplicadas-ccss-cual-elegir-selectividad,elegir-asignaturas-fase-voluntaria-selectividad,subir-nota-selectividad-2027-estrategia,preparar-selectividad-con-calendario"
 image: "/favicon.svg"
 ---
 

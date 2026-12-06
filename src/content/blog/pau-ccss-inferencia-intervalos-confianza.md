@@ -6,7 +6,7 @@ updated: "2026-10-02"
 description: "Resuelve inferencia estadística en Matemáticas CCSS PAU: intervalos de confianza, error, nivel de confianza y tamaño muestral."
 tag: "PAU"
 category: "Selectividad"
-relatedService: "/preparacion-examenes/matematicas-selectividad/"
+relatedService: "/preparacion-examenes/matematicas-aplicadas-ccss-selectividad/"
 relatedPosts: "pau-matematicas-probabilidad-distribuciones,p-valor-intervalo-confianza-tamano-efecto-ejemplo,como-preparar-pau-matematicas-ii"
 image: "/assets/latex/confidence-interval.svg"
 ---

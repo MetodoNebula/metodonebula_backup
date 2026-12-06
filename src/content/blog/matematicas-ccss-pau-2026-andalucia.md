@@ -6,6 +6,7 @@ updated: 2026-11-05
 description: Examen resuelto de Matemáticas Aplicadas a las Ciencias Sociales II de Andalucía 2026, con procedimientos completos.
 tag: Matemáticas CCSS PAU
 category: Selectividad
+relatedService: "/preparacion-examenes/matematicas-aplicadas-ccss-selectividad/"
 ---
 
 ## Ejercicio 1

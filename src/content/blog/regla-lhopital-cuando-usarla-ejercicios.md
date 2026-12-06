@@ -495,7 +495,7 @@ $$
 
 Luego el límite es $0$, desde valores negativos. Escribir $x\to0$ sin el signo derecho ocultaría la restricción del logaritmo.
 
-## L'Hôpital e integrales impropias
+## L'Hôpital en el límite de una integral no acotada
 
 La regla puede ayudar a evaluar los límites que aparecen al calcular una integral impropia, pero no sustituye su definición. Por ejemplo, tras integrar por partes puede aparecer
 

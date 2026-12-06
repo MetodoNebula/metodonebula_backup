@@ -11,6 +11,8 @@ relatedPosts: como-preparar-pau-matematicas-ii,pau-matematicas-matrices-determin
 image: /favicon.svg
 ---
 
+> **Sobre este modelo.** Los enunciados están elaborados en el formato, el nivel y los bloques de la prueba oficial de Matemáticas II de Cantabria (2025), pero no son una transcripción literal de ese examen. Los enunciados originales y sus criterios de corrección los publica la administración de tu comunidad y la universidad coordinadora: aquí tienes [cómo localizar tu modelo oficial](/blog/pau-ebau-evau-selectividad-modelo-oficial/).
+
 En este examen aparecen las dos alternativas de cada apartado, desarrolladas una a una. El objetivo no es solo llegar al resultado: fíjate en qué condición permite escoger el método en cada paso.
 
 **Convocatoria:** ordinaria. En el original se respondía una cuestión por apartado; aquí se incluyen todas.

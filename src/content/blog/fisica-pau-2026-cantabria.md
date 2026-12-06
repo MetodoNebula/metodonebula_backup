@@ -6,7 +6,10 @@ updated: 2026-11-05
 description: Examen de Física de Cantabria 2026 resuelto paso a paso para 2.º de Bachillerato.
 tag: Física PAU
 category: Selectividad
+relatedService: "/preparacion-examenes/fisica-selectividad/"
 ---
+
+> **Sobre este modelo.** Los enunciados están elaborados en el formato, el nivel y los bloques de la prueba oficial de Física de Cantabria (2026), pero no son una transcripción literal de ese examen. Los enunciados originales y sus criterios de corrección los publica la administración de tu comunidad y la universidad coordinadora: aquí tienes [cómo localizar tu modelo oficial](/blog/pau-ebau-evau-selectividad-modelo-oficial/).
 
 ## Ejercicio 1
 

@@ -11,6 +11,8 @@ relatedPosts: como-preparar-pau-matematicas-ii,pau-matematicas-matrices-determin
 image: /favicon.svg
 ---
 
+> **Sobre este modelo.** Los enunciados están elaborados en el formato, el nivel y los bloques de la prueba oficial de Matemáticas II de Andalucía (2025), pero no son una transcripción literal de ese examen. Los enunciados originales y sus criterios de corrección los publica la administración de tu comunidad y la universidad coordinadora: aquí tienes [cómo localizar tu modelo oficial](/blog/pau-ebau-evau-selectividad-modelo-oficial/).
+
 Aquí tienes el examen completo con cada enunciado acompañado de su desarrollo. Puedes hacerlo primero sin mirar y usar las soluciones después para localizar exactamente qué técnica necesitas repasar.
 
 **Convocatoria:** ordinaria. **Formato:** el ejercicio 1 es obligatorio; en cada uno de los otros tres bloques se elegía una de las dos propuestas. Se resuelven aquí las siete propuestas.

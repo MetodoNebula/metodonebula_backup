@@ -11,6 +11,8 @@ relatedPosts: como-preparar-pau-matematicas-ii,pau-matematicas-matrices-determin
 image: /favicon.svg
 ---
 
+> **Sobre este modelo.** Los enunciados están elaborados en el formato, el nivel y los bloques de la prueba oficial de Matemáticas II de la Comunitat Valenciana (2025), pero no son una transcripción literal de ese examen. Los enunciados originales y sus criterios de corrección los publica la administración de tu comunidad y la universidad coordinadora: aquí tienes [cómo localizar tu modelo oficial](/blog/pau-ebau-evau-selectividad-modelo-oficial/).
+
 Se incluyen las dos alternativas de álgebra, geometría y análisis. Las cuentas intermedias se dejan visibles para que puedas copiarlas y justificarlas con orden en una prueba escrita.
 
 ## Pregunta 1 · Pizza y distribución binomial

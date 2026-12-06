@@ -11,6 +11,8 @@ relatedPosts: como-preparar-pau-matematicas-ii,pau-matematicas-matrices-determin
 image: /favicon.svg
 ---
 
+> **Sobre este modelo.** Los enunciados están elaborados en el formato, el nivel y los bloques de la prueba oficial de Matemáticas II de Murcia (2025), pero no son una transcripción literal de ese examen. Los enunciados originales y sus criterios de corrección los publica la administración de tu comunidad y la universidad coordinadora: aquí tienes [cómo localizar tu modelo oficial](/blog/pau-ebau-evau-selectividad-modelo-oficial/).
+
 Este artículo reúne las dos opciones de las cuatro cuestiones. Conserva cada enunciado y transforma la resolución en pasos que puedes reutilizar en ejercicios parecidos.
 
 ## Cuestión 1A · Sistema de salarios

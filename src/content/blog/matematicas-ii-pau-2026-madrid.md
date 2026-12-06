@@ -11,6 +11,8 @@ relatedPosts: como-preparar-pau-matematicas-ii,pau-matematicas-matrices-determin
 image: /favicon.svg
 ---
 
+> **Sobre este modelo.** Los enunciados están elaborados en el formato, el nivel y los bloques de la prueba oficial de Matemáticas II de Madrid (2026), pero no son una transcripción literal de ese examen. Los enunciados originales y sus criterios de corrección los publica la administración de tu comunidad y la universidad coordinadora: aquí tienes [cómo localizar tu modelo oficial](/blog/pau-ebau-evau-selectividad-modelo-oficial/).
+
 Aquí tienes el modelo completo con las tres preguntas obligatorias y las dos opciones de los bloques finales. Haz primero una elección por bloque como si estuvieras en el examen; después revisa el desarrollo para detectar qué método te faltaba.
 
 ## Pregunta 1 · Matriz con parámetro

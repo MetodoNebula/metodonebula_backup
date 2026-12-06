@@ -11,6 +11,8 @@ relatedPosts: como-preparar-pau-matematicas-ii,pau-matematicas-matrices-determin
 image: /favicon.svg
 ---
 
+> **Sobre este modelo.** Los enunciados están elaborados en el formato, el nivel y los bloques de la prueba oficial de Matemáticas II de Aragón (2025), pero no son una transcripción literal de ese examen. Los enunciados originales y sus criterios de corrección los publica la administración de tu comunidad y la universidad coordinadora: aquí tienes [cómo localizar tu modelo oficial](/blog/pau-ebau-evau-selectividad-modelo-oficial/).
+
 Este modelo reúne los enunciados y el desarrollo completo de cada alternativa. Haz una primera vuelta con el tiempo contado y corrige después atendiendo al primer paso que no pudiste justificar.
 
 **Convocatoria:** ordinaria. **Formato:** la pregunta 1 era obligatoria; en las preguntas 2, 3 y 4 se elegía una de las dos opciones. Aquí están resueltas todas.

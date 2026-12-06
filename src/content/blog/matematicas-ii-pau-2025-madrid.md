@@ -11,6 +11,8 @@ relatedPosts: como-preparar-pau-matematicas-ii,pau-matematicas-matrices-determin
 image: /favicon.svg
 ---
 
+> **Sobre este modelo.** Los enunciados están elaborados en el formato, el nivel y los bloques de la prueba oficial de Matemáticas II de Madrid (2025), pero no son una transcripción literal de ese examen. Los enunciados originales y sus criterios de corrección los publica la administración de tu comunidad y la universidad coordinadora: aquí tienes [cómo localizar tu modelo oficial](/blog/pau-ebau-evau-selectividad-modelo-oficial/).
+
 Este modelo reúne todos los ejercicios y todas las alternativas. Para aprovecharlo de verdad, intenta cada bloque antes de abrir la solución y compárala paso a paso: lo importante no es solo llegar al número final, sino saber por qué se llega a él.
 
 ## Bloque 1 · Álgebra

@@ -469,11 +469,25 @@ Estado del sitio: 84 `servicePages`, 585 páginas estáticas y 408 artículos pu
 
 ### Riesgos detectados y no tocados
 
-- **Encuadre de la serie de exámenes PAU.** Los más de 50 artículos `*-pau-*` se titulan «examen
-  resuelto» de una convocatoria y comunidad concretas, pero los enunciados están elaborados en ese
-  formato, no transcritos del examen oficial (se ven marcas y contextos inventados). Es una decisión
-  editorial que conviene tomar de forma consciente para toda la serie: o se añade una nota de
-  «modelo en el formato de», o se sustituyen los enunciados por los oficiales.
+- **Encuadre de la serie de exámenes PAU: resuelto el 6 de diciembre de 2026.** Los 46 artículos de
+  examen por convocatoria y comunidad (`fisica-pau-*`, `matematicas-ii-pau-*`,
+  `matematicas-ccss-pau-*`) abren ahora con una nota que dice que los enunciados están elaborados en
+  el formato, el nivel y los bloques de la prueba oficial, que no son transcripción literal, y que
+  los originales y los criterios de corrección los publica la administración de la comunidad, con
+  enlace a `pau-ebau-evau-selectividad-modelo-oficial`. Los títulos y las descripciones se mantienen
+  («examen resuelto» es la consulta real); la expectativa se fija en la propia página. Si en algún
+  momento se sustituyen enunciados por los oficiales, hay que retirar la nota de esos artículos.
 - **Dos artículos de Biología PAU muy flojos y fuera de las materias que se imparten:**
   `pau-biologia-genetica-expresion-genica-ejercicios` (163 palabras) y
   `pau-biologia-enzimas-inhibicion-graficas` (402). Conviene decidir si se amplían o se retiran.
+
+### Cuarta tanda de diciembre de 2026: encuadre de la serie PAU
+
+- Nota de «modelo en el formato oficial» insertada en los 46 artículos de examen PAU por
+  convocatoria, justo después del frontmatter y antes de cualquier ejercicio.
+- 16 artículos de `fisica-pau-*` no tenían `relatedService` en absoluto: ahora apuntan a
+  `/preparacion-examenes/fisica-selectividad/`. Con esto, los 46 artículos de examen de la serie
+  tienen ruta comercial propia.
+- Verificación: `npm run check`, `test:editorial`, `test:diagnosis`, `tsc --noEmit` y `lint` en
+  verde; la nota aparece en 46 de 46 páginas estáticas y el blockquote cierra antes del primer
+  párrafo en los 17 artículos que tenían introducción.

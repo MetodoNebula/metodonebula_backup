@@ -102,6 +102,8 @@ El catalizador proporciona otro mecanismo con menor energía de activación. Ace
 
 En un perfil energético, cambia la altura de la barrera, no la diferencia entre reactivos y productos.
 
+Las enzimas son catalizadores biológicos y se analizan con un modelo propio, el de saturación por sustrato, en lugar de con órdenes de reacción: el desarrollo está en [enzimas, inhibición y gráficas de velocidad para PAU](/blog/pau-biologia-enzimas-inhibicion-graficas/).
+
 ## Errores frecuentes
 
 - Deducir órdenes de los coeficientes globales.

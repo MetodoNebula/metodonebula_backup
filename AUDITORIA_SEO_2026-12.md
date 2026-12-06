@@ -477,9 +477,14 @@ Estado del sitio: 84 `servicePages`, 585 páginas estáticas y 408 artículos pu
   enlace a `pau-ebau-evau-selectividad-modelo-oficial`. Los títulos y las descripciones se mantienen
   («examen resuelto» es la consulta real); la expectativa se fija en la propia página. Si en algún
   momento se sustituyen enunciados por los oficiales, hay que retirar la nota de esos artículos.
-- **Dos artículos de Biología PAU muy flojos y fuera de las materias que se imparten:**
-  `pau-biologia-genetica-expresion-genica-ejercicios` (163 palabras) y
-  `pau-biologia-enzimas-inhibicion-graficas` (402). Conviene decidir si se amplían o se retiran.
+- **Dos artículos de Biología PAU muy flojos: ampliados el 7 de diciembre de 2026.**
+  `pau-biologia-genetica-expresion-genica-ejercicios` pasó de 163 a 1.523 palabras y
+  `pau-biologia-enzimas-inhibicion-graficas` de 402 a 1.649. Sigue en pie que Biología **no**
+  está entre las materias que se imparten: el cierre de los dos artículos dice explícitamente que
+  la preparación de Selectividad cubre Matemáticas II, Matemáticas aplicadas, Física y Química, y
+  que a Biología se traslada el método, no la clase. Si alguna vez se ofrece Biología, estos dos
+  artículos son la cabeza de ese clúster; si se decide no ofrecerla nunca, son contenido de
+  captación y conviene no ampliar más esa rama.
 
 ### Cuarta tanda de diciembre de 2026: encuadre de la serie PAU
 
@@ -491,3 +496,19 @@ Estado del sitio: 84 `servicePages`, 585 páginas estáticas y 408 artículos pu
 - Verificación: `npm run check`, `test:editorial`, `test:diagnosis`, `tsc --noEmit` y `lint` en
   verde; la nota aparece en 46 de 46 páginas estáticas y el blockquote cierra antes del primer
   párrafo en los 17 artículos que tenían introducción.
+
+### Quinta tanda de diciembre de 2026: los dos artículos de Biología PAU
+
+- `pau-biologia-genetica-expresion-genica-ejercicios`: 163 → 1.523 palabras. Tabla de decisión
+  codificante/molde, cuatro ejercicios resueltos (molde → péptido, clasificación de tres
+  sustituciones, inserción frente a deleción de tres bases, anticodón/degeneración/longitud) y
+  tabla de errores que restan puntos.
+- `pau-biologia-enzimas-inhibicion-graficas`: 402 → 1.649 palabras. Tres ejercicios resueltos
+  (Michaelis–Menten directo e inverso, identificación del tipo de inhibición a partir de una tabla
+  de velocidades, lectura de dobles recíprocos), tabla comparativa de modelos de inhibición y
+  tabla de errores.
+- Verificación: todas las traducciones del código genético y todos los valores de velocidad se
+  comprobaron con un script antes de publicarlos. Solapamiento Jaccard entre los dos artículos:
+  0,197.
+- Enlace nuevo desde `pau-quimica-cinetica-arrhenius-velocidad` (sección de catalizadores) al
+  artículo de enzimas.

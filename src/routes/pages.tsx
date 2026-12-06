@@ -72,7 +72,7 @@ function PageHero({
 }) {
   return (
     <header className="relative overflow-hidden border-b border-white/5">
-      <div className="nebula-aurora pointer-events-none absolute inset-0 opacity-60" />
+      <div className="nebula-aurora pointer-events-none absolute inset-0 opacity-30" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px nebula-title-line opacity-70" />
       <div className="relative mx-auto max-w-7xl px-6 pt-12 pb-14 md:pt-20 md:pb-18">
         <Breadcrumbs items={breadcrumbs} />
@@ -81,7 +81,7 @@ function PageHero({
             <BookOpen className="h-3.5 w-3.5" />
             {label}
           </span>
-          <h1 className="mt-5 font-display text-4xl font-bold leading-[1.08] nebula-gradient-text md:text-6xl">
+          <h1 className="mt-5 font-display text-4xl font-bold leading-[1.08] nebula-display-text md:text-6xl">
             {page.h1}
           </h1>
           <p className="mt-5 max-w-2xl text-base text-muted-foreground md:text-lg">{page.intro}</p>
@@ -870,7 +870,7 @@ export function CampusPage() {
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <Link
                   to="/campus/gcse-ib/"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground shadow-[0_10px_40px_-10px_oklch(0.62_0.22_265/0.7)] transition-all hover:-translate-y-0.5 hover:bg-action/90"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground ring-1 ring-inset ring-white/20 shadow-[0_6px_18px_-10px_oklch(0.18_0.03_258/0.9)] transition-all hover:-translate-y-0.5 hover:bg-action/90"
                 >
                   Ver rutas GCSE e IB
                   <ArrowRight className="h-4 w-4" />

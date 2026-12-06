@@ -358,5 +358,15 @@ Los 25 artículos de ESO y Bachillerato con tráfico (incluido `proporcionalidad
 - 4.4 Bachillerato: artículos 34–45.
 - 4.5 Reforzar `/preparacion-examenes/matematicas-selectividad/` y revisar la canibalización de «integrales impropias».
 - Imágenes propias para los 176 artículos que usan `image: /favicon.svg`.
-- Schema `Review` / `AggregateRating`, autoalojar fuentes.
-- Apartado 5 completo: ajustes de front (acento oro, H1 sólido, glow del CTA, opacidad de la aurora, subtítulo del hero, prueba social arriba).
+- Schema `Review` / `AggregateRating`.
+- Autoalojar Sora e Inter en `/assets/fonts/` con `font-display: swap` y `preload` del peso 600: requiere descargar los `.woff2` de Google Fonts, que no es accesible desde el entorno de desarrollo actual.
+
+### Front ejecutado (apartado 5)
+
+- a) H1 en blanco cálido sólido (`nebula-display-text`), sin degradado tricolor.
+- b) Oro promovido: filetes de sección (`nebula-title-line`, `blog-title-line`) y palabra destacada del hero; titulares fuera del cian/violeta.
+- c) CTA sin glow: relleno sólido, anillo interior de 1 px y sombra mínima.
+- d) `nebula-aurora` con menos croma y opacidad bajada de 0,6 a 0,3 en las siete secciones que la usan.
+- e) Subtítulo del hero reescrito con asignaturas y niveles (Matemáticas, Física, Química, Estadística y Programación; de ESO a Universidad) y nota de respaldo.
+- f) Franja de prueba social bajo el hero: dos citas de alumnos con antetítulo en oro.
+- g) Barra CTA móvil discreta en las páginas con `PageShell`, visible a partir del 60 % de scroll y oculta en `/contacto/`.

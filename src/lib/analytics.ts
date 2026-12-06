@@ -1,6 +1,7 @@
 type AnalyticsEvent =
   | "request_diagnosis"
   | "click_service_cta"
+  | "click_sticky_cta"
   | "view_service_page"
   | "view_blog_article"
   | "click_campus_from_post"

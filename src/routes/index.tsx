@@ -98,7 +98,11 @@ export default function NebulaLanding() {
                 <br />
                 la forma de <em>avanzar.</em>
               </h1>
-              <p className="hero-intro">Clases particulares con rigor académico y atención real.</p>
+              <p className="hero-intro">
+                Clases particulares online de Matemáticas, Física, Química, Estadística y
+                Programación — de ESO y Bachillerato a Selectividad y Universidad.
+              </p>
+              <p className="hero-note">Rigor académico, material propio y atención real.</p>
               <div className="hero-authority" aria-label="Formación y experiencia docente">
                 <p>FORMACIÓN Y EXPERIENCIA DETRÁS DE CADA CLASE</p>
                 <div className="hero-authority-grid">
@@ -142,6 +146,20 @@ export default function NebulaLanding() {
             <div>
               <strong>Seguimiento continuo</strong>
               <span>revisamos el progreso y ajustamos el plan</span>
+            </div>
+          </div>
+          <div className="landing-wrap social-proof">
+            <p className="social-proof-meta">6 AÑOS ENSEÑANDO · DE ESO A UNIVERSIDAD</p>
+            <div className="social-proof-quotes">
+              <blockquote>
+                Da muy buenos apuntes y su modelo de trabajo a largo plazo me ha servido mucho más
+                que clases sueltas.
+                <cite>Iván · alumno universitario</cite>
+              </blockquote>
+              <blockquote>
+                Explican los conceptos de forma clara y ordenada, incluso los temas más complejos.
+                <cite>Álvaro C. · alumno universitario</cite>
+              </blockquote>
             </div>
           </div>
         </section>

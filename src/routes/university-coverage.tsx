@@ -164,7 +164,7 @@ export default function UniversityCoveragePage() {
   return (
     <PageShell>
       <header className="relative overflow-hidden border-b border-white/5">
-        <div className="nebula-aurora pointer-events-none absolute inset-0 opacity-60" />
+        <div className="nebula-aurora pointer-events-none absolute inset-0 opacity-30" />
         <div className="relative mx-auto max-w-7xl px-6 py-14 md:py-20">
           <nav aria-label="Migas de pan" className="text-xs text-muted-foreground">
             <Link to="/" className="text-link hover:text-link">

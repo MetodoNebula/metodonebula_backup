@@ -287,27 +287,40 @@
   }
 }
 
-@utility nebula-gradient-text {
-  background: linear-gradient(120deg, #2cebff 0%, #5f8cff 42%, #8b5cf6 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+/* Titular principal en blanco cálido sólido. El degradado tricolor anterior
+   (cian → azul → violeta) era el elemento más llamativo de la página y el que
+   más la alejaba del registro premium discreto. El acento cálido vive ahora en
+   los filetes y las etiquetas de sección, no en el titular. */
+@utility nebula-display-text {
+  color: oklch(0.97 0.012 85);
 }
 
+/* Filete de oro, de sólido a transparente: el acento cálido en su mínima
+   expresión, que es donde funciona. */
 @utility nebula-title-line {
-  background: linear-gradient(90deg, #2cebff 0%, #8b5cf6 62%, transparent 100%);
+  background: linear-gradient(
+    90deg,
+    var(--gold) 0%,
+    oklch(0.79 0.12 85 / 32%) 46%,
+    transparent 100%
+  );
 }
 
 @utility blog-title-line {
-  background: linear-gradient(90deg, #2cebff 0%, #8b5cf6 62%, transparent 100%);
+  background: linear-gradient(
+    90deg,
+    oklch(0.79 0.12 85 / 72%) 0%,
+    oklch(0.79 0.12 85 / 22%) 46%,
+    transparent 100%
+  );
 }
 
 @utility nebula-heading-text {
-  color: var(--cyan-soft);
+  color: oklch(0.96 0.008 250);
 }
 
 @utility nebula-subheading-text {
-  color: var(--violet-soft);
+  color: oklch(0.9 0.01 250);
 }
 
 .nebula-math .katex-display {
@@ -353,8 +366,8 @@ article .katex {
 
 @utility nebula-glow {
   box-shadow:
-    0 0 0 1px oklch(1 0 0 / 6%),
-    0 20px 60px -20px oklch(0.4 0.2 265 / 50%),
+    0 0 0 1px oklch(1 0 0 / 7%),
+    0 18px 44px -26px oklch(0.2 0.03 260 / 70%),
     inset 0 1px 0 oklch(1 0 0 / 6%);
 }
 
@@ -373,8 +386,9 @@ article .katex {
 }
 
 @utility nebula-aurora {
-  /* Single soft spotlight glowing from the top-centre — clean and restrained. */
-  background: radial-gradient(60% 50% at 50% 0%, oklch(0.62 0.22 265 / 20%), transparent 72%);
+  /* Un único foco suave desde el centro superior. La textura debe intuirse,
+     no verse: de ahí el croma bajo y la opacidad reducida. */
+  background: radial-gradient(58% 48% at 50% 0%, oklch(0.6 0.1 258 / 22%), transparent 74%);
 }
 
 @utility nebula-editorial-grid {
@@ -1076,15 +1090,24 @@ article .katex {
 }
 .hero-copy h1 em {
   font-style: normal;
-  color: #9cc4ff;
+  /* La única palabra destacada del titular, en oro: el acento premium
+     discreto va aquí y no en un degradado que recorra toda la frase. */
+  color: var(--gold-soft);
 }
 .hero-intro {
   margin-top: 29px;
-  max-width: 465px;
-  font-size: 19px;
-  line-height: 1.5;
+  max-width: 500px;
+  font-size: 18px;
+  line-height: 1.52;
   font-weight: 500;
   color: #eef2f8;
+}
+.hero-note {
+  margin-top: 10px;
+  max-width: 465px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--landing-muted);
 }
 .hero-authority {
   max-width: 485px;
@@ -1131,9 +1154,10 @@ article .katex {
   border-radius: 12px;
   min-height: 48px;
   background: #366cda;
+  /* Relleno sólido, filo claro de 1 px y sombra mínima: sin resplandor. */
   box-shadow:
-    0 8px 28px #14438a30,
-    inset 0 1px 0 #ffffff26;
+    0 0 0 1px #ffffff26,
+    0 6px 16px -10px #0a1a3399;
 }
 .hero-review-link {
   display: inline-flex;
@@ -1147,6 +1171,43 @@ article .katex {
 .hero-review-link:hover {
   color: #eef5ff;
   text-decoration: underline;
+}
+/* Prueba social justo bajo el hero: una franja tipográfica, sin estrellas ni
+   tarjetas de color. Antes los testimonios solo aparecían en la sección 04,
+   a cinco scrolls de distancia. */
+.social-proof {
+  border-top: 1px solid #ffffff12;
+  padding-block: 24px 30px;
+}
+.social-proof-meta {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.19em;
+  color: #c9b678;
+}
+.social-proof-quotes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 44px;
+  margin-top: 16px;
+}
+.social-proof-quotes blockquote {
+  margin: 0;
+  padding-left: 16px;
+  border-left: 1px solid #ffffff1f;
+  font-size: 13px;
+  line-height: 1.6;
+  font-style: italic;
+  color: #d4dfed;
+  text-wrap: pretty;
+}
+.social-proof-quotes cite {
+  display: block;
+  margin-top: 8px;
+  font-style: normal;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: var(--landing-muted);
 }
 .trust-strip {
   display: grid;
@@ -1867,6 +1928,13 @@ article .katex {
   }
   .study-caption strong {
     font-size: 11px;
+  }
+  .hero-note {
+    font-size: 12px;
+  }
+  .social-proof-quotes {
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
   .trust-strip {
     grid-template-columns: 1fr;

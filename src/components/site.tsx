@@ -50,7 +50,7 @@ export function PrimaryCTA({
           trackEvent("request_diagnosis", { path: window.location.pathname });
         }
       }}
-      className={`group inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground shadow-[0_10px_40px_-10px_oklch(0.62_0.22_265/0.7)] transition-all hover:translate-y-[-1px] hover:bg-action/90 ${className}`}
+      className={`group inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground ring-1 ring-inset ring-white/20 shadow-[0_6px_18px_-10px_oklch(0.18_0.03_258/0.9)] transition-all hover:translate-y-[-1px] hover:bg-action/90 ${className}`}
     >
       {children}
       <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -121,6 +121,7 @@ export function PageShell({
         {children}
       </main>
       <Footer language={language} />
+      <MobileStickyCta language={language} />
     </div>
   );
 }
@@ -419,5 +420,82 @@ export function Footer({ language = "es" }: { language?: "es" | "en" }) {
         </div>
       </div>
     </footer>
+  );
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Barra CTA móvil (aparece al 60 % de scroll)                               */
+/* -------------------------------------------------------------------------- */
+
+export function MobileStickyCta({ language = "es" }: { language?: "es" | "en" }) {
+  const [visible, setVisible] = useState(false);
+  const isEnglish = language === "en";
+
+  useEffect(() => {
+    if (window.location.pathname.startsWith("/contacto")) return;
+
+    let frame = 0;
+    const evaluate = () => {
+      frame = 0;
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      if (scrollable < 600) {
+        setVisible(false);
+        return;
+      }
+      setVisible(window.scrollY / scrollable >= 0.6);
+    };
+    const onScroll = () => {
+      if (frame) return;
+      frame = window.requestAnimationFrame(evaluate);
+    };
+
+    evaluate();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+    return () => {
+      if (frame) window.cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, []);
+
+  return (
+    <div
+      aria-hidden={!visible}
+      className={`fixed inset-x-0 bottom-0 z-40 border-t border-white/10 bg-background/95 backdrop-blur-sm transition-transform duration-300 lg:hidden ${
+        visible ? "translate-y-0" : "pointer-events-none translate-y-full"
+      }`}
+      style={{ paddingBottom: "env(safe-area-inset-bottom, 0px)" }}
+    >
+      <div className="flex items-center justify-between gap-4 px-5 py-3">
+        <p className="text-xs leading-tight text-muted-foreground">
+          {isEnglish ? (
+            <>
+              First assessment,
+              <br />
+              no commitment
+            </>
+          ) : (
+            <>
+              Diagnóstico inicial,
+              <br />
+              sin compromiso
+            </>
+          )}
+        </p>
+        <a
+          href="/contacto/"
+          tabIndex={visible ? 0 : -1}
+          onClick={() => {
+            trackEvent("click_sticky_cta", { path: window.location.pathname });
+            trackEvent("request_diagnosis", { path: window.location.pathname });
+          }}
+          className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full bg-action px-5 py-2.5 text-sm font-semibold text-primary-foreground ring-1 ring-inset ring-white/20"
+        >
+          {isEnglish ? "Request it" : "Solicitarlo"}
+          <ArrowRight className="h-4 w-4" />
+        </a>
+      </div>
+    </div>
   );
 }

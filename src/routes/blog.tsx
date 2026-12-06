@@ -212,12 +212,12 @@ function BlogIndexView({
         }}
       />
       <section className="relative overflow-hidden border-b border-white/5">
-        <div className="nebula-aurora pointer-events-none absolute inset-0 opacity-60" />
+        <div className="nebula-aurora pointer-events-none absolute inset-0 opacity-30" />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px blog-title-line opacity-70" />
         <div className="relative mx-auto max-w-7xl px-6 pt-16 pb-14 md:pt-24 md:pb-16">
           <div className="max-w-3xl">
             <BlogLabel>Blog</BlogLabel>
-            <h1 className="mt-5 font-display text-4xl font-bold leading-[1.05] nebula-gradient-text md:text-6xl">
+            <h1 className="mt-5 font-display text-4xl font-bold leading-[1.05] nebula-display-text md:text-6xl">
               {page.h1}
             </h1>
             <p className="mt-5 max-w-2xl text-base text-muted-foreground md:text-lg">
@@ -388,7 +388,7 @@ function BlogCategoryView({
         }}
       />
       <section className="relative overflow-hidden border-b border-white/5">
-        <div className="nebula-aurora pointer-events-none absolute inset-0 opacity-50" />
+        <div className="nebula-aurora pointer-events-none absolute inset-0 opacity-30" />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px blog-title-line opacity-70" />
         <div className="relative mx-auto max-w-7xl px-6 pt-12 pb-12 md:pt-16">
           <Link
@@ -511,7 +511,7 @@ function PostLoading({ post }: { post: Post }) {
     <PageShell language={post.language}>
       <article aria-busy="true" aria-live="polite">
         <header className="relative overflow-hidden border-b border-white/5">
-          <div className="nebula-aurora pointer-events-none absolute inset-0 opacity-50" />
+          <div className="nebula-aurora pointer-events-none absolute inset-0 opacity-30" />
           <div className="relative mx-auto max-w-3xl px-6 pt-12 pb-12 md:pt-16">
             <BlogLabel>{post.category}</BlogLabel>
             <h1 className="mt-5 font-display text-3xl font-bold leading-[1.1] text-foreground md:text-5xl">
@@ -661,7 +661,7 @@ function PostView({ post }: { post: Post }) {
       />
       <article>
         <header className="relative overflow-hidden border-b border-white/5">
-          <div className="nebula-aurora pointer-events-none absolute inset-0 opacity-50" />
+          <div className="nebula-aurora pointer-events-none absolute inset-0 opacity-30" />
           <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px blog-title-line opacity-70" />
           <div className="relative mx-auto max-w-3xl px-6 pt-12 pb-12 md:pt-16">
             <Link
@@ -803,7 +803,7 @@ function PostView({ post }: { post: Post }) {
                     destination: cta.path,
                   })
                 }
-                className="group inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground shadow-[0_10px_40px_-10px_oklch(0.62_0.22_265/0.7)] transition-all hover:translate-y-[-1px] hover:bg-action/90"
+                className="group inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground ring-1 ring-inset ring-white/20 shadow-[0_6px_18px_-10px_oklch(0.18_0.03_258/0.9)] transition-all hover:translate-y-[-1px] hover:bg-action/90"
               >
                 {isEnglish ? "See how the virtual campus works" : cta.finalLabel}
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />

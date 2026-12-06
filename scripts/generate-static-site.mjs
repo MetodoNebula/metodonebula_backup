@@ -552,7 +552,7 @@ function shell({
   const isBlog = theme === "blog";
   const titleLineClass = isBlog ? "blog-title-line" : "nebula-title-line";
   const labelClass = "border-spark/35 bg-spark/10 text-spark";
-  const resolvedH1Class = h1Class ?? (isBlog ? "text-foreground" : "nebula-gradient-text");
+  const resolvedH1Class = h1Class ?? (isBlog ? "text-foreground" : "nebula-display-text");
   const crumbLinkClass = "text-link transition-colors hover:text-link";
   const crumbs =
     breadcrumbs === null
@@ -572,7 +572,7 @@ function shell({
   return `
     <main id="contenido" tabindex="-1" class="min-h-screen bg-background text-foreground antialiased">
       <section class="relative overflow-hidden border-b border-white/5 px-6 py-16">
-        <div class="nebula-aurora pointer-events-none absolute inset-0 opacity-60"></div>
+        <div class="nebula-aurora pointer-events-none absolute inset-0 opacity-30"></div>
         <div class="pointer-events-none absolute inset-x-0 bottom-0 h-px ${titleLineClass} opacity-70"></div>
         <div class="relative mx-auto max-w-7xl">
           ${breadcrumbMarkup}
@@ -916,7 +916,7 @@ function blogIndexPage(posts, pageNumber = 1) {
       intro:
         pageNumber === 1 ? page.intro : `Página ${pageNumber} de ${pages} del archivo del blog.`,
       theme: "blog",
-      h1Class: "nebula-gradient-text",
+      h1Class: "nebula-display-text",
       breadcrumbs:
         pageNumber === 1
           ? [{ label: "Blog", href: page.path }]

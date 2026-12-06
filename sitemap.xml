@@ -1581,6 +1581,22 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://metodonebula.es/clases-particulares/matematicas-eso/</loc>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/fisica-quimica-eso/</loc>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/matematicas-bachillerato/</loc>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/fisica-quimica-bachillerato/</loc>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://metodonebula.es/clases-particulares/matematicas-universidad/</loc>
     <priority>0.75</priority>
   </url>
@@ -1667,6 +1683,118 @@
   <url>
     <loc>https://metodonebula.es/formacion-it/python-sql-data-engineering/</loc>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/matematicas-1-ingenieria-informatica-ua/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/programacion-ingenieria-informatica-ua/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/matematica-discreta-ingenieria-informatica-ua/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/bioestadistica-enfermeria-ua/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/calculo-ingenieria-aeroespacial-uca/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/programacion-ingenieria-informatica-uca/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/algebra-ingenieria-informatica-uca/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/bioestadistica-medicina-uca/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/calculo-fisica-umu/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/programacion-ingenieria-informatica-umu/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/bioestadistica-enfermeria-umu/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/modelos-estadisticos-psicologia-umu/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/calculo-para-la-computacion-uma/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/fundamentos-programacion-ingenieria-informatica-uma/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/matematica-discreta-ingenieria-informatica-uma/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/bioestadistica-enfermeria-uma/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/calculo-ingenieria-biomedica-unizar/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/programacion-ingenieria-informatica-unizar/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/matematica-discreta-ingenieria-informatica-unizar/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/estadistica-ingenieria-informatica-unizar/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/calculo-ingenieria-informatica-upv/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/programacion-ingenieria-informatica-upv/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/algebra-matematica-discreta-ingenieria-informatica-upv/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/estadistica-ingenieria-upv/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/calculo-i-fisica-uv/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/programacion-ciencia-datos-uv/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/matematica-discreta-ciencia-datos-uv/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://metodonebula.es/clases-particulares/estadistica-psicologia-uv/</loc>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://metodonebula.es/campus/</loc>

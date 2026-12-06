@@ -7,7 +7,7 @@ description: "Domina fracciones en ESO: equivalencia, suma, resta, multiplicaci�
 tag: "Matemáticas ESO"
 category: "Matemáticas ESO y Bachillerato"
 relatedService: "/clases-particulares/matematicas-eso/"
-relatedPosts: "examen-matematicas-2-eso-modelo-resuelto,proporcionalidad-directa-inversa-2-eso-ejercicios,eso-matematicas-porcentajes-interes-compuesto"
+relatedPosts: "examen-matematicas-1-eso-resuelto,examen-matematicas-2-eso-modelo-resuelto,proporcionalidad-directa-inversa-2-eso-ejercicios"
 image: "/assets/latex/fraction-operations.svg"
 ---
 

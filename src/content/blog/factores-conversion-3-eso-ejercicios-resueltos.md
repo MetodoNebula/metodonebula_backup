@@ -7,7 +7,7 @@ description: Aprende a usar factores de conversión en 3.º ESO para cambiar uni
 tag: Física y Química ESO
 category: Física y Química
 relatedService: "/clases-particulares/fisica-quimica-eso/"
-relatedPosts: fisica-y-quimica-como-plantear-problemas,mru-eso-movimiento-rectilineo-uniforme-ejercicios,mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios
+relatedPosts: examen-fisica-quimica-3-eso-resuelto,fisica-y-quimica-como-plantear-problemas,mru-eso-movimiento-rectilineo-uniforme-ejercicios
 image: /favicon.svg
 ---
 

@@ -7,7 +7,7 @@ description: "Resuelve problemas de energía mecánica con rozamiento en 4º ESO
 tag: "ESO"
 category: "Física y Química"
 relatedService: "/clases-particulares/fisica-quimica-eso/"
-relatedPosts: "plano-inclinado-1-bachillerato-ejercicios-resueltos,eso-fisica-quimica-leyes-newton-dinamica,caida-libre-lanzamiento-vertical-4-eso-problemas"
+relatedPosts: "examen-fisica-quimica-4-eso-resuelto,plano-inclinado-1-bachillerato-ejercicios-resueltos,eso-fisica-quimica-leyes-newton-dinamica"
 image: "/favicon.svg"
 ---
 

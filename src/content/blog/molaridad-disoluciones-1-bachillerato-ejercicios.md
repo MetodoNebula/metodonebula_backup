@@ -7,7 +7,7 @@ description: "Aprende a calcular molaridad, moles, masa y volumen en disolucione
 tag: "Bachillerato"
 category: "Física y Química"
 relatedService: "/clases-particulares/fisica-quimica-bachillerato/"
-relatedPosts: "bachillerato-fisica-quimica-mol-estequiometria,bachillerato-quimica-reactivo-limitante-rendimiento-pureza,estequiometria-universitaria-ejercicios-resueltos"
+relatedPosts: "examen-quimica-2-bachillerato-resuelto,bachillerato-fisica-quimica-mol-estequiometria,bachillerato-quimica-reactivo-limitante-rendimiento-pureza"
 image: "/assets/latex/mole-map.svg"
 ---
 

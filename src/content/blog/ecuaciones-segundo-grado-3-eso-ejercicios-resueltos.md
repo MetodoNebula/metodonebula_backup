@@ -7,7 +7,7 @@ description: Aprende a resolver ecuaciones de segundo grado en 3.º ESO con fact
 tag: Matemáticas ESO
 category: Matemáticas ESO y Bachillerato
 relatedService: "/clases-particulares/matematicas-eso/"
-relatedPosts: eso-matematicas-ecuaciones-sistemas-estudiar,eso-matematicas-polinomios-factorizacion,eso-matematicas-inecuaciones-sistemas-regiones
+relatedPosts: examen-matematicas-3-eso-modelo-resuelto,eso-matematicas-ecuaciones-sistemas-estudiar,eso-matematicas-polinomios-factorizacion
 image: /favicon.svg
 ---
 

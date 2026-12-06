@@ -7,7 +7,7 @@ description: "Logaritmos y exponenciales en Bachillerato: ecuaciones, propiedade
 tag: "Matemáticas Bachillerato"
 category: "Matemáticas ESO y Bachillerato"
 relatedService: "/clases-particulares/matematicas-bachillerato/"
-relatedPosts: "bachillerato-matematicas-funciones-representacion,bachillerato-matematicas-sucesiones-progresiones,eso-matematicas-potencias-radicales"
+relatedPosts: "examen-matematicas-i-1-bachillerato-resuelto,bachillerato-matematicas-funciones-representacion,bachillerato-matematicas-sucesiones-progresiones"
 image: "/assets/latex/log-exp-map.svg"
 ---
 

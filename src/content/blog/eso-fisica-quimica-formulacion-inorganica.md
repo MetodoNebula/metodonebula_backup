@@ -6,7 +6,7 @@ description: "Formulación inorgánica en ESO explicada con cargas, números de 
 tag: "ESO"
 category: "Física y Química"
 relatedService: "/clases-particulares/fisica-quimica-eso/"
-relatedPosts: "bachillerato-fisica-quimica-mol-estequiometria,fisica-y-quimica-como-plantear-problemas"
+relatedPosts: "examen-fisica-quimica-3-eso-resuelto,bachillerato-fisica-quimica-mol-estequiometria,fisica-y-quimica-como-plantear-problemas"
 image: "/assets/latex/bonding-particles.svg"
 ---
 

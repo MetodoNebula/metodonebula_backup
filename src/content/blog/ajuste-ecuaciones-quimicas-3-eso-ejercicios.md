@@ -7,7 +7,7 @@ description: "Aprende a ajustar ecuaciones químicas en 3 ESO con conservación 
 tag: "Física y Química ESO"
 category: "ESO"
 relatedService: "/clases-particulares/fisica-quimica-eso/"
-relatedPosts: "eso-fisica-quimica-formulacion-inorganica,eso-fisica-quimica-energia-mecanica,factores-conversion-3-eso-ejercicios-resueltos"
+relatedPosts: "examen-fisica-quimica-3-eso-resuelto,eso-fisica-quimica-formulacion-inorganica,eso-fisica-quimica-energia-mecanica"
 image: "/favicon.svg"
 ---
 

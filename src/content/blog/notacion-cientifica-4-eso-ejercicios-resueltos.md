@@ -7,7 +7,7 @@ description: "Aprende notación científica en 4 ESO con potencias de diez, oper
 tag: "Matemáticas ESO"
 category: "ESO"
 relatedService: "/clases-particulares/matematicas-eso/"
-relatedPosts: "eso-matematicas-potencias-radicales,factores-conversion-3-eso-ejercicios-resueltos,proporcionalidad-directa-inversa-2-eso-ejercicios"
+relatedPosts: "examen-matematicas-4-eso-aplicadas-resuelto,eso-matematicas-potencias-radicales,factores-conversion-3-eso-ejercicios-resueltos"
 image: "/favicon.svg"
 ---
 

@@ -7,7 +7,7 @@ description: "Aprende semejanza y escalas en 2º ESO con razones, planos, mapas 
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
 relatedService: "/clases-particulares/matematicas-eso/"
-relatedPosts: "eso-matematicas-pitagoras-thales-geometria,proporcionalidad-directa-inversa-2-eso-ejercicios,funciones-lineales-afines-3-eso-ejercicios"
+relatedPosts: "examen-matematicas-2-eso-modelo-resuelto,eso-matematicas-pitagoras-thales-geometria,proporcionalidad-directa-inversa-2-eso-ejercicios"
 image: "/favicon.svg"
 ---
 

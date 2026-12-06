@@ -7,7 +7,7 @@ description: "Domina potencias y radicales en ESO: leyes de exponentes, exponent
 tag: "Matemáticas ESO"
 category: "Matemáticas ESO y Bachillerato"
 relatedService: "/clases-particulares/matematicas-eso/"
-relatedPosts: "eso-matematicas-polinomios-factorizacion,eso-matematicas-ecuaciones-sistemas-estudiar,como-estudiar-matematicas-sin-memorizar"
+relatedPosts: "examen-matematicas-4-eso-academicas-resuelto,eso-matematicas-polinomios-factorizacion,eso-matematicas-ecuaciones-sistemas-estudiar"
 image: "/assets/latex/powers-radicals-map.svg"
 ---
 

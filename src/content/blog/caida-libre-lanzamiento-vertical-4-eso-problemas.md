@@ -7,7 +7,7 @@ description: "Resuelve problemas de caída libre y lanzamiento vertical en 4º E
 tag: "ESO"
 category: "Física y Química"
 relatedService: "/clases-particulares/fisica-quimica-eso/"
-relatedPosts: "mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios,graficas-mru-mrua-4-eso-ejercicios,ley-ohm-4-eso-ejercicios-resueltos"
+relatedPosts: "examen-fisica-quimica-4-eso-resuelto,mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios,graficas-mru-mrua-4-eso-ejercicios"
 image: "/assets/latex/mrua-velocidad-tiempo-eso.svg"
 ---
 

@@ -7,7 +7,7 @@ description: "Aprende a leer gráficas de posición, velocidad y aceleración en
 tag: "ESO"
 category: "Física y Química"
 relatedService: "/clases-particulares/fisica-quimica-eso/"
-relatedPosts: "mru-eso-movimiento-rectilineo-uniforme-ejercicios,mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios,eso-fisica-quimica-leyes-newton-dinamica"
+relatedPosts: "examen-fisica-quimica-4-eso-resuelto,mru-eso-movimiento-rectilineo-uniforme-ejercicios,mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios"
 image: "/assets/latex/mrua-velocidad-tiempo-eso.svg"
 ---
 

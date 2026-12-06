@@ -7,7 +7,7 @@ description: "Aprende la ley de Ohm en 4º ESO con circuitos, unidades, conversi
 tag: "ESO"
 category: "Física y Química"
 relatedService: "/clases-particulares/fisica-quimica-eso/"
-relatedPosts: "eso-fisica-quimica-electricidad-circuitos,factores-conversion-3-eso-ejercicios-resueltos,circuitos-corriente-continua-problemas-resueltos-universidad"
+relatedPosts: "examen-fisica-quimica-4-eso-resuelto,eso-fisica-quimica-electricidad-circuitos,factores-conversion-3-eso-ejercicios-resueltos"
 image: "/assets/latex/circuits-series-parallel.svg"
 ---
 

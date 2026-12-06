@@ -7,7 +7,7 @@ description: "Practica derivadas de 2º de Bachillerato con ejercicios tipo exam
 tag: "Bachillerato"
 category: "Matemáticas ESO y Bachillerato"
 relatedService: "/clases-particulares/matematicas-bachillerato/"
-relatedPosts: "que-son-las-derivadas-y-para-que-se-utilizan,regla-cadena-ejercicios-resueltos,derivadas-producto-cociente-ejercicios"
+relatedPosts: "examen-matematicas-ii-2-bachillerato-resuelto,que-son-las-derivadas-y-para-que-se-utilizan,regla-cadena-ejercicios-resueltos"
 image: "/favicon.svg"
 ---
 

@@ -7,7 +7,7 @@ description: "Aprende a resolver ecuaciones bicuadradas en 4º ESO mediante camb
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
 relatedService: "/clases-particulares/matematicas-eso/"
-relatedPosts: "ecuaciones-segundo-grado-3-eso-ejercicios-resueltos,fracciones-algebraicas-4-eso-ejercicios,eso-matematicas-ecuaciones-sistemas-estudiar"
+relatedPosts: "examen-matematicas-4-eso-academicas-resuelto,ecuaciones-segundo-grado-3-eso-ejercicios-resueltos,fracciones-algebraicas-4-eso-ejercicios"
 image: "/favicon.svg"
 ---
 

@@ -7,7 +7,7 @@ description: "Aprende proporcionalidad directa e inversa en 2º ESO con tablas, 
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
 relatedService: "/clases-particulares/matematicas-eso/"
-relatedPosts: "eso-matematicas-porcentajes-interes-compuesto,factores-conversion-3-eso-ejercicios-resueltos,funciones-lineales-afines-3-eso-ejercicios"
+relatedPosts: "examen-matematicas-2-eso-modelo-resuelto,eso-matematicas-porcentajes-interes-compuesto,factores-conversion-3-eso-ejercicios-resueltos"
 image: "/favicon.svg"
 ---
 

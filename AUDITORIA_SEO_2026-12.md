@@ -311,3 +311,52 @@ Deja de mirar el total de clics (está dominado por cálculo universitario y no 
 2. **Clics al bloque ESO + Bachillerato** — hoy 541/mes. Objetivo: 1.500.
 3. **Impresiones de consultas comerciales** — hoy 269/mes. Objetivo: 3.000.
 4. **Contactos recibidos** — la única que importa de verdad. Mide el origen.
+
+---
+
+## 7. Estado de ejecución
+
+Actualizado el 6 de diciembre de 2026.
+
+### Hecho
+
+| Apartado | Estado |
+|---|---|
+| 2.1 Páginas comerciales de ESO y Bachillerato | **Hecho.** Cuatro páginas nuevas (1.248–1.389 palabras, 9 FAQ cada una) y títulos de `matematicas-universidad`, `fisica-ingenieria` y `quimica` acotados para evitar canibalización. |
+| 2.1 CTA contextual por nivel | **Hecho.** `src/lib/post-cta.mjs`, compartido por la app y el generador estático. `relatedService` reapuntado en 58 artículos; eliminados 3 enlaces muertos. |
+| 4.7 Páginas de universidad vacías | **Hecho.** 28 páginas de asignatura (4 por universidad, siempre Cálculo y Programación más una de salud o estadística), enlazadas desde los 7 hubs. Sin códigos ni ECTS: ver nota sobre `university-coverage.json`. |
+| 4.1 Serie «Examen resuelto» | **Hecho (10 de 12).** Ver detalle abajo. |
+| 4.2 Recuperaciones de enero | **Hecho (4 de 4).** |
+
+### Serie «Examen resuelto»: detalle
+
+Publicados con el mismo formato (modelo completo de 7–8 ejercicios, soluciones paso a paso, baremo de corrección y guía de repaso por error), 985–1.263 palabras:
+
+1. Matemáticas 1º ESO — nuevo
+2. Matemáticas 2º ESO — **ampliado** de 199 a 1.055 palabras (es la URL con mejor CTR del sitio, 10,25 %)
+3. Matemáticas 3º ESO — **ampliado** de 218 a 1.000 palabras
+4. Matemáticas 4º ESO académicas — nuevo
+5. Matemáticas 4º ESO aplicadas — nuevo
+6. Física y Química 3º ESO — nuevo
+7. Física y Química 4º ESO — nuevo
+8. Matemáticas I 1º Bachillerato — nuevo
+9. Matemáticas II 2º Bachillerato — nuevo
+10. Física 2º Bachillerato — nuevo
+11. Química 2º Bachillerato — nuevo
+12. Matemáticas CCSS I 1º Bachillerato — nuevo
+
+**No se publica un modelo genérico de Matemáticas CCSS II**: el sitio ya tiene 18 artículos de exámenes PAU de CCSS por comunidad y convocatoria. Un modelo genérico competiría con ellos por las mismas consultas.
+
+### Enlazado interno
+
+Los 25 artículos de ESO y Bachillerato con tráfico (incluido `proporcionalidad-directa-inversa-2-eso-ejercicios`, 199 clics/mes) enlazan ahora al modelo de examen de su nivel en primera posición de `relatedPosts`.
+
+### Pendiente
+
+- 4.3 Ampliar el filón ESO: artículos 17–27 del plan.
+- 4.3 Física y Química ESO: artículos 28–33.
+- 4.4 Bachillerato: artículos 34–45.
+- 4.5 Reforzar `/preparacion-examenes/matematicas-selectividad/` y revisar la canibalización de «integrales impropias».
+- Imágenes propias para los 176 artículos que usan `image: /favicon.svg`.
+- Schema `Review` / `AggregateRating`, autoalojar fuentes.
+- Apartado 5 completo: ajustes de front (acento oro, H1 sólido, glow del CTA, opacidad de la aurora, subtítulo del hero, prueba social arriba).

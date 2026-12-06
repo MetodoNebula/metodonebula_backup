@@ -7,7 +7,7 @@ description: "Aprende geometría analítica en 4º ESO: pendiente, ecuación de 
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
 relatedService: "/clases-particulares/matematicas-eso/"
-relatedPosts: "funciones-lineales-afines-3-eso-ejercicios,eso-matematicas-pitagoras-thales-geometria,ecuaciones-bicuadradas-4-eso-ejercicios"
+relatedPosts: "examen-matematicas-4-eso-academicas-resuelto,funciones-lineales-afines-3-eso-ejercicios,eso-matematicas-pitagoras-thales-geometria"
 image: "/favicon.svg"
 ---
 

@@ -7,7 +7,7 @@ description: "Resuelve ecuaciones trigonométricas en Bachillerato con círculo 
 tag: "Matemáticas Bachillerato"
 category: "Matemáticas ESO y Bachillerato"
 relatedService: "/clases-particulares/matematicas-bachillerato/"
-relatedPosts: "bachillerato-matematicas-trigonometria-triangulos,bachillerato-matematicas-funciones-representacion,gcse-maths-trigonometry-bearings"
+relatedPosts: "examen-matematicas-i-1-bachillerato-resuelto,bachillerato-matematicas-trigonometria-triangulos,bachillerato-matematicas-funciones-representacion"
 image: "/assets/latex/unit-circle-solutions.svg"
 ---
 

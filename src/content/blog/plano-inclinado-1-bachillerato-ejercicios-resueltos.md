@@ -7,7 +7,7 @@ description: "Resuelve problemas de plano inclinado con y sin rozamiento: diagra
 tag: "Bachillerato"
 category: "Física y Química"
 relatedService: "/clases-particulares/fisica-quimica-bachillerato/"
-relatedPosts: "eso-fisica-quimica-leyes-newton-dinamica,diagramas-cuerpo-libre-metodo-errores-frecuentes,mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios"
+relatedPosts: "examen-fisica-2-bachillerato-resuelto,eso-fisica-quimica-leyes-newton-dinamica,diagramas-cuerpo-libre-metodo-errores-frecuentes"
 image: "/assets/latex/forces-free-body.svg"
 ---
 

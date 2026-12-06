@@ -7,7 +7,7 @@ description: "Resuelve sistemas de ecuaciones de 3º ESO con sustitución, igual
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
 relatedService: "/clases-particulares/matematicas-eso/"
-relatedPosts: "eso-matematicas-ecuaciones-sistemas-estudiar,ecuaciones-segundo-grado-3-eso-ejercicios-resueltos,eso-matematicas-porcentajes-interes-compuesto"
+relatedPosts: "examen-matematicas-3-eso-modelo-resuelto,eso-matematicas-ecuaciones-sistemas-estudiar,ecuaciones-segundo-grado-3-eso-ejercicios-resueltos"
 image: "/assets/latex/equations-balance.svg"
 ---
 

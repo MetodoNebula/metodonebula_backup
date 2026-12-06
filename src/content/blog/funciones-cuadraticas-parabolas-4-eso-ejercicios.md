@@ -7,7 +7,7 @@ description: "Guía de funciones cuadráticas en 4 ESO: forma de la parábola, v
 tag: "Matemáticas ESO"
 category: "ESO"
 relatedService: "/clases-particulares/matematicas-eso/"
-relatedPosts: "funciones-lineales-afines-3-eso-ejercicios,ecuaciones-segundo-grado-3-eso-ejercicios-resueltos,geometria-analitica-4-eso-rectas-ejercicios"
+relatedPosts: "examen-matematicas-4-eso-academicas-resuelto,funciones-lineales-afines-3-eso-ejercicios,ecuaciones-segundo-grado-3-eso-ejercicios-resueltos"
 image: "/favicon.svg"
 ---
 

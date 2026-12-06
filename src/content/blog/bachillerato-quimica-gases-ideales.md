@@ -7,7 +7,7 @@ description: "Resuelve gases ideales en Bachillerato: Boyle, Charles, Gay-Lussac
 tag: "Química Bachillerato"
 category: "Física y Química"
 relatedService: "/clases-particulares/fisica-quimica-bachillerato/"
-relatedPosts: "bachillerato-fisica-quimica-mol-estequiometria,pau-quimica-estequiometria-gases-disoluciones,bachillerato-quimica-reactivo-limitante-rendimiento-pureza"
+relatedPosts: "examen-quimica-2-bachillerato-resuelto,bachillerato-fisica-quimica-mol-estequiometria,pau-quimica-estequiometria-gases-disoluciones"
 image: "/assets/latex/gas-laws-pv.svg"
 ---
 

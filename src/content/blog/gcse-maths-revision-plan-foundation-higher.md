@@ -6,7 +6,7 @@ description: "Un plan de 8 semanas para preparar Matemáticas GCSE con diagnóst
 tag: "GCSE"
 category: "Exámenes internacionales"
 relatedService: "/clases-particulares/gcse-ib/"
-relatedPosts: "igcse-que-es-como-funciona-familias-espana,gcse-maths-algebra-graphs-revision,ib-gcse-como-preparar-examenes-internacionales,como-estudiar-matematicas-sin-memorizar"
+relatedPosts: "a-level-papers-estructura-como-prepararlos,igcse-que-es-como-funciona-familias-espana,gcse-maths-algebra-graphs-revision,ib-gcse-como-preparar-examenes-internacionales"
 image: "/assets/latex/learning-cycle.svg"
 language: "es"
 translation: "gcse-maths-revision-plan-foundation-higher-en"

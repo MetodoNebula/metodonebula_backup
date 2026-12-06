@@ -7,7 +7,7 @@ description: "Qué son los mocks del IB, para qué los usan los colegios y las u
 tag: "IB"
 category: "Exámenes internacionales"
 relatedService: "/preparacion-examenes/ib-mathematics/"
-relatedPosts: "como-preparar-ib-mathematics-aa-ai,ib-gcse-como-preparar-examenes-internacionales,ib-mathematics-internal-assessment-metodo-ideas"
+relatedPosts: "ib-economics-papers-como-responder,como-preparar-ib-mathematics-aa-ai,ib-gcse-como-preparar-examenes-internacionales,ib-mathematics-internal-assessment-metodo-ideas"
 image: "/favicon.svg"
 ---
 

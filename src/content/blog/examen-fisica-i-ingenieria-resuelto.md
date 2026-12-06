@@ -7,7 +7,7 @@ description: "Modelo de examen de Física I resuelto: proyectiles, plano inclina
 tag: "Universidad"
 category: "Física y Química"
 relatedService: "/clases-particulares/fisica-ingenieria/"
-relatedPosts: "oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria,examen-calculo-1-ingenieria-simulacro-resuelto,derivadas-integrales-universitarias-prueba-nivel-ejercicios-resueltos"
+relatedPosts: "examen-fisica-ii-electromagnetismo-resuelto-universidad,oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria,examen-calculo-1-ingenieria-simulacro-resuelto,derivadas-integrales-universitarias-prueba-nivel-ejercicios-resueltos"
 image: "/favicon.svg"
 ---
 

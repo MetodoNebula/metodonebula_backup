@@ -7,7 +7,7 @@ description: "Cómo se forma la nota del Diploma del IB: seis asignaturas de 1 a
 tag: "IB"
 category: "Exámenes internacionales"
 relatedService: "/clases-particulares/gcse-ib/"
-relatedPosts: "ib-mocks-enero-como-prepararlos,como-preparar-ib-mathematics-aa-ai,ib-gcse-como-preparar-examenes-internacionales"
+relatedPosts: "a-level-o-ib-cual-elegir-espana,ib-economics-papers-como-responder,ib-mocks-enero-como-prepararlos,como-preparar-ib-mathematics-aa-ai"
 image: "/favicon.svg"
 ---
 

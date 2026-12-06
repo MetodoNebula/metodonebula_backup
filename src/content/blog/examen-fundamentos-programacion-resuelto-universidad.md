@@ -7,7 +7,7 @@ description: "Modelo de examen de Fundamentos de Programación resuelto en C y P
 tag: "Universidad"
 category: "Programación y datos"
 relatedService: "/clases-particulares/programacion-universidad/"
-relatedPosts: "python-listas-diccionarios-funciones-ejercicios-universidad,primer-proyecto-python-principiantes-datos,python-y-sql-para-empezar-en-datos"
+relatedPosts: "examen-estructuras-datos-algoritmos-resuelto,python-listas-diccionarios-funciones-ejercicios-universidad,primer-proyecto-python-principiantes-datos,python-y-sql-para-empezar-en-datos"
 image: "/favicon.svg"
 ---
 

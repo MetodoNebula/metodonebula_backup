@@ -7,7 +7,7 @@ description: "Integrales de línea, campos conservativos y teorema de Green expl
 tag: "Cálculo Vectorial"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/matematicas-universidad/"
-relatedPosts: "examen-calculo-ii-resuelto-universidad,derivadas-parciales-gradiente-ejercicios,maximos-minimos-varias-variables-ejercicios,multiplicadores-lagrange-extremos-restricciones-ejercicios"
+relatedPosts: "examen-fisica-ii-electromagnetismo-resuelto-universidad,examen-calculo-ii-resuelto-universidad,derivadas-parciales-gradiente-ejercicios,maximos-minimos-varias-variables-ejercicios"
 image: "/favicon.svg"
 ---
 

@@ -6,7 +6,7 @@ description: Una forma ordenada de preparar IB, GCSE e IGCSE: syllabus, rúbrica
 tag: Exámenes
 category: Exámenes internacionales
 relatedService: /preparacion-examenes/ib-mathematics/
-relatedPosts: "ib-nota-final-45-puntos-como-se-calcula,ib-mocks-enero-como-prepararlos,preparar-selectividad-con-calendario,fisica-y-quimica-como-plantear-problemas"
+relatedPosts: "a-level-o-ib-cual-elegir-espana,ib-nota-final-45-puntos-como-se-calcula,ib-mocks-enero-como-prepararlos,preparar-selectividad-con-calendario"
 image: /favicon.svg
 ---
 

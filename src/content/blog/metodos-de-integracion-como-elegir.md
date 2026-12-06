@@ -6,7 +6,7 @@ description: Aprende a reconocer qué método de integración conviene usar, con
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
-relatedPosts: "recuperar-asignatura-universidad-segunda-convocatoria,integrales-trigonometricas-ejercicios-resueltos,integracion-por-sustitucion-cambio-variable-ejercicios,integracion-por-partes-formula-ejercicios-resueltos"
+relatedPosts: "examen-calculo-1-ingenieria-simulacro-resuelto,recuperar-asignatura-universidad-segunda-convocatoria,integrales-trigonometricas-ejercicios-resueltos,integracion-por-sustitucion-cambio-variable-ejercicios"
 image: /favicon.svg
 ---
 

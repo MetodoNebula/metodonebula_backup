@@ -7,7 +7,7 @@ description: "Introducción rigurosa al método de elementos finitos con una bar
 tag: "Ingeniería"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/ingenieria/"
-relatedPosts: "cpp-eliminacion-gauss-pivoteo-circuitos-estructuras,matlab-sistemas-lineales-condicionamiento-ingenieria,algebra-lineal-nucleo-imagen-rango-ejercicios"
+relatedPosts: "examen-metodos-numericos-resuelto-universidad,cpp-eliminacion-gauss-pivoteo-circuitos-estructuras,matlab-sistemas-lineales-condicionamiento-ingenieria,algebra-lineal-nucleo-imagen-rango-ejercicios"
 image: "/favicon.svg"
 ---
 

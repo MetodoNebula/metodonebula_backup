@@ -392,3 +392,37 @@ por asignatura, 4 de programas internacionales) y 16 artículos (8 modelos de ex
 - e) Subtítulo del hero reescrito con asignaturas y niveles (Matemáticas, Física, Química, Estadística y Programación; de ESO a Universidad) y nota de respaldo.
 - f) Franja de prueba social bajo el hero: dos citas de alumnos con antetítulo en oro.
 - g) Barra CTA móvil discreta en las páginas con `PageShell`, visible a partir del 60 % de scroll y oculta en `/contacto/`.
+
+### Segunda tanda de diciembre de 2026: profundidad por universidad y A-Level
+
+Ampliación de la reorientación anterior en dos frentes, tras comprobar que el catálogo
+`src/content/university-coverage.json` contiene exactamente las 7 universidades que ya tenían hub
+(Alicante, Cádiz, Murcia, Málaga, Zaragoza, UPV y Universitat de València): **no falta ninguna
+universidad por crear**, así que la ampliación es por asignatura dentro de cada una.
+
+- **14 páginas universidad × asignatura**, dos por universidad, saliendo de los pares
+  Cálculo/Programación que ya existían: Análisis Matemático y Física General (UA), Física I de
+  Tecnologías Industriales y Estadística de ADE (UCA), Álgebra Lineal de Matemáticas y Química
+  General de Biotecnología (UMU), Cálculo de Ingeniería Mecánica y Estadística de Ingeniería de la
+  Salud (UMA), Física I de Ingeniería Civil y Álgebra Lineal de Ingeniería Mecánica (UNIZAR),
+  Cálculo de Ciencia de Datos y Física de Aeroespacial (UPV), Econometría de Economía y Química
+  General del Grado en Química (UV).
+- **3 páginas de asignatura independientes de universidad:** Física II y electromagnetismo, Métodos
+  Numéricos y Estructuras de Datos y Algoritmos. No se creó una página genérica de Química
+  universitaria porque `/clases-particulares/quimica/` ya cubre ese término.
+- **1 página de programa internacional:** `/preparacion-examenes/ib-economics/`.
+- **7 artículos nuevos:** 4 modelos de examen universitario (Física II, Química General, Métodos
+  Numéricos, Estructuras de Datos) y 3 de programas internacionales (papers de IB Economics,
+  estructura de los A-Levels, A-Level frente a IB en España).
+- **1 artículo ampliado:** `examen-calculo-1-ingenieria-simulacro-resuelto` pasa de 484 a 1.085
+  palabras con una segunda tanda de tres ejercicios (L'Hôpital, partes y optimización) y su tabla
+  de corrección. Era el único modelo de examen universitario que existía y estaba muy por debajo
+  del estándar del formato.
+
+Control de canibalización: solapamiento Jaccard máximo de 0,51 entre cualquier par que incluya una
+página nueva, tras reescribir dos páginas que estaban en 0,76 y 0,64 frente a
+`/clases-particulares/econometria-universidad/` y `/clases-particulares/calculo-ingenieria-informatica-upv/`.
+Todo el código de los artículos de programación y todos los resultados numéricos de los modelos de
+examen se han ejecutado y comprobado antes de publicar.
+
+Estado del sitio tras esta tanda: 83 `servicePages`, 583 páginas estáticas y 407 artículos publicados.

@@ -7,7 +7,7 @@ description: "Cómo se accede a una universidad española con el Diploma del IB:
 tag: "IB"
 category: "Exámenes internacionales"
 relatedService: "/clases-particulares/gcse-ib/"
-relatedPosts: "ib-nota-final-45-puntos-como-se-calcula,ib-mocks-enero-como-prepararlos,ib-gcse-como-preparar-examenes-internacionales"
+relatedPosts: "ib-economics-papers-como-responder,ib-nota-final-45-puntos-como-se-calcula,ib-mocks-enero-como-prepararlos,ib-gcse-como-preparar-examenes-internacionales"
 image: "/favicon.svg"
 ---
 

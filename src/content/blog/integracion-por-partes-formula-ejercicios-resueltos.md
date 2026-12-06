@@ -7,7 +7,7 @@ description: Domina la fórmula de integración por partes y la regla ALPES para
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
-relatedPosts: metodos-de-integracion-como-elegir,integracion-por-sustitucion-cambio-variable-ejercicios,que-son-las-integrales-y-para-que-se-utilizan
+relatedPosts: "examen-calculo-1-ingenieria-simulacro-resuelto,metodos-de-integracion-como-elegir,integracion-por-sustitucion-cambio-variable-ejercicios,que-son-las-integrales-y-para-que-se-utilizan"
 image: /favicon.svg
 ---
 

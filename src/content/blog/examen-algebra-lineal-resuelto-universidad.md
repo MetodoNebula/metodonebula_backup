@@ -7,7 +7,7 @@ description: "Modelo de examen de Álgebra Lineal resuelto: sistemas con paráme
 tag: "Universidad"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/algebra-lineal-universidad/"
-relatedPosts: "algebra-lineal-nucleo-imagen-rango-ejercicios,diagonalizacion-matrices-autovalores-autovectores-ejercicios,matrices-determinantes-sistemas-ecuaciones-guia"
+relatedPosts: "examen-metodos-numericos-resuelto-universidad,algebra-lineal-nucleo-imagen-rango-ejercicios,diagonalizacion-matrices-autovalores-autovectores-ejercicios,matrices-determinantes-sistemas-ecuaciones-guia"
 image: "/favicon.svg"
 ---
 

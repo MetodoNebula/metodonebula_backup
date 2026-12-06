@@ -226,7 +226,9 @@
             "/clases-particulares/matematicas-1-ingenieria-informatica-ua/",
             "/clases-particulares/programacion-ingenieria-informatica-ua/",
             "/clases-particulares/matematica-discreta-ingenieria-informatica-ua/",
-            "/clases-particulares/bioestadistica-enfermeria-ua/"
+            "/clases-particulares/bioestadistica-enfermeria-ua/",
+            "/clases-particulares/analisis-matematico-grado-matematicas-ua/",
+            "/clases-particulares/fisica-general-grado-fisica-ua/"
           ]
         },
         {
@@ -291,7 +293,10 @@
             "/clases-particulares/ecuaciones-diferenciales-universidad/",
             "/clases-particulares/matematica-discreta-universidad/",
             "/clases-particulares/bioestadistica-universidad/",
-            "/clases-particulares/econometria-universidad/"
+            "/clases-particulares/econometria-universidad/",
+            "/clases-particulares/fisica-ii-electromagnetismo-universidad/",
+            "/clases-particulares/metodos-numericos-universidad/",
+            "/clases-particulares/estructuras-datos-algoritmos-universidad/"
           ]
         },
         {
@@ -346,7 +351,9 @@
             "/clases-particulares/calculo-ingenieria-aeroespacial-uca/",
             "/clases-particulares/programacion-ingenieria-informatica-uca/",
             "/clases-particulares/algebra-ingenieria-informatica-uca/",
-            "/clases-particulares/bioestadistica-medicina-uca/"
+            "/clases-particulares/bioestadistica-medicina-uca/",
+            "/clases-particulares/fisica-i-tecnologias-industriales-uca/",
+            "/clases-particulares/estadistica-ade-uca/"
           ]
         },
         {
@@ -395,7 +402,9 @@
             "/clases-particulares/calculo-fisica-umu/",
             "/clases-particulares/programacion-ingenieria-informatica-umu/",
             "/clases-particulares/bioestadistica-enfermeria-umu/",
-            "/clases-particulares/modelos-estadisticos-psicologia-umu/"
+            "/clases-particulares/modelos-estadisticos-psicologia-umu/",
+            "/clases-particulares/algebra-lineal-grado-matematicas-umu/",
+            "/clases-particulares/quimica-general-biotecnologia-umu/"
           ]
         },
         {
@@ -444,7 +453,9 @@
             "/clases-particulares/calculo-para-la-computacion-uma/",
             "/clases-particulares/fundamentos-programacion-ingenieria-informatica-uma/",
             "/clases-particulares/matematica-discreta-ingenieria-informatica-uma/",
-            "/clases-particulares/bioestadistica-enfermeria-uma/"
+            "/clases-particulares/bioestadistica-enfermeria-uma/",
+            "/clases-particulares/calculo-ingenieria-mecanica-uma/",
+            "/clases-particulares/estadistica-ingenieria-salud-uma/"
           ]
         },
         {
@@ -494,7 +505,9 @@
             "/clases-particulares/calculo-ingenieria-biomedica-unizar/",
             "/clases-particulares/programacion-ingenieria-informatica-unizar/",
             "/clases-particulares/matematica-discreta-ingenieria-informatica-unizar/",
-            "/clases-particulares/estadistica-ingenieria-informatica-unizar/"
+            "/clases-particulares/estadistica-ingenieria-informatica-unizar/",
+            "/clases-particulares/fisica-i-ingenieria-civil-unizar/",
+            "/clases-particulares/algebra-lineal-ingenieria-mecanica-unizar/"
           ]
         },
         {
@@ -543,7 +556,9 @@
             "/clases-particulares/calculo-ingenieria-informatica-upv/",
             "/clases-particulares/programacion-ingenieria-informatica-upv/",
             "/clases-particulares/algebra-matematica-discreta-ingenieria-informatica-upv/",
-            "/clases-particulares/estadistica-ingenieria-upv/"
+            "/clases-particulares/estadistica-ingenieria-upv/",
+            "/clases-particulares/calculo-ciencia-datos-upv/",
+            "/clases-particulares/fisica-ingenieria-aeroespacial-upv/"
           ]
         },
         {
@@ -592,7 +607,9 @@
             "/clases-particulares/calculo-i-fisica-uv/",
             "/clases-particulares/programacion-ciencia-datos-uv/",
             "/clases-particulares/matematica-discreta-ciencia-datos-uv/",
-            "/clases-particulares/estadistica-psicologia-uv/"
+            "/clases-particulares/estadistica-psicologia-uv/",
+            "/clases-particulares/econometria-economia-uv/",
+            "/clases-particulares/quimica-general-grado-quimica-uv/"
           ]
         },
         {
@@ -653,7 +670,8 @@
             "/preparacion-examenes/ib-physics/",
             "/preparacion-examenes/ib-chemistry/",
             "/preparacion-examenes/igcse-matematicas/",
-            "/preparacion-examenes/a-level-matematicas/"
+            "/preparacion-examenes/a-level-matematicas/",
+            "/preparacion-examenes/ib-economics/"
           ]
         },
         {
@@ -664,7 +682,10 @@
             "/clases-particulares/calculo-universitario/",
             "/clases-particulares/fisica-ingenieria/",
             "/clases-particulares/ecuaciones-diferenciales-universidad/",
-            "/clases-particulares/matematica-discreta-universidad/"
+            "/clases-particulares/matematica-discreta-universidad/",
+            "/clases-particulares/fisica-ii-electromagnetismo-universidad/",
+            "/clases-particulares/metodos-numericos-universidad/",
+            "/clases-particulares/estructuras-datos-algoritmos-universidad/"
           ]
         }
       ],
@@ -7030,6 +7051,2009 @@
         "/preparacion-examenes/igcse-matematicas/",
         "/clases-particulares/gcse-ib/",
         "/clases-particulares/calculo-universitario/"
+      ],
+      "priority": "0.8"
+    },
+    {
+      "path": "/clases-particulares/analisis-matematico-grado-matematicas-ua/",
+      "parentPath": "/clases-particulares/universidad-alicante/",
+      "parentLabel": "Universidad de Alicante",
+      "title": "Clases de Análisis Matemático en el Grado en Matemáticas UA | Método Nebula",
+      "description": "Clases online de Análisis Matemático para el Grado en Matemáticas de la UA: épsilon-delta, sucesiones, series y demostración escrita con rigor.",
+      "h1": "Clases de Análisis Matemático para el Grado en Matemáticas de la UA",
+      "heroLabel": "Análisis · UA",
+      "audience": "Para estudiantes del Grado en Matemáticas de la Universidad de Alicante que llegaron de Bachillerato siendo los mejores de su clase y se topan con la primera asignatura en la que calcular bien no sirve de nada.",
+      "quickAnswer": "Clases particulares online de Análisis Matemático para el Grado en Matemáticas de la Universidad de Alicante. Esta asignatura no evalúa cálculo: evalúa demostración. El trabajo se centra en manejar la definición formal de límite y continuidad, en construir argumentos con épsilon y delta y en escribirlos con el rigor que pide la corrección. Se parte de la guía docente vigente, de los apuntes del grupo y de los exámenes anteriores que aporte el alumno. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Alicante. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página.",
+      "problemsHeading": "El salto que nadie avisa",
+      "problems": [
+        "Venir de calcular límites con reglas y encontrarse con que hay que demostrar que el límite existe.",
+        "La definición épsilon-delta entendida al leerla y bloqueada al escribirla.",
+        "Confundir convergencia puntual y uniforme, que es la distinción que más suspende en la asignatura.",
+        "Saber enunciar los teoremas y no saber cuándo se pueden aplicar ni qué hipótesis hay que comprobar.",
+        "Escribir demostraciones correctas en la idea pero incompletas en la justificación."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Números reales: supremo, ínfimo y completitud.",
+        "Sucesiones: convergencia, sucesiones de Cauchy y subsucesiones.",
+        "Límites y continuidad con la definición formal.",
+        "Teoremas de Bolzano, Weierstrass y del valor medio, con sus hipótesis.",
+        "Derivabilidad, Taylor y análisis del resto.",
+        "Series numéricas y criterios de convergencia.",
+        "Sucesiones y series de funciones: convergencia puntual y uniforme.",
+        "Integral de Riemann: construcción y propiedades."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Plantillas de redacción para demostraciones épsilon-delta, con el esqueleto antes del contenido.",
+        "Una lista de teoremas con sus hipótesis separadas de su conclusión, que es lo que pide el examen.",
+        "Contraejemplos clásicos: funciones que separan cada par de conceptos parecidos.",
+        "Exámenes y hojas de problemas del grupo que aporte el alumno.",
+        "Registro de frases de justificación que los correctores esperan y que casi nadie escribe."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Diagnóstico sobre una demostración escrita, no sobre cálculo.",
+        "Cierre del lenguaje formal: cuantificadores, negaciones y orden de las variables.",
+        "Un concepto por sesión, con su definición, su contraejemplo y su demostración tipo.",
+        "Corrección línea a línea de lo que escribe el alumno.",
+        "Simulacros con el formato y el nivel de exigencia de la asignatura."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida. En Análisis el alumno escribe durante la sesión y se corrige su redacción: no se le entrega una demostración modelo para memorizar.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión de la demostración escrita entre sesiones.",
+        "La definición o el teorema del día, con sus hipótesis desglosadas.",
+        "Demostración guiada, escrita por el alumno.",
+        "Un problema de examen en autonomía.",
+        "Cierre: qué quedó sin justificar y qué se practica."
+      ],
+      "differentiator": "En Análisis la nota se pierde por lo que no se escribe. Por eso aquí se trabaja la redacción del alumno con el mismo nivel de exigencia que el examen, en lugar de explicar demostraciones ya hechas.",
+      "studentInput": "Guía docente, apuntes del grupo, hojas de problemas, exámenes anteriores si los tienes y la fecha del próximo parcial.",
+      "reasonableOutcomes": "Demostraciones con cuantificadores bien ordenados, hipótesis comprobadas de forma explícita y vocabulario preciso. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Mándame una demostración que hayas intentado y el enunciado del último parcial.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas de la UA",
+      "secondaryCtaPath": "/clases-particulares/universidad-alicante/",
+      "faq": [
+        {
+          "q": "Sacaba sobresaliente en Bachillerato y aquí voy justo. ¿Es normal?",
+          "a": "Es lo más frecuente del primer curso del grado. Lo que se evaluaba antes era ejecutar procedimientos; lo que se evalúa aquí es argumentar. Son habilidades distintas y la segunda se aprende."
+        },
+        {
+          "q": "¿Cómo se escribe una demostración épsilon-delta?",
+          "a": "Con una estructura fija: se parte del épsilon dado, se construye el delta y se verifica la implicación. El trabajo previo, que casi nunca se escribe en el examen, es el borrador donde se encuentra ese delta."
+        },
+        {
+          "q": "¿Qué diferencia hay entre convergencia puntual y uniforme?",
+          "a": "El orden de los cuantificadores: en la uniforme el índice no depende del punto. Se trabaja con contraejemplos concretos hasta que la diferencia es visible, no memorizada."
+        },
+        {
+          "q": "¿Sirve también para Análisis II o Análisis Real?",
+          "a": "Sí, si el bloque está en tu guía docente. El punto de partida es siempre tu asignatura concreta."
+        },
+        {
+          "q": "¿Seguís el temario concreto de la UA?",
+          "a": "El punto de partida es la guía docente vigente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. No se trabaja con un temario genérico. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Alicante. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página."
+        },
+        {
+          "q": "¿Se puede preparar solo la recuperación?",
+          "a": "Sí, y con el examen corregido delante el plan sale mucho más dirigido, porque se ve qué justificaciones faltaban."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-calculo-ii-resuelto-universidad",
+        "series-numericas-criterios-convergencia-universidad",
+        "series-taylor-maclaurin-ejercicios-resueltos",
+        "como-estudiar-matematicas-sin-memorizar"
+      ],
+      "relatedServices": [
+        "/clases-particulares/matematicas-1-ingenieria-informatica-ua/",
+        "/clases-particulares/calculo-universitario/",
+        "/clases-particulares/matematica-discreta-universidad/"
+      ],
+      "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/fisica-general-grado-fisica-ua/",
+      "parentPath": "/clases-particulares/universidad-alicante/",
+      "parentLabel": "Universidad de Alicante",
+      "title": "Clases de Física General en el Grado en Física UA | Método Nebula",
+      "description": "Clases online de Física General para el Grado en Física de la UA: mecánica, oscilaciones, campos y el aparato matemático que exige la asignatura.",
+      "h1": "Clases de Física General para el Grado en Física de la UA",
+      "heroLabel": "Física General · UA",
+      "audience": "Para estudiantes del Grado en Física de la Universidad de Alicante que descubren en primero que la física del grado se escribe con vectores, derivadas e integrales desde el primer día.",
+      "quickAnswer": "Clases particulares online de Física General para el Grado en Física de la Universidad de Alicante. La dificultad real de primero rara vez es conceptual: es que el aparato matemático llega antes que las asignaturas de matemáticas que lo justifican. El plan trabaja la física y el cálculo vectorial que necesita, en paralelo y sobre los problemas concretos de la asignatura. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Alicante. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página.",
+      "problemsHeading": "Dónde se atasca primero de Física",
+      "problems": [
+        "Necesitar integrales de línea y productos vectoriales antes de haberlos dado en Cálculo o Álgebra.",
+        "Plantear problemas con fórmulas de Bachillerato cuando el grado pide partir de la definición.",
+        "Confundir magnitudes escalares y vectoriales al proyectar sobre ejes.",
+        "No saber estimar si un resultado es razonable: unidades, orden de magnitud y casos límite.",
+        "Laboratorio: tratamiento de errores e incertidumbres, que puntúa y que casi nadie practica."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Cálculo vectorial aplicado: productos, gradiente y circulación.",
+        "Cinemática y dinámica de la partícula en varias dimensiones.",
+        "Trabajo, energía y campos conservativos.",
+        "Sistemas de partículas, centro de masas y momento lineal.",
+        "Sólido rígido: momento de inercia, momento angular y rodadura.",
+        "Oscilaciones y ondas mecánicas.",
+        "Gravitación y campo eléctrico desde la definición.",
+        "Tratamiento de datos experimentales e incertidumbres."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Fichas que conectan cada bloque de física con la herramienta matemática que necesita.",
+        "Problemas resueltos partiendo de la definición, no de la fórmula final.",
+        "Rutina de comprobación: unidades, dimensiones, casos límite y orden de magnitud.",
+        "Boletines y exámenes del grupo que aporte el alumno.",
+        "Guion de propagación de errores para las prácticas de laboratorio."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Prueba inicial sobre vectores, derivadas e integrales aplicadas a física.",
+        "Cierre en paralelo de las herramientas matemáticas que frenan.",
+        "Un bloque por sesión, siempre llegando a la fórmula desde la definición.",
+        "Problemas de examen escritos como se corrigen.",
+        "Simulacros cronometrados antes de cada parcial."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida, planificadas contra el calendario de parciales. Cada sesión parte de un problema del boletín del grupo, no de un enunciado inventado.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Qué se dio en clase esta semana y qué quedó sin entender.",
+        "El bloque del día, con el dibujo y los ejes antes que la fórmula.",
+        "Problema guiado deducido desde la definición.",
+        "Problema de examen en autonomía y con tiempo.",
+        "Cierre: comprobaciones hechas y prioridad de la semana."
+      ],
+      "differentiator": "En primero de Física el cuello de botella es matemático, no conceptual. Trabajar las dos cosas a la vez, sobre los mismos problemas, es más rápido que esperar a que Cálculo alcance a Física.",
+      "studentInput": "Guía docente, boletines del grupo, apuntes, guiones de laboratorio y los exámenes anteriores que tengas.",
+      "reasonableOutcomes": "Problemas planteados desde la definición, manejo del cálculo vectorial aplicado y comprobaciones sistemáticas del resultado. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime qué bloques habéis dado ya y mándame un boletín de problemas del grupo.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas de la UA",
+      "secondaryCtaPath": "/clases-particulares/universidad-alicante/",
+      "faq": [
+        {
+          "q": "Voy bien en física y mal en las matemáticas que exige. ¿Qué hago?",
+          "a": "Trabajarlas sobre los problemas de física, no por separado. Los vectores, las derivadas parciales y las integrales de línea se entienden mucho más rápido cuando tienen un significado físico delante."
+        },
+        {
+          "q": "¿Por qué me quitan puntos si el resultado es correcto?",
+          "a": "Casi siempre por unidades, por no indicar el sistema de referencia o por no justificar la hipótesis de partida. Son tres cosas que se corrigen con una rutina fija."
+        },
+        {
+          "q": "¿Trabajáis también las prácticas de laboratorio?",
+          "a": "La parte de tratamiento de datos e incertidumbres sí, que es la que puntúa en la memoria y la que menos se enseña."
+        },
+        {
+          "q": "¿Sirve para Física I de una ingeniería?",
+          "a": "El enfoque del Grado en Física es más formal. Para ingeniería existe una página específica, porque el nivel de exigencia matemática es distinto."
+        },
+        {
+          "q": "¿Seguís el temario concreto de la UA?",
+          "a": "El punto de partida es la guía docente vigente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. No se trabaja con un temario genérico. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Alicante. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página."
+        },
+        {
+          "q": "¿Se puede empezar a mitad de cuatrimestre?",
+          "a": "Sí, y es lo habitual, normalmente tras un primer parcial. En ese caso se prioriza lo que más pesa en la nota restante."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-fisica-i-ingenieria-resuelto",
+        "derivadas-parciales-gradiente-ejercicios",
+        "integrales-linea-teorema-green-ingenieria-ejercicios",
+        "oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria"
+      ],
+      "relatedServices": [
+        "/clases-particulares/fundamentos-fisicos-ingenieria-aeroespacial-ua/",
+        "/clases-particulares/fisica-ingenieria/",
+        "/clases-particulares/calculo-universitario/"
+      ],
+      "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/fisica-i-tecnologias-industriales-uca/",
+      "parentPath": "/clases-particulares/universidad-cadiz/",
+      "parentLabel": "Universidad de Cádiz",
+      "title": "Clases de Física I en Tecnologías Industriales UCA | Método Nebula",
+      "description": "Clases online de Física I para Ingeniería en Tecnologías Industriales en la UCA: diagramas de sólido libre, energía, sólido rígido y problemas de examen.",
+      "h1": "Clases de Física I para Ingeniería en Tecnologías Industriales en la UCA",
+      "heroLabel": "Física I · UCA",
+      "audience": "Para estudiantes de Ingeniería en Tecnologías Industriales en la Universidad de Cádiz que entienden la teoría en clase y se quedan en blanco delante de un problema largo de examen.",
+      "quickAnswer": "Clases particulares online de Física I para Ingeniería en Tecnologías Industriales en la Universidad de Cádiz. En esta asignatura el examen se juega en el primer minuto: el diagrama de sólido libre y la elección de ejes deciden si el problema sale en tres pasos o en quince. El plan trabaja ese paso de forma explícita, con los problemas y el formato de evaluación del grupo. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Cádiz. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página.",
+      "problemsHeading": "Dónde se pierde la nota",
+      "problems": [
+        "Empezar a escribir fórmulas antes de dibujar el diagrama de fuerzas.",
+        "Elegir ejes horizontales en un plano inclinado y multiplicar el trabajo por tres.",
+        "Confundir cuándo conviene resolver por dinámica y cuándo por energía.",
+        "Sólido rígido: tratar el momento de inercia como un dato y no como algo que depende del eje.",
+        "Problemas largos de varios apartados en los que un error inicial arrastra todo lo demás."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Cinemática en una y varias dimensiones.",
+        "Dinámica de la partícula: diagramas de sólido libre y rozamiento.",
+        "Trabajo, energía y potencia; fuerzas conservativas.",
+        "Momento lineal, impulso y choques.",
+        "Dinámica de rotación y sólido rígido.",
+        "Estática: equilibrio de fuerzas y de momentos.",
+        "Oscilaciones y movimiento armónico simple."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Una colección de diagramas de sólido libre resueltos, sin resolver el resto del problema.",
+        "Criterio escrito para decidir entre dinámica y energía en cada enunciado.",
+        "Problemas de parciales anteriores que aporte el alumno, trabajados con reloj.",
+        "Rutina de comprobación: unidades, signos y coherencia física del resultado.",
+        "Lista de errores recurrentes, revisada antes de cada prueba."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Prueba inicial centrada en planteamiento, no en cálculo.",
+        "Sesiones dedicadas solo a dibujar diagramas, sin resolver, hasta que el paso es automático.",
+        "Un bloque por semana, con el criterio de decisión explícito.",
+        "Problemas completos de varios apartados, que es el formato real del examen.",
+        "Simulacros cronometrados antes de cada parcial."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida y plan por semanas contra el calendario de evaluación de la asignatura, trabajando sobre los boletines y exámenes del grupo.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión del problema corregido de la sesión anterior.",
+        "El bloque del día: diagrama y ejes antes que ecuaciones.",
+        "Problema guiado completo, escrito como se corrige.",
+        "Problema de examen en autonomía y con tiempo medido.",
+        "Cierre: dónde se perdió tiempo y qué se practica."
+      ],
+      "differentiator": "Casi nadie practica el diagrama de sólido libre por separado, porque parece la parte fácil. Es la que decide el problema, y aquí se entrena como una habilidad propia antes de resolver nada.",
+      "studentInput": "Guía docente, boletines y apuntes del grupo, parciales anteriores si los tienes y el calendario de pruebas.",
+      "reasonableOutcomes": "Diagramas correctos a la primera, criterio para elegir el método y problemas de varios apartados completados con tiempo. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Mándame un problema de parcial que no te saliera y la guía docente de la asignatura.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas de la UCA",
+      "secondaryCtaPath": "/clases-particulares/universidad-cadiz/",
+      "faq": [
+        {
+          "q": "Entiendo la teoría pero no sé empezar los problemas. ¿Por qué?",
+          "a": "Porque falta el paso intermedio entre teoría y ecuación, que es el dibujo. Es un paso que casi nunca se enseña de forma explícita y que se puede entrenar aparte."
+        },
+        {
+          "q": "¿Cuándo uso energía y cuándo dinámica?",
+          "a": "Una regla práctica: si el enunciado no pregunta por el tiempo ni por una fuerza instantánea, casi siempre sale más corto por energía. El criterio completo se escribe y se entrena."
+        },
+        {
+          "q": "¿Trabajáis con los exámenes de otros cursos?",
+          "a": "Sí, si el alumno los aporta. Son la referencia más fiable del nivel y del estilo de corrección."
+        },
+        {
+          "q": "¿Sirve para Física I de otras ingenierías de la UCA?",
+          "a": "El bloque de contenidos es muy parecido entre ingenierías industriales. El plan se ajusta siempre a la guía docente del alumno."
+        },
+        {
+          "q": "¿Seguís el temario concreto de la UCA?",
+          "a": "El punto de partida es la guía docente vigente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. No se trabaja con un temario genérico. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Cádiz. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página."
+        },
+        {
+          "q": "¿Se puede preparar solo la recuperación?",
+          "a": "Sí. Con el examen suspenso delante se ve si el fallo fue de planteamiento o de cálculo, y el plan cambia por completo según cuál sea."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-fisica-i-ingenieria-resuelto",
+        "oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria",
+        "convocatoria-enero-universidad-plan-cuatro-semanas",
+        "examen-calculo-1-ingenieria-simulacro-resuelto"
+      ],
+      "relatedServices": [
+        "/clases-particulares/calculo-ingenieria-aeroespacial-uca/",
+        "/clases-particulares/fisica-ingenieria/",
+        "/clases-particulares/algebra-ingenieria-informatica-uca/"
+      ],
+      "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/estadistica-ade-uca/",
+      "parentPath": "/clases-particulares/universidad-cadiz/",
+      "parentLabel": "Universidad de Cádiz",
+      "title": "Clases de Estadística para ADE en la UCA | Método Nebula",
+      "description": "Clases online de Estadística para el Grado en ADE de la UCA: descriptiva, probabilidad, distribuciones, inferencia e interpretación con datos de empresa.",
+      "h1": "Clases de Estadística para el Grado en ADE en la UCA",
+      "heroLabel": "Estadística · UCA",
+      "audience": "Para estudiantes del Grado en Administración y Dirección de Empresas de la Universidad de Cádiz que eligieron una carrera de gestión y se encuentran con dos asignaturas cuantitativas seguidas.",
+      "quickAnswer": "Clases particulares online de Estadística para el Grado en ADE en la Universidad de Cádiz. El objetivo no es el cálculo, que la hoja de cálculo hace sola: es saber qué herramienta corresponde a cada pregunta de negocio y qué significa el resultado en términos de decisión. Se parte de la guía docente vigente, de las prácticas del grupo y de los exámenes anteriores que aporte el alumno. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Cádiz. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página.",
+      "problemsHeading": "Dónde se atasca la gente en ADE",
+      "problems": [
+        "Arrastrar una base matemática floja de Bachillerato de Ciencias Sociales.",
+        "Memorizar fórmulas de distribuciones sin saber cuál modela cada situación.",
+        "Confundir población y muestra, que es lo que estropea después toda la inferencia.",
+        "Interpretar un intervalo de confianza como si fuera una probabilidad sobre la media.",
+        "Hacer bien los cálculos y no saber qué responder cuando preguntan qué decisión tomarías."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Descriptiva: medidas de posición, dispersión y forma aplicadas a datos de empresa.",
+        "Probabilidad: sucesos, condicionada y teorema de Bayes.",
+        "Variables aleatorias discretas y continuas.",
+        "Distribuciones binomial, Poisson y normal, y cuándo aplica cada una.",
+        "Muestreo y distribución de la media muestral.",
+        "Intervalos de confianza para media y proporción.",
+        "Contrastes de hipótesis y su interpretación en términos de decisión.",
+        "Regresión lineal simple y correlación."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Un cuadro de una página con las distribuciones y la situación que modela cada una.",
+        "Casos con datos de empresa: ventas, defectos, tiempos de espera y encuestas.",
+        "Plantillas de interpretación escrita para intervalos y contrastes.",
+        "Hojas de cálculo con los ejercicios resueltos paso a paso.",
+        "Exámenes anteriores que aporte el alumno, con su criterio de corrección."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Diagnóstico sobre lectura de enunciados, antes que sobre cálculo.",
+        "Reconstrucción de la base aritmética y algebraica mínima si hace falta.",
+        "Un bloque por sesión, entrando siempre por la pregunta de negocio.",
+        "Interpretación escrita de cada resultado, porque es lo que puntúa.",
+        "Simulacros con el formato real del examen de la asignatura."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pantalla compartida, trabajando con la hoja de cálculo o el software que use la asignatura y con los enunciados reales del grupo.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Lectura del enunciado y traducción a términos estadísticos.",
+        "Elección de la herramienta con el cuadro de decisión delante.",
+        "Resolución guiada, a mano o con hoja de cálculo.",
+        "Redacción de la conclusión por parte del alumno.",
+        "Cierre: qué distingue este caso del siguiente parecido."
+      ],
+      "differentiator": "En ADE la estadística se suspende por no entender qué pide el enunciado, no por no saber calcular. Por eso cada sesión empieza leyendo un enunciado y traduciéndolo, y no explicando una fórmula.",
+      "studentInput": "Guía docente, apuntes y prácticas del grupo, el software o la hoja de cálculo que uséis y los exámenes anteriores que tengas.",
+      "reasonableOutcomes": "Elección razonada de la herramienta, interpretación escrita correcta de intervalos y contrastes, y manejo de la hoja de cálculo. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime qué bloques lleváis dados y mándame un examen anterior si lo tienes.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas de la UCA",
+      "secondaryCtaPath": "/clases-particulares/universidad-cadiz/",
+      "faq": [
+        {
+          "q": "Vengo de Bachillerato de Ciencias Sociales y voy muy justo. ¿Puedo aprobar?",
+          "a": "Sí. La aritmética que se necesita es limitada y se puede cerrar en pocas sesiones. Lo que decide la nota es el criterio para elegir la herramienta y la interpretación."
+        },
+        {
+          "q": "¿Cómo sé qué distribución usar?",
+          "a": "Por la pregunta: si se cuentan éxitos en un número fijo de intentos, binomial; si se cuentan sucesos por unidad de tiempo, Poisson; si se mide una magnitud continua, normal. Con el cuadro delante es inmediato."
+        },
+        {
+          "q": "¿Qué significa un intervalo de confianza del 95 %?",
+          "a": "Que si repitiésemos el muestreo muchas veces, el 95 % de los intervalos construidos así contendría el valor poblacional. No es la probabilidad de que el valor esté en ese intervalo concreto, y confundirlo resta puntos."
+        },
+        {
+          "q": "¿Sirve también para Econometría o para el TFG?",
+          "a": "La base sí. Econometría y el acompañamiento de TFG tienen sus propias páginas porque el alcance es distinto."
+        },
+        {
+          "q": "¿Seguís el temario concreto de la UCA?",
+          "a": "El punto de partida es la guía docente vigente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. No se trabaja con un temario genérico. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Cádiz. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página."
+        },
+        {
+          "q": "¿Se puede empezar a mitad de cuatrimestre?",
+          "a": "Sí. Es lo más habitual, normalmente tras un primer parcial, y en ese caso se prioriza lo que más pesa en la nota restante."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-estadistica-universidad-resuelto",
+        "que-prueba-estadistica-utilizar-guia-test-correcto",
+        "probabilidad-condicionada-bayes-problemas-resueltos",
+        "p-valor-intervalo-confianza-tamano-efecto-ejemplo"
+      ],
+      "relatedServices": [
+        "/clases-particulares/economia-ade/",
+        "/clases-particulares/estadistica-universidad/",
+        "/clases-particulares/econometria-universidad/"
+      ],
+      "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/algebra-lineal-grado-matematicas-umu/",
+      "parentPath": "/clases-particulares/universidad-murcia/",
+      "parentLabel": "Universidad de Murcia",
+      "title": "Clases de Álgebra Lineal en el Grado en Matemáticas UMU | Método Nebula",
+      "description": "Clases online de Álgebra Lineal para el Grado en Matemáticas de la UMU: espacios vectoriales, aplicaciones lineales, formas canónicas y demostración.",
+      "h1": "Clases de Álgebra Lineal para el Grado en Matemáticas de la UMU",
+      "heroLabel": "Álgebra Lineal · UMU",
+      "audience": "Para estudiantes del Grado en Matemáticas de la Universidad de Murcia que manejan bien las matrices y se encuentran con una asignatura donde las matrices son lo de menos.",
+      "quickAnswer": "Clases particulares online de Álgebra Lineal para el Grado en Matemáticas de la Universidad de Murcia. En un grado de matemáticas la asignatura no va de calcular determinantes: va de espacios vectoriales, aplicaciones lineales y de demostrar propiedades sobre ellos. El trabajo se centra en el lenguaje abstracto y en la redacción de pruebas, con la guía docente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Murcia. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página.",
+      "problemsHeading": "El salto a lo abstracto",
+      "problems": [
+        "Pensar en vectores como flechas o como listas de números cuando el curso ya trabaja con espacios de funciones o de polinomios.",
+        "Saber calcular una base y no saber demostrar que un conjunto lo es.",
+        "Confundir la aplicación lineal con su matriz, que depende de la base elegida.",
+        "Cambios de base: entender la idea y equivocarse sistemáticamente en el sentido de la matriz de paso.",
+        "Formas canónicas de Jordan trabajadas como receta, sin entender qué clasifican."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Espacios vectoriales abstractos: subespacios, generadores, independencia y bases.",
+        "Dimensión, suma directa y fórmula de Grassmann.",
+        "Aplicaciones lineales: núcleo, imagen y teorema de las dimensiones.",
+        "Matriz asociada y cambios de base.",
+        "Diagonalización: autovalores, autovectores y criterios.",
+        "Forma canónica de Jordan y polinomio mínimo.",
+        "Espacios con producto escalar, ortogonalidad y Gram-Schmidt.",
+        "Formas bilineales y cuadráticas."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Plantillas de demostración para los enunciados tipo del curso: «demuestra que es subespacio», «demuestra que es base».",
+        "Ejemplos sistemáticos con espacios de polinomios, matrices y funciones, no solo con el espacio euclídeo.",
+        "Un esquema del cambio de base con el sentido de cada matriz escrito, que es el error más repetido.",
+        "Hojas de problemas y exámenes del grupo que aporte el alumno.",
+        "Contraejemplos para cada par de conceptos que se confunden."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Diagnóstico con un enunciado de demostración, no con un cálculo.",
+        "Cierre del lenguaje de espacios vectoriales antes de avanzar.",
+        "Un concepto por sesión, con su definición, su ejemplo no estándar y su demostración.",
+        "Corrección de la redacción del alumno, línea a línea.",
+        "Simulacros con el nivel de exigencia real de la asignatura."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida, en las que el alumno escribe demostraciones durante la sesión y se corrige su texto, no una versión modelo.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión de la demostración escrita entre sesiones.",
+        "El concepto del día, con un ejemplo que no sea de vectores de números.",
+        "Demostración guiada, escrita por el alumno.",
+        "Un problema de examen en autonomía.",
+        "Cierre: qué falta justificar y qué se practica."
+      ],
+      "differentiator": "La mayoría del material de Álgebra Lineal está escrito para ingeniería, donde todo son matrices numéricas. En un grado de matemáticas el examen pide demostrar, y para eso hace falta trabajar con espacios abstractos desde el principio.",
+      "studentInput": "Guía docente, apuntes del grupo, hojas de problemas, exámenes anteriores si los tienes y la fecha del próximo parcial.",
+      "reasonableOutcomes": "Demostraciones escritas con la estructura completa, manejo de espacios abstractos y criterio para los cambios de base. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Mándame un enunciado de demostración que hayas intentado y el último parcial.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas de la UMU",
+      "secondaryCtaPath": "/clases-particulares/universidad-murcia/",
+      "faq": [
+        {
+          "q": "Calculo bien y suspendo. ¿Qué me falta?",
+          "a": "Normalmente la parte escrita. En un grado de matemáticas la mayoría de los apartados piden demostrar o justificar, y ahí el cálculo correcto apenas puntúa por sí solo."
+        },
+        {
+          "q": "¿Cómo demuestro que un conjunto es subespacio?",
+          "a": "Con una estructura fija de tres comprobaciones, y escribiéndolas. La idea la tiene casi todo el mundo; lo que se corrige es si están las tres y si se parte de elementos arbitrarios."
+        },
+        {
+          "q": "Me pierdo con los cambios de base.",
+          "a": "Es el error más repetido y casi siempre es de sentido: qué matriz lleva de qué base a cuál. Se resuelve con un esquema escrito que se usa en todos los ejercicios hasta que es automático."
+        },
+        {
+          "q": "¿Trabajáis la forma de Jordan?",
+          "a": "Sí, y sobre todo qué clasifica y por qué existe, porque aplicarla como receta funciona hasta que el examen pregunta por el polinomio mínimo."
+        },
+        {
+          "q": "¿Seguís el temario concreto de la UMU?",
+          "a": "El punto de partida es la guía docente vigente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. No se trabaja con un temario genérico. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Murcia. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página."
+        },
+        {
+          "q": "¿Sirve para Álgebra de una ingeniería?",
+          "a": "El enfoque aquí es más formal. Para ingeniería hay una página específica, porque lo que se evalúa es distinto."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-algebra-lineal-resuelto-universidad",
+        "algebra-lineal-nucleo-imagen-rango-ejercicios",
+        "diagonalizacion-matrices-autovalores-autovectores-ejercicios",
+        "minimos-cuadrados-proyeccion-ortogonal-algebra-lineal"
+      ],
+      "relatedServices": [
+        "/clases-particulares/calculo-fisica-umu/",
+        "/clases-particulares/algebra-lineal-universidad/",
+        "/clases-particulares/matematica-discreta-universidad/"
+      ],
+      "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/quimica-general-biotecnologia-umu/",
+      "parentPath": "/clases-particulares/universidad-murcia/",
+      "parentLabel": "Universidad de Murcia",
+      "title": "Clases de Química General en Biotecnología UMU | Método Nebula",
+      "description": "Clases online de Química General para el Grado en Biotecnología de la UMU: estequiometría, equilibrio, ácido-base, redox y termoquímica aplicadas.",
+      "h1": "Clases de Química General para el Grado en Biotecnología de la UMU",
+      "heroLabel": "Química General · UMU",
+      "audience": "Para estudiantes del Grado en Biotecnología de la Universidad de Murcia que vienen de un Bachillerato con Química desigual y se encuentran una asignatura de primero que no perdona lagunas.",
+      "quickAnswer": "Clases particulares online de Química General para el Grado en Biotecnología en la Universidad de Murcia. El problema de esta asignatura casi nunca es la teoría: es que la estequiometría entra dentro de todos los demás bloques, y quien la lleva floja falla en termoquímica, equilibrio y ácido-base a la vez. El plan cierra primero esa base y después trabaja cada bloque con su plantilla de resolución. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Murcia. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página.",
+      "problemsHeading": "Dónde se atasca la gente en primero",
+      "problems": [
+        "Llegar con la estequiometría a medias y arrastrarla a cuatro bloques distintos.",
+        "Reactivo limitante, rendimiento y pureza mezclados en el mismo problema.",
+        "Equilibrio resuelto sin montar la tabla de concentraciones.",
+        "Ajustar redox por tanteo en lugar de por el método del ion-electrón.",
+        "Disoluciones reguladoras y pH de sales, que es el bloque con peor relación entre lo estudiado y lo acertado."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Estequiometría: moles, reactivo limitante, rendimiento y pureza.",
+        "Disoluciones y formas de expresar la concentración.",
+        "Estructura atómica, configuración electrónica y propiedades periódicas.",
+        "Enlace químico, geometría molecular y fuerzas intermoleculares.",
+        "Termoquímica: entalpía, ley de Hess, entropía y espontaneidad.",
+        "Cinética química y mecanismos de reacción.",
+        "Equilibrio químico, Kc, Kp y solubilidad.",
+        "Ácido-base, hidrólisis, disoluciones reguladoras y volumetrías.",
+        "Redox y electroquímica."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Una batería de estequiometría escalonada, pensada para cerrarla en pocas sesiones.",
+        "Plantillas por tipo de problema: tabla de equilibrio, ciclo de Hess y esquema ion-electrón.",
+        "Problemas con contexto biotecnológico, no solo con reactivos abstractos.",
+        "Exámenes y boletines del grupo que aporte el alumno.",
+        "Rutina de comprobación: unidades, cifras significativas y sentido químico del resultado."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Prueba inicial de estequiometría y formulación, antes de nada más.",
+        "Cierre de esa base si hace falta, porque sostiene el resto de la asignatura.",
+        "Un bloque por semana, con su plantilla de resolución escrita.",
+        "Problemas de examen anteriores desde la tercera sesión.",
+        "Simulacros cronometrados antes de cada parcial."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida y plan por semanas contra el calendario de evaluación, trabajando sobre los boletines y exámenes del grupo.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión del problema corregido de la sesión anterior.",
+        "El bloque del día con su plantilla de resolución.",
+        "Problema guiado escrito completo.",
+        "Problema de examen en autonomía con tiempo medido.",
+        "Cierre: errores detectados y ejercicios concretos para la semana."
+      ],
+      "differentiator": "La estequiometría no suele ser una pregunta independiente del examen, y por eso casi nadie la repasa. Está dentro de todas las demás, así que es lo primero que se cierra aquí.",
+      "studentInput": "Guía docente, boletines y apuntes del grupo, guiones de laboratorio y los exámenes anteriores que tengas.",
+      "reasonableOutcomes": "Problemas tipo resueltos con procedimiento fijo, menos errores de estequiometría y gestión del tiempo del examen. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime qué bloques lleváis dados y cuándo es el próximo parcial.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas de la UMU",
+      "secondaryCtaPath": "/clases-particulares/universidad-murcia/",
+      "faq": [
+        {
+          "q": "Mi Bachillerato de Química fue flojo. ¿Se puede recuperar en primero?",
+          "a": "Sí, y es lo más frecuente. Lo que hay que cerrar es poco y concreto: formulación, moles y estequiometría. A partir de ahí el curso avanza con normalidad."
+        },
+        {
+          "q": "¿Por qué fallo en equilibrio si me sé la teoría?",
+          "a": "Casi siempre por no montar la tabla de concentraciones iniciales, de cambio y de equilibrio. Con la plantilla escrita, el ejercicio deja de depender de la intuición."
+        },
+        {
+          "q": "¿Cómo se ajusta una redox para que puntúe?",
+          "a": "Por el método del ion-electrón, con las semirreacciones escritas y el balance de carga explícito. El ajuste por tanteo rara vez se acepta."
+        },
+        {
+          "q": "¿Trabajáis las prácticas de laboratorio?",
+          "a": "La parte de cálculos, rendimiento y tratamiento de datos sí, que es la que puntúa en el informe."
+        },
+        {
+          "q": "¿Seguís el temario concreto de la UMU?",
+          "a": "El punto de partida es la guía docente vigente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. No se trabaja con un temario genérico. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Murcia. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página."
+        },
+        {
+          "q": "¿Sirve para Bioquímica o para Química de otros grados?",
+          "a": "El bloque de Química General de primero es muy parecido entre grados de ciencias. El plan se ajusta a tu guía docente."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-quimica-general-universidad-resuelto",
+        "acidos-bases-ph-titulaciones-ejercicios-universidad",
+        "convocatoria-enero-universidad-plan-cuatro-semanas",
+        "examen-bioestadistica-resuelto-universidad"
+      ],
+      "relatedServices": [
+        "/clases-particulares/quimica/",
+        "/clases-particulares/bioestadistica-enfermeria-umu/",
+        "/clases-particulares/ciencias/"
+      ],
+      "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/calculo-ingenieria-mecanica-uma/",
+      "parentPath": "/clases-particulares/universidad-malaga/",
+      "parentLabel": "Universidad de Málaga",
+      "title": "Clases de Cálculo para Ingeniería Mecánica UMA | Método Nebula",
+      "description": "Apoyo online en Cálculo para Ingeniería Mecánica en la UMA: derivada e integral entendidas como herramientas de modelado para Mecánica y Estructuras.",
+      "h1": "Clases de Cálculo para Ingeniería Mecánica en la UMA",
+      "heroLabel": "Cálculo · UMA",
+      "audience": "Para quien estudia Ingeniería Mecánica en la Universidad de Málaga y quiere que el cálculo de primero quede realmente aprendido, porque es el lenguaje de Mecánica, Resistencia de Materiales y Termodinámica.",
+      "quickAnswer": "Apoyo online en Cálculo para el Grado en Ingeniería Mecánica en la Universidad de Málaga. Esta asignatura se puede aprobar memorizando y aun así dejar un hueco que reaparece en segundo: en Mecánica una integral es un momento de inercia y una derivada es una velocidad. El enfoque aquí es traducir en los dos sentidos, de la fórmula al objeto físico y del enunciado a la expresión. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Málaga. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página.",
+      "problemsHeading": "Qué suele faltar en esta asignatura",
+      "problems": [
+        "Derivar e integrar con soltura y no saber qué representa el resultado en un sistema real.",
+        "Traducir un enunciado con palabras a una expresión matemática: ahí empieza casi todo el problema.",
+        "Primitivas que salen a la primera en clase y no en el examen, porque cambia la forma del integrando.",
+        "Teoremas enunciados sin saber qué hipótesis se está usando al aplicarlos.",
+        "El salto a varias variables, que llega al final del curso y se evalúa con el mismo peso."
+      ],
+      "topicsHeading": "Qué cubrimos",
+      "topics": [
+        "Funciones, límites y continuidad: lo que hace falta para derivar con sentido.",
+        "Derivada como razón de cambio: velocidad, caudal y variación de una magnitud.",
+        "Optimización en contextos de diseño y problemas de razones relacionadas.",
+        "Polinomio de Taylor y linealización, base de cualquier aproximación en ingeniería.",
+        "Primitivas: del integrando a la técnica, con las formas que más aparecen.",
+        "Integral definida como acumulación: área, volumen, longitud, centroides y trabajo.",
+        "Series: cuándo converge una suma infinita y por qué importa.",
+        "Varias variables: parciales, gradiente, plano tangente y extremos."
+      ],
+      "resourcesHeading": "Con qué se trabaja",
+      "resources": [
+        "Un cuaderno de traducciones: enunciado en palabras, magnitud implicada y expresión resultante.",
+        "Colección de primitivas por forma del integrando, construida por el propio alumno.",
+        "Problemas con contexto mecánico: centroides, trabajo de una fuerza variable, áreas de sección.",
+        "Exámenes anteriores que aporte el alumno, resueltos en condiciones de prueba.",
+        "Comprobaciones rápidas: derivar la primitiva y revisar dimensiones del resultado."
+      ],
+      "methodHeading": "Cómo se organiza el apoyo",
+      "method": [
+        "Primera sesión: un problema con enunciado largo, para ver dónde se rompe la traducción.",
+        "Cada sesión entra por el significado y sale por la técnica, nunca al revés.",
+        "El alumno construye su propia colección de primitivas en lugar de recibir una lista.",
+        "Problemas con contexto de ingeniería desde el principio, no al final del temario.",
+        "Pruebas en condiciones reales antes de cada examen, con revisión posterior."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Sesiones individuales online con pizarra compartida, donde cada problema se dibuja antes de escribirlo, porque en ingeniería el dibujo es la mitad del planteamiento.",
+      "sessionHeading": "Cómo transcurre una sesión",
+      "sessionStructure": [
+        "Repaso del problema corregido, centrado en la decisión que falló.",
+        "El concepto del día explicado sobre una magnitud física concreta.",
+        "Traducción del enunciado: dibujo, variables y expresión.",
+        "Resolución completa, con la comprobación hecha delante.",
+        "Un problema de examen en autonomía y con tiempo medido."
+      ],
+      "differentiator": "Un alumno de mecánica no necesita un cálculo más fácil: necesita un cálculo que signifique algo. Cuando una integral deja de ser un símbolo y pasa a ser un momento de inercia, el examen de primero se aprueba y el de segundo también.",
+      "studentInput": "Guía docente, apuntes y colecciones del grupo, exámenes anteriores si los tienes y las fechas de las pruebas.",
+      "reasonableOutcomes": "Capacidad de traducir enunciados a expresiones, un repertorio propio de primitivas y resultados comprobados antes de entregar. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Mándame un problema con enunciado largo que no supieras cómo empezar.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas de la UMA",
+      "secondaryCtaPath": "/clases-particulares/universidad-malaga/",
+      "faq": [
+        {
+          "q": "Me sé las reglas pero no sé por dónde empezar un problema.",
+          "a": "Es un problema de traducción, no de cálculo. Se trabaja con un cuaderno en el que cada enunciado se convierte en dibujo, variables y expresión antes de calcular nada."
+        },
+        {
+          "q": "¿Dónde se usa esto en segundo?",
+          "a": "Un momento de inercia es una integral, un diagrama de esfuerzos es una primitiva de la carga y un balance de energía es una integral de una fuerza variable. Mecánica y Resistencia de Materiales están escritas con esto."
+        },
+        {
+          "q": "Las integrales del examen no se parecen a las de clase.",
+          "a": "Cambia la forma del integrando, no la técnica. Por eso el alumno construye su propia colección ordenada por forma: así reconoce la estructura aunque el enunciado sea nuevo."
+        },
+        {
+          "q": "¿Y si el problema es el álgebra de Bachillerato?",
+          "a": "Es frecuente y se aborda sobre la marcha, dentro de los propios problemas de cálculo. Sacarlo a un bloque aparte suele desmotivar y avanzar menos."
+        },
+        {
+          "q": "¿Se trabaja la parte de varias variables?",
+          "a": "Sí. Llega al final del curso y se evalúa igual que el resto, así que conviene no dejarla para los últimos días."
+        },
+        {
+          "q": "¿Seguís el temario concreto de la UMA?",
+          "a": "El punto de partida es tu guía docente, los apuntes del grupo y los exámenes anteriores que aportes. No se trabaja con un temario genérico. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Málaga. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-calculo-1-ingenieria-simulacro-resuelto",
+        "que-son-las-integrales-y-para-que-se-utilizan",
+        "metodos-de-integracion-como-elegir",
+        "examen-fisica-i-ingenieria-resuelto"
+      ],
+      "relatedServices": [
+        "/clases-particulares/calculo-para-la-computacion-uma/",
+        "/clases-particulares/calculo-universitario/",
+        "/clases-particulares/fisica-ingenieria/"
+      ],
+      "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/estadistica-ingenieria-salud-uma/",
+      "parentPath": "/clases-particulares/universidad-malaga/",
+      "parentLabel": "Universidad de Málaga",
+      "title": "Clases de Estadística en Ingeniería de la Salud UMA | Método Nebula",
+      "description": "Clases online de Estadística para el Grado en Ingeniería de la Salud de la UMA: probabilidad, inferencia, contrastes y análisis de datos biomédicos.",
+      "h1": "Clases de Estadística para Ingeniería de la Salud en la UMA",
+      "heroLabel": "Estadística · UMA",
+      "audience": "Para estudiantes del Grado en Ingeniería de la Salud de la Universidad de Málaga, un grado a caballo entre la informática y lo biomédico donde la estadística se evalúa con el rigor de una ingeniería y los datos de un contexto clínico.",
+      "quickAnswer": "Clases particulares online de Estadística para el Grado en Ingeniería de la Salud en la Universidad de Málaga. Es una asignatura con dos caras: el formalismo probabilístico de una ingeniería y la interpretación de datos biomédicos. El plan trabaja ambas, con el software que use la asignatura y con la guía docente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Málaga. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página.",
+      "problemsHeading": "Dónde se atasca la gente en esta asignatura",
+      "problems": [
+        "Resolver la probabilidad formalmente y no saber traducir después un enunciado clínico.",
+        "Confundir el p-valor con la probabilidad de que la hipótesis sea cierta.",
+        "Elegir el contraste sin mirar el diseño del estudio ni el tipo de variable.",
+        "Programar el análisis y no saber qué número de la salida hay que reportar.",
+        "Dejar la regresión para el final, cuando es lo que conecta con el resto del grado."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Probabilidad, condicionada y teorema de Bayes aplicados a pruebas diagnósticas.",
+        "Variables aleatorias y distribuciones discretas y continuas.",
+        "Distribución normal y teorema central del límite.",
+        "Estimación puntual e intervalos de confianza.",
+        "Contrastes paramétricos: t de Student y ANOVA.",
+        "Contrastes no paramétricos y pruebas para variables cualitativas.",
+        "Correlación y regresión lineal y logística.",
+        "Análisis con software: R, Python o el que use la asignatura."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Un diagrama de decisión de contrastes, usado en todos los ejercicios.",
+        "Conjuntos de datos biomédicos pequeños para replicar cada análisis.",
+        "Salidas de software anotadas, con el orden de lectura marcado.",
+        "Plantillas de interpretación escrita, que es donde se pierde la nota.",
+        "Exámenes anteriores que aporte el alumno, con su criterio de corrección."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Diagnóstico sobre lectura de enunciados y clasificación de variables.",
+        "Repaso dirigido de probabilidad si hace falta base.",
+        "Un bloque por sesión, entrando siempre por el diseño del estudio.",
+        "Trabajo en pantalla compartida con el software de la asignatura.",
+        "Simulacros con el formato real del examen."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pantalla compartida, de modo que el código y las salidas del software se trabajan en directo y no sobre capturas.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Lectura del enunciado y clasificación de las variables.",
+        "Elección del método con el diagrama de decisión delante.",
+        "Ejecución guiada, a mano y con el software.",
+        "Redacción de la interpretación por parte del alumno.",
+        "Cierre: qué distingue este caso del siguiente parecido."
+      ],
+      "differentiator": "En este grado la estadística se evalúa con doble criterio: la formalización tiene que ser correcta y la interpretación tiene que ser clínicamente sensata. Trabajar solo una de las dos deja la mitad de la nota fuera.",
+      "studentInput": "Guía docente, apuntes y prácticas del grupo, el software que uséis y los exámenes anteriores que tengas.",
+      "reasonableOutcomes": "Elección razonada del método, lectura ordenada de la salida del software e interpretación escrita correcta. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime qué software usáis y mándame una práctica reciente.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas de la UMA",
+      "secondaryCtaPath": "/clases-particulares/universidad-malaga/",
+      "faq": [
+        {
+          "q": "¿Cómo sé qué contraste usar?",
+          "a": "A partir de tres respuestas: cuántos grupos hay, si son independientes o apareados y qué tipo de variable se mide. Con esas tres el diagrama deja normalmente una sola opción."
+        },
+        {
+          "q": "Sé programar el análisis pero no interpretarlo.",
+          "a": "Es lo más frecuente en este grado. Se trabaja con salidas anotadas y con plantillas de redacción, porque la interpretación es lo que puntúa."
+        },
+        {
+          "q": "¿Trabajáis con R o con Python?",
+          "a": "Con el que use tu asignatura. El orden de lectura de los resultados no cambia de un lenguaje a otro."
+        },
+        {
+          "q": "¿Sirve para el TFG?",
+          "a": "Para la parte de análisis sí. El acompañamiento específico de TFG tiene su propia página porque el alcance es distinto."
+        },
+        {
+          "q": "¿Seguís el temario concreto de la UMA?",
+          "a": "El punto de partida es la guía docente vigente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. No se trabaja con un temario genérico. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Málaga. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página."
+        },
+        {
+          "q": "¿Se puede empezar a mitad de cuatrimestre?",
+          "a": "Sí, y es lo habitual. En ese caso se prioriza lo que más pesa en la nota restante."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-bioestadistica-resuelto-universidad",
+        "examen-estadistica-universidad-resuelto",
+        "regresion-logistica-odds-ratio-interpretacion",
+        "que-prueba-estadistica-utilizar-guia-test-correcto"
+      ],
+      "relatedServices": [
+        "/clases-particulares/bioestadistica-universidad/",
+        "/clases-particulares/bioestadistica-enfermeria-uma/",
+        "/clases-particulares/programacion-universidad/"
+      ],
+      "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/fisica-i-ingenieria-civil-unizar/",
+      "parentPath": "/clases-particulares/universidad-zaragoza/",
+      "parentLabel": "Universidad de Zaragoza",
+      "title": "Clases de Física I en Ingeniería Civil UNIZAR | Método Nebula",
+      "description": "Clases online de Física para Ingeniería Civil en la Universidad de Zaragoza: estática, equilibrio de sólidos, dinámica, energía y fluidos aplicados.",
+      "h1": "Clases de Física para Ingeniería Civil en la Universidad de Zaragoza",
+      "heroLabel": "Física · UNIZAR",
+      "audience": "Para estudiantes de Ingeniería Civil en la Universidad de Zaragoza que necesitan dejar cerrada la física de primero porque es la base directa de Estructuras y de Mecánica de Fluidos.",
+      "quickAnswer": "Clases particulares online de Física para el Grado en Ingeniería Civil en la Universidad de Zaragoza. En este grado la parte que más se arrastra no es la dinámica: es la estática, porque el equilibrio de fuerzas y de momentos es exactamente lo que se usará después en Estructuras. El plan le da el peso que merece, con la guía docente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Zaragoza. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página.",
+      "problemsHeading": "Dónde se pierde la nota",
+      "problems": [
+        "Estática tratada como un bloque menor cuando es la que más se usa después.",
+        "Elegir mal el centro de momentos y convertir un problema de una ecuación en un sistema.",
+        "Confundir las reacciones según el tipo de apoyo, que es lo que define el problema.",
+        "Fluidos: mezclar presión manométrica y absoluta.",
+        "Problemas de varios apartados en los que un error inicial arrastra todo lo demás."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Vectores, momentos y sistemas de fuerzas.",
+        "Estática: equilibrio del sólido rígido y tipos de apoyo.",
+        "Centros de gravedad y momentos de inercia de áreas.",
+        "Cinemática y dinámica de la partícula.",
+        "Trabajo, energía y conservación.",
+        "Dinámica de rotación y sólido rígido.",
+        "Estática de fluidos: presión, empuje y fuerzas sobre superficies."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Una ficha de tipos de apoyo con las reacciones que introduce cada uno.",
+        "Colección de diagramas de sólido libre resueltos, sin resolver el resto.",
+        "Criterio escrito para elegir el centro de momentos que más incógnitas elimina.",
+        "Parciales anteriores que aporte el alumno, trabajados con reloj.",
+        "Rutina de comprobación: unidades, signos y sentido físico del resultado."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Prueba inicial centrada en estática y en planteamiento.",
+        "Sesiones de solo diagramas, sin resolver, hasta automatizar el paso.",
+        "Un bloque por semana, ordenado por peso en el examen.",
+        "Problemas completos de varios apartados, que es el formato real.",
+        "Simulacros cronometrados antes de cada parcial."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida y plan por semanas contra el calendario de evaluación, trabajando sobre los problemas del grupo.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión del problema corregido de la sesión anterior.",
+        "El bloque del día: apoyos, diagrama y ejes antes que ecuaciones.",
+        "Problema guiado completo, escrito como se corrige.",
+        "Problema de examen en autonomía y con tiempo medido.",
+        "Cierre: dónde se perdió tiempo y qué se practica."
+      ],
+      "differentiator": "En Ingeniería Civil la física de primero es la antesala directa de Estructuras. Por eso aquí la estática no se trata como un tema más: se trabaja como la base sobre la que se construyen los dos cursos siguientes.",
+      "studentInput": "Guía docente, boletines y apuntes del grupo, parciales anteriores si los tienes y el calendario de pruebas.",
+      "reasonableOutcomes": "Diagramas correctos a la primera, elección eficiente del centro de momentos y problemas de varios apartados completados con tiempo. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Mándame un problema de estática que no te saliera y la guía docente.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas de la UNIZAR",
+      "secondaryCtaPath": "/clases-particulares/universidad-zaragoza/",
+      "faq": [
+        {
+          "q": "¿Por qué insistís tanto en la estática?",
+          "a": "Porque es lo que vas a usar en Estructuras, en Resistencia de Materiales y en el resto del grado. Un hueco aquí no se queda en una asignatura."
+        },
+        {
+          "q": "¿Cómo elijo el centro de momentos?",
+          "a": "El punto donde actúa una incógnita que quieres eliminar. Esa elección convierte un sistema de dos ecuaciones en dos ecuaciones de una incógnita cada una."
+        },
+        {
+          "q": "Me lío con las reacciones de los apoyos.",
+          "a": "Es el error más repetido y se resuelve con una ficha: cada tipo de apoyo introduce unas reacciones concretas. Se usa en todos los ejercicios hasta que es automático."
+        },
+        {
+          "q": "¿Entra mecánica de fluidos?",
+          "a": "La estática de fluidos suele entrar en primero. Lo que más se falla ahí es mezclar presión manométrica y absoluta."
+        },
+        {
+          "q": "¿Seguís el temario concreto de la UNIZAR?",
+          "a": "El punto de partida es la guía docente vigente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. No se trabaja con un temario genérico. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Zaragoza. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página."
+        },
+        {
+          "q": "¿Se puede preparar solo la recuperación?",
+          "a": "Sí. Con el examen suspenso delante se distingue si el fallo fue de planteamiento o de cálculo, y el plan cambia según cuál sea."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-fisica-i-ingenieria-resuelto",
+        "metodo-elementos-finitos-barra-unidimensional-ingenieria",
+        "convocatoria-enero-universidad-plan-cuatro-semanas",
+        "examen-calculo-1-ingenieria-simulacro-resuelto"
+      ],
+      "relatedServices": [
+        "/clases-particulares/calculo-ingenieria-biomedica-unizar/",
+        "/clases-particulares/fisica-ingenieria/",
+        "/clases-particulares/ingenieria/"
+      ],
+      "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/algebra-lineal-ingenieria-mecanica-unizar/",
+      "parentPath": "/clases-particulares/universidad-zaragoza/",
+      "parentLabel": "Universidad de Zaragoza",
+      "title": "Clases de Álgebra Lineal en Ingeniería Mecánica UNIZAR | Método Nebula",
+      "description": "Clases online de Álgebra Lineal para Ingeniería Mecánica en la UNIZAR: sistemas, determinantes, diagonalización y aplicaciones a tensores y vibraciones.",
+      "h1": "Clases de Álgebra Lineal para Ingeniería Mecánica en la UNIZAR",
+      "heroLabel": "Álgebra · UNIZAR",
+      "audience": "Para estudiantes de Ingeniería Mecánica en la Universidad de Zaragoza que ven el álgebra de primero como una asignatura de cálculos repetitivos y no saben todavía dónde se va a usar.",
+      "quickAnswer": "Clases particulares online de Álgebra Lineal para el Grado en Ingeniería Mecánica en la Universidad de Zaragoza. Aquí el álgebra se evalúa como herramienta de ingeniería: los autovalores son modos de vibración, la diagonalización es un cambio de ejes principales y los sistemas son el resultado de discretizar una estructura. El plan trabaja la técnica y ese significado a la vez. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Zaragoza. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página.",
+      "problemsHeading": "Dónde se atasca la gente en esta asignatura",
+      "problems": [
+        "Discutir un sistema con parámetro y resolver solo el caso general.",
+        "Calcular determinantes grandes sin usar propiedades, perdiendo tiempo y precisión.",
+        "Diagonalizar como receta, sin saber qué significa el cambio de base.",
+        "Confundir multiplicidad algebraica y geométrica al decidir si una matriz es diagonalizable.",
+        "No ver la conexión con el resto del grado y estudiar la asignatura como un trámite."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Matrices, operaciones y matriz inversa.",
+        "Determinantes y sus propiedades aplicadas al cálculo.",
+        "Sistemas de ecuaciones lineales y discusión con parámetro.",
+        "Espacios vectoriales, bases y coordenadas.",
+        "Aplicaciones lineales y matriz asociada.",
+        "Autovalores, autovectores y diagonalización.",
+        "Ortogonalidad, proyecciones y mínimos cuadrados.",
+        "Formas cuadráticas y ejes principales."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Una plantilla de discusión de sistemas con los tres casos escritos.",
+        "Lista de propiedades de determinantes ordenada por utilidad real en examen.",
+        "Ejemplos de ingeniería: tensor de inercia, modos de vibración y ajuste por mínimos cuadrados.",
+        "Parciales anteriores que aporte el alumno, trabajados con reloj.",
+        "Rutina de comprobación: multiplicar una fila por una columna para validar inversas."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Prueba de nivel sobre sistemas y determinantes.",
+        "Un bloque por sesión, siempre terminando en un ejercicio de examen.",
+        "Conexión explícita de cada bloque con dónde se usará en el grado.",
+        "Discusiones completas de sistemas, con los tres casos escritos.",
+        "Simulacros cronometrados antes de cada parcial."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida, planificadas contra el calendario de evaluación y trabajando sobre las colecciones del grupo.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión del ejercicio corregido de la sesión anterior.",
+        "El bloque del día, con su aplicación en ingeniería.",
+        "Ejercicio guiado escrito completo.",
+        "Ejercicio de examen en autonomía con tiempo medido.",
+        "Cierre: errores detectados y prioridad de la semana."
+      ],
+      "differentiator": "Un alumno de mecánica estudia mejor el álgebra cuando ve que los autovalores son frecuencias propias y que los ejes principales son una diagonalización. Esa conexión no está en los apuntes y es lo que cambia la actitud hacia la asignatura.",
+      "studentInput": "Guía docente, colecciones y apuntes del grupo, parciales anteriores si los tienes y el calendario de pruebas.",
+      "reasonableOutcomes": "Discusiones de sistemas completas, diagonalización razonada y comprobaciones sistemáticas. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime qué bloques habéis dado y cuándo es el próximo parcial.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas de la UNIZAR",
+      "secondaryCtaPath": "/clases-particulares/universidad-zaragoza/",
+      "faq": [
+        {
+          "q": "¿Para qué sirve el álgebra en Ingeniería Mecánica?",
+          "a": "Para el tensor de inercia, los modos de vibración, los ejes principales de tensión y cualquier método numérico que discretice una estructura. Todo eso es diagonalización."
+        },
+        {
+          "q": "¿Qué significa discutir un sistema?",
+          "a": "Cerrar los tres casos con su nombre: compatible determinado, compatible indeterminado e incompatible. Resolver solo el caso general rara vez pasa de la mitad de la puntuación."
+        },
+        {
+          "q": "¿Cuándo es diagonalizable una matriz?",
+          "a": "Cuando para cada autovalor la multiplicidad geométrica coincide con la algebraica. Es la comprobación que más se omite y la que decide el apartado."
+        },
+        {
+          "q": "Pierdo mucho tiempo con los determinantes.",
+          "a": "Porque se calculan desarrollando en lugar de usar propiedades. Hacer ceros antes de desarrollar reduce el trabajo a una fracción."
+        },
+        {
+          "q": "¿Seguís el temario concreto de la UNIZAR?",
+          "a": "El punto de partida es la guía docente vigente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. No se trabaja con un temario genérico. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universidad de Zaragoza. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página."
+        },
+        {
+          "q": "¿Sirve para Álgebra de otras ingenierías de la UNIZAR?",
+          "a": "El bloque de contenidos es muy parecido entre ingenierías industriales. El plan se ajusta a tu guía docente."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-algebra-lineal-resuelto-universidad",
+        "matrices-determinantes-sistemas-ecuaciones-guia",
+        "valores-propios-vectores-propios-diagonalizacion-ejercicios-resueltos",
+        "minimos-cuadrados-proyeccion-ortogonal-algebra-lineal"
+      ],
+      "relatedServices": [
+        "/clases-particulares/algebra-lineal-universidad/",
+        "/clases-particulares/matematica-discreta-ingenieria-informatica-unizar/",
+        "/clases-particulares/ingenieria/"
+      ],
+      "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/calculo-ciencia-datos-upv/",
+      "parentPath": "/clases-particulares/universitat-politecnica-valencia/",
+      "parentLabel": "Universitat Politècnica de València",
+      "title": "Clases de Cálculo en Ciencia de Datos UPV | Método Nebula",
+      "description": "Clases online de Cálculo para el Grado en Ciencia de Datos de la UPV: derivadas, optimización, varias variables y el cálculo que sostiene el machine learning.",
+      "h1": "Clases de Cálculo para el Grado en Ciencia de Datos en la UPV",
+      "heroLabel": "Cálculo · UPV",
+      "audience": "Para estudiantes del Grado en Ciencia de Datos de la Universitat Politècnica de València que entraron por la programación y se encuentran con que las asignaturas de matemáticas son las que filtran el curso.",
+      "quickAnswer": "Clases particulares online de Cálculo para el Grado en Ciencia de Datos en la Universitat Politècnica de València. Es la asignatura que más se subestima del grado y la que sostiene todo lo que viene después: el descenso de gradiente, la optimización de modelos y la verosimilitud son cálculo de varias variables. El plan lo trabaja con esa perspectiva, sobre la guía docente y las pruebas del grupo. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universitat Politècnica de València. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página.",
+      "problemsHeading": "Dónde se atasca la gente en esta asignatura",
+      "problems": [
+        "Entrar al grado por el interés en la programación y descubrir que las matemáticas marcan el ritmo.",
+        "Derivadas parciales y gradiente tratados como cálculo mecánico, sin significado geométrico.",
+        "Optimización con restricciones dejada para el final, cuando es lo más reutilizable del curso.",
+        "Series e integrales impropias, que reaparecen en probabilidad al cuatrimestre siguiente.",
+        "Estudiar con apuntes y no haber resuelto nunca un examen completo con tiempo."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Límites, continuidad y derivabilidad en una variable.",
+        "Técnicas de integración y criterio para elegirlas.",
+        "Integrales impropias y su conexión con las densidades de probabilidad.",
+        "Sucesiones y series: criterios de convergencia.",
+        "Funciones de varias variables: parciales, gradiente y regla de la cadena.",
+        "Extremos libres y con restricciones; multiplicadores de Lagrange.",
+        "Integrales múltiples y cambio de variables."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Fichas que conectan cada bloque con su uso posterior en aprendizaje automático.",
+        "Criterio escrito de integración y criterio escrito de convergencia de series.",
+        "Problemas de optimización con interpretación, no solo con cuentas.",
+        "Parciales anteriores que aporte el alumno, trabajados con reloj.",
+        "Lista de errores recurrentes, revisada antes de cada prueba."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Prueba de nivel sobre derivación, integración y manipulación algebraica.",
+        "Plan por semanas contra el calendario de evaluación de la asignatura.",
+        "Un bloque por sesión, con su significado y su criterio de decisión.",
+        "Problemas de examen escritos como se corrigen.",
+        "Simulacros completos cronometrados en las semanas previas."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida, planificadas por semanas contra el calendario de evaluación, con un objetivo cerrado por sesión.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Qué se dio en clase esta semana y qué quedó sin entender.",
+        "El bloque del día, con su criterio de decisión y su significado.",
+        "Problema guiado, resuelto completo.",
+        "Problema de examen en autonomía y con tiempo medido.",
+        "Cierre: errores y prioridad de la semana."
+      ],
+      "differentiator": "En Ciencia de Datos el cálculo no se olvida después: el gradiente, la cadena y los multiplicadores de Lagrange son literalmente lo que hay dentro de los modelos. Verlo desde primero cambia cómo se estudia la asignatura.",
+      "studentInput": "Guía docente, apuntes y colecciones del grupo, parciales anteriores si los tienes y el calendario de pruebas.",
+      "reasonableOutcomes": "Criterio para elegir técnica, manejo del gradiente con significado geométrico y problemas completos con tiempo. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime en qué bloque vais y cuándo es la próxima prueba.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas de la UPV",
+      "secondaryCtaPath": "/clases-particulares/universitat-politecnica-valencia/",
+      "faq": [
+        {
+          "q": "¿De verdad hace falta el cálculo para la ciencia de datos?",
+          "a": "El descenso de gradiente es una derivada parcial, la regularización es optimización con restricción y la máxima verosimilitud es derivar un logaritmo. Sin cálculo, los modelos se usan como cajas negras."
+        },
+        {
+          "q": "Vengo fuerte de programación y flojo de matemáticas.",
+          "a": "Es el perfil más habitual del grado. La ventaja es que se puede apoyar el estudio en código: ver numéricamente lo que dice el teorema ayuda mucho a entenderlo."
+        },
+        {
+          "q": "¿Qué bloque conviene asegurar primero?",
+          "a": "Integración y derivadas parciales, porque sostienen tanto el resto del cálculo como la asignatura de probabilidad del cuatrimestre siguiente."
+        },
+        {
+          "q": "¿Trabajáis con los parciales de otros cursos?",
+          "a": "Sí, si el alumno los aporta. Son la referencia más fiable del nivel y del estilo de corrección."
+        },
+        {
+          "q": "¿Seguís el temario concreto de la UPV?",
+          "a": "El punto de partida es la guía docente vigente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. No se trabaja con un temario genérico. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universitat Politècnica de València. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página."
+        },
+        {
+          "q": "¿Se puede empezar a mitad de cuatrimestre?",
+          "a": "Sí, y es lo más habitual, normalmente tras un primer parcial."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-calculo-ii-resuelto-universidad",
+        "derivadas-parciales-gradiente-ejercicios",
+        "multiplicadores-lagrange-extremos-restricciones-ejercicios",
+        "integrales-impropias-convergencia-ejercicios"
+      ],
+      "relatedServices": [
+        "/clases-particulares/calculo-ingenieria-informatica-upv/",
+        "/clases-particulares/estadistica-ingenieria-upv/",
+        "/clases-particulares/programacion-ingenieria-informatica-upv/"
+      ],
+      "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/fisica-ingenieria-aeroespacial-upv/",
+      "parentPath": "/clases-particulares/universitat-politecnica-valencia/",
+      "parentLabel": "Universitat Politècnica de València",
+      "title": "Clases de Física en Ingeniería Aeroespacial UPV | Método Nebula",
+      "description": "Clases online de Física para Ingeniería Aeroespacial en la UPV: mecánica, sólido rígido, oscilaciones, fluidos y termodinámica aplicadas al grado.",
+      "h1": "Clases de Física para Ingeniería Aeroespacial en la UPV",
+      "heroLabel": "Física · UPV",
+      "audience": "Para estudiantes de Ingeniería Aeroespacial en la Universitat Politècnica de València, un grado con nota de corte alta y un primer curso que no deja margen para acumular dudas.",
+      "quickAnswer": "Clases particulares online de Física para el Grado en Ingeniería Aeroespacial en la Universitat Politècnica de València. En este grado el problema casi nunca es la capacidad: es el ritmo, porque el temario avanza rápido y las dudas se acumulan hasta el parcial. El plan va por semanas contra el calendario de evaluación, con los boletines y pruebas del grupo. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universitat Politècnica de València. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página.",
+      "problemsHeading": "Dónde se atasca la gente en esta asignatura",
+      "problems": [
+        "El ritmo del grado: el temario avanza y no queda hueco para cerrar lo de la semana anterior.",
+        "Venir de aprobar Física de 2º de Bachillerato con fórmulas y encontrarse con deducciones.",
+        "Sólido rígido: momento de inercia, rodadura y momento angular, el bloque que más suspende.",
+        "Fluidos y termodinámica al final del cuatrimestre, evaluados igual que el resto.",
+        "No haber hecho nunca un examen completo con el tiempo real."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Cálculo vectorial aplicado y sistemas de referencia.",
+        "Dinámica de la partícula y sistemas no inerciales.",
+        "Trabajo, energía y campos conservativos.",
+        "Sistemas de partículas, centro de masas y momento lineal.",
+        "Sólido rígido: inercia, momento angular y rodadura.",
+        "Oscilaciones libres, amortiguadas y forzadas.",
+        "Estática y dinámica de fluidos.",
+        "Primer y segundo principio de la termodinámica."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Fichas de momentos de inercia con el teorema de Steiner aplicado paso a paso.",
+        "Problemas deducidos desde la definición, no desde la fórmula final.",
+        "Criterio para elegir entre dinámica, energía y momento angular en cada enunciado.",
+        "Parciales anteriores que aporte el alumno, trabajados con reloj.",
+        "Rutina de comprobación: unidades, dimensiones y casos límite."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Prueba de nivel con un problema completo de varios apartados.",
+        "Plan por semanas contra el calendario de evaluación, no contra el índice.",
+        "Un bloque por sesión, con el criterio de elección de método explícito.",
+        "Problemas de parcial escritos como se corrigen.",
+        "Simulacros completos cronometrados antes de cada prueba."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida, con un objetivo cerrado por sesión para que las dudas no se acumulen hasta la semana del examen.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Qué se dio en clase esta semana y qué quedó sin entender.",
+        "El bloque del día, con dibujo, ejes y criterio de método.",
+        "Problema guiado completo, deducido desde la definición.",
+        "Problema de examen en autonomía y con tiempo medido.",
+        "Cierre: comprobaciones hechas y prioridad de la semana."
+      ],
+      "differentiator": "En un grado con el ritmo de Aeroespacial, el plan no puede ir por temas: tiene que ir por semanas contra el calendario de pruebas. Un objetivo cerrado por sesión es lo que evita llegar al parcial con tres temas a medias.",
+      "studentInput": "Guía docente, boletines y apuntes del grupo, parciales anteriores si los tienes y el calendario de evaluación.",
+      "reasonableOutcomes": "Problemas planteados desde la definición, criterio para elegir el método y gestión del tiempo en pruebas completas. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Mándame un boletín del grupo y dime cuándo es el próximo parcial.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas de la UPV",
+      "secondaryCtaPath": "/clases-particulares/universitat-politecnica-valencia/",
+      "faq": [
+        {
+          "q": "Voy bien en todo menos en sólido rígido. ¿Es normal?",
+          "a": "Es el bloque que más suspende del cuatrimestre. Casi siempre falla la elección del eje y el uso del teorema de Steiner, no la física."
+        },
+        {
+          "q": "¿Cuándo uso momento angular y cuándo energía?",
+          "a": "Si hay rotación y el enunciado no pregunta por el tiempo, suele salir más corto por energía; si hay un impacto o un cambio brusco, por momento angular. El criterio se escribe y se entrena."
+        },
+        {
+          "q": "El temario va muy rápido y no me da tiempo.",
+          "a": "Por eso el plan va por semanas contra el calendario de pruebas y no por el índice del temario, con un objetivo cerrado por sesión."
+        },
+        {
+          "q": "¿Trabajáis fluidos y termodinámica?",
+          "a": "Sí, si están en tu guía docente. Suelen quedar al final del cuatrimestre y llegan peor preparados que el resto."
+        },
+        {
+          "q": "¿Seguís el temario concreto de la UPV?",
+          "a": "El punto de partida es la guía docente vigente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. No se trabaja con un temario genérico. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universitat Politècnica de València. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página."
+        },
+        {
+          "q": "¿Se puede preparar solo la recuperación?",
+          "a": "Sí, y con el examen corregido delante el plan sale mucho más dirigido."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-fisica-i-ingenieria-resuelto",
+        "oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria",
+        "examen-calculo-1-ingenieria-simulacro-resuelto",
+        "convocatoria-enero-universidad-plan-cuatro-semanas"
+      ],
+      "relatedServices": [
+        "/clases-particulares/calculo-ingenieria-informatica-upv/",
+        "/clases-particulares/fisica-ingenieria/",
+        "/clases-particulares/calculo-ingenieria-aeroespacial-uca/"
+      ],
+      "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/econometria-economia-uv/",
+      "parentPath": "/clases-particulares/universitat-valencia/",
+      "parentLabel": "Universitat de València",
+      "title": "Clases de Econometría en el Grado en Economía UV | Método Nebula",
+      "description": "Apoyo online en Econometría para el Grado en Economía de la UV: prácticas con Gretl, informes evaluables, trabajo empírico y preparación del examen.",
+      "h1": "Clases de Econometría para el Grado en Economía de la UV",
+      "heroLabel": "Econometría · UV",
+      "audience": "Para quien cursa Econometría en el Grado en Economía de la Universitat de València y se encuentra con una asignatura que no se aprueba estudiando apuntes, porque buena parte de la calificación son entregas con datos reales.",
+      "quickAnswer": "Apoyo online en Econometría para el Grado en Economía de la Universitat de València. La particularidad aquí es el peso de la evaluación continua: informes y prácticas con datos reales que hay que entregar durante el curso, con un calendario que no espera. El acompañamiento se organiza alrededor de esas entregas y del examen, y no alrededor del índice del temario. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universitat de València. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página.",
+      "problemsHeading": "Qué complica esta asignatura en la UV",
+      "problems": [
+        "El calendario de entregas: cada informe llega antes de haber asentado el bloque anterior.",
+        "Redactar un informe empírico, que es un género propio y no se enseña en ninguna asignatura previa.",
+        "Datos reales que vienen sucios: series con huecos, bases del INE y transformaciones previas al modelo.",
+        "Pasar de Estadística a Econometría sin haber consolidado el contraste de hipótesis.",
+        "Llegar al examen habiendo trabajado solo con el guion de prácticas y nunca a mano."
+      ],
+      "topicsHeading": "Qué cubrimos",
+      "topics": [
+        "Especificación del modelo y elección de variables desde una pregunta económica.",
+        "Preparación de los datos: logaritmos, tasas, variables ficticias y unidades.",
+        "Estimación por MCO y lectura de la salida en el orden correcto.",
+        "Contrastes individuales y conjuntos; restricciones lineales.",
+        "Diagnóstico: heterocedasticidad, autocorrelación y formas funcionales mal especificadas.",
+        "Remedios: errores estándar robustos, transformaciones y respecificación.",
+        "Introducción a series temporales y a datos de panel.",
+        "Redacción del informe: tabla de resultados, interpretación y limitaciones."
+      ],
+      "resourcesHeading": "Con qué se trabaja",
+      "resources": [
+        "Un guion de informe empírico: qué secciones lleva y qué se espera en cada una.",
+        "Checklist previo a la entrega, pensado para los fallos que más penalizan.",
+        "Scripts comentados de Gretl o R que dejan la práctica reproducible.",
+        "Fuentes de datos públicas (INE, Eurostat) y cómo prepararlas antes de modelar.",
+        "Exámenes anteriores que aporte el alumno, para el bloque que se resuelve a mano."
+      ],
+      "methodHeading": "Cómo se organiza el apoyo",
+      "method": [
+        "Primera sesión sobre la última entrega corregida o sobre el guion en curso.",
+        "Calendario inverso desde cada fecha de entrega, con hitos intermedios.",
+        "Dos vías en paralelo: la práctica con software y el examen a mano.",
+        "Revisión crítica del informe antes de entregarlo, sin escribirlo por el alumno.",
+        "Bloque final dedicado al examen, con ejercicios de papel y lápiz."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Sesiones individuales online con pantalla compartida: se abre el conjunto de datos, se estima y se comenta la salida en el mismo rato, que es la única forma realista de trabajar una práctica.",
+      "sessionHeading": "Cómo transcurre una sesión",
+      "sessionStructure": [
+        "Estado de la entrega en curso y qué falta para cerrarla.",
+        "El punto teórico que esa entrega necesita, explicado sobre sus datos.",
+        "Estimación y diagnóstico en pantalla, decidiendo sobre la marcha.",
+        "Redacción de un párrafo del informe por parte del alumno.",
+        "Ejercicio de examen a mano, para no depender del software."
+      ],
+      "differentiator": "Con evaluación continua, un plan por temas llega siempre tarde. Aquí se trabaja desde cada fecha de entrega hacia atrás, y el examen se prepara en paralelo con ejercicios a mano, porque el día del examen no hay software.",
+      "studentInput": "Guía docente, guiones de prácticas y sus fechas, los conjuntos de datos del curso, el software que uséis y las entregas ya corregidas.",
+      "reasonableOutcomes": "Entregas presentadas en fecha y bien argumentadas, informes con interpretación y limitaciones, y soltura con los ejercicios a mano del examen. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Mándame el guion de la práctica en curso y su fecha de entrega.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas de la UV",
+      "secondaryCtaPath": "/clases-particulares/universitat-valencia/",
+      "faq": [
+        {
+          "q": "¿Me escribís la práctica?",
+          "a": "No. Es trabajo evaluable y tiene que ser del alumno. Lo que se hace es explicar lo que la práctica necesita, resolver los bloqueos y revisar el borrador antes de la entrega."
+        },
+        {
+          "q": "¿Qué se espera de un informe empírico?",
+          "a": "Una pregunta clara, el modelo justificado, una tabla de resultados legible, la interpretación en unidades y un apartado honesto de limitaciones. Ese último apartado es el que casi nadie escribe y el que más sube la nota."
+        },
+        {
+          "q": "Los datos vienen hechos un desastre.",
+          "a": "Es parte de la asignatura. Se trabaja la preparación previa: unidades, huecos, deflactar, pasar a tasas y decidir qué variables entran en logaritmos."
+        },
+        {
+          "q": "En el examen no hay ordenador. ¿Cómo se prepara eso?",
+          "a": "Con ejercicios a mano desde el principio: calcular un estadístico a partir de una tabla, contrastar restricciones e interpretar una salida impresa. Son dos habilidades distintas y conviene entrenar las dos."
+        },
+        {
+          "q": "Vengo con la Estadística de primero floja.",
+          "a": "Se cierra lo imprescindible en las primeras sesiones: contraste, p-valor y distribuciones de referencia. Sin eso, el diagnóstico del modelo no se puede entender."
+        },
+        {
+          "q": "¿Seguís el temario concreto de la UV?",
+          "a": "El punto de partida es tu guía docente, los guiones de prácticas y las entregas corregidas. No se trabaja con un temario genérico. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universitat de València. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "econometria-desde-cero-interpretar-regresion",
+        "regresion-multiple-r2-ajustado-multicolinealidad",
+        "examen-estadistica-universidad-resuelto",
+        "p-valor-intervalo-confianza-tamano-efecto-ejemplo"
+      ],
+      "relatedServices": [
+        "/clases-particulares/econometria-universidad/",
+        "/clases-particulares/estadistica-psicologia-uv/",
+        "/clases-particulares/economia-ade/"
+      ],
+      "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/quimica-general-grado-quimica-uv/",
+      "parentPath": "/clases-particulares/universitat-valencia/",
+      "parentLabel": "Universitat de València",
+      "title": "Clases de Química General en el Grado en Química UV | Método Nebula",
+      "description": "Clases online de Química General para el Grado en Química de la UV: estequiometría, enlace, termodinámica, cinética, equilibrio, ácido-base y redox.",
+      "h1": "Clases de Química General para el Grado en Química de la UV",
+      "heroLabel": "Química General · UV",
+      "audience": "Para estudiantes del Grado en Química de la Universitat de València que descubren en primero que la química del grado se apoya en un formalismo matemático que el Bachillerato no anticipaba.",
+      "quickAnswer": "Clases particulares online de Química General para el Grado en Química en la Universitat de València. En un grado de química la asignatura de primero no se queda en aplicar fórmulas: pide deducirlas, justificar las aproximaciones y manejar la termodinámica con derivadas. El plan trabaja ese nivel de exigencia sobre la guía docente, los boletines del grupo y los exámenes anteriores que aporte el alumno. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universitat de València. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página.",
+      "problemsHeading": "Dónde se atasca la gente en primero",
+      "problems": [
+        "Venir de una química de Bachillerato mecánica y encontrarse con deducciones.",
+        "Termodinámica química con derivadas parciales antes de haberlas dado en matemáticas.",
+        "Aproximaciones en equilibrio y en ácido-base usadas sin justificar cuándo son válidas.",
+        "Cinética: confundir el orden de reacción con la estequiometría de la ecuación global.",
+        "Laboratorio: tratamiento de errores y cifras significativas, que puntúan en el informe."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Estequiometría, disoluciones y cálculos con gases reales e ideales.",
+        "Estructura atómica, orbitales y propiedades periódicas.",
+        "Enlace químico: teorías de enlace de valencia y de orbitales moleculares.",
+        "Termodinámica química: entalpía, entropía, energía libre y espontaneidad.",
+        "Cinética: órdenes de reacción, ecuaciones integradas y mecanismos.",
+        "Equilibrio químico y equilibrios heterogéneos.",
+        "Ácido-base, disoluciones reguladoras y volumetrías.",
+        "Redox, potenciales y electroquímica."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Deducciones escritas paso a paso de las expresiones que el examen pide justificar.",
+        "Un criterio explícito de cuándo es válida cada aproximación y cuándo no.",
+        "Plantillas por tipo de problema: tabla de equilibrio, ciclo termodinámico y esquema ion-electrón.",
+        "Boletines y exámenes del grupo que aporte el alumno.",
+        "Guion de cifras significativas y propagación de errores para el laboratorio."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Prueba inicial de estequiometría y manejo algebraico.",
+        "Cierre de las herramientas matemáticas que frenan: logaritmos, derivadas y aproximaciones.",
+        "Un bloque por semana, con deducción y plantilla de resolución.",
+        "Problemas de examen anteriores desde las primeras sesiones.",
+        "Simulacros cronometrados antes de cada parcial."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida, planificadas por semanas contra el calendario de evaluación y trabajando sobre los boletines del grupo.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión del problema corregido de la sesión anterior.",
+        "El bloque del día, con la deducción antes que la fórmula.",
+        "Problema guiado escrito completo, con las aproximaciones justificadas.",
+        "Problema de examen en autonomía con tiempo medido.",
+        "Cierre: errores detectados y ejercicios concretos para la semana."
+      ],
+      "differentiator": "La diferencia entre la química de un grado de ciencias aplicadas y la de un Grado en Química está en la justificación: aquí hay que decir por qué una aproximación vale. Ese es el nivel con el que se trabaja desde la primera sesión.",
+      "studentInput": "Guía docente, boletines y apuntes del grupo, guiones de laboratorio y los exámenes anteriores que tengas.",
+      "reasonableOutcomes": "Problemas resueltos con las aproximaciones justificadas, manejo de la termodinámica formal y rutina de cifras significativas. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime qué bloques lleváis dados y mándame un boletín del grupo.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas de la UV",
+      "secondaryCtaPath": "/clases-particulares/universitat-valencia/",
+      "faq": [
+        {
+          "q": "¿Por qué me piden deducir fórmulas que antes me daban?",
+          "a": "Porque en un grado de química la expresión importa menos que de dónde sale y bajo qué hipótesis vale. Es el cambio principal respecto a Bachillerato."
+        },
+        {
+          "q": "La termodinámica usa derivadas que no he dado.",
+          "a": "Es un desajuste habitual de primero. Se cierran esas herramientas en paralelo y sobre los problemas de química, que es la forma más rápida de entenderlas."
+        },
+        {
+          "q": "¿Cuándo puedo usar una aproximación en equilibrio?",
+          "a": "Cuando se puede comprobar después que el error cometido es pequeño frente a la magnitud de partida. Esa comprobación es parte del ejercicio y se escribe."
+        },
+        {
+          "q": "¿Trabajáis el laboratorio?",
+          "a": "La parte de cálculos, cifras significativas y propagación de errores sí, que es la que puntúa en el informe."
+        },
+        {
+          "q": "¿Seguís el temario concreto de la UV?",
+          "a": "El punto de partida es la guía docente vigente, los apuntes del grupo y los exámenes anteriores que aporte el alumno. No se trabaja con un temario genérico. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por la Universitat de València. La guía docente oficial de la asignatura prevalece sobre cualquier contenido de esta página."
+        },
+        {
+          "q": "¿Sirve para Química General de otros grados?",
+          "a": "El contenido se solapa bastante, pero el nivel de justificación que se pide en el Grado en Química es mayor. El plan se ajusta siempre a tu guía docente."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-quimica-general-universidad-resuelto",
+        "acidos-bases-ph-titulaciones-ejercicios-universidad",
+        "examen-calculo-ii-resuelto-universidad",
+        "convocatoria-enero-universidad-plan-cuatro-semanas"
+      ],
+      "relatedServices": [
+        "/clases-particulares/quimica/",
+        "/clases-particulares/calculo-i-fisica-uv/",
+        "/clases-particulares/ciencias/"
+      ],
+      "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/fisica-ii-electromagnetismo-universidad/",
+      "parentPath": "/clases-particulares/",
+      "parentLabel": "Clases particulares",
+      "title": "Clases de Física II y Electromagnetismo universitario | Método Nebula",
+      "description": "Clases online de Física II universitaria: campo y potencial eléctrico, ley de Gauss, circuitos, campo magnético, inducción y ecuaciones de Maxwell.",
+      "h1": "Clases particulares de Física II y Electromagnetismo universitario",
+      "heroLabel": "Física II",
+      "audience": "Para estudiantes de ingeniería, física o ciencias que aprobaron Física I con mecánica y se encuentran con una asignatura que ya no se resuelve dibujando fuerzas.",
+      "quickAnswer": "Clases particulares online de Física II y Electromagnetismo para grados de ingeniería y ciencias. El salto respecto a Física I es real: aquí hay que manejar integrales de superficie y de línea, elegir la simetría correcta y razonar con campos en lugar de con fuerzas puntuales. El plan se construye sobre esos dos obstáculos, con la guía docente, los boletines y los exámenes anteriores que aporte el alumno.",
+      "problemsHeading": "Dónde se atasca la gente en Física II",
+      "problems": [
+        "Aplicar la ley de Gauss sin haber identificado antes la simetría del problema.",
+        "Confundir campo y potencial, y sumar vectorialmente lo que es escalar o al revés.",
+        "Signos en la ley de Faraday y en la ley de Lenz, que cambian el resultado completo.",
+        "Integrales de línea y de superficie que no se dieron todavía en Cálculo.",
+        "Circuitos en régimen transitorio y en alterna resueltos como si fueran de corriente continua."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Campo eléctrico: distribuciones discretas y continuas de carga.",
+        "Ley de Gauss y elección de la superficie según la simetría.",
+        "Potencial eléctrico, energía y relación campo-potencial.",
+        "Condensadores, dieléctricos y energía almacenada.",
+        "Corriente, resistencia y circuitos de continua; transitorios RC.",
+        "Campo magnético: ley de Biot-Savart y ley de Ampère.",
+        "Inducción: leyes de Faraday y Lenz, autoinducción y circuitos RL.",
+        "Corriente alterna, impedancia y resonancia.",
+        "Ecuaciones de Maxwell y ondas electromagnéticas."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Un árbol de decisión de simetrías: cuándo Gauss resuelve el problema y cuándo no.",
+        "Ficha de signos para Faraday y Lenz, con el sentido de circulación fijado desde el principio.",
+        "Repaso puntual de integrales de línea y superficie, solo lo que la asignatura usa.",
+        "Problemas de examen anteriores que aporte el alumno, trabajados con reloj.",
+        "Rutina de comprobación: unidades, casos límite y comportamiento a gran distancia."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Prueba inicial con un problema de campo y otro de inducción.",
+        "Cierre previo de las herramientas de cálculo que la asignatura da por sabidas.",
+        "Un bloque por sesión, entrando siempre por la simetría y el sistema de coordenadas.",
+        "Problemas de examen completos, escritos como se corrigen.",
+        "Simulacros cronometrados antes de cada parcial."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida, imprescindible en esta asignatura porque casi todo empieza por un dibujo correcto del campo y de la superficie elegida.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión del problema corregido de la sesión anterior.",
+        "El bloque del día: dibujo, simetría y sistema de coordenadas antes de integrar.",
+        "Problema guiado resuelto completo.",
+        "Problema de examen en autonomía con tiempo medido.",
+        "Cierre: comprobaciones hechas y prioridad de la semana."
+      ],
+      "differentiator": "En Física II la nota casi nunca se pierde en la integral: se pierde antes, al elegir la superficie o al fijar el sentido de circulación. Por eso aquí la primera mitad de cada problema se trabaja aparte, sin calcular nada.",
+      "studentInput": "Guía docente, boletines y apuntes del grupo, parciales anteriores si los tienes y el calendario de evaluación.",
+      "reasonableOutcomes": "Elección razonada de la simetría, control de signos en inducción y problemas completos resueltos con tiempo. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Mándame un problema de Gauss o de inducción que no te saliera.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver asignaturas de universidad",
+      "secondaryCtaPath": "/clases-particulares/universidades/",
+      "faq": [
+        {
+          "q": "¿Por qué Física II me cuesta mucho más que Física I?",
+          "a": "Porque cambia la herramienta: en mecánica se razona con fuerzas en puntos, y aquí con campos en regiones del espacio. Eso exige integrales de línea y superficie que a menudo aún no se han dado en Cálculo."
+        },
+        {
+          "q": "¿Cuándo puedo usar la ley de Gauss?",
+          "a": "Solo cuando hay una simetría que permita suponer el módulo del campo constante sobre la superficie elegida: esférica, cilíndrica o plana. Sin esa simetría, Gauss es cierta pero no sirve para calcular."
+        },
+        {
+          "q": "Siempre me equivoco con el signo en la ley de Faraday.",
+          "a": "Se resuelve fijando el sentido de circulación al principio y no cambiándolo después. Es mecánico, pero hay que hacerlo siempre en el mismo orden."
+        },
+        {
+          "q": "Necesito repasar integrales. ¿Se puede hacer aquí?",
+          "a": "Sí, y es lo habitual. Se repasa solo lo que la asignatura usa, y sobre problemas de electromagnetismo, no como un bloque aparte de matemáticas."
+        },
+        {
+          "q": "¿Entran las ecuaciones de Maxwell?",
+          "a": "En la mayoría de los temarios sí, al final del cuatrimestre. Suelen pedirse como interpretación y como forma integral, más que como desarrollos formales."
+        },
+        {
+          "q": "¿Vale para cualquier universidad?",
+          "a": "Sí. El bloque de contenidos es muy parecido entre grados, y el plan se ajusta a tu guía docente y a tus exámenes anteriores."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-fisica-ii-electromagnetismo-resuelto-universidad",
+        "examen-fisica-i-ingenieria-resuelto",
+        "integrales-linea-teorema-green-ingenieria-ejercicios",
+        "convocatoria-enero-universidad-plan-cuatro-semanas"
+      ],
+      "relatedServices": [
+        "/clases-particulares/fisica-ingenieria/",
+        "/clases-particulares/calculo-universitario/",
+        "/clases-particulares/ecuaciones-diferenciales-universidad/"
+      ],
+      "priority": "0.8"
+    },
+    {
+      "path": "/clases-particulares/metodos-numericos-universidad/",
+      "parentPath": "/clases-particulares/",
+      "parentLabel": "Clases particulares",
+      "title": "Clases de Métodos Numéricos universitarios | Método Nebula",
+      "description": "Clases online de Métodos Numéricos y Cálculo Numérico: error, raíces, sistemas lineales, interpolación, integración numérica y resolución de EDO con código.",
+      "h1": "Clases particulares de Métodos Numéricos universitarios",
+      "heroLabel": "Métodos numéricos",
+      "audience": "Para estudiantes de ingeniería, matemáticas, física y ciencia de datos con una asignatura que se evalúa a la vez con teoría de errores, demostraciones de convergencia y prácticas con código.",
+      "quickAnswer": "Clases particulares online de Métodos Numéricos y Cálculo Numérico. Es una asignatura con tres frentes: el análisis del error, la justificación de por qué un método converge y la implementación que funcione en la práctica. Suspende quien prepara solo uno de los tres. El plan los trabaja juntos, con el lenguaje que use la asignatura (MATLAB, Python, Octave o C) y con los exámenes anteriores que aporte el alumno.",
+      "problemsHeading": "Dónde se atasca la gente en esta asignatura",
+      "problems": [
+        "Programar el método y no saber acotar el error ni justificar el orden de convergencia.",
+        "Confundir error absoluto, relativo y de truncamiento con la precisión de la máquina.",
+        "Elegir el método sin mirar las condiciones que el problema cumple o no.",
+        "Prácticas que devuelven un número pero sin criterio de parada bien puesto.",
+        "Teoría de convergencia estudiada de memoria, sin entender qué hipótesis se usa en cada paso."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Aritmética de punto flotante, error de redondeo y condicionamiento.",
+        "Raíces de ecuaciones: bisección, punto fijo, Newton-Raphson y secante.",
+        "Orden de convergencia y criterios de parada.",
+        "Sistemas lineales: eliminación gaussiana, factorización LU y pivoteo.",
+        "Métodos iterativos: Jacobi, Gauss-Seidel y convergencia.",
+        "Interpolación polinómica, splines y ajuste por mínimos cuadrados.",
+        "Derivación e integración numérica: trapecio, Simpson y cuadratura.",
+        "Problemas de valor inicial: Euler, Runge-Kutta y estabilidad."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Una tabla de métodos con sus hipótesis, su orden y cuándo fallan.",
+        "Plantillas de código comentadas en el lenguaje de la asignatura.",
+        "Ejercicios de acotación de error resueltos paso a paso.",
+        "Exámenes y prácticas anteriores que aporte el alumno.",
+        "Rutina de validación: comprobar el método con un caso de solución conocida."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Diagnóstico sobre un ejercicio de error y una implementación sencilla.",
+        "Un método por sesión: hipótesis, análisis del error, código y validación.",
+        "Conexión entre la demostración de convergencia y lo que se observa al ejecutar.",
+        "Problemas de examen anteriores desde las primeras sesiones.",
+        "Revisión de prácticas: criterios de parada, casos límite y presentación de resultados."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pantalla compartida, de modo que el código se escribe y se ejecuta en directo junto al análisis teórico del método.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Repaso del método de la sesión anterior y de su cota de error.",
+        "El método del día: qué hipótesis necesita y qué garantiza.",
+        "Implementación en directo y validación con un caso conocido.",
+        "Ejercicio de examen en autonomía, teoría y cálculo.",
+        "Cierre: cuándo elegir este método frente al anterior."
+      ],
+      "differentiator": "Un método numérico se entiende cuando se ve lo que pasa al romper su hipótesis: Newton divergiendo, Gauss-Seidel sin converger, Simpson fallando en una función poco suave. Ejecutar esos casos enseña más que repetir la demostración.",
+      "studentInput": "Guía docente, boletines, guiones de prácticas, el lenguaje que uséis y los exámenes anteriores que tengas.",
+      "reasonableOutcomes": "Elección razonada del método, acotación correcta del error e implementaciones validadas. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime en qué lenguaje trabajáis y mándame un guion de prácticas.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver asignaturas de universidad",
+      "secondaryCtaPath": "/clases-particulares/universidades/",
+      "faq": [
+        {
+          "q": "¿Es una asignatura de matemáticas o de programación?",
+          "a": "De las dos, y ahí está la dificultad: el examen pide acotar un error y justificar una convergencia, y las prácticas piden código que funcione. Preparar solo una mitad deja la otra fuera."
+        },
+        {
+          "q": "¿Qué lenguaje usáis?",
+          "a": "El de tu asignatura: MATLAB, Octave, Python o C. El razonamiento del método es el mismo en todos."
+        },
+        {
+          "q": "¿Por qué Newton-Raphson a veces no converge?",
+          "a": "Porque su convergencia es local: necesita un punto inicial suficientemente cercano y una derivada que no se anule. Reconocer cuándo falla es una pregunta de examen habitual."
+        },
+        {
+          "q": "No entiendo el error de punto flotante.",
+          "a": "Suele aclararse ejecutando los casos clásicos: sumas que no son asociativas y cancelaciones catastróficas. Verlo en pantalla es más eficaz que la definición formal."
+        },
+        {
+          "q": "¿Me podéis ayudar con las prácticas?",
+          "a": "Se trabaja la comprensión y la depuración del código, y la validación de resultados. No se entregan prácticas hechas: el trabajo evaluable tiene que ser del alumno."
+        },
+        {
+          "q": "¿Sirve para Cálculo Numérico o Análisis Numérico?",
+          "a": "Sí, son los mismos contenidos con otro nombre. El plan se ajusta siempre a tu guía docente."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-metodos-numericos-resuelto-universidad",
+        "newton-raphson-raices-error-convergencia-ingenieria",
+        "metodo-elementos-finitos-barra-unidimensional-ingenieria",
+        "examen-calculo-ii-resuelto-universidad"
+      ],
+      "relatedServices": [
+        "/clases-particulares/calculo-universitario/",
+        "/clases-particulares/algebra-lineal-universidad/",
+        "/clases-particulares/programacion-universidad/"
+      ],
+      "priority": "0.8"
+    },
+    {
+      "path": "/clases-particulares/estructuras-datos-algoritmos-universidad/",
+      "parentPath": "/clases-particulares/",
+      "parentLabel": "Clases particulares",
+      "title": "Clases de Estructuras de Datos y Algoritmos | Método Nebula",
+      "description": "Clases online de Estructuras de Datos y Algoritmos: listas, pilas, árboles, grafos, complejidad, ordenación, recursión y diseño de algoritmos para exámenes.",
+      "h1": "Clases particulares de Estructuras de Datos y Algoritmos",
+      "heroLabel": "Estructuras de datos",
+      "audience": "Para estudiantes de Ingeniería Informática, Ciencia de Datos y grados afines en la asignatura que separa a quien sabe programar de quien sabe diseñar: la segunda de programación, donde ya no basta con que el código funcione.",
+      "quickAnswer": "Clases particulares online de Estructuras de Datos y Algoritmos. Es la asignatura que más suspende en segundo de Informática, y casi nunca por no saber programar: lo que se evalúa es elegir la estructura adecuada, justificar la complejidad y razonar sobre invariantes. El plan trabaja ese diseño, además del código, con el lenguaje de la asignatura y sus exámenes anteriores.",
+      "problemsHeading": "Dónde se atasca la gente en esta asignatura",
+      "problems": [
+        "Saber programar y no saber justificar por qué una solución es O(n log n).",
+        "Recursión: escribirla sin identificar el caso base ni confiar en la hipótesis.",
+        "Elegir la estructura por costumbre y no por el coste de las operaciones que pide el problema.",
+        "Árboles equilibrados y tablas hash estudiados de memoria, sin entender qué resuelve cada uno.",
+        "Grafos al final del cuatrimestre, cuando es el bloque con más peso en el examen."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Análisis de complejidad: notación asintótica y coste amortizado.",
+        "Listas, pilas y colas; implementación con vectores y con enlaces.",
+        "Recursión y diseño por inducción.",
+        "Divide y vencerás: búsqueda binaria, mergesort y quicksort.",
+        "Árboles binarios de búsqueda y árboles equilibrados.",
+        "Montículos y colas de prioridad.",
+        "Tablas hash: función, colisiones y coste esperado.",
+        "Grafos: recorridos, caminos mínimos y árbol de recubrimiento.",
+        "Programación dinámica y algoritmos voraces."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Una tabla de estructuras con el coste de cada operación, usada para decidir en cada problema.",
+        "Plantillas de análisis de complejidad escritas como las pide el examen.",
+        "Implementaciones comentadas en el lenguaje de la asignatura.",
+        "Exámenes anteriores que aporte el alumno, con su formato de pregunta teórica.",
+        "Rutina de prueba: casos límite, estructura vacía y un solo elemento."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Diagnóstico con un problema de diseño y una pregunta de complejidad.",
+        "Una estructura por sesión: qué resuelve, qué cuesta y cuándo no conviene.",
+        "Diseño antes de código: invariante, caso base y esquema en papel.",
+        "Implementación y prueba con casos límite.",
+        "Problemas de examen anteriores desde las primeras sesiones."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pantalla compartida y editor en directo: se diseña en la pizarra y se implementa y prueba en el mismo rato.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión del problema de la sesión anterior y de su coste.",
+        "La estructura o técnica del día, con su tabla de costes.",
+        "Diseño en papel: invariante, caso base y esquema.",
+        "Implementación y prueba con casos límite.",
+        "Pregunta teórica de examen respondida por escrito."
+      ],
+      "differentiator": "Aquí no se corrige si el programa compila: se corrige la decisión. Por eso cada problema se diseña antes de escribir una línea y se cierra justificando el coste, que es lo que pide el examen.",
+      "studentInput": "Guía docente, boletines y prácticas, el lenguaje que uséis y los exámenes anteriores que tengas.",
+      "reasonableOutcomes": "Elección justificada de la estructura, análisis de complejidad correcto y recursión diseñada en lugar de intuida. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Mándame un examen anterior de tu asignatura y dime en qué lenguaje trabajáis.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver asignaturas de universidad",
+      "secondaryCtaPath": "/clases-particulares/universidades/",
+      "faq": [
+        {
+          "q": "Sé programar bien pero suspendo. ¿Por qué?",
+          "a": "Porque lo que se evalúa no es que funcione, sino la decisión y su justificación: qué estructura, con qué coste y por qué. Es un cambio de criterio respecto a la primera asignatura de programación."
+        },
+        {
+          "q": "¿Cómo se analiza la complejidad de un algoritmo recursivo?",
+          "a": "Planteando la recurrencia del coste y resolviéndola, normalmente con el teorema maestro o por expansión. Se entrena con las plantillas que el examen espera."
+        },
+        {
+          "q": "La recursión no me entra.",
+          "a": "Casi siempre porque se intenta seguir mentalmente la pila de llamadas. El camino que funciona es confiar en la hipótesis: suponer resuelto el caso menor y construir desde ahí."
+        },
+        {
+          "q": "¿Qué lenguaje usáis?",
+          "a": "El de tu asignatura: Java, C, C++ o Python. Las decisiones de diseño son las mismas; cambia la sintaxis."
+        },
+        {
+          "q": "¿Me podéis ayudar con las prácticas?",
+          "a": "Se trabaja el diseño, la depuración y las pruebas. No se entregan prácticas hechas: el trabajo evaluable tiene que ser del alumno."
+        },
+        {
+          "q": "¿Sirve también para preparar entrevistas técnicas?",
+          "a": "El contenido se solapa bastante, pero la preparación de entrevistas tiene otro enfoque y otro tipo de problemas. Se puede plantear, indicándolo desde el principio."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-estructuras-datos-algoritmos-resuelto",
+        "examen-fundamentos-programacion-resuelto-universidad",
+        "examen-matematica-discreta-resuelto-universidad",
+        "python-listas-diccionarios-funciones-ejercicios-universidad"
+      ],
+      "relatedServices": [
+        "/clases-particulares/programacion-universidad/",
+        "/clases-particulares/matematica-discreta-universidad/",
+        "/clases-particulares/ingenieria/"
+      ],
+      "priority": "0.8"
+    },
+    {
+      "path": "/preparacion-examenes/ib-economics/",
+      "parentPath": "/preparacion-examenes/",
+      "parentLabel": "Preparación de exámenes",
+      "title": "Preparación de IB Economics (SL y HL) | Método Nebula",
+      "description": "Preparación online de IB Economics SL y HL: los tres papers, el Internal Assessment de comentarios, diagramas, evaluación y vocabulario del mark scheme.",
+      "h1": "Preparación de IB Economics (SL y HL)",
+      "heroLabel": "IB Economics",
+      "audience": "Para alumnos de IB Economics SL o HL en colegios internacionales de España que entienden la teoría y pierden puntos en el diagrama, en la evaluación y en el Internal Assessment.",
+      "quickAnswer": "Preparación online de IB Economics SL y HL centrada en lo que el mark scheme premia: un diagrama correcto y etiquetado, el término técnico exacto y una evaluación que compare alternativas en lugar de resumirlas. Se trabaja con past papers, con los command terms y con el Internal Assessment de tres comentarios, que pesa el 30 % de la nota final en SL y el 20 % en HL.",
+      "problemsHeading": "Dónde se pierde la nota en IB Economics",
+      "problems": [
+        "Explicar bien y no dibujar el diagrama, que es puntuación directa en casi todas las respuestas.",
+        "Diagramas sin ejes etiquetados, sin título o sin marcar el cambio: pierden los puntos aunque la idea sea correcta.",
+        "Confundir los command terms: explain, analyse, discuss y evaluate piden cosas distintas y se corrigen distinto.",
+        "Evaluación escrita como un resumen final en lugar de como una comparación con criterio.",
+        "Paper 3 de HL dejado para el final, cuando es cálculo y se entrena rápido.",
+        "Internal Assessment con artículos mal elegidos, que no permiten aplicar una unidad concreta."
+      ],
+      "topicsHeading": "Qué se trabaja",
+      "topics": [
+        "Introduction: scarcity, elección y los nine key concepts del curso.",
+        "Microeconomics: demanda y oferta, elasticidades, fallos de mercado e intervención.",
+        "Macroeconomics: demanda y oferta agregadas, objetivos, política fiscal y monetaria.",
+        "The global economy: comercio, tipos de cambio, balanza de pagos y desarrollo.",
+        "Paper 1: respuestas extensas con diagrama y evaluación.",
+        "Paper 2: data response y manejo de las fuentes del texto.",
+        "Paper 3 (HL): policy paper, cálculos y respuestas cuantitativas.",
+        "Internal Assessment: selección de artículos, comentario y uso de los key concepts."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Un catálogo de diagramas del curso, con lo que hay que etiquetar en cada uno.",
+        "Glosario de command terms con lo que exige cada uno y cómo se corrige.",
+        "Plantillas de evaluación: criterio, comparación y conclusión condicionada.",
+        "Past papers y mark schemes oficiales, trabajados en el formato real.",
+        "Guion del Internal Assessment paso a paso, del artículo al comentario."
+      ],
+      "methodHeading": "Cómo funciona la preparación",
+      "method": [
+        "Diagnóstico con una respuesta de paper 1 corregida con el mark scheme.",
+        "Trabajo específico de diagramas hasta que salen completos y rápido.",
+        "Entrenamiento de evaluación: la parte que más separa un 5 de un 7.",
+        "Past papers por unidad y después completos y cronometrados.",
+        "Acompañamiento del Internal Assessment con fechas intermedias."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida para dibujar los diagramas en directo, y corrección escrita de las respuestas con el mark scheme delante.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Devolución de la respuesta corregida de la sesión anterior.",
+        "La unidad del día, con su diagrama y su vocabulario técnico.",
+        "Respuesta guiada: estructura, diagrama y evaluación.",
+        "Respuesta de past paper en autonomía y con tiempo medido.",
+        "Cierre: qué pedía el command term y qué faltó."
+      ],
+      "differentiator": "En IB Economics la diferencia entre un 4 y un 6 casi nunca es el contenido: es el diagrama completo y la evaluación con criterio. Son dos habilidades concretas y se entrenan, no se improvisan el día del examen.",
+      "studentInput": "Tu syllabus y nivel (SL o HL), apuntes del colegio, respuestas corregidas, el estado del Internal Assessment y las fechas de mocks y de exámenes.",
+      "reasonableOutcomes": "Diagramas completos y etiquetados, respuestas ajustadas al command term y evaluación comparativa. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime si vas a SL o HL, en qué unidad estáis y cómo llevas el Internal Assessment.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver el Campus GCSE e IB",
+      "secondaryCtaPath": "/campus/gcse-ib/",
+      "faq": [
+        {
+          "q": "¿Cuál es la diferencia entre SL y HL en Economics?",
+          "a": "HL añade contenido cuantitativo y un tercer examen, el paper 3, con cálculos y preguntas de política económica. El Internal Assessment es el mismo trabajo en los dos niveles, pero pesa distinto: el 30 % de la nota en SL y el 20 % en HL."
+        },
+        {
+          "q": "¿De verdad hace falta el diagrama en cada respuesta?",
+          "a": "En la práctica, en casi todas las de análisis. Un diagrama correcto y etiquetado es puntuación directa, y una respuesta sin él rara vez llega a la banda alta aunque el texto sea bueno."
+        },
+        {
+          "q": "¿Cómo se escribe una buena evaluación?",
+          "a": "Comparando alternativas con un criterio explícito (corto o largo plazo, quién gana y quién pierde, supuestos del modelo) y cerrando con una conclusión condicionada. Repetir lo ya dicho no es evaluar."
+        },
+        {
+          "q": "¿Ayudáis con el Internal Assessment?",
+          "a": "Con la elección de artículos, la estructura del comentario, el uso de los key concepts y el control de la extensión. El texto lo escribe el alumno: es trabajo evaluable y tiene que ser suyo."
+        },
+        {
+          "q": "Las clases del colegio son en inglés. ¿Y las sesiones?",
+          "a": "Se pueden dar en inglés o en español con el vocabulario técnico en inglés, que es el que hay que usar en el examen. Lo habitual en colegios de España es lo segundo."
+        },
+        {
+          "q": "¿Se puede empezar en enero, después de los mocks?",
+          "a": "Sí, y es uno de los mejores momentos: el mock corregido indica exactamente qué habilidad falta y el plan sale muy dirigido."
+        },
+        {
+          "q": "¿Sirve para acceder a la universidad española?",
+          "a": "El IB da acceso a través de UNEDasiss, con sus propios trámites y acreditaciones. Economics puede contar para la ponderación en grados de la rama social según la universidad, que es siempre la fuente a consultar."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "ib-economics-papers-como-responder",
+        "ib-nota-final-45-puntos-como-se-calcula",
+        "ib-mocks-enero-como-prepararlos",
+        "acceso-universidad-espanola-con-ib-unedasiss"
+      ],
+      "relatedServices": [
+        "/preparacion-examenes/ib-mathematics/",
+        "/campus/gcse-ib/",
+        "/clases-particulares/economia-ade/"
       ],
       "priority": "0.8"
     }

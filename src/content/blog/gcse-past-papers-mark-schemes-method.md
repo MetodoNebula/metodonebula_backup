@@ -7,7 +7,7 @@ description: "Método para trabajar exámenes anteriores GCSE y sus criterios de
 tag: "GCSE"
 category: "Exámenes internacionales"
 relatedService: "/clases-particulares/gcse-ib/"
-relatedPosts: "igcse-que-es-como-funciona-familias-espana,gcse-maths-exam-technique-multi-step-problems,gcse-physics-equations-calculations,gcse-chemistry-calculations-moles"
+relatedPosts: "a-level-papers-estructura-como-prepararlos,igcse-que-es-como-funciona-familias-espana,gcse-maths-exam-technique-multi-step-problems,gcse-physics-equations-calculations"
 image: "/assets/latex/gcse-past-paper-loop.svg"
 language: "es"
 translation: "gcse-past-papers-mark-schemes-method-en"

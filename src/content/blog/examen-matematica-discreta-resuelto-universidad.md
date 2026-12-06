@@ -7,7 +7,7 @@ description: "Modelo de examen de Matemática Discreta resuelto: lógica, contra
 tag: "Universidad"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/matematica-discreta-universidad/"
-relatedPosts: "probabilidad-condicionada-bayes-problemas-resueltos,algebra-lineal-nucleo-imagen-rango-ejercicios,como-estudiar-matematicas-sin-memorizar"
+relatedPosts: "examen-estructuras-datos-algoritmos-resuelto,probabilidad-condicionada-bayes-problemas-resueltos,algebra-lineal-nucleo-imagen-rango-ejercicios,como-estudiar-matematicas-sin-memorizar"
 image: "/favicon.svg"
 ---
 

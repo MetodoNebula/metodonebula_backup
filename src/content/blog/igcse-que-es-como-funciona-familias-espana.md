@@ -7,7 +7,7 @@ description: "Qué es el IGCSE, a qué cursos equivale, en qué se diferencia Co
 tag: "IGCSE"
 category: "Exámenes internacionales"
 relatedService: "/preparacion-examenes/igcse-matematicas/"
-relatedPosts: "gcse-maths-revision-plan-foundation-higher,gcse-past-papers-mark-schemes-method,ib-gcse-como-preparar-examenes-internacionales"
+relatedPosts: "a-level-o-ib-cual-elegir-espana,a-level-papers-estructura-como-prepararlos,gcse-maths-revision-plan-foundation-higher,gcse-past-papers-mark-schemes-method"
 image: "/favicon.svg"
 ---
 

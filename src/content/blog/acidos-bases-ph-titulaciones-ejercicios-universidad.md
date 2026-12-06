@@ -7,7 +7,7 @@ description: "Ácidos, bases, pH y valoraciones ácido-base explicados con ejerc
 tag: "Química universitaria"
 category: "Química"
 relatedService: "/clases-particulares/quimica/"
-relatedPosts: "disoluciones-tampon-henderson-hasselbalch-ejercicios-resueltos,equilibrio-quimico-kc-kp-le-chatelier-ejercicios-universidad,estequiometria-universitaria-ejercicios-resueltos"
+relatedPosts: "examen-quimica-general-universidad-resuelto,disoluciones-tampon-henderson-hasselbalch-ejercicios-resueltos,equilibrio-quimico-kc-kp-le-chatelier-ejercicios-universidad,estequiometria-universitaria-ejercicios-resueltos"
 image: "/favicon.svg"
 ---
 

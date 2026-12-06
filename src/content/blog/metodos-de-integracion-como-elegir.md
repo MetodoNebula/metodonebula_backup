@@ -7,12 +7,14 @@ tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
 relatedPosts: "examen-calculo-1-ingenieria-simulacro-resuelto,recuperar-asignatura-universidad-segunda-convocatoria,integrales-trigonometricas-ejercicios-resueltos,integracion-por-sustitucion-cambio-variable-ejercicios"
-image: /favicon.svg
+image: "/assets/latex/integration-method-tree.svg"
 ---
 
 Elegir un método de integración consiste en reconocer **qué operación de derivación hay que deshacer**. Si aparece una función compuesta junto a su derivada, suele convenir un cambio de variable; si hay un producto que se simplifica al derivar uno de sus factores, integración por partes; si el integrando es racional, primero división y fracciones parciales. Antes de aplicar ninguna fórmula, simplifica y comprueba si la integral ya es inmediata.
 
 Esta guía organiza esas decisiones. No sustituye las explicaciones específicas de cada técnica: sirve para diagnosticar una integral, justificar el método y saber cuándo abandonarlo si no produce una expresión más sencilla.
+
+![Mapa de decisión: qué forma del integrando lleva a cada técnica de integración](/assets/latex/integration-method-tree.svg)
 
 ## Antes de elegir: qué significa resolver una integral
 

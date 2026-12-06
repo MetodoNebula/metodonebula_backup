@@ -1,0 +1,37 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,>=Latex]
+  \fill[spark!10] (-.4,0)--(5.6,0)--(7,1.7)--(1,1.7)--cycle;
+  \draw[spark,very thick] (-.4,0)--(5.6,0)--(7,1.7)--(1,1.7)--cycle;
+  \node[text=spark,anchor=north east] at (5.5,-.08) {$\operatorname{Col}(A)$};
+
+  \coordinate (o) at (1.6,.55);
+  \coordinate (p) at (4.3,1.05);
+  \coordinate (b) at (4.3,3.5);
+
+  \draw[->,nebula,very thick] (o)--(b)
+    node[midway,above left,text=nebula,fill=white,inner sep=2pt] {$b$};
+  \draw[->,spark,very thick]  (o)--(p)
+    node[midway,below,text=spark,fill=white,inner sep=2pt] {$p=A\hat{x}$};
+  \draw[->,ink!70,thick] (p)--(b)
+    node[midway,right,text=ink,fill=white,inner sep=2pt] {$r=b-A\hat{x}$};
+
+  \draw[ink!70] ($(p)+(0,.34)$)--($(p)+(-.34,.34)$)--($(p)+(-.34,0)$);
+
+  \fill[ink] (o) circle (1.6pt);
+  \fill[nebula] (b) circle (1.8pt);
+  \fill[spark] (p) circle (1.8pt);
+
+  \node[draw=ink!30,rounded corners=4pt,fill=white,inner sep=7pt,text=ink,anchor=north]
+    at (3.3,-.75) {$r\perp\operatorname{Col}(A)\iff A^{\mathsf{T}}A\hat{x}=A^{\mathsf{T}}b$};
+  \node[text=ink,anchor=south,align=center] at (3.3,3.8)
+    {Mínimos cuadrados no resuelve $Ax=b$ cuando no tiene solución:\\
+     busca el punto del subespacio más cercano a $b$};
+\end{tikzpicture}
+\end{document}

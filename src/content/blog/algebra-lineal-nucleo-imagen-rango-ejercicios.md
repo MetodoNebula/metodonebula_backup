@@ -8,12 +8,14 @@ tag: "Álgebra Lineal"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/algebra-lineal-universidad/"
 relatedPosts: "examen-algebra-lineal-resuelto-universidad,algebra-lineal-universidad-que-estudiar-primero-errores,matrices-determinantes-sistemas-ecuaciones-guia,pau-matematicas-matrices-determinantes-gauss"
-image: "/favicon.svg"
+image: "/assets/latex/linear-map-kernel-image.svg"
 ---
 
 El núcleo y la imagen no son dos definiciones que haya que aprender de memoria: describen, respectivamente, qué vectores se transforman en cero y qué resultados puede producir una aplicación lineal. La matriz asociada y el método de Gauss permiten calcular ambos de forma ordenada.
 
 > **Respuesta directa.** Para hallar el núcleo, resuelve $A\mathbf{x}=\mathbf{0}$. Para hallar la imagen, localiza las columnas pivote de la matriz original y toma las columnas correspondientes. El rango es el número de pivotes, y cumple rango más nulidad igual a la dimensión del dominio.
+
+![Aplicación lineal entre dos espacios con el núcleo, la imagen y la fórmula de las dimensiones](/assets/latex/linear-map-kernel-image.svg)
 
 ## Un ejemplo completo
 

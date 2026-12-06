@@ -1,0 +1,31 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,>=Latex,
+  caja/.style={draw=ink!30,rounded corners=4pt,fill=white,inner sep=7pt,
+               text width=4.7cm,minimum height=1.05cm,align=center,text=ink}]
+  \node[caja] (x)  at (0,3)   {$x$ en la base canónica};
+  \node[caja] (ax) at (7.6,3) {$Ax$ en la base canónica};
+  \node[caja,draw=spark,very thick] (c)  at (0,0)
+    {$c=P^{-1}x$ en la base de autovectores};
+  \node[caja,draw=spark,very thick] (dc) at (7.6,0)
+    {$Dc$: cada coordenada por su $\lambda_i$};
+
+  \draw[->,nebula,very thick] (x)--(ax) node[midway,above,text=nebula] {$A$};
+  \draw[->,spark,very thick]  (c)--(dc)
+    node[midway,above,text=spark,fill=white,inner sep=2pt] {$D$ diagonal};
+  \draw[->,ink!60] (x)--(c)   node[midway,left,text=ink] {$P^{-1}$};
+  \draw[->,ink!60] (dc)--(ax) node[midway,right,text=ink] {$P$};
+
+  \node[draw=ink!30,rounded corners=4pt,fill=white,inner sep=7pt,text=ink,anchor=north]
+    at (3.8,-1.2) {$A=PDP^{-1}\quad\Longrightarrow\quad A^{k}=PD^{k}P^{-1}$};
+  \node[text=ink,anchor=south,align=center] at (3.8,3.9)
+    {$P$ lleva los autovectores por columnas;\\
+     el camino de abajo es el que abarata elevar a la potencia $k$};
+\end{tikzpicture}
+\end{document}

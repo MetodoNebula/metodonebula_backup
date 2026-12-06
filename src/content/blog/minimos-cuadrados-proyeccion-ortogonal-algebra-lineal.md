@@ -8,12 +8,14 @@ tag: "Álgebra Lineal"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/matematicas-universidad/"
 relatedPosts: "examen-algebra-lineal-resuelto-universidad,algebra-lineal-nucleo-imagen-rango-ejercicios,matrices-determinantes-sistemas-ecuaciones-guia,valores-propios-vectores-propios-diagonalizacion-ejercicios-resueltos"
-image: "/favicon.svg"
+image: "/assets/latex/least-squares-projection.svg"
 ---
 
 El método de mínimos cuadrados aparece cuando un sistema tiene más ecuaciones que incógnitas y no existe una solución exacta. En Ingeniería no se trata de “hacer una recta bonita”: se busca el vector de parámetros cuyo error sea perpendicular al espacio de modelos.
 
 > **Respuesta directa.** Para ajustar $A\hat{x}\approx b$, minimiza $\lVert A x-b\rVert^2$. Si las columnas de $A$ son linealmente independientes, el ajuste cumple las ecuaciones normales $A^TA\hat{x}=A^Tb$.
+
+![Proyección ortogonal de b sobre el espacio columna de A con el residuo perpendicular](/assets/latex/least-squares-projection.svg)
 
 ## Un ajuste lineal como sistema sobredeterminado
 

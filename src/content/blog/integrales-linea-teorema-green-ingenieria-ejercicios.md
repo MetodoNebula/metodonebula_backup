@@ -8,12 +8,14 @@ tag: "Cálculo Vectorial"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/matematicas-universidad/"
 relatedPosts: "examen-fisica-ii-electromagnetismo-resuelto-universidad,examen-calculo-ii-resuelto-universidad,derivadas-parciales-gradiente-ejercicios,maximos-minimos-varias-variables-ejercicios"
-image: "/favicon.svg"
+image: "/assets/latex/green-theorem-region.svg"
 ---
 
 Una integral de línea no se resuelve eligiendo una fórmula al azar. Primero hay que distinguir si integras una función a lo largo de una curva, el trabajo de un campo vectorial o una circulación sobre una curva cerrada. Esa decisión determina el método.
 
 > **Respuesta directa.** Para calcular $\int_C\mathbf F\cdot d\mathbf r$, comprueba primero si el campo es conservativo. Si no lo es y $C$ es una curva cerrada simple, el teorema de Green puede convertir la integral de línea en una integral doble.
+
+![Región plana con la frontera orientada en sentido positivo y la fórmula del teorema de Green](/assets/latex/green-theorem-region.svg)
 
 ## Parametrizar una curva
 

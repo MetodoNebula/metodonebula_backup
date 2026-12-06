@@ -8,12 +8,14 @@ tag: "Álgebra Lineal"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/ingenieria/"
 relatedPosts: "examen-algebra-lineal-resuelto-universidad,algebra-lineal-nucleo-imagen-rango-ejercicios,algebra-lineal-universidad-que-estudiar-primero-errores,matrices-determinantes-sistemas-ecuaciones-guia"
-image: "/favicon.svg"
+image: "/assets/latex/diagonalization-pdp.svg"
 ---
 
 Diagonalizar una matriz significa elegir una base en la que su aplicación lineal actúa simplemente escalando cada coordenada. La matriz diagonal recoge esos factores de escala; los vectores de la nueva base son autovectores.
 
 > **Respuesta directa.** Una matriz cuadrada $A$ es diagonalizable si tiene tantos autovectores linealmente independientes como dimensión. Colócalos como columnas de $P$, forma $D$ con los autovalores correspondientes y verifica $A=PDP^{-1}$.
+
+![Diagrama de cambio de base que relaciona A con su matriz diagonal mediante P y P inversa](/assets/latex/diagonalization-pdp.svg)
 
 ## Encontrar los autovalores
 

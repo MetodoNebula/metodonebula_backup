@@ -8,12 +8,14 @@ tag: "Ecuaciones diferenciales"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/calculo-universitario/"
 relatedPosts: "examen-ecuaciones-diferenciales-resuelto-universidad,ecuaciones-diferenciales-identificar-metodo-correcto,circuitos-rlc-fasores-resonancia-ingenieria,matlab-ode45-oscilador-amortiguado-ingenieria"
-image: "/favicon.svg"
+image: "/assets/latex/laplace-transform-detour.svg"
 ---
 
 La transformada de Laplace no es una lista de pares $f(t)\leftrightarrow F(s)$. Es una forma de convertir una ecuación diferencial con condiciones iniciales en una ecuación algebraica. Su ventaja aparece cuando hay un escalón, un impulso, una fuerza definida por tramos o condiciones en $t=0$ que conviene incorporar desde el principio.
 
 > **Objetivo.** Resolver una EDO lineal de segundo orden sin perder las condiciones iniciales y saber qué representa cada término al volver al tiempo.
+
+![Camino de la transformada de Laplace: de la ecuación diferencial al dominio s y vuelta](/assets/latex/laplace-transform-detour.svg)
 
 ## La regla que evita el error más común
 

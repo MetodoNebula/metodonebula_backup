@@ -8,12 +8,14 @@ tag: "Cálculo universitario"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/calculo-universitario/"
 relatedPosts: "examen-calculo-ii-resuelto-universidad,derivadas-parciales-gradiente-ejercicios,examen-calculo-1-ingenieria-simulacro-resuelto,como-aprobar-calculo-i-ingenieria-seis-semanas"
-image: "/favicon.svg"
+image: "/assets/latex/lagrange-multipliers.svg"
 ---
 
 Los multiplicadores de Lagrange localizan extremos de una función cuando no puedes elegir libremente todas las variables. La restricción obliga a moverse por una curva o superficie concreta; en un extremo sobre ella, el gradiente de la función objetivo es paralelo al de la restricción.
 
 > **Respuesta directa.** Para optimizar $f(x,y)$ sujeto a $g(x,y)=0$, resuelve $\nabla f=\lambda\nabla g$ junto con $g=0$. Evalúa $f$ en todos los candidatos y compara los valores si el dominio restringido es cerrado.
+
+![Curvas de nivel tangentes a la restricción con los gradientes paralelos en el óptimo](/assets/latex/lagrange-multipliers.svg)
 
 ## De dónde sale el sistema
 

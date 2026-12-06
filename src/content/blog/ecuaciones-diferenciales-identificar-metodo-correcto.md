@@ -7,12 +7,14 @@ tag: Ecuaciones diferenciales
 category: Matemáticas universitarias
 relatedService: /clases-particulares/ingenieria/
 relatedPosts: "examen-ecuaciones-diferenciales-resuelto-universidad,como-aprobar-calculo-i-ingenieria-seis-semanas,derivadas-integrales-universitarias-prueba-nivel-ejercicios-resueltos,como-estudiar-matematicas-sin-memorizar"
-image: /favicon.svg
+image: "/assets/latex/ode-method-tree.svg"
 ---
 
 En Ecuaciones Diferenciales, el bloqueo más frecuente no es resolver una integral concreta. Es mirar una ecuación y no saber qué método aplicar. Por eso conviene estudiar la asignatura como un árbol de decisión, no como una lista de recetas.
 
 Una ecuación diferencial relaciona una función desconocida con sus derivadas. El primer paso siempre es clasificarla: orden, linealidad, variables y forma.
+
+![Mapa de decisión: qué forma de la ecuación diferencial lleva a cada método](/assets/latex/ode-method-tree.svg)
 
 ## Paso 1: identifica el orden
 

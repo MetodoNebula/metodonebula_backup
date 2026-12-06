@@ -1,0 +1,40 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,>=Latex,x=1cm,y=1cm]
+  \draw[->,ink!55] (-.3,0)--(7.6,0) node[right,text=ink] {$x$};
+  \draw[->,ink!55] (0,-.3)--(0,5.9) node[above,text=ink] {$y$};
+
+  % curvas de nivel de f
+  \foreach \rad in {1.7,2.7,3.5355,4.4} {
+    \draw[nebula!55,thick,domain=3:87,samples=60,smooth,variable=\t]
+      plot ({\rad*cos(\t)},{\rad*sin(\t)});
+  }
+  \node[text=nebula,anchor=west] at (4.6,1.5) {$f=c$: curvas de nivel};
+
+  % restriccion g=0: recta x+y=5
+  \draw[spark,very thick] (.35,4.65)--(4.65,.35);
+  \node[text=spark,anchor=west,fill=white,inner sep=2pt] at (4.1,1.0) {$g(x,y)=0$};
+
+  % punto de tangencia en (2.5,2.5)
+  \coordinate (t) at (2.5,2.5);
+  \fill[ink] (t) circle (2pt);
+  \node[text=ink,anchor=east] at (2.35,2.42) {$P$};
+
+  \draw[->,nebula,very thick] (t)--($(t)+(1.1,1.1)$);
+  \node[text=nebula,anchor=south west] at (3.6,3.62) {$\nabla f$};
+  \draw[->,spark,very thick]  (t)--($(t)+(.62,.62)$);
+  \node[text=spark,anchor=west,fill=white,inner sep=2pt] at (3.3,3.05) {$\nabla g$};
+
+  \node[draw=ink!30,rounded corners=4pt,fill=white,inner sep=7pt,text=ink,anchor=north west]
+    at (.35,5.9) {$\nabla f(P)=\lambda\,\nabla g(P)$};
+  \node[text=ink,anchor=north,align=center] at (3.6,-.55)
+    {En el óptimo la curva de nivel es tangente a la restricción:\\
+     los gradientes son paralelos y ninguno es nulo};
+\end{tikzpicture}
+\end{document}

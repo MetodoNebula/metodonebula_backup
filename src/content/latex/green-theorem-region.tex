@@ -1,0 +1,31 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,decorations.markings}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,>=Latex,
+  flecha/.style={decoration={markings,
+    mark=at position #1 with {\arrow[very thick,nebula]{Latex}}},postaction=decorate}]
+  \draw[->,ink!55] (-.4,0)--(6.6,0) node[right,text=ink] {$x$};
+  \draw[->,ink!55] (0,-.4)--(0,4.4) node[left,text=ink] {$y$};
+
+  \fill[nebula!10] plot[smooth cycle,tension=.8]
+    coordinates {(1,.8) (3.4,.45) (5.3,1.6) (4.2,3.6) (1.7,3.2)};
+  \draw[nebula,very thick,flecha=.14,flecha=.42,flecha=.68,flecha=.92]
+    plot[smooth cycle,tension=.8]
+    coordinates {(1,.8) (3.4,.45) (5.3,1.6) (4.2,3.6) (1.7,3.2)};
+
+  \node[text=nebula] at (3.1,2) {$D$};
+  \node[text=nebula,fill=white,inner sep=2pt] at (5.25,2.75) {$\partial D$};
+
+  \node[draw=spark,very thick,rounded corners=4pt,fill=white,inner sep=7pt,text=ink,anchor=north]
+    at (3.1,-.65)
+    {$\displaystyle\oint_{\partial D}\bigl(P\,dx+Q\,dy\bigr)=\iint_{D}\Bigl(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\Bigr)\,dA$};
+  \node[text=ink,anchor=south,align=center] at (3.1,4.95)
+    {La frontera se recorre en sentido positivo:\\
+     al avanzar, el interior queda siempre a la izquierda};
+\end{tikzpicture}
+\end{document}

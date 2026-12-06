@@ -7,12 +7,14 @@ tag: Estadística
 category: Estadística
 relatedService: /campus/
 relatedPosts: "examen-bioestadistica-resuelto-universidad,t-student-psicologia-ejercicios-resueltos,chi-cuadrado-psicologia-tablas-contingencia,estadistica-desde-cero-para-elegir-contrastes"
-image: /favicon.svg
+image: "/assets/latex/statistical-test-tree.svg"
 ---
 
 Elegir la prueba estadística correcta es una de las partes más difíciles para estudiantes universitarios. Muchas veces conocen la t de Student, ANOVA, chi-cuadrado o regresión, pero no saben cuál usar ante un enunciado nuevo.
 
 La clave es no empezar por el nombre del test. Empieza por la pregunta y por el tipo de variables.
+
+![Mapa de decisión: qué comparación lleva a cada prueba estadística y a su alternativa no paramétrica](/assets/latex/statistical-test-tree.svg)
 
 ## Paso 1: identifica la pregunta
 

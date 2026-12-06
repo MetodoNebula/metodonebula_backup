@@ -512,3 +512,42 @@ Estado del sitio: 84 `servicePages`, 585 páginas estáticas y 408 artículos pu
   0,197.
 - Enlace nuevo desde `pau-quimica-cinetica-arrhenius-velocidad` (sección de catalizadores) al
   artículo de enzimas.
+
+### Sexta tanda de diciembre de 2026: primeros diagramas de universidad
+
+Punto de partida: 215 artículos usaban `image: /favicon.svg` como imagen social, frente a 164 con
+diagrama propio. De los que no tenían imagen, 94 son de universidad (Matemáticas universitarias,
+Estadística, Economía y ADE, Programación y datos).
+
+Nueve diagramas nuevos, compilados con el mismo pipeline que ya existía
+(`src/content/latex/*.tex` → `npm run latex:assets` → `public/assets/latex/*.svg`) y con la misma
+paleta (`nebula` #6366F1, `spark` #14B8A6, `ink` #334155):
+
+| Artículo | Diagrama |
+| --- | --- |
+| `metodos-de-integracion-como-elegir` | `integration-method-tree` |
+| `ecuaciones-diferenciales-identificar-metodo-correcto` | `ode-method-tree` |
+| `que-prueba-estadistica-utilizar-guia-test-correcto` | `statistical-test-tree` |
+| `algebra-lineal-nucleo-imagen-rango-ejercicios` | `linear-map-kernel-image` |
+| `diagonalizacion-matrices-autovalores-autovectores-ejercicios` | `diagonalization-pdp` |
+| `minimos-cuadrados-proyeccion-ortogonal-algebra-lineal` | `least-squares-projection` |
+| `multiplicadores-lagrange-extremos-restricciones-ejercicios` | `lagrange-multipliers` |
+| `integrales-linea-teorema-green-ingenieria-ejercicios` | `green-theorem-region` |
+| `transformada-laplace-edo-condiciones-iniciales-ingenieria` | `laplace-transform-detour` |
+
+Cada uno va en el frontmatter (`image:`, y por tanto en `og:image` y en el schema) y empotrado en el
+cuerpo antes del primer H2, siguiendo la convención de los 148 artículos que ya lo hacían así.
+
+**Trampa documentada para las próximas tandas.** En TikZ no se puede usar `\i`, `\r`, `\t`, `\c`,
+`\d`, `\b`, `\k`, `\l`, `\o`, `\u`, `\v` ni `\H` como variable de `\foreach`: son macros de
+acento de LaTeX y al redefinirlas se rompen caracteres y símbolos dentro de la misma figura. Con
+`\foreach \i` la «í» de «característica» salió como otra letra, y con `\foreach \r` el `\nabla`
+salió como una «r». Usar nombres de dos letras o más (`\row`, `\rad`, `\ang`).
+
+**Trampa de revisión.** Para revisar varios SVG a la vez hay que enlazarlos con `<img>`, no
+incrustarlos en el mismo HTML: dvisvgm numera los glifos con ids repetidos (`g3-114`…) y al
+incrustarlos juntos los ids chocan y se ven glifos de otra figura. En el sitio no ocurre porque cada
+diagrama es un `<img src>` independiente.
+
+Quedan 206 artículos con `image: /favicon.svg`, de ellos 85 de universidad.
+

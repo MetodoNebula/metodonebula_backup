@@ -1,0 +1,32 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,>=Latex,
+  caso/.style={draw=ink!30,rounded corners=4pt,fill=white,inner sep=5pt,
+               minimum height=.88cm,text width=5.4cm,align=center,text=ink},
+  test/.style={draw=nebula,very thick,rounded corners=4pt,fill=white,inner sep=5pt,
+               minimum height=.88cm,text width=5cm,align=center,text=ink}]
+  \node[draw=spark,very thick,rounded corners=4pt,inner sep=7pt,text=ink,
+        text width=2.5cm,align=center] (root) at (0,0) {¿Qué quieres comparar?};
+
+  \foreach \row/\caso/\test in {%
+    1/{Dos medias,\\ grupos independientes}/{$t$ independiente\\ o Mann--Whitney},
+    2/{Dos medias,\\ medidas emparejadas}/{$t$ pareada\\ o Wilcoxon},
+    3/{Tres o más medias}/{ANOVA\\ o Kruskal--Wallis},
+    4/{Dos variables categóricas}/{$\chi^2$\\ o exacta de Fisher},
+    5/{Relación entre\\ dos cuantitativas}/{Correlación y regresión}} {
+    \node[caso] (p\row) at (5.2,-\row*1.3+3.9) {\caso};
+    \node[test] (t\row) at (11.2,-\row*1.3+3.9) {\test};
+    \draw[->,nebula,thick] (p\row)--(t\row);
+    \draw[ink!45] (root.east)--(p\row.west);
+  }
+  \node[text=ink,anchor=north,align=center] at (7.2,-3.9)
+    {La segunda opción de cada fila es la alternativa no paramétrica:\\
+     se elige por los supuestos que cumplen los datos, no por el resultado};
+\end{tikzpicture}
+\end{document}

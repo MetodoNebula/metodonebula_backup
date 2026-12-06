@@ -1,0 +1,31 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,>=Latex,
+  caja/.style={draw=ink!30,rounded corners=4pt,fill=white,inner sep=7pt,
+               text width=4.4cm,minimum height=1.25cm,align=center,text=ink}]
+  \node[caja,draw=spark,very thick] (edo) at (0,3.6)
+    {EDO en $t$\\[2pt] $y''+3y'+2y=f(t)$};
+  \node[caja,draw=spark,very thick] (sol) at (8.4,3.6)
+    {Solución $y(t)$\\[2pt] con las condiciones ya incorporadas};
+  \node[caja] (alg) at (0,0)
+    {Ecuación algebraica en $s$\\[2pt] $(s^2+3s+2)Y=F(s)+\text{c.i.}$};
+  \node[caja] (yde) at (8.4,0)
+    {$Y(s)$ despejada\\[2pt] y en fracciones simples};
+
+  \draw[->,ink!60,thick] (edo)--(alg)
+    node[midway,left,text=ink,align=right] {$\mathcal{L}$\\[2pt] las condiciones\\ iniciales entran aquí};
+  \draw[->,nebula,very thick] (alg)--(yde)
+    node[midway,below,text=nebula] {álgebra, no cálculo};
+  \draw[->,ink!60,thick] (yde)--(sol)
+    node[midway,right,text=ink,align=left] {$\mathcal{L}^{-1}$\\[2pt] tabla y\\ fracciones simples};
+  \node[text=ink!70,anchor=north,align=center] at (4.2,-1.05)
+    {El camino largo evita resolver la homogénea y buscar una particular:\\
+     las condiciones iniciales ya viajan dentro de la transformada};
+\end{tikzpicture}
+\end{document}

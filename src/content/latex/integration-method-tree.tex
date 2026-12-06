@@ -1,0 +1,32 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,>=Latex,
+  pista/.style={draw=ink!30,rounded corners=4pt,fill=white,inner sep=5pt,
+                minimum height=.82cm,text width=4.6cm,align=center,text=ink},
+  tec/.style={draw=nebula,very thick,rounded corners=4pt,fill=white,inner sep=5pt,
+              minimum height=.82cm,text width=3.9cm,align=center,text=ink}]
+  \node[draw=spark,very thick,rounded corners=4pt,inner sep=7pt,text=ink,
+        text width=2.5cm,align=center] (root) at (0,0) {¿Qué ves en el integrando?};
+
+  \foreach \row/\pista/\tec in {%
+    1/{Forma de tabla}/{Inmediata},
+    2/{$f(g(x))\cdot g'(x)$}/{Sustitución},
+    3/{Producto de tipos distintos}/{Partes (ALPES)},
+    4/{Cociente de polinomios}/{Fracciones parciales},
+    5/{Potencias de seno y coseno}/{Identidades}} {
+    \node[pista] (p\row) at (4.9,-\row*1.12+3.36) {\pista};
+    \node[tec]   (t\row) at (10.3,-\row*1.12+3.36) {\tec};
+    \draw[->,nebula,thick] (p\row)--(t\row);
+    \draw[ink!45] (root.east)--(p\row.west);
+  }
+  \node[text=ink,anchor=north,align=center] at (6.6,-3.5)
+    {Primero se mira la forma del integrando, no la lista de técnicas:\\
+     la misma integral puede admitir dos caminos y uno es más corto};
+\end{tikzpicture}
+\end{document}

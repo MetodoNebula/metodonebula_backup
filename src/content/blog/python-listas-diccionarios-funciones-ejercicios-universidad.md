@@ -7,7 +7,7 @@ description: "Aprende a usar listas, diccionarios y funciones en Python con ejer
 tag: "Python"
 category: "Programación y datos"
 relatedService: "/formacion-it/python-sql-data-engineering/"
-relatedPosts: "primer-proyecto-python-principiantes-datos,python-y-sql-para-empezar-en-datos,normalizacion-bases-datos-1fn-2fn-3fn"
+relatedPosts: "examen-fundamentos-programacion-resuelto-universidad,primer-proyecto-python-principiantes-datos,python-y-sql-para-empezar-en-datos,normalizacion-bases-datos-1fn-2fn-3fn"
 image: "/favicon.svg"
 ---
 

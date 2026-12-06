@@ -7,7 +7,7 @@ description: "Ejercicio de mínimos cuadrados para Ingeniería: matriz de diseñ
 tag: "Álgebra Lineal"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/matematicas-universidad/"
-relatedPosts: "algebra-lineal-nucleo-imagen-rango-ejercicios,matrices-determinantes-sistemas-ecuaciones-guia,valores-propios-vectores-propios-diagonalizacion-ejercicios-resueltos"
+relatedPosts: "examen-algebra-lineal-resuelto-universidad,algebra-lineal-nucleo-imagen-rango-ejercicios,matrices-determinantes-sistemas-ecuaciones-guia,valores-propios-vectores-propios-diagonalizacion-ejercicios-resueltos"
 image: "/favicon.svg"
 ---
 

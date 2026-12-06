@@ -7,7 +7,7 @@ description: "Plan de seis semanas para los simulacros GCSE de Matemáticas, Fí
 tag: "GCSE"
 category: "Exámenes internacionales"
 relatedService: "/clases-particulares/gcse-ib/"
-relatedPosts: "gcse-maths-exam-technique-multi-step-problems,gcse-physics-equations-calculations,gcse-chemistry-calculations-moles"
+relatedPosts: "igcse-que-es-como-funciona-familias-espana,gcse-maths-exam-technique-multi-step-problems,gcse-physics-equations-calculations,gcse-chemistry-calculations-moles"
 image: "/assets/latex/gcse-mock-six-week-plan.svg"
 language: "es"
 translation: "gcse-mock-exams-six-week-revision-plan-en"

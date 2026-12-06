@@ -7,7 +7,7 @@ description: "Aprende cuándo usar chi-cuadrado en Psicología, cómo calcular f
 tag: "Estadística"
 category: "Estadística"
 relatedService: "/campus/"
-relatedPosts: "estadistica-desde-cero-para-elegir-contrastes,t-student-psicologia-ejercicios-resueltos,que-prueba-estadistica-utilizar-guia-test-correcto"
+relatedPosts: "examen-bioestadistica-resuelto-universidad,estadistica-desde-cero-para-elegir-contrastes,t-student-psicologia-ejercicios-resueltos,que-prueba-estadistica-utilizar-guia-test-correcto"
 image: "/favicon.svg"
 ---
 

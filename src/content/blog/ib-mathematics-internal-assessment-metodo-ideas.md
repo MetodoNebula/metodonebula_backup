@@ -7,7 +7,7 @@ description: "Guía para plantear una Internal Assessment de IB Mathematics: pre
 tag: "IB Mathematics"
 category: "Exámenes internacionales"
 relatedService: "/preparacion-examenes/ib-mathematics/"
-relatedPosts: "como-preparar-ib-mathematics-aa-ai,ib-gcse-como-preparar-examenes-internacionales,gcse-past-papers-mark-schemes-method"
+relatedPosts: "acceso-universidad-espanola-con-ib-unedasiss,ib-mocks-enero-como-prepararlos,como-preparar-ib-mathematics-aa-ai,ib-gcse-como-preparar-examenes-internacionales"
 image: "/favicon.svg"
 ---
 

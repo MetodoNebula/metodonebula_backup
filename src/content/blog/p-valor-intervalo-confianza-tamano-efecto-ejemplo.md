@@ -6,7 +6,7 @@ description: Explicación clara de p-valor, intervalo de confianza y tamaño del
 tag: Inferencia
 category: Estadística
 relatedService: /clases-particulares/estadistica-universidad/
-relatedPosts: como-aprobar-estadistica-psicologia-sin-base-matematica,errores-comunes-inferencia-estadistica,que-prueba-estadistica-utilizar-guia-test-correcto
+relatedPosts: "examen-estadistica-universidad-resuelto,como-aprobar-estadistica-psicologia-sin-base-matematica,errores-comunes-inferencia-estadistica,que-prueba-estadistica-utilizar-guia-test-correcto"
 image: /favicon.svg
 ---
 

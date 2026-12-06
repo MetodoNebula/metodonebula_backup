@@ -7,7 +7,7 @@ description: Identifica los siete tipos de indeterminación y elige la técnica 
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
-relatedPosts: limites-trigonometricos-ejercicios-resueltos,regla-lhopital-cuando-usarla-ejercicios,continuidad-derivabilidad-diferencias-problemas
+relatedPosts: "recuperar-asignatura-universidad-segunda-convocatoria,limites-trigonometricos-ejercicios-resueltos,regla-lhopital-cuando-usarla-ejercicios,continuidad-derivabilidad-diferencias-problemas"
 image: /favicon.svg
 ---
 

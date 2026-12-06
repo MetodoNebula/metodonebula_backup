@@ -6,7 +6,7 @@ description: Cómo convertir el temario de Selectividad o PAU en una hoja de rut
 tag: Exámenes
 category: Selectividad
 relatedService: /preparacion-examenes/matematicas-selectividad/
-relatedPosts: como-estudiar-matematicas-sin-memorizar,ib-gcse-como-preparar-examenes-internacionales
+relatedPosts: "nota-admision-selectividad-como-se-calcula-ponderaciones,como-estudiar-matematicas-sin-memorizar,ib-gcse-como-preparar-examenes-internacionales"
 image: /favicon.svg
 ---
 

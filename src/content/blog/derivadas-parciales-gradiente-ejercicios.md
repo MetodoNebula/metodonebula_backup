@@ -6,7 +6,7 @@ description: "Entiende las derivadas parciales y el gradiente con ejemplos: deri
 tag: "Cálculo"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/calculo-universitario/"
-relatedPosts: "que-son-las-derivadas-y-para-que-se-utilizan,derivacion-implicita-ejercicios-resueltos,problemas-optimizacion-derivadas-ejercicios-resueltos"
+relatedPosts: "examen-calculo-ii-resuelto-universidad,que-son-las-derivadas-y-para-que-se-utilizan,derivacion-implicita-ejercicios-resueltos,problemas-optimizacion-derivadas-ejercicios-resueltos"
 image: "/assets/latex/gradient-level-curves.svg"
 ---
 

@@ -6,7 +6,7 @@ description: Guía práctica para elegir la prueba estadística correcta según 
 tag: Estadística
 category: Estadística
 relatedService: /campus/
-relatedPosts: t-student-psicologia-ejercicios-resueltos,chi-cuadrado-psicologia-tablas-contingencia,estadistica-desde-cero-para-elegir-contrastes
+relatedPosts: "examen-bioestadistica-resuelto-universidad,t-student-psicologia-ejercicios-resueltos,chi-cuadrado-psicologia-tablas-contingencia,estadistica-desde-cero-para-elegir-contrastes"
 image: /favicon.svg
 ---
 

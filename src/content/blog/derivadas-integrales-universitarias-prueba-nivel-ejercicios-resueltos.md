@@ -6,7 +6,7 @@ description: Prueba de nivel de derivadas e integrales universitarias con ejerci
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
-relatedPosts: metodos-de-integracion-como-elegir,integracion-por-sustitucion-cambio-variable-ejercicios,integracion-por-partes-formula-ejercicios-resueltos
+relatedPosts: "convocatoria-enero-universidad-plan-cuatro-semanas,metodos-de-integracion-como-elegir,integracion-por-sustitucion-cambio-variable-ejercicios,integracion-por-partes-formula-ejercicios-resueltos"
 image: /favicon.svg
 ---
 

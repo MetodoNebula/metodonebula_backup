@@ -7,7 +7,7 @@ description: "Aprende Newton-Raphson para Cálculo Numérico: deducción geomét
 tag: "Métodos numéricos"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/calculo-universitario/"
-relatedPosts: "matlab-fzero-integral-trapz-ingenieria,matlab-sistemas-lineales-condicionamiento-ingenieria,ecuaciones-diferenciales-identificar-metodo-correcto"
+relatedPosts: "examen-fisica-i-ingenieria-resuelto,matlab-fzero-integral-trapz-ingenieria,matlab-sistemas-lineales-condicionamiento-ingenieria,ecuaciones-diferenciales-identificar-metodo-correcto"
 image: "/favicon.svg"
 ---
 

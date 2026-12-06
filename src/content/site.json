@@ -283,6 +283,18 @@
       "priority": "0.8",
       "sections": [
         {
+          "title": "Asignaturas por materia",
+          "description": "Páginas por asignatura, independientes de la universidad, para quien busca por el nombre del temario.",
+          "paths": [
+            "/clases-particulares/calculo-universitario/",
+            "/clases-particulares/algebra-lineal-universidad/",
+            "/clases-particulares/ecuaciones-diferenciales-universidad/",
+            "/clases-particulares/matematica-discreta-universidad/",
+            "/clases-particulares/bioestadistica-universidad/",
+            "/clases-particulares/econometria-universidad/"
+          ]
+        },
+        {
           "title": "Alicante y Valencia",
           "description": "Ingeniería, ciencias, datos y materias cuantitativas de tres universidades con recorridos distintos.",
           "paths": [
@@ -627,13 +639,22 @@
           "description": "Preparación general y refuerzo específico de Matemáticas.",
           "paths": [
             "/clases-particulares/selectividad/",
-            "/preparacion-examenes/matematicas-selectividad/"
+            "/preparacion-examenes/matematicas-selectividad/",
+            "/preparacion-examenes/fisica-selectividad/",
+            "/preparacion-examenes/quimica-selectividad/"
           ]
         },
         {
           "title": "Programas internacionales",
           "description": "Trabajo alineado con syllabus, nivel y criterios de evaluación.",
-          "paths": ["/clases-particulares/gcse-ib/", "/preparacion-examenes/ib-mathematics/"]
+          "paths": [
+            "/clases-particulares/gcse-ib/",
+            "/preparacion-examenes/ib-mathematics/",
+            "/preparacion-examenes/ib-physics/",
+            "/preparacion-examenes/ib-chemistry/",
+            "/preparacion-examenes/igcse-matematicas/",
+            "/preparacion-examenes/a-level-matematicas/"
+          ]
         },
         {
           "title": "Universidad",
@@ -641,7 +662,9 @@
           "paths": [
             "/clases-particulares/universidad/",
             "/clases-particulares/calculo-universitario/",
-            "/clases-particulares/fisica-ingenieria/"
+            "/clases-particulares/fisica-ingenieria/",
+            "/clases-particulares/ecuaciones-diferenciales-universidad/",
+            "/clases-particulares/matematica-discreta-universidad/"
           ]
         }
       ],
@@ -5909,6 +5932,1106 @@
         "/clases-particulares/matematica-discreta-ciencia-datos-uv/"
       ],
       "priority": "0.7"
+    },
+    {
+      "path": "/clases-particulares/ecuaciones-diferenciales-universidad/",
+      "parentPath": "/clases-particulares/",
+      "parentLabel": "Clases particulares",
+      "title": "Clases de Ecuaciones Diferenciales para universidad | Método Nebula",
+      "description": "Clases online de Ecuaciones Diferenciales para ingeniería, física y matemáticas: identificar el tipo de EDO, elegir método y resolver con criterio.",
+      "h1": "Clases particulares de Ecuaciones Diferenciales para universidad",
+      "heroLabel": "Ecuaciones diferenciales",
+      "audience": "Para estudiantes de ingeniería, física, matemáticas o biotecnología que llevan bien el cálculo de primero pero se bloquean en cuanto una ecuación diferencial no se parece exactamente a las del ejemplo de clase.",
+      "quickAnswer": "Clases particulares online de Ecuaciones Diferenciales para grados de ingeniería, física y ciencias. El trabajo se centra en lo que realmente se evalúa: reconocer de qué tipo es la ecuación antes de tocar nada, elegir el método que corresponde y justificar cada paso como lo pide el corrector. Se parte de la guía docente vigente, de los apuntes del grupo y de los exámenes anteriores que aporte el alumno. Método Nebula es un servicio educativo independiente y no está afiliado a ninguna universidad.",
+      "problemsHeading": "Por qué esta asignatura se atasca",
+      "problems": [
+        "Saber resolver cada método por separado y no saber cuál toca cuando la ecuación llega sin etiqueta.",
+        "Confundir variables separables con lineales de primer orden porque ambas se parecen al mirarlas deprisa.",
+        "Llegar a los sistemas y a Laplace con el álgebra lineal a medias, que es lo que realmente frena.",
+        "Resolver la homogénea bien y perder el ejercicio entero en la particular por el método de coeficientes indeterminados.",
+        "No comprobar nunca la solución, cuando sustituir cuesta dos minutos y salva ejercicios completos."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "EDO de primer orden: separables, lineales, exactas y factor integrante.",
+        "EDO lineales de orden superior con coeficientes constantes: homogénea y particular.",
+        "Coeficientes indeterminados y variación de parámetros: cuándo falla cada uno.",
+        "Transformada de Laplace y problemas de valor inicial con discontinuidades.",
+        "Sistemas de ecuaciones diferenciales lineales y su relación con autovalores.",
+        "Modelos: crecimiento, mezclas, circuitos RLC y oscilador amortiguado."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Un árbol de decisión de una página: qué se mira en una EDO y qué descarta cada observación.",
+        "Colecciones por tipo de ecuación, con ejercicios que no vienen etiquetados a propósito.",
+        "Tabla de transformadas de Laplace trabajada en los dos sentidos, no solo de ida.",
+        "Parciales y finales anteriores que aporte el alumno, resueltos con reloj.",
+        "Registro de comprobaciones: sustituir la solución y verificar condiciones iniciales como paso fijo."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Prueba inicial de clasificación: veinte ecuaciones, solo decir de qué tipo son.",
+        "Cierre de los huecos de cálculo e integración que impiden avanzar.",
+        "Un método por sesión, con su criterio de reconocimiento escrito.",
+        "Mezcla deliberada de tipos para entrenar la decisión, no la mecánica.",
+        "Simulacros cronometrados sobre el formato del examen del grupo."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida, planificadas contra el calendario de parciales de la asignatura. Cada sesión se cierra con un ejercicio resuelto en autonomía y con la comprobación de la solución hecha por el alumno.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Repaso de la clasificación: de qué tipo son las ecuaciones de la semana.",
+        "El método del día, con el criterio que lo activa.",
+        "Ejercicio guiado escrito completo, incluida la comprobación.",
+        "Ejercicio de examen en autonomía y con tiempo medido.",
+        "Cierre: qué se ha confundido y qué se practica antes de la próxima sesión."
+      ],
+      "differentiator": "La mayoría del material disponible enseña a resolver cada tipo de ecuación por separado. El examen no avisa del tipo. Aquí se entrena primero el reconocimiento y después la técnica, que es el orden en el que realmente se usa.",
+      "studentInput": "Guía docente, apuntes y colecciones del grupo, parciales anteriores si los tienes y la fecha de la próxima prueba.",
+      "reasonableOutcomes": "Criterio para clasificar una ecuación en menos de un minuto, procedimiento escrito como se corrige y el hábito de comprobar la solución. El resultado depende del punto de partida, del tiempo disponible y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime de qué grado es la asignatura, qué métodos habéis dado ya y cuándo es el próximo parcial.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas universitarias",
+      "secondaryCtaPath": "/clases-particulares/universidades/",
+      "faq": [
+        {
+          "q": "¿Cómo sé qué método aplicar en un examen?",
+          "a": "Con un orden de comprobación fijo: primero si se pueden separar variables, después si es lineal, después si es exacta. El criterio se escribe y se entrena hasta que la clasificación es automática."
+        },
+        {
+          "q": "Voy flojo de integración, ¿es un problema?",
+          "a": "Es el problema más frecuente en esta asignatura. Se cierra en paralelo, con las integrales que de verdad aparecen aquí: racionales, por partes y cambios de variable concretos."
+        },
+        {
+          "q": "¿Se trabaja la transformada de Laplace?",
+          "a": "Sí, y sobre todo la inversa, que es donde se pierde la nota: fracciones parciales y manejo de la función escalón."
+        },
+        {
+          "q": "¿Y los sistemas de ecuaciones diferenciales?",
+          "a": "Se trabajan junto con autovalores y autovectores, porque sin eso el método no se sostiene. Si el álgebra lineal está floja, se repasa antes."
+        },
+        {
+          "q": "¿Sirve para asignaturas que se llaman Métodos Matemáticos o Ampliación de Cálculo?",
+          "a": "Sí, siempre que el bloque de ecuaciones diferenciales esté dentro. El punto de partida es la guía docente del alumno, no un temario genérico."
+        },
+        {
+          "q": "¿Se puede preparar solo la recuperación?",
+          "a": "Sí. Con el examen suspenso corregido delante el plan sale mucho más dirigido, porque se ve exactamente qué tipo de error restó puntos."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-ecuaciones-diferenciales-resuelto-universidad",
+        "ecuaciones-diferenciales-identificar-metodo-correcto",
+        "transformada-laplace-edo-condiciones-iniciales-ingenieria",
+        "oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria"
+      ],
+      "relatedServices": [
+        "/clases-particulares/calculo-universitario/",
+        "/clases-particulares/algebra-lineal-universidad/",
+        "/clases-particulares/fisica-ingenieria/"
+      ],
+      "priority": "0.8"
+    },
+    {
+      "path": "/clases-particulares/matematica-discreta-universidad/",
+      "parentPath": "/clases-particulares/",
+      "parentLabel": "Clases particulares",
+      "title": "Clases de Matemática Discreta para universidad | Método Nebula",
+      "description": "Clases online de Matemática Discreta para Informática y Matemáticas: lógica, demostraciones, induccion, combinatoria, grafos y aritmética modular.",
+      "h1": "Clases particulares de Matemática Discreta para universidad",
+      "heroLabel": "Matemática discreta",
+      "audience": "Para estudiantes de Ingeniería Informática, Ciencia de Datos o Matemáticas que llegan a esta asignatura con mucha soltura calculando y descubren que aquí no se calcula: se demuestra.",
+      "quickAnswer": "Clases particulares online de Matemática Discreta para grados de Informática, Ciencia de Datos y Matemáticas. Es la primera asignatura en la que se pide escribir una demostración, y ese es el salto que se trabaja: qué estructura tiene una prueba por inducción, qué se puede dar por supuesto y qué hay que justificar. Se parte de la guía docente vigente, de los apuntes del grupo y de los exámenes anteriores que aporte el alumno. Método Nebula es un servicio educativo independiente y no está afiliado a ninguna universidad.",
+      "problemsHeading": "Por qué esta asignatura sorprende",
+      "problems": [
+        "Es la primera vez que la nota depende de escribir, no de calcular, y nadie ha enseñado a escribir una demostración.",
+        "La inducción se entiende al leerla y se bloquea al redactarla: no está claro qué es la hipótesis y qué el paso.",
+        "Combinatoria: elegir entre variaciones, permutaciones y combinaciones a ojo y acertar la mitad de las veces.",
+        "Los grafos parecen fáciles en clase y en el examen piden demostrar una propiedad, no dibujar.",
+        "Aritmética modular y el algoritmo de Euclides extendido, que se mecanizan sin entender para qué sirven."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Lógica proposicional y de predicados: tablas, equivalencias y cuantificadores.",
+        "Técnicas de demostración: directa, contrarrecíproca, por reducción al absurdo y por casos.",
+        "Inducción simple y fuerte, con la estructura de redacción explícita.",
+        "Conjuntos, relaciones de equivalencia y de orden, y funciones.",
+        "Combinatoria: principio del palomar, conteo con y sin repetición, binomio y recurrencias.",
+        "Grafos y árboles: conexión, caminos eulerianos y hamiltonianos, coloreado y recorridos.",
+        "Aritmética modular: congruencias, Euclides extendido y teorema chino del resto."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Plantillas de redacción para cada técnica de demostración, con el esqueleto antes del contenido.",
+        "Colección de inducciones ordenadas de menor a mayor dificultad de redacción, no de cálculo.",
+        "Un criterio escrito para combinatoria: dos preguntas que resuelven la elección de fórmula.",
+        "Exámenes anteriores que aporte el alumno, corregidos con el nivel de exigencia de la asignatura.",
+        "Lista de frases que un corrector espera encontrar y que casi nadie escribe."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Diagnóstico sobre demostración escrita, no sobre cálculo.",
+        "Lógica y cuantificadores primero: sin eso, lo demás no se puede enunciar bien.",
+        "Una técnica de demostración por sesión, con su plantilla y tres ejercicios.",
+        "Corrección línea a línea de lo que escribe el alumno, que es donde está la nota.",
+        "Simulacros con el formato y el tiempo real de la asignatura."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida. En esta asignatura el alumno escribe durante la sesión y la corrección se hace sobre su redacción, no sobre una versión limpia hecha por el profesor.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión de la demostración que el alumno escribió entre sesiones.",
+        "La técnica del día, con su estructura de redacción.",
+        "Demostración guiada, escrita por el alumno y corregida en el momento.",
+        "Un ejercicio de examen en autonomía.",
+        "Cierre: qué falta justificar y qué se practica esta semana."
+      ],
+      "differentiator": "En Matemática Discreta la nota se pierde casi siempre por redacción, no por no saber. Por eso aquí el alumno escribe en la sesión y se corrige su texto: no se le da una solución modelo para copiar.",
+      "studentInput": "Guía docente, apuntes del grupo, boletines de problemas, exámenes anteriores si los tienes y la fecha del próximo parcial.",
+      "reasonableOutcomes": "Demostraciones por inducción escritas con la estructura completa, criterio para elegir fórmula en combinatoria y vocabulario matemático preciso. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Mándame un ejercicio de demostración que hayas intentado y el enunciado del último parcial.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas universitarias",
+      "secondaryCtaPath": "/clases-particulares/universidades/",
+      "faq": [
+        {
+          "q": "Nunca he escrito una demostración, ¿se aprende?",
+          "a": "Sí, y más rápido de lo que parece, porque cada técnica tiene una estructura fija. Lo que cuesta no es la idea: es saber qué se puede dar por supuesto y qué hay que justificar."
+        },
+        {
+          "q": "¿Por qué me bloqueo en el paso de inducción?",
+          "a": "Casi siempre por no separar con claridad la hipótesis del paso inductivo. Cuando se escribe cada parte en su sitio, el bloqueo desaparece en la mayoría de los casos."
+        },
+        {
+          "q": "¿Cómo decido si es variación o combinación?",
+          "a": "Con dos preguntas: si el orden importa y si se puede repetir. Se entrena con ejercicios mezclados hasta que la respuesta es inmediata."
+        },
+        {
+          "q": "¿Esta asignatura sirve para algo después?",
+          "a": "Es la base de estructuras de datos, algoritmia, bases de datos y criptografía. Lo que se cierra aquí se nota en segundo y tercero."
+        },
+        {
+          "q": "¿Se trabajan grafos con demostración?",
+          "a": "Sí. Dibujar un grafo no suele dar puntos; demostrar una propiedad sobre grados, conexión o árboles sí."
+        },
+        {
+          "q": "La asignatura en mi universidad se llama de otra forma.",
+          "a": "Es habitual: Estructuras Discretas, Fundamentos Matemáticos o Álgebra y Matemática Discreta. El punto de partida es siempre tu guía docente."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-matematica-discreta-resuelto-universidad",
+        "probabilidad-condicionada-bayes-problemas-resueltos",
+        "algebra-lineal-nucleo-imagen-rango-ejercicios",
+        "como-estudiar-matematicas-sin-memorizar"
+      ],
+      "relatedServices": [
+        "/clases-particulares/programacion-universidad/",
+        "/clases-particulares/algebra-lineal-universidad/",
+        "/clases-particulares/ingenieria/"
+      ],
+      "priority": "0.8"
+    },
+    {
+      "path": "/clases-particulares/bioestadistica-universidad/",
+      "parentPath": "/clases-particulares/",
+      "parentLabel": "Clases particulares",
+      "title": "Clases de Bioestadística para grados de salud | Método Nebula",
+      "description": "Clases online de Bioestadística para Enfermería, Medicina, Farmacia, Biología y Psicología: elegir el contraste correcto e interpretar resultados.",
+      "h1": "Clases particulares de Bioestadística para grados de salud",
+      "heroLabel": "Bioestadística",
+      "audience": "Para estudiantes de Enfermería, Medicina, Farmacia, Biología, Nutrición o Fisioterapia que eligieron un grado de salud y se encuentran con una asignatura cuantitativa que nadie les anunció.",
+      "quickAnswer": "Clases particulares online de Bioestadística para grados del ámbito sanitario. El objetivo no es convertir a nadie en estadístico: es que sepas elegir el contraste correcto a partir del diseño del estudio, ejecutarlo y, sobre todo, interpretar lo que sale. Se parte de la guía docente vigente, de los apuntes del grupo y de las prácticas con el software que use la asignatura. Método Nebula es un servicio educativo independiente y no está afiliado a ninguna universidad.",
+      "problemsHeading": "Dónde se atasca la gente en Bioestadística",
+      "problems": [
+        "Arrastrar la idea de que no se te dan bien los números desde el instituto y afrontar la asignatura ya derrotado.",
+        "Saber calcular una media y un contraste, pero no saber cuál de los diez contrastes del temario toca.",
+        "Confundir el p-valor con la probabilidad de que la hipótesis sea cierta, que es el error más penalizado.",
+        "Interpretar una salida de software sin saber qué número mirar primero.",
+        "Variables cualitativas y cuantitativas mal clasificadas, que es lo que estropea la elección de la prueba."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Tipos de variable y diseño del estudio: de dónde salen los datos.",
+        "Descriptiva aplicada a datos clínicos y gráficos que sí se usan.",
+        "Probabilidad, sensibilidad, especificidad y valores predictivos.",
+        "Distribución normal, intervalos de confianza y error estándar.",
+        "Contrastes de hipótesis: t de Student, ANOVA, chi-cuadrado y no paramétricos.",
+        "Correlación y regresión aplicadas a variables biomédicas.",
+        "Lectura crítica de resultados: p-valor, tamaño del efecto y significación clínica."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Un diagrama de decisión de contrastes, de una sola página, que se usa en todos los ejercicios.",
+        "Casos con datos clínicos realistas en lugar de ejercicios abstractos de urna y bolas.",
+        "Salidas de software anotadas: qué significa cada número y cuál se reporta.",
+        "Enunciados de exámenes anteriores que aporte el alumno, con su criterio de corrección.",
+        "Un glosario de frases de interpretación correctas, para no perder puntos al redactar."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Diagnóstico sobre clasificación de variables y lectura de enunciados, antes que sobre cálculo.",
+        "Reconstrucción de la base aritmética mínima si hace falta, sin dar nada por sabido.",
+        "Un bloque de contrastes por sesión, siempre entrando por el diseño del estudio.",
+        "Interpretación escrita de cada resultado, porque es lo que puntúa.",
+        "Simulacros con el formato real de la asignatura, incluido el software."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pantalla compartida, de modo que el software de la asignatura (SPSS, R, jamovi o Excel) se trabaja en directo y no en abstracto.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Lectura del enunciado y clasificación de las variables.",
+        "Elección del contraste con el diagrama de decisión delante.",
+        "Ejecución guiada, a mano o con el software de la asignatura.",
+        "Redacción de la interpretación por parte del alumno.",
+        "Cierre: qué distingue este caso del siguiente parecido."
+      ],
+      "differentiator": "En los grados de salud la asignatura no se suspende por no saber calcular: se suspende por elegir mal la prueba y por interpretar mal el resultado. El plan ataca esas dos cosas desde la primera sesión.",
+      "studentInput": "Guía docente, apuntes y prácticas del grupo, el software que usáis y los exámenes anteriores que tengas.",
+      "reasonableOutcomes": "Elección razonada del contraste a partir del diseño, interpretación escrita correcta del p-valor y del intervalo de confianza, y manejo de la salida del software. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime de qué grado es la asignatura, qué software usáis y cuándo es el examen.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver todas las asignaturas universitarias",
+      "secondaryCtaPath": "/clases-particulares/universidades/",
+      "faq": [
+        {
+          "q": "Se me dan fatal las matemáticas, ¿puedo aprobar Bioestadística?",
+          "a": "Sí. La aritmética que se necesita es poca y se puede cerrar. Lo que decide la nota es el criterio para elegir la prueba y la interpretación, y eso se aprende desde cero."
+        },
+        {
+          "q": "¿Cómo sé qué contraste usar?",
+          "a": "A partir del diseño: cuántos grupos hay, si son independientes o apareados y qué tipo de variable se mide. Con esas tres respuestas el diagrama de decisión deja una sola opción."
+        },
+        {
+          "q": "¿Qué significa realmente el p-valor?",
+          "a": "Es la probabilidad de observar un resultado al menos tan extremo como el obtenido si la hipótesis nula fuese cierta. No es la probabilidad de que la hipótesis sea cierta, y confundirlo resta puntos en casi todos los exámenes."
+        },
+        {
+          "q": "Usamos SPSS, ¿lo trabajáis?",
+          "a": "Sí, y también R, jamovi y Excel. Se trabaja el que use tu asignatura, con pantalla compartida."
+        },
+        {
+          "q": "¿Sirve también para el TFG?",
+          "a": "Sí, para la parte de análisis y de interpretación. El acompañamiento de TFG tiene además su propia página, porque el alcance es distinto."
+        },
+        {
+          "q": "Mi asignatura se llama Estadística Aplicada o Métodos Cuantitativos.",
+          "a": "Es lo habitual. El contenido suele coincidir; el punto de partida es siempre tu guía docente."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "examen-bioestadistica-resuelto-universidad",
+        "que-prueba-estadistica-utilizar-guia-test-correcto",
+        "p-valor-intervalo-confianza-tamano-efecto-ejemplo",
+        "chi-cuadrado-psicologia-tablas-contingencia"
+      ],
+      "relatedServices": [
+        "/clases-particulares/estadistica-universidad/",
+        "/clases-particulares/estadistica-psicologia-ade/",
+        "/tfg-tfm/"
+      ],
+      "priority": "0.8"
+    },
+    {
+      "path": "/clases-particulares/econometria-universidad/",
+      "parentPath": "/clases-particulares/",
+      "parentLabel": "Clases particulares",
+      "title": "Clases de Econometría para universidad | Método Nebula",
+      "description": "Clases online de Econometría para ADE, Economía y Ciencia de Datos: MCO, supuestos, contrastes, heterocedasticidad, endogeneidad y series temporales.",
+      "h1": "Clases particulares de Econometría para universidad",
+      "heroLabel": "Econometría",
+      "audience": "Para estudiantes de ADE, Economía, Finanzas o Ciencia de Datos que entienden la idea de la regresión pero se pierden cuando la asignatura pasa de estimar a diagnosticar qué está mal en el modelo.",
+      "quickAnswer": "Clases particulares online de Econometría para grados de Economía, ADE, Finanzas y Ciencia de Datos. Se trabaja el recorrido completo que piden los exámenes: plantear el modelo, estimar por mínimos cuadrados, comprobar los supuestos, detectar el problema concreto y corregirlo, e interpretar los coeficientes en unidades económicas. Se parte de la guía docente vigente y del software que use la asignatura. Método Nebula es un servicio educativo independiente y no está afiliado a ninguna universidad.",
+      "problemsHeading": "Dónde se atasca la gente en Econometría",
+      "problems": [
+        "Interpretar un coeficiente sin decir en qué unidades, que es justo lo que se corrige.",
+        "Saberse los supuestos de memoria y no reconocer cuál se está incumpliendo en un caso concreto.",
+        "Confundir la hipótesis nula del contraste de White con la del de Durbin-Watson y aplicar el remedio equivocado.",
+        "Leer una salida de Stata, R o Gretl sin saber qué columna mirar antes que ninguna otra.",
+        "Llegar a endogeneidad y variables instrumentales con la estadística inferencial de primero sin cerrar."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Modelo lineal simple y múltiple: estimación por MCO e interpretación en unidades.",
+        "Inferencia: contraste t, contraste F, R cuadrado y R cuadrado ajustado.",
+        "Supuestos de Gauss-Markov y qué falla cuando falla cada uno.",
+        "Heterocedasticidad: detección y errores estándar robustos.",
+        "Autocorrelación en series temporales y modelos dinámicos.",
+        "Multicolinealidad, variables ficticias e interacciones.",
+        "Endogeneidad, variables instrumentales y datos de panel."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Una ficha por contraste: hipótesis nula, estadístico, decisión y consecuencia práctica.",
+        "Salidas reales de software anotadas, con el orden de lectura marcado.",
+        "Conjuntos de datos pequeños para replicar cada diagnóstico y verlo pasar.",
+        "Exámenes anteriores que aporte el alumno, con su criterio de corrección.",
+        "Plantillas de interpretación escrita de coeficientes, con y sin logaritmos."
+      ],
+      "methodHeading": "Cómo funciona el acompañamiento",
+      "method": [
+        "Diagnóstico sobre interpretación de una salida, que es lo que de verdad separa niveles.",
+        "Repaso dirigido de inferencia estadística si hace falta base.",
+        "Un problema del modelo por sesión: detectarlo, corregirlo y argumentarlo.",
+        "Trabajo con el software concreto de la asignatura, en pantalla compartida.",
+        "Simulacros con el formato y el tiempo del examen del grupo."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pantalla compartida para trabajar en directo con Stata, R, Gretl, EViews o Python, según lo que use la asignatura, sin limitarse a la teoría.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Lectura de una salida de regresión y diagnóstico en voz alta.",
+        "El bloque del día: qué supuesto se rompe y cómo se detecta.",
+        "Estimación guiada y contraste con el software.",
+        "Interpretación escrita de los coeficientes por parte del alumno.",
+        "Cierre: qué decisión se toma con ese modelo y por qué."
+      ],
+      "differentiator": "Econometría se aprueba interpretando, no estimando: el software estima solo. Por eso cada sesión termina con una interpretación escrita por el alumno, corregida con el mismo criterio con el que la corrige el profesor de la asignatura.",
+      "studentInput": "Guía docente, apuntes y prácticas, el software que usáis, los conjuntos de datos del curso y los exámenes anteriores que tengas.",
+      "reasonableOutcomes": "Lectura ordenada de una salida de regresión, diagnóstico razonado de los problemas del modelo e interpretación de coeficientes en unidades económicas. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Mándame una salida de regresión de tus prácticas y la guía docente de la asignatura.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver clases para Económicas y ADE",
+      "secondaryCtaPath": "/clases-particulares/economicas/",
+      "faq": [
+        {
+          "q": "¿Qué miro primero en una salida de regresión?",
+          "a": "El signo y la magnitud de los coeficientes frente a lo que predice la teoría económica. Si el signo no tiene sentido, lo que sigue casi siempre es un problema de especificación, no de significatividad."
+        },
+        {
+          "q": "¿Cómo se interpreta un coeficiente con logaritmos?",
+          "a": "Depende de dónde esté el logaritmo. En un modelo log-log es una elasticidad; en un log-lin, un cambio porcentual aproximado. Se trabaja con plantillas hasta que sale sin dudar."
+        },
+        {
+          "q": "Usamos Gretl y no Stata, ¿es un problema?",
+          "a": "No. Se trabaja el software de tu asignatura: Gretl, Stata, R, EViews o Python. Lo que no cambia es el orden de lectura de los resultados."
+        },
+        {
+          "q": "¿Hace falta saber mucha estadística antes?",
+          "a": "Hace falta inferencia básica: contraste de hipótesis, p-valor e intervalos. Si está floja, se cierra en las primeras sesiones porque sin eso no se avanza."
+        },
+        {
+          "q": "¿Se trabajan series temporales y datos de panel?",
+          "a": "Sí, si están en tu guía docente. Son los bloques que más suelen concentrarse al final del cuatrimestre y los que peor llegan al examen."
+        },
+        {
+          "q": "¿Sirve para el TFG de Economía o ADE?",
+          "a": "Sí, para la parte empírica. El acompañamiento específico de TFG tiene su propia página porque el alcance es distinto."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "econometria-desde-cero-interpretar-regresion",
+        "regresion-multiple-r2-ajustado-multicolinealidad",
+        "regresion-lineal-anova-cuando-utilizar-interpretar-resultados",
+        "regresion-logistica-odds-ratio-interpretacion"
+      ],
+      "relatedServices": [
+        "/clases-particulares/economia-ade/",
+        "/clases-particulares/estadistica-universidad/",
+        "/clases-particulares/economicas/"
+      ],
+      "priority": "0.8"
+    },
+    {
+      "path": "/preparacion-examenes/fisica-selectividad/",
+      "parentPath": "/preparacion-examenes/",
+      "parentLabel": "Preparación de exámenes",
+      "title": "Preparación de Física para Selectividad (PAU) | Método Nebula",
+      "description": "Preparación online de Física de Selectividad: campos, ondas, óptica, física moderna, problemas con criterio de corrección y simulacros cronometrados.",
+      "h1": "Preparación de Física para Selectividad",
+      "heroLabel": "Física · PAU",
+      "audience": "Para estudiantes de 2º de Bachillerato que van a examinarse de Física en la PAU y necesitan pasar de entender la teoría a resolver problemas con el formato y el tiempo del examen.",
+      "quickAnswer": "Preparación online de Física para la Prueba de Acceso a la Universidad. El plan se construye sobre los modelos oficiales de tu comunidad autónoma, porque la estructura, la elección de opciones y los criterios de corrección cambian de una a otra. Se trabajan los bloques por peso real en el examen, con problemas cronometrados y corrección con el criterio publicado. Método Nebula es un servicio educativo independiente y no está afiliado a ninguna administración educativa ni universidad.",
+      "problemsHeading": "Dónde se pierden puntos en Física de PAU",
+      "problems": [
+        "Saber la teoría y bloquearse ante un problema porque falta el paso de traducir el enunciado a un dibujo.",
+        "Perder puntos por unidades y por no comprobar el orden de magnitud del resultado.",
+        "Estudiar los bloques en el orden del libro en lugar de por el peso que tienen en el examen.",
+        "No haber leído nunca un criterio de corrección y no saber que el planteamiento puntúa más que el número final.",
+        "Llegar a física moderna en mayo, cuando es uno de los bloques más rentables y más cortos."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Campo gravitatorio: órbitas, satélites, energía y velocidad de escape.",
+        "Campo eléctrico y potencial: cargas puntuales, condensadores y trabajo.",
+        "Campo magnético e inducción electromagnética.",
+        "Movimiento armónico simple y ondas: ecuación de onda, sonido e interferencias.",
+        "Óptica geométrica: espejos, lentes y construcción de imágenes.",
+        "Física moderna: relatividad especial, efecto fotoeléctrico y física nuclear."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Modelos oficiales de tu comunidad de los últimos cursos, con sus criterios de corrección.",
+        "Un formulario de trabajo con el significado físico de cada símbolo, no solo la fórmula.",
+        "Rutina fija de comprobación: unidades, orden de magnitud y sentido físico del resultado.",
+        "Colecciones por bloque ordenadas por frecuencia de aparición en el examen.",
+        "Registro de errores propios, revisado antes de cada simulacro."
+      ],
+      "methodHeading": "Cómo funciona la preparación",
+      "method": [
+        "Confirmar comunidad autónoma, modelo de examen vigente y fecha de la convocatoria.",
+        "Prueba inicial con un examen completo para medir nivel real y gestión del tiempo.",
+        "Plan por bloques, ordenado por peso en el examen y no por el índice del temario.",
+        "Problemas corregidos con el criterio oficial, apartado por apartado.",
+        "Simulacros completos cronometrados en las semanas finales."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida y plan construido contra la fecha de la convocatoria. Los simulacros se corrigen con el criterio publicado por la comisión organizadora de la comunidad correspondiente.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión del problema corregido de la sesión anterior.",
+        "El bloque del día: idea física y dibujo antes que fórmula.",
+        "Problema de PAU guiado, escrito con la estructura que puntúa.",
+        "Problema en autonomía con tiempo medido.",
+        "Cierre: errores detectados y prioridad de la semana."
+      ],
+      "differentiator": "La PAU de Física no es la misma en todas las comunidades: cambian la estructura, el número de opciones y los criterios de corrección. La preparación parte de los modelos de tu comunidad, no de un examen genérico.",
+      "studentInput": "Comunidad autónoma, convocatoria, apuntes y exámenes del instituto, y la nota que necesitas para tu grado.",
+      "reasonableOutcomes": "Problemas resueltos con planteamiento escrito, control del tiempo por ejercicio y menos puntos perdidos en unidades y en justificación. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime tu comunidad autónoma, la convocatoria a la que te presentas y la nota de admisión que necesitas.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver preparación completa de Selectividad",
+      "secondaryCtaPath": "/clases-particulares/selectividad/",
+      "faq": [
+        {
+          "q": "¿El examen es igual en todas las comunidades?",
+          "a": "No. Cambian la estructura, el número de preguntas y los criterios de corrección. Por eso el plan se construye sobre los modelos oficiales de tu comunidad."
+        },
+        {
+          "q": "¿Cuánto puntúa el planteamiento frente al resultado?",
+          "a": "En los criterios publicados el procedimiento suele llevarse la mayor parte de cada apartado. Un problema bien planteado con un error aritmético conserva buena parte de la nota; un número correcto sin desarrollo, no."
+        },
+        {
+          "q": "¿Por qué bloque conviene empezar?",
+          "a": "Normalmente por campos, porque es el que más puntos reparte y el que más se arrastra. El orden definitivo se fija tras el examen de diagnóstico."
+        },
+        {
+          "q": "¿Física moderna entra de verdad?",
+          "a": "Sí, y suele ser el bloque con mejor relación entre esfuerzo y puntos. Es corto, repetitivo y mucha gente lo deja sin tocar."
+        },
+        {
+          "q": "Voy a subir nota en la fase voluntaria, ¿sirve igual?",
+          "a": "Sí. En ese caso el plan se centra en el rendimiento por hora de estudio, porque lo que interesa es la nota ponderada, no aprobar."
+        },
+        {
+          "q": "¿Cuándo conviene empezar?",
+          "a": "Con margen desde enero se puede cubrir el temario completo con simulacros. A partir de abril el plan pasa a ser de priorización: se cierran los bloques que más pesan."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "pau-fisica-campo-gravitatorio-satelites",
+        "pau-fisica-ondas-resolver-problemas",
+        "pau-fisica-campo-electrico-potencial-condensadores",
+        "pau-fisica-formulario-unidades-comprobaciones"
+      ],
+      "relatedServices": [
+        "/clases-particulares/selectividad/",
+        "/preparacion-examenes/matematicas-selectividad/",
+        "/clases-particulares/fisica-quimica-bachillerato/"
+      ],
+      "priority": "0.8"
+    },
+    {
+      "path": "/preparacion-examenes/quimica-selectividad/",
+      "parentPath": "/preparacion-examenes/",
+      "parentLabel": "Preparación de exámenes",
+      "title": "Preparación de Química para Selectividad (PAU) | Método Nebula",
+      "description": "Preparación online de Química de Selectividad: equilibrio, ácido-base, redox, termoquímica, cinética y orgánica, con simulacros y criterio de corrección.",
+      "h1": "Preparación de Química para Selectividad",
+      "heroLabel": "Química · PAU",
+      "audience": "Para estudiantes de 2º de Bachillerato que se examinan de Química en la PAU, muchas veces porque pondera alto para su grado, y necesitan dejar de depender de la memoria.",
+      "quickAnswer": "Preparación online de Química para la Prueba de Acceso a la Universidad. Química es de las asignaturas que mejor responden a un plan, porque los tipos de problema se repiten: equilibrio, ácido-base, redox y termoquímica aparecen convocatoria tras convocatoria con la misma estructura. El trabajo parte de los modelos oficiales de tu comunidad y de sus criterios de corrección. Método Nebula es un servicio educativo independiente y no está afiliado a ninguna administración educativa ni universidad.",
+      "problemsHeading": "Dónde se pierden puntos en Química de PAU",
+      "problems": [
+        "Estudiar la asignatura como si fuera memorística cuando cuatro de cada cinco preguntas son problemas tipo.",
+        "Estequiometría a medias: si el reactivo limitante falla, falla todo lo que viene detrás.",
+        "Resolver equilibrio sin montar la tabla de concentraciones y perderse a mitad del ejercicio.",
+        "Ajustar redox por tanteo en lugar de por el método del ion-electrón, que es el que puntúa.",
+        "Dejar la orgánica para el final cuando es el bloque más corto y más rentable del examen."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Estructura atómica, configuración electrónica y propiedades periódicas.",
+        "Enlace químico y geometría molecular.",
+        "Termoquímica: entalpía, ley de Hess y espontaneidad.",
+        "Cinética química y ecuación de Arrhenius.",
+        "Equilibrio químico: Kc, Kp, principio de Le Châtelier y solubilidad.",
+        "Ácido-base: pH, hidrólisis, disoluciones reguladoras y volumetrías.",
+        "Electroquímica: pilas, potenciales y electrólisis.",
+        "Química orgánica: formulación, isomería y reacciones."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Modelos oficiales de tu comunidad y sus criterios de corrección.",
+        "Plantillas de resolución por tipo de problema: tabla de equilibrio, esquema ion-electrón y ciclo de Hess.",
+        "Un mapa de reacciones orgánicas de una página, ordenado por grupo funcional.",
+        "Colecciones por bloque ordenadas por frecuencia real en las últimas convocatorias.",
+        "Rutina de comprobación: unidades, cifras significativas y sentido químico del resultado."
+      ],
+      "methodHeading": "Cómo funciona la preparación",
+      "method": [
+        "Confirmar comunidad autónoma, modelo vigente y fecha de la convocatoria.",
+        "Examen completo de diagnóstico, cronometrado, antes de planificar nada.",
+        "Cierre de estequiometría y formulación si hace falta, porque sostienen el resto.",
+        "Un bloque por semana, con su plantilla de resolución y problemas de convocatorias anteriores.",
+        "Simulacros completos con corrección según criterio oficial."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida, planificadas contra la fecha de la convocatoria y apoyadas en los exámenes publicados de tu comunidad autónoma.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión del problema corregido de la sesión anterior.",
+        "El bloque del día con su plantilla de resolución.",
+        "Problema de PAU guiado, escrito como se corrige.",
+        "Problema en autonomía con tiempo medido.",
+        "Cierre: errores detectados y ejercicios concretos para la semana."
+      ],
+      "differentiator": "Química premia la sistemática por encima del talento: los mismos cuatro o cinco tipos de problema se repiten en cada convocatoria. El trabajo consiste en convertir cada tipo en un procedimiento escrito que no falle bajo presión.",
+      "studentInput": "Comunidad autónoma, convocatoria, apuntes y exámenes del instituto, y la ponderación de Química para el grado que quieres.",
+      "reasonableOutcomes": "Problemas tipo resueltos con procedimiento fijo, menos errores de estequiometría y gestión del tiempo del examen. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime tu comunidad autónoma, la convocatoria y qué bloques llevas peor.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver preparación completa de Selectividad",
+      "secondaryCtaPath": "/clases-particulares/selectividad/",
+      "faq": [
+        {
+          "q": "¿Química se aprueba memorizando?",
+          "a": "No. La mayor parte de la nota son problemas tipo que se repiten entre convocatorias. Lo que hay que memorizar es poco; lo que hay que automatizar es mucho."
+        },
+        {
+          "q": "¿Qué bloque conviene asegurar primero?",
+          "a": "Estequiometría, aunque no sea una pregunta independiente: aparece dentro de termoquímica, equilibrio, ácido-base y redox. Si falla ahí, se pierde en cuatro bloques a la vez."
+        },
+        {
+          "q": "¿Cómo se ajusta una redox para que puntúe?",
+          "a": "Por el método del ion-electrón, con las semirreacciones escritas y el balance de carga explícito. Ajustar por tanteo rara vez se acepta en los criterios de corrección."
+        },
+        {
+          "q": "¿Entra mucha orgánica?",
+          "a": "Depende de la comunidad, pero suele ser un bloque corto y muy rentable: formulación, isomería y un puñado de reacciones que se repiten."
+        },
+        {
+          "q": "Me examino para subir nota, ¿me compensa Química?",
+          "a": "Suele compensar cuando pondera 0,2 para tu grado, porque es de las asignaturas en las que el rendimiento por hora de estudio es más alto. Lo concreto depende de la tabla de ponderaciones de tu universidad."
+        },
+        {
+          "q": "¿Cuándo conviene empezar?",
+          "a": "Desde enero da margen para cubrir todos los bloques con simulacros. A partir de abril el plan se centra en los bloques de mayor peso y en la gestión del tiempo."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "pau-quimica-equilibrio-quimico-estudiar",
+        "pau-quimica-acido-base-ph-calculos",
+        "pau-quimica-organica-mapa-reacciones",
+        "pau-quimica-pilas-electroquimica-redox"
+      ],
+      "relatedServices": [
+        "/clases-particulares/selectividad/",
+        "/preparacion-examenes/fisica-selectividad/",
+        "/clases-particulares/quimica/"
+      ],
+      "priority": "0.8"
+    },
+    {
+      "path": "/preparacion-examenes/ib-physics/",
+      "parentPath": "/preparacion-examenes/",
+      "parentLabel": "Preparación de exámenes",
+      "title": "Clases de IB Physics SL y HL en español | Método Nebula",
+      "description": "Preparación online de IB Physics SL y HL: data booklet, incertidumbres, Paper 1, 2 y 3, criterios de evaluación e Internal Assessment.",
+      "h1": "Preparación de IB Physics en SL y HL",
+      "heroLabel": "IB Physics",
+      "audience": "Para estudiantes de Diploma del IB en colegios internacionales de España que cursan Physics en SL o HL y necesitan trabajar con el syllabus real, no con un temario de física genérico.",
+      "quickAnswer": "Clases particulares online de IB Physics en Standard Level y Higher Level, en español o en inglés según lo que le convenga al alumno. Se trabaja sobre la guía vigente del programa, el data booklet y los criterios de evaluación de cada paper, incluida la parte de incertidumbres y tratamiento de datos, que es donde más puntos se pierden y la que menos se practica. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por el International Baccalaureate Organization, por Cambridge International, por Pearson Edexcel ni por ningún otro organismo examinador. La guía vigente del programa y los criterios oficiales prevalecen sobre cualquier contenido de esta página.",
+      "problemsHeading": "Dónde se pierden puntos en IB Physics",
+      "problems": [
+        "Estudiar como en el sistema español y encontrarse con exámenes que piden explicar, no solo calcular.",
+        "No conocer el data booklet: buscar fórmulas durante el examen cuesta minutos que no sobran.",
+        "Incertidumbres y cifras significativas, que restan puntos en todos los papers y casi nadie entrena.",
+        "Paper 3 y la parte experimental, que se dejan para el final y tienen criterios propios.",
+        "Responder con el verbo equivocado: 'state', 'describe', 'explain' y 'discuss' no piden lo mismo."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Mecánica: cinemática, dinámica, trabajo y energía, y momento lineal.",
+        "Energía térmica, modelo cinético-molecular y termodinámica.",
+        "Ondas: superposición, interferencia, difracción y sonido.",
+        "Electricidad y magnetismo: circuitos, campos e inducción.",
+        "Campos gravitatorio y eléctrico, y movimiento circular y orbital.",
+        "Física atómica, nuclear y de partículas.",
+        "Incertidumbres, análisis gráfico y tratamiento de datos experimentales.",
+        "Opciones de HL y contenido adicional del nivel superior."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "El data booklet trabajado como herramienta: dónde está cada cosa y qué símbolo significa qué.",
+        "Preguntas de past papers clasificadas por command term, no solo por tema.",
+        "Markschemes leídos con el alumno, para ver qué frase concreta da el punto.",
+        "Guion de propagación de incertidumbres y de ajuste de rectas con barras de error.",
+        "Registro de errores por tipo: concepto, cálculo, unidades o redacción."
+      ],
+      "methodHeading": "Cómo funciona la preparación",
+      "method": [
+        "Confirmar nivel (SL o HL), opciones del centro y calendario de mocks y exámenes.",
+        "Diagnóstico con preguntas de past paper corregidas con markscheme.",
+        "Un bloque por sesión, siempre terminando en preguntas de examen reales.",
+        "Entrenamiento explícito de command terms y de extensión de la respuesta.",
+        "Papers completos cronometrados en las semanas previas."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida. La explicación puede darse en español o en inglés, y el vocabulario de examen siempre se trabaja en inglés, porque es el que hay que escribir.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión de la pregunta corregida con markscheme de la sesión anterior.",
+        "Concepto o técnica del día, con su entrada correspondiente del data booklet.",
+        "Pregunta tipo paper guiada, escrita con el formato que puntúa.",
+        "Pregunta en autonomía con tiempo medido.",
+        "Cierre: qué command term se ha fallado y qué se practica."
+      ],
+      "differentiator": "En IB Physics el contenido rara vez es el problema: lo es la forma de responder. Aquí cada respuesta se corrige con el markscheme delante, de modo que el alumno ve exactamente qué frase le habría dado el punto.",
+      "studentInput": "Nivel SL o HL, opciones de tu centro, calendario de mocks, materiales del colegio y el tema de la Internal Assessment si ya lo tienes.",
+      "reasonableOutcomes": "Respuestas ajustadas al command term, manejo fluido del data booklet y control de incertidumbres y cifras significativas. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime si cursas SL o HL, cuándo son tus mocks y qué temas llevas peor.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver preparación de IB y GCSE",
+      "secondaryCtaPath": "/clases-particulares/gcse-ib/",
+      "faq": [
+        {
+          "q": "¿Las clases son en inglés o en español?",
+          "a": "En el idioma que ayude al alumno a entender. El vocabulario de examen y las respuestas escritas se trabajan siempre en inglés, porque es lo que se corrige."
+        },
+        {
+          "q": "¿Qué diferencia hay entre SL y HL?",
+          "a": "HL añade contenido y, sobre todo, sube el nivel de exigencia en el razonamiento. Se confirma el nivel antes de planificar: no se trabaja un temario común para los dos."
+        },
+        {
+          "q": "¿Ayudáis con la Internal Assessment?",
+          "a": "Se da orientación y feedback sobre diseño experimental, tratamiento de datos y evaluación, pero el trabajo sigue siendo del estudiante. No se escribe la IA."
+        },
+        {
+          "q": "¿Por qué pierdo puntos si el resultado es correcto?",
+          "a": "Normalmente por incertidumbres, cifras significativas o por no responder lo que pide el command term. Son tres cosas que se corrigen entrenándolas aparte."
+        },
+        {
+          "q": "¿Trabajáis con past papers?",
+          "a": "Sí, con los que el alumno tenga acceso a través de su centro, y siempre junto a su markscheme."
+        },
+        {
+          "q": "Mis mocks son en enero, ¿da tiempo?",
+          "a": "Depende del punto de partida, pero los mocks son el mejor diagnóstico del curso. Si queda poco, se prioriza técnica de examen y los temas con más peso."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "ib-mocks-enero-como-prepararlos",
+        "ib-physics-formula-booklet-mechanics-units-worked-problems-en",
+        "ib-physics-uncertainties-graphs-data-analysis-en",
+        "ib-gcse-como-preparar-examenes-internacionales"
+      ],
+      "relatedServices": [
+        "/preparacion-examenes/ib-mathematics/",
+        "/preparacion-examenes/ib-chemistry/",
+        "/clases-particulares/gcse-ib/"
+      ],
+      "priority": "0.8"
+    },
+    {
+      "path": "/preparacion-examenes/ib-chemistry/",
+      "parentPath": "/preparacion-examenes/",
+      "parentLabel": "Preparación de exámenes",
+      "title": "Clases de IB Chemistry SL y HL en español | Método Nebula",
+      "description": "Preparación online de IB Chemistry SL y HL: estequiometría, equilibrio, ácido-base, orgánica, data booklet, papers y criterios de evaluación.",
+      "h1": "Preparación de IB Chemistry en SL y HL",
+      "heroLabel": "IB Chemistry",
+      "audience": "Para estudiantes del Diploma del IB en colegios internacionales de España que cursan Chemistry en SL o HL, muchas veces porque la necesitan para Medicina o Ingeniería, y van justos de tiempo.",
+      "quickAnswer": "Clases particulares online de IB Chemistry en Standard Level y Higher Level, en español o en inglés. El plan se apoya en la guía vigente del programa, en el data booklet y en los markschemes, y distingue desde el principio lo que se memoriza de lo que se razona, que en esta asignatura es la diferencia entre ir sobrado y ir ahogado. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por el International Baccalaureate Organization, por Cambridge International, por Pearson Edexcel ni por ningún otro organismo examinador. La guía vigente del programa y los criterios oficiales prevalecen sobre cualquier contenido de esta página.",
+      "problemsHeading": "Dónde se pierden puntos en IB Chemistry",
+      "problems": [
+        "Tratar toda la asignatura como memorización cuando buena parte es procedimiento repetible.",
+        "Estequiometría insegura, que arrastra errores a equilibrio, ácido-base y termoquímica.",
+        "Mecanismos de orgánica aprendidos de memoria en vez de por lógica de reactividad.",
+        "No usar el data booklet con soltura y perder tiempo buscando constantes.",
+        "Respuestas demasiado cortas para preguntas de 'explain' o demasiado largas para 'state'."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Estequiometría, moles, reactivo limitante y rendimiento.",
+        "Estructura atómica, configuración electrónica y tendencias periódicas.",
+        "Enlace químico, geometría molecular y fuerzas intermoleculares.",
+        "Energética y termoquímica: entalpía, ciclos de Born-Haber y entropía.",
+        "Cinética química y factores que afectan a la velocidad.",
+        "Equilibrio, Kc y principio de Le Châtelier.",
+        "Ácidos y bases: pH, pKa, disoluciones reguladoras y valoraciones.",
+        "Redox, electroquímica y química orgánica con mecanismos."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "El data booklet trabajado por secciones, con las entradas que de verdad se usan marcadas.",
+        "Plantillas de resolución para los problemas tipo: tabla ICE, ciclo energético y esquema redox.",
+        "Un mapa de reactividad orgánica que sustituye a la memorización de reacciones sueltas.",
+        "Preguntas de past papers con su markscheme, clasificadas por command term.",
+        "Registro de errores con la distinción entre fallo de concepto y fallo de redacción."
+      ],
+      "methodHeading": "Cómo funciona la preparación",
+      "method": [
+        "Confirmar nivel SL o HL y calendario de mocks y convocatoria.",
+        "Diagnóstico centrado en estequiometría y en lectura de enunciados.",
+        "Un bloque por sesión, cerrando siempre con preguntas de examen reales.",
+        "Separación explícita entre lo memorístico y lo procedimental de cada tema.",
+        "Papers completos cronometrados antes de mocks y de la convocatoria final."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida, en español o en inglés, con el vocabulario de examen siempre trabajado en inglés y las respuestas corregidas con markscheme.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión de la pregunta corregida de la sesión anterior.",
+        "El bloque del día, separando lo que se memoriza de lo que se deduce.",
+        "Problema tipo guiado, con su plantilla de resolución.",
+        "Pregunta de past paper en autonomía y con tiempo.",
+        "Cierre: error dominante y práctica concreta para la semana."
+      ],
+      "differentiator": "La mayor parte de IB Chemistry no se memoriza: se repite. Identificar qué temas son procedimiento y cuáles son memoria recorta el tiempo de estudio y es lo primero que se hace en el plan.",
+      "studentInput": "Nivel SL o HL, calendario de mocks, materiales del colegio y el tema de la Internal Assessment si ya lo tienes.",
+      "reasonableOutcomes": "Problemas tipo resueltos con procedimiento fijo, uso ágil del data booklet y respuestas ajustadas al command term. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime si cursas SL o HL, cuándo son tus mocks y qué bloques te están costando.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver preparación de IB y GCSE",
+      "secondaryCtaPath": "/clases-particulares/gcse-ib/",
+      "faq": [
+        {
+          "q": "¿Cuánto hay que memorizar en IB Chemistry?",
+          "a": "Menos de lo que parece. Tendencias periódicas, nomenclatura y algunos mecanismos sí; el resto es procedimiento. El plan separa ambas cosas desde la primera sesión."
+        },
+        {
+          "q": "¿Por qué fallo en equilibrio si me sé la teoría?",
+          "a": "Casi siempre por no montar la tabla de concentraciones iniciales, de cambio y de equilibrio. Con la plantilla escrita, el ejercicio deja de depender de la memoria."
+        },
+        {
+          "q": "La orgánica me parece imposible de memorizar.",
+          "a": "Porque no está pensada para memorizarse. Se trabaja por lógica de reactividad: qué grupo ataca a qué, y qué condiciones cambian el producto."
+        },
+        {
+          "q": "¿Ayudáis con la Internal Assessment?",
+          "a": "Con orientación sobre la pregunta de investigación, el diseño y el tratamiento de datos. El trabajo lo escribe el estudiante."
+        },
+        {
+          "q": "Necesito Chemistry HL para Medicina, ¿se enfoca distinto?",
+          "a": "Sí. Si hay una nota objetivo concreta, el plan se organiza por rentabilidad de cada tema en los papers, no por el orden del syllabus."
+        },
+        {
+          "q": "¿Trabajáis también Biology o Maths del IB?",
+          "a": "Matemáticas y Física sí, con sus propias páginas. Biología no forma parte del servicio."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "ib-mocks-enero-como-prepararlos",
+        "ib-chemistry-stoichiometry-moles-limiting-reagent-en",
+        "ib-chemistry-equilibrium-kc-le-chatelier-en",
+        "ib-chemistry-organic-reaction-mechanisms-en"
+      ],
+      "relatedServices": [
+        "/preparacion-examenes/ib-physics/",
+        "/preparacion-examenes/ib-mathematics/",
+        "/clases-particulares/quimica/"
+      ],
+      "priority": "0.8"
+    },
+    {
+      "path": "/preparacion-examenes/igcse-matematicas/",
+      "parentPath": "/preparacion-examenes/",
+      "parentLabel": "Preparación de exámenes",
+      "title": "Clases de IGCSE Mathematics en español | Método Nebula",
+      "description": "Preparación online de IGCSE Mathematics para familias en España: Core y Extended, Cambridge y Edexcel, past papers, mark schemes y plan de mocks.",
+      "h1": "Preparación de IGCSE Mathematics para alumnos en España",
+      "heroLabel": "IGCSE Maths",
+      "audience": "Para familias con hijos en colegios británicos o internacionales en España que cursan IGCSE Mathematics y quieren apoyo en español, con un profesor que entienda a la vez el sistema británico y el contexto académico español.",
+      "quickAnswer": "Clases particulares online de IGCSE Mathematics para alumnos de Year 10 y Year 11 en colegios británicos e internacionales en España. Se trabaja el syllabus concreto del centro (Cambridge o Edexcel) y el nivel que cursa el alumno (Core o Extended, Foundation o Higher), con past papers y mark schemes, y la explicación puede darse en español aunque el examen se responda en inglés. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por el International Baccalaureate Organization, por Cambridge International, por Pearson Edexcel ni por ningún otro organismo examinador. La guía vigente del programa y los criterios oficiales prevalecen sobre cualquier contenido de esta página.",
+      "problemsHeading": "Lo que suele fallar en IGCSE Mathematics",
+      "problems": [
+        "Entender la matemática y perder puntos por el idioma del enunciado, no por el contenido.",
+        "No saber si se cursa Core o Extended y practicar con papers del nivel equivocado.",
+        "Desconocer que el 'method mark' se da por el procedimiento aunque el resultado final sea erróneo.",
+        "Llegar a los mocks sin haber hecho nunca un paper completo con reloj.",
+        "Dudar sobre cómo encaja el IGCSE con el itinerario posterior, A-Level o Bachillerato."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Number: fracciones, porcentajes, índices, estándar form y límites de precisión.",
+        "Algebra: ecuaciones, inecuaciones, factorización, fórmulas y secuencias.",
+        "Functions and graphs: lineales, cuadráticas, recíprocas y transformaciones.",
+        "Geometry: ángulos, círculos, semejanza, área y volumen.",
+        "Trigonometry: SOHCAHTOA, reglas del seno y del coseno, y bearings.",
+        "Vectors and transformations.",
+        "Statistics and probability: histogramas, frecuencia acumulada y árboles."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Past papers del examination board concreto del colegio, con sus mark schemes.",
+        "Glosario bilingüe de los términos de examen que más se malinterpretan.",
+        "Colecciones por tema ordenadas por frecuencia de aparición en papers recientes.",
+        "Plan de mocks con fechas reales del centro.",
+        "Registro de errores dividido entre comprensión del enunciado y técnica matemática."
+      ],
+      "methodHeading": "Cómo funciona la preparación",
+      "method": [
+        "Confirmar examination board, nivel y calendario de mocks y exámenes del colegio.",
+        "Diagnóstico con un paper completo corregido con mark scheme.",
+        "Un bloque por sesión, con vocabulario de examen trabajado en inglés.",
+        "Práctica deliberada de 'show your working' para asegurar los method marks.",
+        "Papers cronometrados completos en las semanas previas a mocks y exámenes."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida. La explicación puede ser en español, que es lo que suele desatascar al alumno, mientras que la práctica y la redacción de respuestas se hacen en inglés.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión de la pregunta corregida con mark scheme.",
+        "El bloque del día, con su vocabulario inglés correspondiente.",
+        "Pregunta de past paper guiada, con el procedimiento escrito.",
+        "Pregunta en autonomía con tiempo medido.",
+        "Cierre: errores de enunciado frente a errores de contenido."
+      ],
+      "differentiator": "Muchos alumnos de colegios británicos en España entienden las matemáticas y pierden puntos por el idioma del examen. Trabajar el concepto en español y la respuesta en inglés separa los dos problemas y permite atacar cada uno por su lado.",
+      "studentInput": "Examination board (Cambridge o Edexcel), nivel (Core/Extended o Foundation/Higher), curso, calendario de mocks y materiales del colegio.",
+      "reasonableOutcomes": "Procedimiento escrito para asegurar method marks, vocabulario de examen afianzado y gestión del tiempo en papers completos. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime el colegio, el examination board y si tu hijo cursa Core o Extended.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver preparación de IB y GCSE",
+      "secondaryCtaPath": "/clases-particulares/gcse-ib/",
+      "faq": [
+        {
+          "q": "¿Las clases pueden ser en español?",
+          "a": "Sí. Es lo más habitual con familias españolas: el concepto se explica en español y la respuesta se escribe en inglés, que es como se corrige."
+        },
+        {
+          "q": "¿Qué diferencia hay entre Core y Extended?",
+          "a": "Extended cubre más contenido y permite aspirar a las calificaciones más altas; Core tiene un techo de nota. Practicar con papers del nivel equivocado es un error frecuente y caro."
+        },
+        {
+          "q": "Mi hijo entiende el tema pero suspende, ¿qué pasa?",
+          "a": "Suele ser una de dos cosas: no escribe el procedimiento y pierde los method marks, o no entiende qué le pide exactamente el enunciado. Se diagnostica con un paper corregido."
+        },
+        {
+          "q": "¿Qué es el mark scheme y por qué importa?",
+          "a": "Es el documento con el que se corrige cada pregunta. Indica qué pasos dan punto aunque el resultado final sea erróneo. Estudiarlo cambia la forma de responder."
+        },
+        {
+          "q": "¿El IGCSE equivale al título de ESO o de Bachillerato español?",
+          "a": "El IGCSE corresponde aproximadamente a Year 10 y Year 11, es decir, a la franja de 14 a 16 años. La equivalencia administrativa con los títulos españoles depende del Ministerio de Educación y del itinerario posterior del alumno, así que conviene consultarlo con el colegio y con la administración."
+        },
+        {
+          "q": "¿Preparáis también A-Level?",
+          "a": "Sí, en Matemáticas y Further Maths, con su propia página."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "igcse-que-es-como-funciona-familias-espana",
+        "gcse-maths-revision-plan-foundation-higher",
+        "gcse-past-papers-mark-schemes-method",
+        "gcse-maths-algebra-graphs-revision"
+      ],
+      "relatedServices": [
+        "/clases-particulares/gcse-ib/",
+        "/preparacion-examenes/a-level-matematicas/",
+        "/campus/gcse-ib/"
+      ],
+      "priority": "0.8"
+    },
+    {
+      "path": "/preparacion-examenes/a-level-matematicas/",
+      "parentPath": "/preparacion-examenes/",
+      "parentLabel": "Preparación de exámenes",
+      "title": "Clases de A-Level Maths y Further Maths en español | Método Nebula",
+      "description": "Preparación online de A-Level Mathematics y Further Mathematics: Pure, Mechanics, Statistics, past papers y acceso a universidad desde España.",
+      "h1": "Preparación de A-Level Mathematics y Further Mathematics",
+      "heroLabel": "A-Level Maths",
+      "audience": "Para estudiantes de Year 12 y Year 13 en colegios británicos en España que cursan A-Level Mathematics o Further Mathematics y se juegan la nota que condiciona su entrada en la universidad.",
+      "quickAnswer": "Clases particulares online de A-Level Mathematics y Further Mathematics, en español o en inglés. Se trabajan los tres bloques del programa (Pure, Mechanics y Statistics) con past papers y mark schemes del examination board del centro, y con especial atención al salto de exigencia entre AS y A2, que es donde más alumnos se descuelgan. Método Nebula es un servicio educativo independiente: no está afiliado, patrocinado ni respaldado por el International Baccalaureate Organization, por Cambridge International, por Pearson Edexcel ni por ningún otro organismo examinador. La guía vigente del programa y los criterios oficiales prevalecen sobre cualquier contenido de esta página.",
+      "problemsHeading": "Dónde se complica el A-Level",
+      "problems": [
+        "El salto entre Year 12 y Year 13: el contenido deja de ser mecánico y pasa a pedir razonamiento.",
+        "Mechanics tratada como física y no como matemática aplicada, con el diagrama de fuerzas mal planteado.",
+        "Statistics con calculadora y sin criterio para elegir la distribución correcta.",
+        "Pure: integración y ecuaciones diferenciales, donde se concentra buena parte de la nota.",
+        "Llegar a la convocatoria sin haber cronometrado nunca un paper completo."
+      ],
+      "topicsHeading": "Bloques que trabajamos",
+      "topics": [
+        "Pure: álgebra, funciones, trigonometría, logaritmos y exponenciales.",
+        "Pure: diferenciación, integración, series y ecuaciones diferenciales.",
+        "Pure: vectores y métodos numéricos.",
+        "Mechanics: cinemática, fuerzas, momentos y movimiento de proyectiles.",
+        "Statistics: muestreo, distribuciones, correlación y contrastes de hipótesis.",
+        "Further Maths: números complejos, matrices, series y ecuaciones diferenciales avanzadas."
+      ],
+      "resourcesHeading": "Qué material se usa",
+      "resources": [
+        "Past papers del examination board del colegio con sus mark schemes.",
+        "Criterios escritos de decisión para integración y para elección de distribución.",
+        "Plantillas de diagrama de fuerzas para Mechanics, que es donde se pierde el ejercicio.",
+        "Colecciones por tema ordenadas por peso real en los papers recientes.",
+        "Registro de errores diferenciado entre técnica, justificación y gestión del tiempo."
+      ],
+      "methodHeading": "Cómo funciona la preparación",
+      "method": [
+        "Confirmar examination board, módulos cursados y calendario de exámenes.",
+        "Diagnóstico con un paper completo corregido con mark scheme.",
+        "Pure primero, porque sostiene a Mechanics y a Statistics.",
+        "Un bloque por sesión, terminando siempre en preguntas de examen reales.",
+        "Papers completos cronometrados en las semanas previas."
+      ],
+      "modalityHeading": "Modalidad online",
+      "modality": "Clases individuales online con pizarra compartida, en español o en inglés según convenga, con la redacción de respuestas siempre trabajada en inglés y corregida con mark scheme.",
+      "sessionHeading": "Cómo se organiza una sesión",
+      "sessionStructure": [
+        "Revisión de la pregunta corregida con mark scheme.",
+        "El bloque del día, con su criterio de decisión explícito.",
+        "Pregunta de past paper guiada, con procedimiento escrito.",
+        "Pregunta en autonomía con tiempo medido.",
+        "Cierre: dónde se perdió tiempo y qué se practica."
+      ],
+      "differentiator": "El A-Level se juega en el paso de Year 12 a Year 13, cuando las preguntas dejan de ser directas. El plan anticipa ese salto trabajando desde el principio preguntas de varios pasos, en lugar de ejercicios de un solo concepto.",
+      "studentInput": "Examination board, módulos que cursas, calendario de exámenes, materiales del colegio y la nota que necesitas para tu universidad objetivo.",
+      "reasonableOutcomes": "Preguntas de varios pasos resueltas con procedimiento escrito, criterio para elegir técnica y control del tiempo en papers completos. El resultado depende del punto de partida y del trabajo propio.",
+      "profile": "Las sesiones las da directamente el responsable docente de Método Nebula: graduado en Matemáticas, máster en Big Data e Inteligencia Artificial y más de seis años de experiencia con asignaturas cuantitativas, desde ESO hasta primeros cursos universitarios.",
+      "nextStep": "Dime tu examination board, si cursas Further Maths y a qué universidades te quieres presentar.",
+      "diagnosisHeading": "Diagnóstico inicial",
+      "ctaLabel": "Solicitar diagnóstico inicial",
+      "secondaryCtaLabel": "Ver preparación de IB y GCSE",
+      "secondaryCtaPath": "/clases-particulares/gcse-ib/",
+      "faq": [
+        {
+          "q": "¿Merece la pena cursar Further Maths?",
+          "a": "Si el objetivo es una ingeniería, matemáticas, física o economía competitiva, suele valorarse mucho. También es más exigente, así que la decisión depende del tiempo disponible y del resto de asignaturas."
+        },
+        {
+          "q": "Iba bien en Year 12 y ahora voy peor, ¿qué ha cambiado?",
+          "a": "Las preguntas pasan de evaluar un concepto a encadenar varios. Es el motivo más común de bajada de nota, y se corrige entrenando preguntas de varios pasos."
+        },
+        {
+          "q": "¿Las clases son en español?",
+          "a": "Pueden serlo. El contenido se explica en el idioma que ayude y las respuestas se escriben en inglés, que es como se corrigen."
+        },
+        {
+          "q": "¿Con A-Levels puedo entrar en una universidad española?",
+          "a": "La vía habitual para estudiantes con bachillerato británico es la acreditación de UNEDasiss, que convierte el expediente en una calificación de acceso. Los requisitos concretos de asignaturas y notas los fija la UNED y conviene confirmarlos siempre en su web oficial y con el colegio."
+        },
+        {
+          "q": "¿Trabajáis Mechanics y Statistics o solo Pure?",
+          "a": "Los tres bloques. Mechanics y Statistics suelen ser los que peor se llevan, y a menudo son los que deciden la nota final."
+        },
+        {
+          "q": "¿Y si mi colegio usa otro examination board?",
+          "a": "No es problema: se trabaja con los past papers y mark schemes del board concreto de tu centro."
+        },
+        {
+          "q": "¿Las clases son online?",
+          "a": "Sí, individuales y online, con pizarra digital compartida y materiales adaptados a la asignatura."
+        },
+        {
+          "q": "¿Cuánto cuestan las clases?",
+          "a": "La propuesta se ajusta al objetivo, la frecuencia y el alcance. Tras el diagnóstico se explica el plan y su precio antes de empezar."
+        }
+      ],
+      "relatedPosts": [
+        "a-level-maths-integration-by-parts-differential-equations-en",
+        "a-level-maths-parametric-differentiation-tangents-en",
+        "a-level-further-maths-complex-numbers-geometry-en",
+        "igcse-que-es-como-funciona-familias-espana"
+      ],
+      "relatedServices": [
+        "/preparacion-examenes/igcse-matematicas/",
+        "/clases-particulares/gcse-ib/",
+        "/clases-particulares/calculo-universitario/"
+      ],
+      "priority": "0.8"
     }
   ]
 }

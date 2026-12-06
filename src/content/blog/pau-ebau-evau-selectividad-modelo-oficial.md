@@ -7,7 +7,7 @@ description: "PAU, EBAU, EvAU o Selectividad: diferencias entre nombres y cómo 
 tag: "PAU"
 category: "Selectividad"
 relatedService: "/clases-particulares/selectividad/"
-relatedPosts: "como-preparar-pau-matematicas-ii,preparar-selectividad-con-calendario,pau-matematicas-ii-90-minutos-elegir-ejercicios"
+relatedPosts: "nota-admision-selectividad-como-se-calcula-ponderaciones,como-preparar-pau-matematicas-ii,preparar-selectividad-con-calendario,pau-matematicas-ii-90-minutos-elegir-ejercicios"
 image: "/assets/latex/pau-name-model-map.svg"
 ---
 

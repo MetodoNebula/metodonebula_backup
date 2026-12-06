@@ -7,7 +7,7 @@ description: "Aprende a calcular valores y vectores propios, comprobar si una ma
 tag: "Álgebra Lineal"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/algebra-lineal-universidad/"
-relatedPosts: "algebra-lineal-universidad-que-estudiar-primero-errores,matrices-determinantes-sistemas-ecuaciones-guia,derivadas-parciales-gradiente-ejercicios"
+relatedPosts: "examen-algebra-lineal-resuelto-universidad,algebra-lineal-universidad-que-estudiar-primero-errores,matrices-determinantes-sistemas-ecuaciones-guia,derivadas-parciales-gradiente-ejercicios"
 image: "/assets/latex/eigen-diagonal-map.svg"
 ---
 

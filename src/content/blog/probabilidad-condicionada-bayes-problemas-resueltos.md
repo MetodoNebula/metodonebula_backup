@@ -6,7 +6,7 @@ description: Problemas resueltos de probabilidad condicionada y teorema de Bayes
 tag: Estadística
 category: Estadística
 relatedService: /clases-particulares/estadistica-universidad/
-relatedPosts: estadistica-desde-cero-para-elegir-contrastes,como-estudiar-matematicas-sin-memorizar,derivadas-integrales-universitarias-prueba-nivel-ejercicios-resueltos
+relatedPosts: "examen-estadistica-universidad-resuelto,estadistica-desde-cero-para-elegir-contrastes,como-estudiar-matematicas-sin-memorizar,derivadas-integrales-universitarias-prueba-nivel-ejercicios-resueltos"
 image: /favicon.svg
 ---
 

@@ -6,7 +6,7 @@ description: Guía para elegir y terminar un primer proyecto de Python para aná
 tag: Programación y datos
 category: Programación y datos
 relatedService: /formacion-it/python-sql-data-engineering/
-relatedPosts: python-y-sql-para-empezar-en-datos,transicion-al-sector-it-en-6-meses,r-spss-jamovi-python-programa-estadistico-universidad
+relatedPosts: "examen-fundamentos-programacion-resuelto-universidad,python-y-sql-para-empezar-en-datos,transicion-al-sector-it-en-6-meses,r-spss-jamovi-python-programa-estadistico-universidad"
 image: /favicon.svg
 ---
 

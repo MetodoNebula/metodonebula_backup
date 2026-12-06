@@ -7,7 +7,7 @@ description: "Aprende a calcular núcleo, imagen y rango de una aplicación line
 tag: "Álgebra Lineal"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/algebra-lineal-universidad/"
-relatedPosts: "algebra-lineal-universidad-que-estudiar-primero-errores,matrices-determinantes-sistemas-ecuaciones-guia,pau-matematicas-matrices-determinantes-gauss"
+relatedPosts: "examen-algebra-lineal-resuelto-universidad,algebra-lineal-universidad-que-estudiar-primero-errores,matrices-determinantes-sistemas-ecuaciones-guia,pau-matematicas-matrices-determinantes-gauss"
 image: "/favicon.svg"
 ---
 

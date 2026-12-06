@@ -7,7 +7,7 @@ description: "Guía de series de Fourier para Ingeniería: periodo, simetrías, 
 tag: "Análisis matemático"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/ingenieria/"
-relatedPosts: "series-numericas-criterios-convergencia-universidad,integrales-trigonometricas-ejercicios-resueltos,circuitos-rlc-fasores-resonancia-ingenieria"
+relatedPosts: "examen-ecuaciones-diferenciales-resuelto-universidad,series-numericas-criterios-convergencia-universidad,integrales-trigonometricas-ejercicios-resueltos,circuitos-rlc-fasores-resonancia-ingenieria"
 image: "/favicon.svg"
 ---
 

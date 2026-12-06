@@ -351,6 +351,28 @@ Publicados con el mismo formato (modelo completo de 7–8 ejercicios, soluciones
 
 Los 25 artículos de ESO y Bachillerato con tráfico (incluido `proporcionalidad-directa-inversa-2-eso-ejercicios`, 199 clics/mes) enlazan ahora al modelo de examen de su nivel en primera posición de `relatedPosts`.
 
+### Reorientación de diciembre de 2026: universidad, IGCSE/IB y Selectividad
+
+El plan original priorizaba ESO por rendimiento por URL. A petición del cliente, el foco pasa a
+universidad, programas internacionales y Selectividad, que son los segmentos que quiere atender.
+La corrección que hace viable ese giro es de **formato**, no de tema: el contenido universitario
+e internacional que rinde mal es el de artículos explicativos sobre head terms
+(«integrales», «gcse maths similarity») y el escrito en inglés para el mercado británico.
+
+Lo que sí funciona en estos segmentos:
+
+- **Universidad:** el formato «examen resuelto» (CTR 10,25 % en el sitio) aplicado a asignaturas
+  concretas, y el contenido ligado al calendario de convocatorias.
+- **IGCSE / IB:** contenido **en español** dirigido a familias de colegios británicos e
+  internacionales **en España**. Es un mercado local, no de búsqueda en inglés, y estaba sin cubrir:
+  de 97 artículos internacionales, solo 4 estaban en español.
+- **Selectividad:** las consultas estructurales (nota de admisión, ponderaciones, fase voluntaria)
+  tienen demanda todo el año, a diferencia de los modelos de examen por comunidad.
+
+Publicado en esta fase: 10 páginas comerciales (4 de asignatura universitaria, 2 de Selectividad
+por asignatura, 4 de programas internacionales) y 16 artículos (8 modelos de examen universitario,
+2 de calendario de convocatorias, 4 de IB/IGCSE en español, 2 de Selectividad estructural).
+
 ### Pendiente
 
 - 4.3 Ampliar el filón ESO: artículos 17–27 del plan.

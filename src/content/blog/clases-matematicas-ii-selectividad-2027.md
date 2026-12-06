@@ -7,7 +7,7 @@ description: "Clases de Matemáticas II para Selectividad 2027: diagnóstico, bl
 tag: "Matemáticas II PAU"
 category: "Selectividad"
 relatedService: "/preparacion-examenes/matematicas-selectividad/"
-relatedPosts: "clases-selectividad-2027-online-plan-personalizado,como-preparar-pau-matematicas-ii,pau-matematicas-ii-errores-restan-puntos"
+relatedPosts: "elegir-asignaturas-fase-voluntaria-selectividad,clases-selectividad-2027-online-plan-personalizado,como-preparar-pau-matematicas-ii,pau-matematicas-ii-errores-restan-puntos"
 image: "/favicon.svg"
 ---
 

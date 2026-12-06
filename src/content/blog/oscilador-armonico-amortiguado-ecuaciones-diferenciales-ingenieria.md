@@ -7,7 +7,7 @@ description: "Oscilador armónico amortiguado explicado con ecuaciones diferenci
 tag: "Ecuaciones diferenciales"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/matematicas-universidad/"
-relatedPosts: "ecuaciones-diferenciales-identificar-metodo-correcto,series-taylor-maclaurin-ejercicios-resueltos,clases-calculo-analisis-matematico-universidad"
+relatedPosts: "examen-ecuaciones-diferenciales-resuelto-universidad,ecuaciones-diferenciales-identificar-metodo-correcto,series-taylor-maclaurin-ejercicios-resueltos,clases-calculo-analisis-matematico-universidad"
 image: "/favicon.svg"
 ---
 

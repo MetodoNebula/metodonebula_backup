@@ -7,7 +7,7 @@ description: "Clases de Física y Química para Selectividad 2027: estrategia de
 tag: "Física y Química PAU"
 category: "Selectividad"
 relatedService: "/campus/"
-relatedPosts: "clases-selectividad-2027-online-plan-personalizado,pau-fisica-formulario-unidades-comprobaciones,pau-quimica-estequiometria-gases-disoluciones"
+relatedPosts: "elegir-asignaturas-fase-voluntaria-selectividad,clases-selectividad-2027-online-plan-personalizado,pau-fisica-formulario-unidades-comprobaciones,pau-quimica-estequiometria-gases-disoluciones"
 image: "/favicon.svg"
 ---
 

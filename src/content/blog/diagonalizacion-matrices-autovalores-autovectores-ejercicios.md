@@ -7,7 +7,7 @@ description: "Diagonalización de matrices explicada con autovalores, autovector
 tag: "Álgebra Lineal"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/ingenieria/"
-relatedPosts: "algebra-lineal-nucleo-imagen-rango-ejercicios,algebra-lineal-universidad-que-estudiar-primero-errores,matrices-determinantes-sistemas-ecuaciones-guia"
+relatedPosts: "examen-algebra-lineal-resuelto-universidad,algebra-lineal-nucleo-imagen-rango-ejercicios,algebra-lineal-universidad-que-estudiar-primero-errores,matrices-determinantes-sistemas-ecuaciones-guia"
 image: "/favicon.svg"
 ---
 

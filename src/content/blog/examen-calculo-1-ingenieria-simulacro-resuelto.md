@@ -7,7 +7,7 @@ description: "Simulacro de examen de Cálculo I para Ingeniería con límites, d
 tag: "Cálculo"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/calculo-universitario/"
-relatedPosts: "como-aprobar-calculo-i-ingenieria-seis-semanas,que-son-las-derivadas-y-para-que-se-utilizan,que-son-las-integrales-y-para-que-se-utilizan,integracion-por-sustitucion-cambio-variable-ejercicios"
+relatedPosts: "examen-fisica-i-ingenieria-resuelto,como-aprobar-calculo-i-ingenieria-seis-semanas,que-son-las-derivadas-y-para-que-se-utilizan,que-son-las-integrales-y-para-que-se-utilizan"
 image: "/favicon.svg"
 ---
 

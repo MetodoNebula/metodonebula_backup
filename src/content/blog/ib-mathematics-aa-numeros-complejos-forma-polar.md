@@ -7,7 +7,7 @@ description: "Números complejos para IB Mathematics AA: forma cartesiana y pola
 tag: "IB Mathematics"
 category: "Exámenes internacionales"
 relatedService: "/preparacion-examenes/ib-mathematics/"
-relatedPosts: "como-preparar-ib-mathematics-aa-ai,ib-mathematics-internal-assessment-metodo-ideas,gcse-maths-trigonometry-bearings-en"
+relatedPosts: "acceso-universidad-espanola-con-ib-unedasiss,ib-mocks-enero-como-prepararlos,como-preparar-ib-mathematics-aa-ai,ib-mathematics-internal-assessment-metodo-ideas"
 image: "/favicon.svg"
 ---
 

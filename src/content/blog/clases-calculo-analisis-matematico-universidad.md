@@ -6,7 +6,7 @@ description: Clases de Cálculo y Análisis Matemático para Universidad e Ingen
 tag: Cálculo universitario
 category: Matemáticas universitarias
 relatedService: /clases-particulares/calculo-universitario/
-relatedPosts: como-aprobar-calculo-i-ingenieria-seis-semanas,series-taylor-maclaurin-ejercicios-resueltos,examen-calculo-1-ingenieria-simulacro-resuelto
+relatedPosts: "convocatoria-enero-universidad-plan-cuatro-semanas,como-aprobar-calculo-i-ingenieria-seis-semanas,series-taylor-maclaurin-ejercicios-resueltos,examen-calculo-1-ingenieria-simulacro-resuelto"
 image: /favicon.svg
 ---
 

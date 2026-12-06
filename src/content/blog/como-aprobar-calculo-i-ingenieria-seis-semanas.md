@@ -6,7 +6,7 @@ description: Plan de seis semanas para aprobar Cálculo I en Ingeniería: límit
 tag: Cálculo
 category: Matemáticas universitarias
 relatedService: /clases-particulares/ingenieria/
-relatedPosts: examen-calculo-1-ingenieria-simulacro-resuelto,como-resolver-limites-indeterminaciones-ejercicios,metodos-de-integracion-como-elegir
+relatedPosts: "convocatoria-enero-universidad-plan-cuatro-semanas,examen-calculo-1-ingenieria-simulacro-resuelto,como-resolver-limites-indeterminaciones-ejercicios,metodos-de-integracion-como-elegir"
 image: /favicon.svg
 ---
 

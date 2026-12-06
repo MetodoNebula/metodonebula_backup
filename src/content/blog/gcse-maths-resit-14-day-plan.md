@@ -7,7 +7,7 @@ description: "Plan de 14 días para preparar la recuperación de Matemáticas GC
 tag: "GCSE"
 category: "Exámenes internacionales"
 relatedService: "/clases-particulares/gcse-ib/"
-relatedPosts: "gcse-maths-foundation-grade-4-5-plan,gcse-maths-exam-technique-multi-step-problems,gcse-maths-non-calculator-exact-values"
+relatedPosts: "igcse-que-es-como-funciona-familias-espana,gcse-maths-foundation-grade-4-5-plan,gcse-maths-exam-technique-multi-step-problems,gcse-maths-non-calculator-exact-values"
 image: "/assets/latex/gcse-resit-14-day-plan.svg"
 language: "es"
 translation: "gcse-maths-resit-14-day-plan-en"

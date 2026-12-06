@@ -6,7 +6,7 @@ description: Una ruta inicial para estudiar programación y datos sin saltar ent
 tag: Programación
 category: Programación y datos
 relatedService: /formacion-it/python-sql-data-engineering/
-relatedPosts: transicion-al-sector-it-en-6-meses,estadistica-desde-cero-para-elegir-contrastes
+relatedPosts: "examen-fundamentos-programacion-resuelto-universidad,transicion-al-sector-it-en-6-meses,estadistica-desde-cero-para-elegir-contrastes"
 image: /favicon.svg
 ---
 

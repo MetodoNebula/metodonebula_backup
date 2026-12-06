@@ -6,7 +6,7 @@ description: Un método práctico para dejar de estudiar matemáticas a base de 
 tag: Método
 category: Matemáticas universitarias
 relatedService: /clases-particulares/matematicas-universidad/
-relatedPosts: que-son-las-derivadas-y-para-que-se-utilizan,que-son-las-integrales-y-para-que-se-utilizan
+relatedPosts: "examen-matematica-discreta-resuelto-universidad,que-son-las-derivadas-y-para-que-se-utilizan,que-son-las-integrales-y-para-que-se-utilizan"
 image: /favicon.svg
 ---
 

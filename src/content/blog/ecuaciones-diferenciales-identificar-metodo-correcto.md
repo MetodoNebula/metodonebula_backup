@@ -6,7 +6,7 @@ description: Aprende a identificar el método correcto en ecuaciones diferencial
 tag: Ecuaciones diferenciales
 category: Matemáticas universitarias
 relatedService: /clases-particulares/ingenieria/
-relatedPosts: como-aprobar-calculo-i-ingenieria-seis-semanas,derivadas-integrales-universitarias-prueba-nivel-ejercicios-resueltos,como-estudiar-matematicas-sin-memorizar
+relatedPosts: "examen-ecuaciones-diferenciales-resuelto-universidad,como-aprobar-calculo-i-ingenieria-seis-semanas,derivadas-integrales-universitarias-prueba-nivel-ejercicios-resueltos,como-estudiar-matematicas-sin-memorizar"
 image: /favicon.svg
 ---
 

@@ -7,7 +7,7 @@ description: "Regresión lineal o ANOVA: aprende cuándo usar cada método, qué
 tag: Estadística
 category: Estadística
 relatedService: /clases-particulares/estadistica-psicologia-ade/
-relatedPosts: econometria-desde-cero-interpretar-regresion,que-prueba-estadistica-utilizar-guia-test-correcto,p-valor-intervalo-confianza-tamano-efecto-ejemplo
+relatedPosts: "examen-estadistica-universidad-resuelto,econometria-desde-cero-interpretar-regresion,que-prueba-estadistica-utilizar-guia-test-correcto,p-valor-intervalo-confianza-tamano-efecto-ejemplo"
 image: /favicon.svg
 ---
 

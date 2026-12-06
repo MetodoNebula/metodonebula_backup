@@ -6,7 +6,7 @@ description: "Aprende integrales dobles paso a paso: dominios rectangulares, reg
 tag: "Cálculo"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/calculo-universitario/"
-relatedPosts: "que-son-las-integrales-y-para-que-se-utilizan,derivadas-parciales-gradiente-ejercicios,cambio-variables-jacobiano-integrales-dobles"
+relatedPosts: "examen-calculo-ii-resuelto-universidad,que-son-las-integrales-y-para-que-se-utilizan,derivadas-parciales-gradiente-ejercicios,cambio-variables-jacobiano-integrales-dobles"
 image: "/assets/latex/double-integral-region.svg"
 ---
 

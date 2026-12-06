@@ -6,7 +6,7 @@ description: Diferencias prácticas entre IB Mathematics AA y AI y un método pa
 tag: Exámenes internacionales
 category: Exámenes internacionales
 relatedService: /preparacion-examenes/ib-mathematics/
-relatedPosts: ib-gcse-como-preparar-examenes-internacionales,como-estudiar-matematicas-sin-memorizar,como-preparar-pau-matematicas-ii
+relatedPosts: "ib-nota-final-45-puntos-como-se-calcula,ib-mocks-enero-como-prepararlos,ib-gcse-como-preparar-examenes-internacionales,como-estudiar-matematicas-sin-memorizar"
 image: /favicon.svg
 ---
 

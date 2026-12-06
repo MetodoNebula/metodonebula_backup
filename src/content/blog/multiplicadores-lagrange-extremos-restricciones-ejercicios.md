@@ -7,7 +7,7 @@ description: "Resuelve máximos y mínimos con restricciones mediante multiplica
 tag: "Cálculo universitario"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/calculo-universitario/"
-relatedPosts: "derivadas-parciales-gradiente-ejercicios,examen-calculo-1-ingenieria-simulacro-resuelto,como-aprobar-calculo-i-ingenieria-seis-semanas"
+relatedPosts: "examen-calculo-ii-resuelto-universidad,derivadas-parciales-gradiente-ejercicios,examen-calculo-1-ingenieria-simulacro-resuelto,como-aprobar-calculo-i-ingenieria-seis-semanas"
 image: "/favicon.svg"
 ---
 

@@ -7,7 +7,7 @@ description: "Cómo subir nota en Selectividad 2027: prioriza asignaturas, corri
 tag: "Selectividad 2027"
 category: "Selectividad"
 relatedService: "/campus/"
-relatedPosts: "preparar-pau-2027-desde-enero-calendario,pau-corregir-simulacros-plan-estudio,pau-matematicas-ii-90-minutos-elegir-ejercicios"
+relatedPosts: "elegir-asignaturas-fase-voluntaria-selectividad,nota-admision-selectividad-como-se-calcula-ponderaciones,preparar-pau-2027-desde-enero-calendario,pau-corregir-simulacros-plan-estudio"
 image: "/favicon.svg"
 ---
 

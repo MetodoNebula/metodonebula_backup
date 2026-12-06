@@ -7,7 +7,7 @@ description: "Plan para preparar la PAU 2027 desde enero: diagnóstico, calendar
 tag: "Selectividad 2027"
 category: "Selectividad"
 relatedService: "/campus/"
-relatedPosts: "clases-selectividad-2027-online-plan-personalizado,preparar-selectividad-con-calendario,pau-corregir-simulacros-plan-estudio"
+relatedPosts: "nota-admision-selectividad-como-se-calcula-ponderaciones,clases-selectividad-2027-online-plan-personalizado,preparar-selectividad-con-calendario,pau-corregir-simulacros-plan-estudio"
 image: "/favicon.svg"
 ---
 

@@ -7,7 +7,7 @@ description: "Diferencia Mann–Whitney U y Wilcoxon con un ejercicio de Psicolo
 tag: "Estadística aplicada"
 category: "Estadística"
 relatedService: "/clases-particulares/estadistica-universidad/"
-relatedPosts: "t-student-psicologia-ejercicios-resueltos,que-prueba-estadistica-utilizar-guia-test-correcto,anova-un-factor-post-hoc-ejercicios-universidad"
+relatedPosts: "examen-bioestadistica-resuelto-universidad,t-student-psicologia-ejercicios-resueltos,que-prueba-estadistica-utilizar-guia-test-correcto,anova-un-factor-post-hoc-ejercicios-universidad"
 image: "/favicon.svg"
 ---
 

@@ -6,7 +6,7 @@ description: "Aprende a hallar y clasificar extremos de dos variables con gradie
 tag: "Cálculo"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/calculo-universitario/"
-relatedPosts: "derivadas-parciales-gradiente-ejercicios,problemas-optimizacion-derivadas-ejercicios-resueltos,estudio-completo-funcion-paso-a-paso"
+relatedPosts: "examen-calculo-ii-resuelto-universidad,derivadas-parciales-gradiente-ejercicios,problemas-optimizacion-derivadas-ejercicios-resueltos,estudio-completo-funcion-paso-a-paso"
 image: "/assets/latex/multivariable-extrema-contours.svg"
 ---
 

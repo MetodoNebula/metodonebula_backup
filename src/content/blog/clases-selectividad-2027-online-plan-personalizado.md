@@ -7,7 +7,7 @@ description: "Clases de Selectividad 2027 online: cómo organizar la PAU, elegir
 tag: "Selectividad 2027"
 category: "Selectividad"
 relatedService: "/campus/"
-relatedPosts: "preparar-pau-2027-desde-enero-calendario,clases-matematicas-ii-selectividad-2027,clases-fisica-quimica-selectividad-2027"
+relatedPosts: "nota-admision-selectividad-como-se-calcula-ponderaciones,preparar-pau-2027-desde-enero-calendario,clases-matematicas-ii-selectividad-2027,clases-fisica-quimica-selectividad-2027"
 image: "/favicon.svg"
 ---
 

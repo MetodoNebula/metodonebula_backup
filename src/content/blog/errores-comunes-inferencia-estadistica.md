@@ -7,7 +7,7 @@ description: "Errores comunes en inferencia estadística: hipótesis, p-valor, i
 tag: Inferencia
 category: Estadística
 relatedService: /clases-particulares/estadistica-universidad/
-relatedPosts: p-valor-intervalo-confianza-tamano-efecto-ejemplo,que-prueba-estadistica-utilizar-guia-test-correcto,estadistica-desde-cero-para-elegir-contrastes
+relatedPosts: "examen-estadistica-universidad-resuelto,p-valor-intervalo-confianza-tamano-efecto-ejemplo,que-prueba-estadistica-utilizar-guia-test-correcto,estadistica-desde-cero-para-elegir-contrastes"
 image: /favicon.svg
 ---
 

@@ -7,7 +7,7 @@ description: "Aprende a resolver ecuaciones diferenciales con transformada de La
 tag: "Ecuaciones diferenciales"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/calculo-universitario/"
-relatedPosts: "ecuaciones-diferenciales-identificar-metodo-correcto,circuitos-rlc-fasores-resonancia-ingenieria,matlab-ode45-oscilador-amortiguado-ingenieria"
+relatedPosts: "examen-ecuaciones-diferenciales-resuelto-universidad,ecuaciones-diferenciales-identificar-metodo-correcto,circuitos-rlc-fasores-resonancia-ingenieria,matlab-ode45-oscilador-amortiguado-ingenieria"
 image: "/favicon.svg"
 ---
 

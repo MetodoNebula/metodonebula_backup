@@ -6,7 +6,7 @@ description: "Aprende a cambiar variables en integrales dobles: jacobiano, coord
 tag: "Cálculo"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/calculo-universitario/"
-relatedPosts: "integrales-dobles-ejercicios-resueltos,derivadas-parciales-gradiente-ejercicios,integracion-por-sustitucion-cambio-variable-ejercicios"
+relatedPosts: "examen-calculo-ii-resuelto-universidad,integrales-dobles-ejercicios-resueltos,derivadas-parciales-gradiente-ejercicios,integracion-por-sustitucion-cambio-variable-ejercicios"
 image: "/assets/latex/jacobian-coordinate-transform.svg"
 ---
 

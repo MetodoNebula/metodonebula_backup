@@ -7,7 +7,7 @@ description: "Aprende cuándo usar la t de Student en Psicología, cómo interpr
 tag: "Estadística"
 category: "Estadística"
 relatedService: "/campus/"
-relatedPosts: "estadistica-desde-cero-para-elegir-contrastes,como-aprobar-estadistica-psicologia-sin-base-matematica,p-valor-intervalo-confianza-tamano-efecto-ejemplo"
+relatedPosts: "examen-bioestadistica-resuelto-universidad,estadistica-desde-cero-para-elegir-contrastes,como-aprobar-estadistica-psicologia-sin-base-matematica,p-valor-intervalo-confianza-tamano-efecto-ejemplo"
 image: "/favicon.svg"
 ---
 

@@ -7,7 +7,7 @@ description: "Cómo estudiar Álgebra Lineal en la universidad: orden de temas, 
 tag: Álgebra Lineal
 category: Matemáticas universitarias
 relatedService: /clases-particulares/ingenieria/
-relatedPosts: matrices-determinantes-sistemas-ecuaciones-guia,como-estudiar-matematicas-sin-memorizar,como-aprobar-calculo-i-ingenieria-seis-semanas
+relatedPosts: "examen-algebra-lineal-resuelto-universidad,matrices-determinantes-sistemas-ecuaciones-guia,como-estudiar-matematicas-sin-memorizar,como-aprobar-calculo-i-ingenieria-seis-semanas"
 image: /favicon.svg
 ---
 

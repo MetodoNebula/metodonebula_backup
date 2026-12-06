@@ -5,7 +5,7 @@ updated: "2026-11-05"
 description: "Guía completa para estudiar y representar funciones en Bachillerato: dominio, cortes, límites, derivadas, concavidad y ejemplo."
 tag: "Bachillerato"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/matematicas-bachillerato/"
 relatedPosts: "geometria-analitica-4-eso-rectas-ejercicios,funciones-lineales-afines-3-eso-ejercicios,estudio-completo-funcion-paso-a-paso"
 image: "/assets/latex/function-study.svg"
 ---

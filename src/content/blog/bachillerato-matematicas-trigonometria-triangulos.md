@@ -5,7 +5,7 @@ updated: "2026-10-20"
 description: "Método para resolver triángulos en Bachillerato: razones trigonométricas, leyes de senos y cosenos, ambigüedad y ejemplos."
 tag: "Bachillerato"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/matematicas-bachillerato/"
 relatedPosts: "bachillerato-matematicas-funciones-representacion,como-estudiar-matematicas-sin-memorizar"
 image: "/assets/latex/triangle-strategy.svg"
 ---

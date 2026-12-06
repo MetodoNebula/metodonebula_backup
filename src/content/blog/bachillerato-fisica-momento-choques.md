@@ -6,7 +6,7 @@ updated: "2026-08-25"
 description: "Resuelve cantidad de movimiento, impulso y choques en Bachillerato: conservación vectorial, colisiones elásticas e inelásticas."
 tag: "Física Bachillerato"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedService: "/clases-particulares/fisica-quimica-bachillerato/"
 relatedPosts: "eso-fisica-quimica-leyes-newton-dinamica,eso-fisica-quimica-energia-mecanica,diagramas-cuerpo-libre-metodo-errores-frecuentes"
 image: "/assets/latex/momentum-collision.svg"
 ---

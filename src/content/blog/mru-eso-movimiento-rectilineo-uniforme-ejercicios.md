@@ -6,7 +6,7 @@ updated: "2026-11-05"
 description: "Aprende MRU en ESO con fórmulas, posición, velocidad, tiempo, gráficas y ejercicios resueltos paso a paso."
 tag: "ESO"
 category: "Física y Química"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "graficas-mru-mrua-4-eso-ejercicios,mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios,fisica-y-quimica-como-plantear-problemas"
 image: "/assets/latex/mru-posicion-tiempo-eso.svg"
 ---

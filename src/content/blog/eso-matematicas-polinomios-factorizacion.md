@@ -6,7 +6,7 @@ updated: "2026-11-05"
 description: "Aprende polinomios y factorización en ESO: factor común, identidades notables, Ruffini, raíces, teorema del resto y fracciones algebraicas."
 tag: "Matemáticas ESO"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "fracciones-algebraicas-4-eso-ejercicios,eso-matematicas-ecuaciones-sistemas-estudiar,bachillerato-matematicas-funciones-representacion"
 image: "/assets/latex/polynomial-factor.svg"
 ---

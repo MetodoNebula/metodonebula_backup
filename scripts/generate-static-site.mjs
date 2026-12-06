@@ -8,6 +8,7 @@ import {
   inferDiagnosisLevel,
   pathReference,
 } from "../src/lib/diagnosis-context.mjs";
+import { resolvePostCta } from "../src/lib/post-cta.mjs";
 
 const ROOT = process.cwd();
 const DIST = path.join(ROOT, "dist");
@@ -589,7 +590,7 @@ function shell({
           <a class="text-link transition-colors hover:text-link" href="/campus/">${isEnglish ? "Virtual campus" : "Campus virtual"}</a>
           ${isEnglish ? "" : '<a class="text-link transition-colors hover:text-link" href="/campus/gcse-ib/">Campus GCSE e IB</a><a class="text-link transition-colors hover:text-link" href="/campus/universidad/">Campus Universidad · consultar asignaturas</a>'}
           <a class="text-link transition-colors hover:text-link" href="/blog/">Blog</a>
-          <a class="text-link transition-colors hover:text-link" href="/clases-particulares/gcse-ib/">${isEnglish ? "GCSE and IB tutoring" : "Clases desde ESO"}</a>
+          <a class="text-link transition-colors hover:text-link" href="${isEnglish ? "/clases-particulares/gcse-ib/" : "/clases-particulares/matematicas-eso/"}">${isEnglish ? "GCSE and IB tutoring" : "Clases de ESO y Bachillerato"}</a>
           <a class="text-link transition-colors hover:text-link" href="/contacto/">${isEnglish ? "Contact" : "Contacto"}</a>
         </nav>
       </footer>
@@ -733,6 +734,17 @@ function paginationHtml(currentPage, total, pathForPage, label = "Paginación de
 function homePage() {
   const page = SITE_DATA.corePages.find((item) => item.kind === "home");
   const serviceGroups = [
+    {
+      title: "ESO y Bachillerato",
+      href: "/clases-particulares/",
+      text: "Matemáticas y Física y Química por curso, sobre el temario real del instituto.",
+      links: [
+        "/clases-particulares/matematicas-eso/",
+        "/clases-particulares/fisica-quimica-eso/",
+        "/clases-particulares/matematicas-bachillerato/",
+        "/clases-particulares/fisica-quimica-bachillerato/",
+      ],
+    },
     {
       title: "Clases particulares",
       href: "/clases-particulares/",
@@ -1018,7 +1030,7 @@ function postPage(post, posts) {
   const isInternationalPost =
     post.category.toLowerCase().includes("internacional") ||
     /(^|-)(gcse|igcse|ib)(-|$)/.test(post.slug);
-  const campusPath = isInternationalPost ? "/campus/gcse-ib/" : "/campus/universidad/";
+  const cta = resolvePostCta(post);
   const diagnosisHref = buildDiagnosisHref({
     source: "article",
     ref: post.slug,
@@ -1121,10 +1133,10 @@ function postPage(post, posts) {
         ${tocHtml(post)}
         <article>${markdownToHtml(articleLead)}</article>
         <aside class="my-10 overflow-hidden rounded-3xl border border-action/25 bg-action/[0.06] p-6 md:p-7">
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">${isEnglish ? "Guided study route" : "Ruta de estudio guiada"}</p>
-          <h2 class="mt-2 font-display text-xl font-semibold text-foreground md:text-2xl">${isEnglish ? "Practise this topic with a structured campus route" : "Practica este tema con una ruta estructurada en el Campus"}</h2>
-          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">${isEnglish ? "Check the available syllabus coverage and combine clear theory, worked examples and graded practice." : "Comprueba si tu asignatura está cubierta y combina teoría clara, ejemplos resueltos y práctica graduada según tu temario."}</p>
-          <p class="mt-5"><a class="inline-flex items-center gap-2 rounded-full bg-action px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90" href="${campusPath}">${isEnglish ? "Explore the campus" : isInternationalPost ? "Explorar el Campus GCSE e IB" : "Comprobar mi asignatura"}</a></p>
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-spark">${isEnglish ? "Guided study route" : cta.kind === "campus" ? "Ruta de estudio guiada" : "Clases particulares"}</p>
+          <h2 class="mt-2 font-display text-xl font-semibold text-foreground md:text-2xl">${escapeHtml(isEnglish ? "Practise this topic with a structured campus route" : cta.inlineHeading)}</h2>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">${escapeHtml(isEnglish ? "Check the available syllabus coverage and combine clear theory, worked examples and graded practice." : cta.inlineDescription)}</p>
+          <p class="mt-5"><a class="inline-flex items-center gap-2 rounded-full bg-action px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90" href="${cta.path}">${escapeHtml(isEnglish ? "Explore the campus" : cta.inlineLabel)}</a></p>
         </aside>
         ${articleRemainder ? `<article>${markdownToHtml(articleRemainder)}</article>` : ""}
         <aside aria-label="${isEnglish ? "Article author" : "Autor del artículo"}" class="mt-12 rounded-3xl border border-white/10 bg-white/[0.02] p-6">
@@ -1134,10 +1146,10 @@ function postPage(post, posts) {
           <p class="mt-4"><a href="/sobre-nebula/">${isEnglish ? "About the method and teacher" : "Conocer el método y el perfil docente"}</a>${SITE_DATA.site.author.profileUrl ? ` · <a href="${escapeHtml(SITE_DATA.site.author.profileUrl)}">${isEnglish ? "View professional profile" : "Ver perfil profesional"}</a>` : ""}</p>
         </aside>
         <section class="mt-14 rounded-3xl border border-white/10 bg-white/[0.02] p-8 text-center">
-          <h2 class="font-display text-2xl font-semibold text-foreground">${isEnglish ? "Would you like to turn this idea into exam marks?" : "¿Quieres convertir esta idea en puntos de examen?"}</h2>
-          <p class="mx-auto mt-3 max-w-xl text-sm text-muted-foreground">${isEnglish ? "Método Nebula combines structured theory, graded exercises and fully worked exam questions in a study plan adapted to your level and deadline." : "El campus de Método Nebula reúne teoría estructurada, ejercicios graduados y exámenes resueltos dentro de un plan adaptado a tu nivel, tu temario y tu fecha."}</p>
-          <p class="mt-6 flex flex-col justify-center gap-3 sm:flex-row"><a class="inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90" href="${campusPath}">${isEnglish ? "See how the virtual campus works" : isInternationalPost ? "Ver el Campus GCSE e IB" : "Comprobar mi asignatura en el Campus"}</a>${
-            relatedService
+          <h2 class="font-display text-2xl font-semibold text-foreground">${escapeHtml(isEnglish ? "Would you like to turn this idea into exam marks?" : cta.finalHeading)}</h2>
+          <p class="mx-auto mt-3 max-w-xl text-sm text-muted-foreground">${escapeHtml(isEnglish ? "Método Nebula combines structured theory, graded exercises and fully worked exam questions in a study plan adapted to your level and deadline." : cta.finalDescription)}</p>
+          <p class="mt-6 flex flex-col justify-center gap-3 sm:flex-row"><a class="inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90" href="${cta.path}">${escapeHtml(isEnglish ? "See how the virtual campus works" : cta.finalLabel)}</a>${
+            relatedService && relatedService.path !== cta.path
               ? `<a class="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-medium text-link transition-colors hover:border-white/30 hover:bg-white/[0.05]" href="${relatedService.path}">${isEnglish ? "View related tutoring" : "Ver clases de la asignatura"}</a>`
               : ""
           }<a class="inline-flex items-center justify-center px-3 py-3 text-sm font-medium text-link underline-offset-4 hover:underline" href="${diagnosisHref}">${isEnglish ? "Request an initial assessment" : "Solicitar diagnóstico"}</a></p>

@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Aprende proporcionalidad directa e inversa en 2º ESO con tablas, regla de tres, problemas resueltos y errores habituales."
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "eso-matematicas-porcentajes-interes-compuesto,factores-conversion-3-eso-ejercicios-resueltos,funciones-lineales-afines-3-eso-ejercicios"
 image: "/favicon.svg"
 ---

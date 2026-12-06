@@ -5,7 +5,7 @@ updated: "2026-10-28"
 description: "Probabilidad en ESO con espacio muestral, sucesos, Laplace, árboles, ejemplos, comprobaciones y ejercicios resueltos."
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "estadistica-descriptiva-eso-media-mediana-moda,probabilidad-condicionada-bayes-problemas-resueltos"
 image: "/assets/latex/probability-tree.svg"
 ---

@@ -6,7 +6,7 @@ updated: "2026-08-09"
 description: "Resuelve inecuaciones y sistemas en ESO: cambio de signo, intervalos, valor absoluto, regiones del plano y comprobación de soluciones."
 tag: "Matemáticas ESO"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "eso-matematicas-ecuaciones-sistemas-estudiar,eso-matematicas-polinomios-factorizacion,pau-ccss-programacion-lineal-problemas"
 image: "/assets/latex/inequation-regions.svg"
 ---

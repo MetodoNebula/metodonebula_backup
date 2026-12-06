@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Practica un examen global de Matemáticas de 2º ESO con fracciones, proporcionalidad, geometría y soluciones explicadas."
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "proporcionalidad-directa-inversa-2-eso-ejercicios,semejanza-escalas-2-eso-problemas-resueltos,eso-matematicas-fracciones-operaciones-problemas"
 image: "/favicon.svg"
 ---

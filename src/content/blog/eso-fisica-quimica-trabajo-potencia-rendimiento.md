@@ -6,7 +6,7 @@ updated: "2026-11-09"
 description: "Trabajo, potencia y rendimiento en ESO: fórmulas, unidades, energía y problemas resueltos paso a paso."
 tag: "Física y Química ESO"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "eso-fisica-quimica-energia-mecanica,eso-fisica-quimica-leyes-newton-dinamica,gcse-physics-energy-work-power-efficiency"
 image: "/assets/latex/energy-flow.svg"
 ---

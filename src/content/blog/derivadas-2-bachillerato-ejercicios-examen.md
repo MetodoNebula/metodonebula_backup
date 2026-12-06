@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Practica derivadas de 2º de Bachillerato con ejercicios tipo examen: reglas, cadena, producto, cociente y comprobaciones."
 tag: "Bachillerato"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/matematicas-bachillerato/"
 relatedPosts: "que-son-las-derivadas-y-para-que-se-utilizan,regla-cadena-ejercicios-resueltos,derivadas-producto-cociente-ejercicios"
 image: "/favicon.svg"
 ---

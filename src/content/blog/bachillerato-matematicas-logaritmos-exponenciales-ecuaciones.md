@@ -6,7 +6,7 @@ updated: "2026-11-09"
 description: "Logaritmos y exponenciales en Bachillerato: ecuaciones, propiedades, dominio, cambio de base y ejercicios resueltos."
 tag: "Matemáticas Bachillerato"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/matematicas-bachillerato/"
 relatedPosts: "bachillerato-matematicas-funciones-representacion,bachillerato-matematicas-sucesiones-progresiones,eso-matematicas-potencias-radicales"
 image: "/assets/latex/log-exp-map.svg"
 ---

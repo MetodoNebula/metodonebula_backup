@@ -6,7 +6,7 @@ updated: "2026-07-06"
 description: "Comprende calor y temperatura en ESO: equilibrio térmico, calor específico, cambios de estado, calor latente y curvas de calentamiento."
 tag: "Física y Química ESO"
 category: "Física y Química"
-relatedService: "/clases-particulares/quimica/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "eso-fisica-quimica-energia-mecanica,eso-fisica-quimica-mezclas-disoluciones-separacion,gcse-physics-thermal-heating-curves"
 image: "/assets/latex/gcse-heating-curve.svg"
 ---

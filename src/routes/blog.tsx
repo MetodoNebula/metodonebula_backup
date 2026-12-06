@@ -5,6 +5,7 @@ import { PageShell, PrimaryCTA } from "../components/site";
 import { trackEvent } from "../lib/analytics";
 import { buildDiagnosisHref, inferDiagnosisLevel } from "../lib/diagnosis-context.mjs";
 import { MarkdownContent } from "../lib/markdown";
+import { postCtaEvent, resolvePostCta } from "../lib/post-cta.mjs";
 import {
   formatDate,
   getAllPosts,
@@ -572,7 +573,8 @@ function PostView({ post }: { post: Post }) {
   const isInternationalPost =
     post.category.toLowerCase().includes("internacional") ||
     /(^|-)(gcse|igcse|ib)(-|$)/.test(post.slug);
-  const campusPath = isInternationalPost ? "/campus/gcse-ib/" : "/campus/universidad/";
+  const cta = resolvePostCta(post);
+  const ctaEvent = postCtaEvent(cta);
   const diagnosisHref = buildDiagnosisHref({
     source: "article",
     ref: post.slug,
@@ -717,34 +719,32 @@ function PostView({ post }: { post: Post }) {
 
           <aside className="my-10 overflow-hidden rounded-3xl border border-action/25 bg-action/[0.06] p-6 md:p-7">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-spark">
-              {isEnglish ? "Guided study route" : "Ruta de estudio guiada"}
+              {isEnglish
+                ? "Guided study route"
+                : cta.kind === "campus"
+                  ? "Ruta de estudio guiada"
+                  : "Clases particulares"}
             </p>
             <h2 className="mt-2 font-display text-xl font-semibold text-foreground md:text-2xl">
-              {isEnglish
-                ? "Practise this topic with a structured campus route"
-                : "Practica este tema con una ruta estructurada en el Campus"}
+              {isEnglish ? "Practise this topic with a structured campus route" : cta.inlineHeading}
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
               {isEnglish
                 ? "Check the available syllabus coverage and combine clear theory, worked examples and graded practice."
-                : "Comprueba si tu asignatura está cubierta y combina teoría clara, ejemplos resueltos y práctica graduada según tu temario."}
+                : cta.inlineDescription}
             </p>
             <Link
-              to={campusPath}
+              to={cta.path}
               onClick={() =>
-                trackEvent("click_campus_from_post", {
+                trackEvent(ctaEvent, {
                   slug: post.slug,
-                  destination: campusPath,
+                  destination: cta.path,
                   placement: "after_second_section",
                 })
               }
               className="mt-5 inline-flex items-center gap-2 rounded-full bg-action px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-action/90"
             >
-              {isEnglish
-                ? "Explore the campus"
-                : isInternationalPost
-                  ? "Explorar el Campus GCSE e IB"
-                  : "Comprobar mi asignatura"}
+              {isEnglish ? "Explore the campus" : cta.inlineLabel}
               <ArrowRight className="h-4 w-4" />
             </Link>
           </aside>
@@ -787,34 +787,28 @@ function PostView({ post }: { post: Post }) {
 
           <div className="mt-14 rounded-3xl border border-white/10 bg-white/[0.02] p-8 text-center">
             <h2 className="font-display text-2xl font-semibold nebula-heading-text">
-              {isEnglish
-                ? "Would you like to turn this idea into exam marks?"
-                : "¿Quieres convertir esta idea en puntos de examen?"}
+              {isEnglish ? "Would you like to turn this idea into exam marks?" : cta.finalHeading}
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-sm text-muted-foreground">
               {isEnglish
                 ? "Método Nebula combines structured theory, graded exercises and fully worked exam questions in a study plan adapted to your level and deadline."
-                : "El campus de Método Nebula reúne teoría estructurada, ejercicios graduados y exámenes resueltos dentro de un plan adaptado a tu nivel, tu temario y tu fecha."}
+                : cta.finalDescription}
             </p>
             <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
               <Link
-                to={campusPath}
+                to={cta.path}
                 onClick={() =>
-                  trackEvent("click_campus_from_post", {
+                  trackEvent(ctaEvent, {
                     slug: post.slug,
-                    destination: campusPath,
+                    destination: cta.path,
                   })
                 }
                 className="group inline-flex items-center justify-center gap-2 rounded-full bg-action px-6 py-3 text-sm font-semibold text-primary-foreground shadow-[0_10px_40px_-10px_oklch(0.62_0.22_265/0.7)] transition-all hover:translate-y-[-1px] hover:bg-action/90"
               >
-                {isEnglish
-                  ? "See how the virtual campus works"
-                  : isInternationalPost
-                    ? "Ver el Campus GCSE e IB"
-                    : "Comprobar mi asignatura en el Campus"}
+                {isEnglish ? "See how the virtual campus works" : cta.finalLabel}
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
-              {relatedService && (
+              {relatedService && relatedService.path !== cta.path && (
                 <Link
                   to={relatedService.path}
                   onClick={() =>

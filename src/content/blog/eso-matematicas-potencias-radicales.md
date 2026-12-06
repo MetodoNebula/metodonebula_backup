@@ -6,7 +6,7 @@ updated: "2026-08-11"
 description: "Domina potencias y radicales en ESO: leyes de exponentes, exponentes negativos y fraccionarios, simplificación y racionalización."
 tag: "Matemáticas ESO"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "eso-matematicas-polinomios-factorizacion,eso-matematicas-ecuaciones-sistemas-estudiar,como-estudiar-matematicas-sin-memorizar"
 image: "/assets/latex/powers-radicals-map.svg"
 ---

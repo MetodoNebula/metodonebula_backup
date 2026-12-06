@@ -5,7 +5,7 @@ updated: "2026-10-12"
 description: "Entiende densidad, presión hidrostática y empuje en ESO con modelos, fórmulas, un ejemplo resuelto y errores de unidades."
 tag: "ESO"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-quimica/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "fisica-y-quimica-como-plantear-problemas,gravitacion-eso-ley-universal-peso-ejercicios"
 image: "/assets/latex/buoyancy-density.svg"
 ---

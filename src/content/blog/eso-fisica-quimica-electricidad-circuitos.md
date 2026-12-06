@@ -6,7 +6,7 @@ updated: "2026-11-09"
 description: "Electricidad y circuitos en ESO: corriente, voltaje, resistencia, serie, paralelo, ley de Ohm y ejercicios."
 tag: "ESO"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "ley-ohm-4-eso-ejercicios-resueltos,factores-conversion-3-eso-ejercicios-resueltos,gcse-physics-electricity-revision"
 image: "/assets/latex/circuits-series-parallel.svg"
 ---

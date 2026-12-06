@@ -6,7 +6,7 @@ updated: "2026-08-20"
 description: "Resuelve gases ideales en Bachillerato: Boyle, Charles, Gay-Lussac, ecuación pV=nRT, mezclas, densidad y unidades."
 tag: "Química Bachillerato"
 category: "Física y Química"
-relatedService: "/clases-particulares/quimica/"
+relatedService: "/clases-particulares/fisica-quimica-bachillerato/"
 relatedPosts: "bachillerato-fisica-quimica-mol-estequiometria,pau-quimica-estequiometria-gases-disoluciones,bachillerato-quimica-reactivo-limitante-rendimiento-pureza"
 image: "/assets/latex/gas-laws-pv.svg"
 ---

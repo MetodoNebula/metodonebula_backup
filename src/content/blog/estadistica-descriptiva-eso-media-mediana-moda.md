@@ -5,7 +5,7 @@ updated: "2026-09-08"
 description: "Aprende estadística descriptiva para ESO: frecuencia absoluta y relativa, media, mediana y moda con tablas, diagramas y ejercicios resueltos."
 tag: "ESO"
 category: "Estadística"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "estadistica-descriptiva-eso-cuartiles-rango-diagrama-caja,como-estudiar-matematicas-sin-memorizar,como-aprobar-estadistica-psicologia-sin-base-matematica"
 image: "/assets/latex/frecuencias-absoluta-relativa-eso.svg"
 ---

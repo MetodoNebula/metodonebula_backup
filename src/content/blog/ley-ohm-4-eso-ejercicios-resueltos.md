@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Aprende la ley de Ohm en 4º ESO con circuitos, unidades, conversiones y ejercicios resueltos de tensión, intensidad y resistencia."
 tag: "ESO"
 category: "Física y Química"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "eso-fisica-quimica-electricidad-circuitos,factores-conversion-3-eso-ejercicios-resueltos,circuitos-corriente-continua-problemas-resueltos-universidad"
 image: "/assets/latex/circuits-series-parallel.svg"
 ---

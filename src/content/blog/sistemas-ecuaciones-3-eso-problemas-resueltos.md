@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Resuelve sistemas de ecuaciones de 3º ESO con sustitución, igualación y reducción: problemas explicados, comprobaciones y errores frecuentes."
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "eso-matematicas-ecuaciones-sistemas-estudiar,ecuaciones-segundo-grado-3-eso-ejercicios-resueltos,eso-matematicas-porcentajes-interes-compuesto"
 image: "/assets/latex/equations-balance.svg"
 ---

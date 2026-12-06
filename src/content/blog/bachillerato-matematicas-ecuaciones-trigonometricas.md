@@ -6,7 +6,7 @@ updated: "2026-07-13"
 description: "Resuelve ecuaciones trigonométricas en Bachillerato con círculo unitario, soluciones generales, identidades, intervalos y comprobación."
 tag: "Matemáticas Bachillerato"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/matematicas-bachillerato/"
 relatedPosts: "bachillerato-matematicas-trigonometria-triangulos,bachillerato-matematicas-funciones-representacion,gcse-maths-trigonometry-bearings"
 image: "/assets/latex/unit-circle-solutions.svg"
 ---

@@ -5,7 +5,7 @@ updated: "2026-10-28"
 description: "Formulación inorgánica en ESO explicada con cargas, números de oxidación, familias, ejemplos, nomenclatura y práctica eficaz."
 tag: "ESO"
 category: "Física y Química"
-relatedService: "/clases-particulares/quimica/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "bachillerato-fisica-quimica-mol-estequiometria,fisica-y-quimica-como-plantear-problemas"
 image: "/assets/latex/bonding-particles.svg"
 ---

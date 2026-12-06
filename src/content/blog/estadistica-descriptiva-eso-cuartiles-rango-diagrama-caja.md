@@ -5,7 +5,7 @@ updated: "2026-09-15"
 description: "Continúa Estadística de ESO con rango, cuartiles, recorrido intercuartílico y diagramas de caja, explicados con ejemplos y ejercicios resueltos."
 tag: "ESO"
 category: "Estadística"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "estadistica-descriptiva-eso-media-mediana-moda,como-estudiar-matematicas-sin-memorizar,estadistica-desde-cero-para-elegir-contrastes"
 image: "/assets/latex/diagrama-caja-rango-eso.svg"
 ---

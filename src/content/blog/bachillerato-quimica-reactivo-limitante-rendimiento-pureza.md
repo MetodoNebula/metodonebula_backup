@@ -5,7 +5,7 @@ updated: "2026-10-05"
 description: "Resuelve problemas de reactivo limitante, pureza y rendimiento en Química de Bachillerato con una cadena de cálculo rigurosa."
 tag: "Bachillerato"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-quimica/"
+relatedService: "/clases-particulares/fisica-quimica-bachillerato/"
 relatedPosts: "bachillerato-fisica-quimica-mol-estequiometria,estequiometria-universitaria-ejercicios-resueltos"
 image: "/assets/latex/stoichiometry-chain.svg"
 ---

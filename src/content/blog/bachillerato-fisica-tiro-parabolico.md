@@ -6,7 +6,7 @@ updated: "2026-08-27"
 description: "Resuelve tiro parabólico en Bachillerato: componentes de velocidad, ecuaciones, tiempo de vuelo, altura máxima, alcance y trayectoria."
 tag: "Física Bachillerato"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedService: "/clases-particulares/fisica-quimica-bachillerato/"
 relatedPosts: "mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios,mru-eso-movimiento-rectilineo-uniforme-ejercicios,eso-fisica-quimica-leyes-newton-dinamica"
 image: "/assets/latex/projectile-components.svg"
 ---

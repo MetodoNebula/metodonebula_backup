@@ -6,7 +6,7 @@ updated: "2026-11-09"
 description: "Gravitación en ESO: ley de Newton, masa, peso, caída libre, fuerza gravitatoria y ejercicios resueltos."
 tag: "ESO"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios,mru-eso-movimiento-rectilineo-uniforme-ejercicios,fisica-y-quimica-como-plantear-problemas"
 image: "/assets/latex/gravitacion-fuerzas-tierra-eso.svg"
 ---

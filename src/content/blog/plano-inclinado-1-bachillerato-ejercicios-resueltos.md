@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Resuelve problemas de plano inclinado con y sin rozamiento: diagrama de fuerzas, descomposición del peso, normal y aceleración paso a paso."
 tag: "Bachillerato"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedService: "/clases-particulares/fisica-quimica-bachillerato/"
 relatedPosts: "eso-fisica-quimica-leyes-newton-dinamica,diagramas-cuerpo-libre-metodo-errores-frecuentes,mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios"
 image: "/assets/latex/forces-free-body.svg"
 ---

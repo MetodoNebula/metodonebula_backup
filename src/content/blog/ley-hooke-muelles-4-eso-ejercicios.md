@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Aprende la ley de Hooke en 4º ESO con muelles, fuerza elástica, gráficas y ejercicios resueltos paso a paso."
 tag: "ESO"
 category: "Física y Química"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "eso-fisica-quimica-leyes-newton-dinamica,energia-mecanica-rozamiento-4-eso-problemas,plano-inclinado-1-bachillerato-ejercicios-resueltos"
 image: "/favicon.svg"
 ---

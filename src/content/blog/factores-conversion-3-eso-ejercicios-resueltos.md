@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: Aprende a usar factores de conversión en 3.º ESO para cambiar unidades sin perder magnitudes, con ejercicios resueltos paso a paso.
 tag: Física y Química ESO
 category: Física y Química
-relatedService: /clases-particulares/fisica-ingenieria/
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: fisica-y-quimica-como-plantear-problemas,mru-eso-movimiento-rectilineo-uniforme-ejercicios,mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios
 image: /favicon.svg
 ---

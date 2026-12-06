@@ -6,7 +6,7 @@ updated: "2026-11-10"
 description: "Aprende a ajustar ecuaciones químicas en 3 ESO con conservación de masa, coeficientes, método paso a paso y ejemplos completos."
 tag: "Física y Química ESO"
 category: "ESO"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "eso-fisica-quimica-formulacion-inorganica,eso-fisica-quimica-energia-mecanica,factores-conversion-3-eso-ejercicios-resueltos"
 image: "/favicon.svg"
 ---

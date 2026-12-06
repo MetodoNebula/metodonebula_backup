@@ -6,7 +6,7 @@ updated: "2026-11-05"
 description: "Aprende Pitágoras y Tales en ESO: triángulos rectángulos, semejanza, proporcionalidad, escalas, alturas y distancias indirectas."
 tag: "Matemáticas ESO"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "semejanza-escalas-2-eso-problemas-resueltos,bachillerato-matematicas-trigonometria-triangulos,eso-matematicas-ecuaciones-sistemas-estudiar"
 image: "/assets/latex/pythagoras-thales.svg"
 ---

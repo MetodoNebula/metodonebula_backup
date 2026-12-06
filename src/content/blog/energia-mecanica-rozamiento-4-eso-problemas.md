@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Resuelve problemas de energía mecánica con rozamiento en 4º ESO: trabajo, energía cinética, potencial y pérdidas de energía."
 tag: "ESO"
 category: "Física y Química"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "plano-inclinado-1-bachillerato-ejercicios-resueltos,eso-fisica-quimica-leyes-newton-dinamica,caida-libre-lanzamiento-vertical-4-eso-problemas"
 image: "/favicon.svg"
 ---

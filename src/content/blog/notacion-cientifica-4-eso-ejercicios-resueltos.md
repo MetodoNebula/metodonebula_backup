@@ -6,7 +6,7 @@ updated: "2026-11-10"
 description: "Aprende notación científica en 4 ESO con potencias de diez, operaciones, orden de magnitud, cifras significativas y ejercicios desarrollados."
 tag: "Matemáticas ESO"
 category: "ESO"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "eso-matematicas-potencias-radicales,factores-conversion-3-eso-ejercicios-resueltos,proporcionalidad-directa-inversa-2-eso-ejercicios"
 image: "/favicon.svg"
 ---

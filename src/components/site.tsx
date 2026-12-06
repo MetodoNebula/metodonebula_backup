@@ -309,6 +309,26 @@ export function Footer({ language = "es" }: { language?: "es" | "en" }) {
             </p>
             <ul className="mt-4 space-y-2 text-sm">
               <li>
+                <Link to="/clases-particulares/matematicas-eso/" className="text-link">
+                  Matemáticas de ESO
+                </Link>
+              </li>
+              <li>
+                <Link to="/clases-particulares/fisica-quimica-eso/" className="text-link">
+                  Física y Química de ESO
+                </Link>
+              </li>
+              <li>
+                <Link to="/clases-particulares/matematicas-bachillerato/" className="text-link">
+                  Matemáticas de Bachillerato
+                </Link>
+              </li>
+              <li>
+                <Link to="/clases-particulares/fisica-quimica-bachillerato/" className="text-link">
+                  Física y Química de Bachillerato
+                </Link>
+              </li>
+              <li>
                 <Link to="/clases-particulares/ingenieria/" className="text-link">
                   Clases para Ingeniería
                 </Link>

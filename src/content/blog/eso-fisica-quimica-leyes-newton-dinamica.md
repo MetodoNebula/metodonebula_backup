@@ -6,7 +6,7 @@ updated: "2026-11-05"
 description: "Aprende las leyes de Newton en ESO con diagramas de fuerzas, resultante, rozamiento, peso, normal y ejercicios resueltos."
 tag: "Física ESO"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "ley-hooke-muelles-4-eso-ejercicios,energia-mecanica-rozamiento-4-eso-problemas,plano-inclinado-1-bachillerato-ejercicios-resueltos"
 image: "/assets/latex/forces-free-body.svg"
 ---

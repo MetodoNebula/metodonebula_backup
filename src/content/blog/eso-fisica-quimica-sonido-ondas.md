@@ -6,7 +6,7 @@ updated: "2026-11-09"
 description: "Sonido y ondas en ESO: frecuencia, amplitud, velocidad, tono, eco, fórmulas y ejercicios resueltos."
 tag: "Física ESO"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "pau-fisica-ondas-resolver-problemas,eso-fisica-quimica-electricidad-circuitos,gravitacion-eso-ley-universal-peso-ejercicios"
 image: "/assets/latex/wave-anatomy.svg"
 ---

@@ -192,8 +192,21 @@ export default function NebulaLanding() {
           </div>
           <div className="subject-more">
             <p>
-              Clases para <a href="/clases-particulares/ingenieria/">Ingeniería</a>,{" "}
-              <a href="/clases-particulares/ciencias/">Ciencias</a> y{" "}
+              En instituto, clases de{" "}
+              <a href="/clases-particulares/matematicas-eso/">Matemáticas de ESO</a>,{" "}
+              <a href="/clases-particulares/fisica-quimica-eso/">Física y Química de ESO</a>,{" "}
+              <a href="/clases-particulares/matematicas-bachillerato/">
+                Matemáticas de Bachillerato
+              </a>{" "}
+              y{" "}
+              <a href="/clases-particulares/fisica-quimica-bachillerato/">
+                Física y Química de Bachillerato
+              </a>
+              .
+              <br />
+              En universidad, clases para <a href="/clases-particulares/ingenieria/">
+                Ingeniería
+              </a>, <a href="/clases-particulares/ciencias/">Ciencias</a> y{" "}
               <a href="/clases-particulares/economicas/">ADE, Economía y Finanzas</a>, además de{" "}
               <a href="/clases-particulares/matematicas-universidad/">Matemáticas</a>,{" "}
               <a href="/clases-particulares/fisica-ingenieria/">Física</a>,{" "}

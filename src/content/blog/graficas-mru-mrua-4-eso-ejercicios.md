@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Aprende a leer gráficas de posición, velocidad y aceleración en MRU y MRUA con ejercicios resueltos, unidades y errores habituales."
 tag: "ESO"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "mru-eso-movimiento-rectilineo-uniforme-ejercicios,mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios,eso-fisica-quimica-leyes-newton-dinamica"
 image: "/assets/latex/mrua-velocidad-tiempo-eso.svg"
 ---

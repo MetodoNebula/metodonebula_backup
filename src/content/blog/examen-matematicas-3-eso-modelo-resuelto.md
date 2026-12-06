@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Practica Matemáticas de 3º ESO con un modelo de examen resuelto: ecuaciones, funciones, proporcionalidad y comprobaciones."
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "sistemas-ecuaciones-3-eso-problemas-resueltos,funciones-lineales-afines-3-eso-ejercicios,proporcionalidad-directa-inversa-2-eso-ejercicios"
 image: "/favicon.svg"
 ---

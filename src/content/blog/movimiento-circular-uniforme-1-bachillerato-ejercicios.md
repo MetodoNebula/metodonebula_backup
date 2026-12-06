@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Aprende movimiento circular uniforme con periodo, frecuencia, velocidad angular y aceleración centrípeta mediante ejercicios resueltos."
 tag: "Bachillerato"
 category: "Física y Química"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/fisica-quimica-bachillerato/"
 relatedPosts: "mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios,graficas-mru-mrua-4-eso-ejercicios,energia-mecanica-rozamiento-4-eso-problemas"
 image: "/favicon.svg"
 ---

@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Aprende funciones lineales y afines en 3º ESO: pendiente, ordenada en el origen, tablas de valores, gráficas y ejercicios resueltos."
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "bachillerato-matematicas-funciones-representacion,sistemas-ecuaciones-3-eso-problemas-resueltos,eso-matematicas-porcentajes-interes-compuesto"
 image: "/favicon.svg"
 ---

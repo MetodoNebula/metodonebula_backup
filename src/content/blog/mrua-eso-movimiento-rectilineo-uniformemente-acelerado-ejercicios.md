@@ -6,7 +6,7 @@ updated: "2026-11-05"
 description: "Aprende MRUA en ESO con fórmulas, aceleración, velocidad, posición, gráficas y ejercicios resueltos con unidades."
 tag: "ESO"
 category: "Física y Química"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "movimiento-circular-uniforme-1-bachillerato-ejercicios,caida-libre-lanzamiento-vertical-4-eso-problemas,graficas-mru-mrua-4-eso-ejercicios"
 image: "/assets/latex/mrua-velocidad-tiempo-eso.svg"
 ---

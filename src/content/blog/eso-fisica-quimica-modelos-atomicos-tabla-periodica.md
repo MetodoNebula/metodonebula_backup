@@ -6,7 +6,7 @@ updated: "2026-08-06"
 description: "Entiende modelos atómicos en ESO: Dalton, Thomson, Rutherford, Bohr, protones, neutrones, electrones, isótopos, iones y tabla periódica."
 tag: "Química ESO"
 category: "Física y Química"
-relatedService: "/clases-particulares/quimica/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "eso-fisica-quimica-formulacion-inorganica,bachillerato-quimica-periodicidad-configuracion,pau-quimica-estructura-atomica-configuracion"
 image: "/assets/latex/atomic-energy-levels.svg"
 ---

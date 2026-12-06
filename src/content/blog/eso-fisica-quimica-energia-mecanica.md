@@ -6,7 +6,7 @@ updated: "2026-09-02"
 description: "Entiende energía mecánica en ESO: trabajo, energía cinética, potencial, conservación, rozamiento, potencia y ejercicios resueltos."
 tag: "Física ESO"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-ingenieria/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "eso-fisica-quimica-leyes-newton-dinamica,gravitacion-eso-ley-universal-peso-ejercicios,mrua-eso-movimiento-rectilineo-uniformemente-acelerado-ejercicios"
 image: "/assets/latex/energy-flow.svg"
 ---

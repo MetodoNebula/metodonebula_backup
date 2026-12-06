@@ -6,7 +6,7 @@ updated: "2026-10-16"
 description: "Domina sucesiones aritméticas y geométricas en Bachillerato: término general, sumas, crecimiento, interés y ejercicios."
 tag: "Matemáticas Bachillerato"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/matematicas-bachillerato/"
 relatedPosts: "eso-matematicas-porcentajes-interes-compuesto,bachillerato-matematicas-funciones-representacion,como-estudiar-matematicas-sin-memorizar"
 image: "/assets/latex/sequences-growth.svg"
 ---

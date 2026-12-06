@@ -6,7 +6,7 @@ updated: "2026-11-10"
 description: "Guía de funciones cuadráticas en 4 ESO: forma de la parábola, vértice, cortes con ejes, signo y ejercicios desarrollados paso a paso."
 tag: "Matemáticas ESO"
 category: "ESO"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "funciones-lineales-afines-3-eso-ejercicios,ecuaciones-segundo-grado-3-eso-ejercicios-resueltos,geometria-analitica-4-eso-rectas-ejercicios"
 image: "/favicon.svg"
 ---

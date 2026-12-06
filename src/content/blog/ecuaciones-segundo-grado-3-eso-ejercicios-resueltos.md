@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: Aprende a resolver ecuaciones de segundo grado en 3.º ESO con factorización, fórmula general, comprobación y ejercicios resueltos.
 tag: Matemáticas ESO
 category: Matemáticas ESO y Bachillerato
-relatedService: /clases-particulares/matematicas-universidad/
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: eso-matematicas-ecuaciones-sistemas-estudiar,eso-matematicas-polinomios-factorizacion,eso-matematicas-inecuaciones-sistemas-regiones
 image: /favicon.svg
 ---

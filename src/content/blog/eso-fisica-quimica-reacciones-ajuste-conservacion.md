@@ -6,7 +6,7 @@ updated: "2026-08-03"
 description: "Aprende reacciones químicas en ESO: evidencias, ecuaciones, ajuste por tanteo, conservación de masa, tipos y cálculos sencillos."
 tag: "Química ESO"
 category: "Física y Química"
-relatedService: "/clases-particulares/quimica/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "eso-fisica-quimica-formulacion-inorganica,bachillerato-fisica-quimica-mol-estequiometria,eso-fisica-quimica-mezclas-disoluciones-separacion"
 image: "/assets/latex/equations-balance.svg"
 ---

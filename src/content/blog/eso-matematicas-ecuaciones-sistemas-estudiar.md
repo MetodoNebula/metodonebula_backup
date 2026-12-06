@@ -5,7 +5,7 @@ updated: "2026-11-05"
 description: "Aprende ecuaciones y sistemas en ESO con equivalencia, traducción de problemas, métodos, ejemplos, comprobación y errores frecuentes."
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/clases-particulares/matematicas-universidad/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "examen-matematicas-3-eso-modelo-resuelto,ecuaciones-bicuadradas-4-eso-ejercicios,sistemas-ecuaciones-3-eso-problemas-resueltos"
 image: "/assets/latex/equations-balance.svg"
 ---

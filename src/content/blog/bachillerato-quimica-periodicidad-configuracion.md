@@ -6,7 +6,7 @@ updated: "2026-11-09"
 description: "Configuración electrónica y tabla periódica en Bachillerato: radio, ionización, electronegatividad, apantallamiento e iones."
 tag: "Química Bachillerato"
 category: "Física y Química"
-relatedService: "/clases-particulares/quimica/"
+relatedService: "/clases-particulares/fisica-quimica-bachillerato/"
 relatedPosts: "pau-quimica-estructura-atomica-configuracion,pau-quimica-equilibrio-quimico-estudiar,bachillerato-fisica-quimica-mol-estequiometria"
 image: "/assets/latex/periodic-trends.svg"
 ---

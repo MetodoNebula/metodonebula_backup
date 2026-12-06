@@ -6,7 +6,7 @@ updated: "2026-11-09"
 description: "Mezclas y disoluciones en ESO: filtración, decantación, destilación y cromatografía explicadas con ejercicios."
 tag: "ESO"
 category: "Física y Química"
-relatedService: "/clases-particulares/fisica-quimica/"
+relatedService: "/clases-particulares/fisica-quimica-eso/"
 relatedPosts: "eso-fisica-quimica-formulacion-inorganica,bachillerato-fisica-quimica-mol-estequiometria"
 image: "/assets/latex/separation-method-map.svg"
 ---

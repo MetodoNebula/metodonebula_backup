@@ -5,7 +5,7 @@ updated: "2026-11-05"
 description: "Aprende porcentajes sucesivos, descuentos e interés compuesto con factores multiplicativos, ejemplos y comprobaciones para ESO."
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "proporcionalidad-directa-inversa-2-eso-ejercicios,eso-matematicas-ecuaciones-sistemas-estudiar,como-estudiar-matematicas-sin-memorizar"
 image: "/assets/latex/compound-growth.svg"
 ---

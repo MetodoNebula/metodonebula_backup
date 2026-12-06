@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Aprende a calcular molaridad, moles, masa y volumen en disoluciones con ejercicios resueltos de 1º Bachillerato y control de unidades."
 tag: "Bachillerato"
 category: "Física y Química"
-relatedService: "/clases-particulares/quimica/"
+relatedService: "/clases-particulares/fisica-quimica-bachillerato/"
 relatedPosts: "bachillerato-fisica-quimica-mol-estequiometria,bachillerato-quimica-reactivo-limitante-rendimiento-pureza,estequiometria-universitaria-ejercicios-resueltos"
 image: "/assets/latex/mole-map.svg"
 ---

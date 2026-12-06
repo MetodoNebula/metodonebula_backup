@@ -4,6 +4,7 @@ type AnalyticsEvent =
   | "view_service_page"
   | "view_blog_article"
   | "click_campus_from_post"
+  | "click_level_cta_from_post"
   | "campus_search"
   | "campus_subject_found"
   | "campus_subject_not_found"

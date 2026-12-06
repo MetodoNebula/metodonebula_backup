@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Aprende a simplificar, sumar, restar, multiplicar y dividir fracciones algebraicas en 4º ESO con ejercicios resueltos y restricciones."
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "eso-matematicas-polinomios-factorizacion,eso-matematicas-ecuaciones-sistemas-estudiar,funciones-lineales-afines-3-eso-ejercicios"
 image: "/favicon.svg"
 ---

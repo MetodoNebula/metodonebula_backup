@@ -6,7 +6,7 @@ updated: 2026-11-05
 description: "Aprende geometría analítica en 4º ESO: pendiente, ecuación de la recta, distancia entre puntos y ejercicios resueltos."
 tag: "ESO"
 category: "Matemáticas ESO y Bachillerato"
-relatedService: "/campus/"
+relatedService: "/clases-particulares/matematicas-eso/"
 relatedPosts: "funciones-lineales-afines-3-eso-ejercicios,eso-matematicas-pitagoras-thales-geometria,ecuaciones-bicuadradas-4-eso-ejercicios"
 image: "/favicon.svg"
 ---

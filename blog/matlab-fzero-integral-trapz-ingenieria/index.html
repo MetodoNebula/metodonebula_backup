@@ -10,8 +10,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/assets/index-l-NJzHQI.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DB5rQmgo.css">
+    <script type="module" crossorigin src="/assets/index-B78BBIRZ.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DDFhus6G.css">
       <title>MATLAB fzero, integral y trapz: ejercicios de Ingeniería</title>
     <meta name="description" content="Cómo usar fzero, integral y trapz en MATLAB para Ingeniería: intervalos con cambio de signo, integración de funciones, datos experimentales no uniformes y validación.">
     <meta name="robots" content="index,follow">
@@ -28,14 +28,14 @@
     <meta name="twitter:description" content="Cómo usar fzero, integral y trapz en MATLAB para Ingeniería: intervalos con cambio de signo, integración de funciones, datos experimentales no uniformes y validación.">
     <meta name="twitter:image" content="https://metodonebula.es/og-nebula.png">
     <link rel="alternate" type="application/rss+xml" title="Método Nebula" href="https://metodonebula.es/rss.xml">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"MATLAB fzero, integral y trapz: raíces e integración numérica con datos de Ingeniería","description":"Cómo usar fzero, integral y trapz en MATLAB para Ingeniería: intervalos con cambio de signo, integración de funciones, datos experimentales no uniformes y validación.","articleSection":"Matemáticas universitarias","keywords":"Matemáticas universitarias, MATLAB","wordCount":923,"author":{"@type":"Person","name":"Método Nebula","jobTitle":"Responsable docente","url":"https://metodonebula.es/sobre-nebula/","sameAs":["https://www.tusclasesparticulares.com/profesores/nebula-lambda.htm"],"knowsAbout":["Matemáticas","Física","Química","ESO","Bachillerato","Estadística","Programación","Economía","Inteligencia Artificial"]},"datePublished":"2026-11-27","dateModified":"2026-11-30","mainEntityOfPage":"https://metodonebula.es/blog/matlab-fzero-integral-trapz-ingenieria/","inLanguage":"es-ES","publisher":{"@type":"EducationalOrganization","name":"Método Nebula","logo":{"@type":"ImageObject","url":"https://metodonebula.es/favicon.svg"}},"image":"https://metodonebula.es/og-nebula.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"MATLAB fzero, integral y trapz: raíces e integración numérica con datos de Ingeniería","description":"Cómo usar fzero, integral y trapz en MATLAB para Ingeniería: intervalos con cambio de signo, integración de funciones, datos experimentales no uniformes y validación.","articleSection":"Matemáticas universitarias","keywords":"Matemáticas universitarias, MATLAB","wordCount":925,"author":{"@type":"Person","name":"Método Nebula","jobTitle":"Responsable docente","url":"https://metodonebula.es/sobre-nebula/","sameAs":["https://www.tusclasesparticulares.com/profesores/nebula-lambda.htm"],"knowsAbout":["Matemáticas","Física","Química","ESO","Bachillerato","Estadística","Programación","Economía","Inteligencia Artificial"]},"datePublished":"2026-11-27","dateModified":"2026-11-30","mainEntityOfPage":"https://metodonebula.es/blog/matlab-fzero-integral-trapz-ingenieria/","inLanguage":"es-ES","publisher":{"@type":"EducationalOrganization","name":"Método Nebula","logo":{"@type":"ImageObject","url":"https://metodonebula.es/favicon.svg"}},"image":"https://metodonebula.es/og-nebula.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://metodonebula.es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://metodonebula.es/blog/"},{"@type":"ListItem","position":3,"name":"MATLAB fzero, integral y trapz: raíces e integración numérica con datos de Ingeniería","item":"https://metodonebula.es/blog/matlab-fzero-integral-trapz-ingenieria/"}]}</script>
   </head>
   <body>
     <div id="root">
     <main id="contenido" tabindex="-1" class="min-h-screen bg-background text-foreground antialiased">
       <section class="relative overflow-hidden border-b border-white/5 px-6 py-16">
-        <div class="nebula-aurora pointer-events-none absolute inset-0 opacity-60"></div>
+        <div class="nebula-aurora pointer-events-none absolute inset-0 opacity-30"></div>
         <div class="pointer-events-none absolute inset-x-0 bottom-0 h-px blog-title-line opacity-70"></div>
         <div class="relative mx-auto max-w-7xl">
           <nav aria-label="Migas de pan" class="text-sm text-muted-foreground"><a class="text-link transition-colors hover:text-link" href="/">Inicio</a> / <a class="text-link transition-colors hover:text-link" href="/blog/">Blog</a> / <span>MATLAB fzero, integral y trapz: raíces e integración numérica con datos de Ingeniería</span></nav>
@@ -58,7 +58,7 @@
     <nav aria-label="Índice del artículo" class="mb-10 rounded-3xl border border-white/8 bg-white/[0.02] p-6 text-sm">
       <p class="font-display font-semibold text-foreground">Índice</p>
       <ol class="mt-4 space-y-2">
-        <li><a class="break-words text-link underline-offset-4 hover:underline" href="#fzero-no-resuelve-cualquier-ecuacion">fzero no resuelve cualquier ecuación</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#por-que-el-intervalo-es-mejor-que-un-punto-a-ciegas">Por qué el intervalo es mejor que un punto a ciegas</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#una-ecuacion-de-balance-de-energia">Una ecuación de balance de energía</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#integral-cuando-conoces-la-funcion">integral: cuando conoces la función</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#trapz-cuando-tienes-mediciones">trapz: cuando tienes mediciones</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#error-de-discretizacion-compara-mallas">Error de discretización: compara mallas</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#integrales-impropias-y-singularidades">Integrales impropias y singularidades</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#errores-que-cambian-la-solucion">Errores que cambian la solución</a></li>
+        <li><a class="break-words text-link underline-offset-4 hover:underline" href="#fzero-no-resuelve-cualquier-ecuacion">fzero no resuelve cualquier ecuación</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#por-que-el-intervalo-es-mejor-que-un-punto-a-ciegas">Por qué el intervalo es mejor que un punto a ciegas</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#una-ecuacion-de-balance-de-energia">Una ecuación de balance de energía</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#integral-cuando-conoces-la-funcion">integral: cuando conoces la función</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#trapz-cuando-tienes-mediciones">trapz: cuando tienes mediciones</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#error-de-discretizacion-compara-mallas">Error de discretización: compara mallas</a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#intervalos-infinitos-y-singularidades-con-integral">Intervalos infinitos y singularidades con <code class="rounded bg-white/10 px-1.5 py-0.5 font-mono text-[0.85em] text-foreground">integral</code></a></li><li><a class="break-words text-link underline-offset-4 hover:underline" href="#errores-que-cambian-la-solucion">Errores que cambian la solución</a></li>
       </ol>
     </nav>
   
@@ -137,7 +137,7 @@ I2 = trapz(x2,f(x2));
 err1 = abs(I1-Iref);
 err2 = abs(I2-Iref);</code></pre></section>
 <p>Una malla diez veces más densa suele reducir el error trapezoidal en una función suave, pero no debes prometer una tasa sin verificar condiciones. Si los datos tienen ruido, una malla más densa no elimina automáticamente el error de medición.</p>
-<h2 id="integrales-impropias-y-singularidades" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Integrales impropias y singularidades</h2>
+<h2 id="intervalos-infinitos-y-singularidades-con-integral" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Intervalos infinitos y singularidades con <code class="rounded bg-white/10 px-1.5 py-0.5 font-mono text-[0.85em] text-foreground">integral</code></h2>
 <p>Si aparece un extremo infinito o una singularidad, no ocultes el análisis matemático tras una llamada numérica. Determina primero si la integral debería converger y localiza los puntos problemáticos. Para una función conocida, integral puede trabajar con intervalos finitos y algunas transformaciones internas, pero la interpretación de la convergencia sigue siendo tuya.</p>
 <p>Cuando hay una discontinuidad dentro del intervalo, divide el problema en subintervalos donde la función esté bien definida y analiza el límite. Una única llamada que devuelve un número no equivale a una demostración de existencia.</p>
 <h2 id="errores-que-cambian-la-solucion" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Errores que cambian la solución</h2>
@@ -162,7 +162,7 @@ err2 = abs(I2-Iref);</code></pre></section>
     <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
       <span class="rounded-full border border-spark/40 bg-spark/10 px-3 py-1 font-medium uppercase tracking-[0.18em] text-spark">Matemáticas universitarias</span>
       <span>2026-08-15</span>
-      <span>14 min de lectura</span>
+      <span>15 min de lectura</span>
     </div>
   
       <h3 class="mt-5 font-display font-semibold leading-snug text-foreground text-lg transition-colors group-hover:text-spark">Integrales impropias: convergencia y ejercicios resueltos</h3>

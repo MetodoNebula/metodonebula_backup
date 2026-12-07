@@ -10,8 +10,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/assets/index-l-NJzHQI.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DB5rQmgo.css">
+    <script type="module" crossorigin src="/assets/index-B78BBIRZ.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DDFhus6G.css">
       <title>Transformada de Laplace: EDO y condiciones iniciales</title>
     <meta name="description" content="Aprende a resolver ecuaciones diferenciales con transformada de Laplace: condiciones iniciales, fracciones simples, escalón de Heaviside y comprobación del resultado.">
     <meta name="robots" content="index,follow">
@@ -20,22 +20,22 @@
     <meta property="og:description" content="Aprende a resolver ecuaciones diferenciales con transformada de Laplace: condiciones iniciales, fracciones simples, escalón de Heaviside y comprobación del resultado.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://metodonebula.es/blog/transformada-laplace-edo-condiciones-iniciales-ingenieria/">
-    <meta property="og:image" content="https://metodonebula.es/og-nebula.png">
+    <meta property="og:image" content="https://metodonebula.es/assets/latex/laplace-transform-detour.svg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Transformada de Laplace: EDO y condiciones iniciales">
     <meta name="twitter:description" content="Aprende a resolver ecuaciones diferenciales con transformada de Laplace: condiciones iniciales, fracciones simples, escalón de Heaviside y comprobación del resultado.">
-    <meta name="twitter:image" content="https://metodonebula.es/og-nebula.png">
+    <meta name="twitter:image" content="https://metodonebula.es/assets/latex/laplace-transform-detour.svg">
     <link rel="alternate" type="application/rss+xml" title="Método Nebula" href="https://metodonebula.es/rss.xml">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Transformada de Laplace en Ingeniería: resolver EDO con condiciones iniciales","description":"Aprende a resolver ecuaciones diferenciales con transformada de Laplace: condiciones iniciales, fracciones simples, escalón de Heaviside y comprobación del resultado.","articleSection":"Matemáticas universitarias","keywords":"Matemáticas universitarias, Ecuaciones diferenciales","wordCount":556,"author":{"@type":"Person","name":"Método Nebula","jobTitle":"Responsable docente","url":"https://metodonebula.es/sobre-nebula/","sameAs":["https://www.tusclasesparticulares.com/profesores/nebula-lambda.htm"],"knowsAbout":["Matemáticas","Física","Química","ESO","Bachillerato","Estadística","Programación","Economía","Inteligencia Artificial"]},"datePublished":"2026-09-24","dateModified":"2026-09-24","mainEntityOfPage":"https://metodonebula.es/blog/transformada-laplace-edo-condiciones-iniciales-ingenieria/","inLanguage":"es-ES","publisher":{"@type":"EducationalOrganization","name":"Método Nebula","logo":{"@type":"ImageObject","url":"https://metodonebula.es/favicon.svg"}},"image":"https://metodonebula.es/og-nebula.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Transformada de Laplace en Ingeniería: resolver EDO con condiciones iniciales","description":"Aprende a resolver ecuaciones diferenciales con transformada de Laplace: condiciones iniciales, fracciones simples, escalón de Heaviside y comprobación del resultado.","articleSection":"Matemáticas universitarias","keywords":"Matemáticas universitarias, Ecuaciones diferenciales","wordCount":571,"author":{"@type":"Person","name":"Método Nebula","jobTitle":"Responsable docente","url":"https://metodonebula.es/sobre-nebula/","sameAs":["https://www.tusclasesparticulares.com/profesores/nebula-lambda.htm"],"knowsAbout":["Matemáticas","Física","Química","ESO","Bachillerato","Estadística","Programación","Economía","Inteligencia Artificial"]},"datePublished":"2026-09-24","dateModified":"2026-09-24","mainEntityOfPage":"https://metodonebula.es/blog/transformada-laplace-edo-condiciones-iniciales-ingenieria/","inLanguage":"es-ES","publisher":{"@type":"EducationalOrganization","name":"Método Nebula","logo":{"@type":"ImageObject","url":"https://metodonebula.es/favicon.svg"}},"image":"https://metodonebula.es/assets/latex/laplace-transform-detour.svg"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://metodonebula.es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://metodonebula.es/blog/"},{"@type":"ListItem","position":3,"name":"Transformada de Laplace en Ingeniería: resolver EDO con condiciones iniciales","item":"https://metodonebula.es/blog/transformada-laplace-edo-condiciones-iniciales-ingenieria/"}]}</script>
   </head>
   <body>
     <div id="root">
     <main id="contenido" tabindex="-1" class="min-h-screen bg-background text-foreground antialiased">
       <section class="relative overflow-hidden border-b border-white/5 px-6 py-16">
-        <div class="nebula-aurora pointer-events-none absolute inset-0 opacity-60"></div>
+        <div class="nebula-aurora pointer-events-none absolute inset-0 opacity-30"></div>
         <div class="pointer-events-none absolute inset-x-0 bottom-0 h-px blog-title-line opacity-70"></div>
         <div class="relative mx-auto max-w-7xl">
           <nav aria-label="Migas de pan" class="text-sm text-muted-foreground"><a class="text-link transition-colors hover:text-link" href="/">Inicio</a> / <a class="text-link transition-colors hover:text-link" href="/blog/">Blog</a> / <span>Transformada de Laplace en Ingeniería: resolver EDO con condiciones iniciales</span></nav>
@@ -64,6 +64,7 @@
   
         <article><p>La transformada de Laplace no es una lista de pares <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>↔</mo><mi>F</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">f(t)\leftrightarrow F(s)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord mathnormal">t</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">↔</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span><span class="mopen">(</span><span class="mord mathnormal">s</span><span class="mclose">)</span></span></span></span>. Es una forma de convertir una ecuación diferencial con condiciones iniciales en una ecuación algebraica. Su ventaja aparece cuando hay un escalón, un impulso, una fuerza definida por tramos o condiciones en <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> que conviene incorporar desde el principio.</p>
 <blockquote class="my-6 border-l-2 border-action/70 bg-white/[0.02] py-2 pr-4 pl-5 text-foreground/80 italic"><strong>Objetivo.</strong> Resolver una EDO lineal de segundo orden sin perder las condiciones iniciales y saber qué representa cada término al volver al tiempo.</blockquote>
+<figure data-graph="latex" class="mx-auto my-8 max-w-2xl rounded-2xl border border-white/10 bg-white p-4 shadow-[0_10px_40px_-10px_oklch(0.62_0.22_265/0.35)]"><img src="/assets/latex/laplace-transform-detour.svg" alt="Camino de la transformada de Laplace: de la ecuación diferencial al dominio s y vuelta" width="401" height="181" loading="lazy" class="mx-auto max-h-[420px] w-full object-contain"><figcaption class="mt-3 text-center text-xs leading-relaxed text-slate-700">Camino de la transformada de Laplace: de la ecuación diferencial al dominio s y vuelta</figcaption></figure>
 <h2 id="la-regla-que-evita-el-error-mas-comun" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">La regla que evita el error más común</h2>
 <p>Si <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>y</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">Y(s)=\mathcal L\{y(t)\}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span><span class="mopen">(</span><span class="mord mathnormal">s</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathcal">L</span><span class="mopen">{</span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mopen">(</span><span class="mord mathnormal">t</span><span class="mclose">)}</span></span></span></span>, entonces</p>
 <div role="group" aria-label="Fórmula matemática: \mathcal L\{y'(t)\}=sY(s)-y(0),
@@ -125,6 +126,19 @@
         </section>
         <section class="mt-12 border-t border-white/5 pt-8 text-sm text-muted-foreground">Este artículo forma parte del clúster de <a href="/blog/categoria/matematicas-universitarias/">Matemáticas universitarias</a>. Servicio relacionado: <a href="/clases-particulares/calculo-universitario/">Clases particulares de Cálculo I y Análisis Matemático online</a>.</section>
         <h2 id="lecturas-relacionadas" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Lecturas relacionadas</h2><div class="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+    <a href="/blog/examen-ecuaciones-diferenciales-resuelto-universidad/" class="nebula-card group flex h-full flex-col rounded-3xl p-7 transition-transform hover:-translate-y-1">
+      
+    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
+      <span class="rounded-full border border-spark/40 bg-spark/10 px-3 py-1 font-medium uppercase tracking-[0.18em] text-spark">Matemáticas universitarias</span>
+      <span>2026-12-06</span>
+      <span>5 min de lectura</span>
+    </div>
+  
+      <h3 class="mt-5 font-display font-semibold leading-snug text-foreground text-lg transition-colors group-hover:text-spark">Examen de Ecuaciones Diferenciales resuelto paso a paso</h3>
+      <p class="mt-3 grow text-sm leading-relaxed text-muted-foreground">Modelo de examen de Ecuaciones Diferenciales resuelto: separables, lineales, exactas, coeficientes indeterminados, resonancia, Laplace y un modelo aplicado.</p>
+      <span class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-link">Leer entrada</span>
+    </a>
+  
     <a href="/blog/ecuaciones-diferenciales-identificar-metodo-correcto/" class="nebula-card group flex h-full flex-col rounded-3xl p-7 transition-transform hover:-translate-y-1">
       
     <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
@@ -148,19 +162,6 @@
   
       <h3 class="mt-5 font-display font-semibold leading-snug text-foreground text-lg transition-colors group-hover:text-spark">Circuitos RLC en corriente alterna: fasores, impedancia y resonancia</h3>
       <p class="mt-3 grow text-sm leading-relaxed text-muted-foreground">Circuitos RLC de corriente alterna para Ingeniería: cómo usar fasores, impedancia compleja, desfase, potencia y frecuencia de resonancia.</p>
-      <span class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-link">Leer entrada</span>
-    </a>
-  
-    <a href="/blog/matlab-ode45-oscilador-amortiguado-ingenieria/" class="nebula-card group flex h-full flex-col rounded-3xl p-7 transition-transform hover:-translate-y-1">
-      
-    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
-      <span class="rounded-full border border-spark/40 bg-spark/10 px-3 py-1 font-medium uppercase tracking-[0.18em] text-spark">Física y Química</span>
-      <span>2026-11-27</span>
-      <span>4 min de lectura</span>
-    </div>
-  
-      <h3 class="mt-5 font-display font-semibold leading-snug text-foreground text-lg transition-colors group-hover:text-spark">MATLAB ode45 para vibraciones: oscilador amortiguado, tolerancias y eventos</h3>
-      <p class="mt-3 grow text-sm leading-relaxed text-muted-foreground">Cómo resolver un oscilador amortiguado con ode45 en MATLAB: sistema de primer orden, condiciones iniciales, RelTol, AbsTol, gráficas y eventos.</p>
       <span class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-link">Leer entrada</span>
     </a>
   </div>

@@ -10,8 +10,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/assets/index-l-NJzHQI.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DB5rQmgo.css">
+    <script type="module" crossorigin src="/assets/index-B78BBIRZ.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DDFhus6G.css">
       <title>Newton-Raphson: raíces, convergencia y errores</title>
     <meta name="description" content="Aprende Newton-Raphson para Cálculo Numérico: deducción geométrica, criterio de parada, orden de convergencia, elección de semilla y casos en que falla.">
     <meta name="robots" content="index,follow">
@@ -20,22 +20,22 @@
     <meta property="og:description" content="Aprende Newton-Raphson para Cálculo Numérico: deducción geométrica, criterio de parada, orden de convergencia, elección de semilla y casos en que falla.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://metodonebula.es/blog/newton-raphson-raices-error-convergencia-ingenieria/">
-    <meta property="og:image" content="https://metodonebula.es/og-nebula.png">
+    <meta property="og:image" content="https://metodonebula.es/assets/latex/newton-raphson-iteration.svg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Newton-Raphson: raíces, convergencia y errores">
     <meta name="twitter:description" content="Aprende Newton-Raphson para Cálculo Numérico: deducción geométrica, criterio de parada, orden de convergencia, elección de semilla y casos en que falla.">
-    <meta name="twitter:image" content="https://metodonebula.es/og-nebula.png">
+    <meta name="twitter:image" content="https://metodonebula.es/assets/latex/newton-raphson-iteration.svg">
     <link rel="alternate" type="application/rss+xml" title="Método Nebula" href="https://metodonebula.es/rss.xml">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Método de Newton-Raphson: raíces, convergencia y errores en Cálculo Numérico","description":"Aprende Newton-Raphson para Cálculo Numérico: deducción geométrica, criterio de parada, orden de convergencia, elección de semilla y casos en que falla.","articleSection":"Matemáticas universitarias","keywords":"Matemáticas universitarias, Métodos numéricos","wordCount":653,"author":{"@type":"Person","name":"Método Nebula","jobTitle":"Responsable docente","url":"https://metodonebula.es/sobre-nebula/","sameAs":["https://www.tusclasesparticulares.com/profesores/nebula-lambda.htm"],"knowsAbout":["Matemáticas","Física","Química","ESO","Bachillerato","Estadística","Programación","Economía","Inteligencia Artificial"]},"datePublished":"2026-10-21","dateModified":"2026-10-21","mainEntityOfPage":"https://metodonebula.es/blog/newton-raphson-raices-error-convergencia-ingenieria/","inLanguage":"es-ES","publisher":{"@type":"EducationalOrganization","name":"Método Nebula","logo":{"@type":"ImageObject","url":"https://metodonebula.es/favicon.svg"}},"image":"https://metodonebula.es/og-nebula.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Método de Newton-Raphson: raíces, convergencia y errores en Cálculo Numérico","description":"Aprende Newton-Raphson para Cálculo Numérico: deducción geométrica, criterio de parada, orden de convergencia, elección de semilla y casos en que falla.","articleSection":"Matemáticas universitarias","keywords":"Matemáticas universitarias, Métodos numéricos","wordCount":664,"author":{"@type":"Person","name":"Método Nebula","jobTitle":"Responsable docente","url":"https://metodonebula.es/sobre-nebula/","sameAs":["https://www.tusclasesparticulares.com/profesores/nebula-lambda.htm"],"knowsAbout":["Matemáticas","Física","Química","ESO","Bachillerato","Estadística","Programación","Economía","Inteligencia Artificial"]},"datePublished":"2026-10-21","dateModified":"2026-10-21","mainEntityOfPage":"https://metodonebula.es/blog/newton-raphson-raices-error-convergencia-ingenieria/","inLanguage":"es-ES","publisher":{"@type":"EducationalOrganization","name":"Método Nebula","logo":{"@type":"ImageObject","url":"https://metodonebula.es/favicon.svg"}},"image":"https://metodonebula.es/assets/latex/newton-raphson-iteration.svg"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://metodonebula.es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://metodonebula.es/blog/"},{"@type":"ListItem","position":3,"name":"Método de Newton-Raphson: raíces, convergencia y errores en Cálculo Numérico","item":"https://metodonebula.es/blog/newton-raphson-raices-error-convergencia-ingenieria/"}]}</script>
   </head>
   <body>
     <div id="root">
     <main id="contenido" tabindex="-1" class="min-h-screen bg-background text-foreground antialiased">
       <section class="relative overflow-hidden border-b border-white/5 px-6 py-16">
-        <div class="nebula-aurora pointer-events-none absolute inset-0 opacity-60"></div>
+        <div class="nebula-aurora pointer-events-none absolute inset-0 opacity-30"></div>
         <div class="pointer-events-none absolute inset-x-0 bottom-0 h-px blog-title-line opacity-70"></div>
         <div class="relative mx-auto max-w-7xl">
           <nav aria-label="Migas de pan" class="text-sm text-muted-foreground"><a class="text-link transition-colors hover:text-link" href="/">Inicio</a> / <a class="text-link transition-colors hover:text-link" href="/blog/">Blog</a> / <span>Método de Newton-Raphson: raíces, convergencia y errores en Cálculo Numérico</span></nav>
@@ -64,6 +64,7 @@
   
         <article><p>Newton-Raphson encuentra una raíz de <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(x)=0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> sustituyendo la curva por su recta tangente. Es rápido cerca de una raíz simple, pero esa rapidez no autoriza a empezar desde cualquier punto ni a parar porque dos números “se parecen”.</p>
 <blockquote class="my-6 border-l-2 border-action/70 bg-white/[0.02] py-2 pr-4 pl-5 text-foreground/80 italic"><strong>Objetivo.</strong> Aplicar Newton-Raphson con un criterio de parada verificable, interpretar la semilla inicial y detectar los casos en que conviene cambiar de método.</blockquote>
+<figure data-graph="latex" class="mx-auto my-8 max-w-2xl rounded-2xl border border-white/10 bg-white p-4 shadow-[0_10px_40px_-10px_oklch(0.62_0.22_265/0.35)]"><img src="/assets/latex/newton-raphson-iteration.svg" alt="Dos iteraciones de Newton-Raphson sobre la curva y sus rectas tangentes" width="315" height="188" loading="lazy" class="mx-auto max-h-[420px] w-full object-contain"><figcaption class="mt-3 text-center text-xs leading-relaxed text-slate-700">Dos iteraciones de Newton-Raphson sobre la curva y sus rectas tangentes</figcaption></figure>
 <h2 id="de-la-tangente-a-la-iteracion" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">De la tangente a la iteración</h2>
 <p>En una aproximación <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">x_k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>, la recta tangente es</p>
 <div role="group" aria-label="Fórmula matemática: f(x)\approx f(x_k)+f'(x_k)(x-x_k)." class="nebula-math my-7 overflow-x-auto rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-5 text-center"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>≈</mo><mi>f</mi><mo stretchy="false">(</mo><msub><mi>x</mi><mi>k</mi></msub><mo stretchy="false">)</mo><mo>+</mo><msup><mi>f</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo stretchy="false">(</mo><msub><mi>x</mi><mi>k</mi></msub><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>x</mi><mo>−</mo><msub><mi>x</mi><mi>k</mi></msub><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">f(x)\approx f(x_k)+f&#x27;(x_k)(x-x_k).</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.0519em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8019em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">′</span></span></span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord">.</span></span></span></span></span></div>
@@ -148,6 +149,32 @@ end</code></pre></section>
         </section>
         <section class="mt-12 border-t border-white/5 pt-8 text-sm text-muted-foreground">Este artículo forma parte del clúster de <a href="/blog/categoria/matematicas-universitarias/">Matemáticas universitarias</a>. Servicio relacionado: <a href="/clases-particulares/calculo-universitario/">Clases particulares de Cálculo I y Análisis Matemático online</a>.</section>
         <h2 id="lecturas-relacionadas" class="mt-12 mb-4 border-l-2 border-action pl-4 font-display font-semibold nebula-heading-text">Lecturas relacionadas</h2><div class="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+    <a href="/blog/examen-metodos-numericos-resuelto-universidad/" class="nebula-card group flex h-full flex-col rounded-3xl p-7 transition-transform hover:-translate-y-1">
+      
+    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
+      <span class="rounded-full border border-spark/40 bg-spark/10 px-3 py-1 font-medium uppercase tracking-[0.18em] text-spark">Matemáticas universitarias</span>
+      <span>2026-12-06</span>
+      <span>9 min de lectura</span>
+    </div>
+  
+      <h3 class="mt-5 font-display font-semibold leading-snug text-foreground text-lg transition-colors group-hover:text-spark">Examen de Métodos Numéricos resuelto paso a paso</h3>
+      <p class="mt-3 grow text-sm leading-relaxed text-muted-foreground">Modelo de examen de Métodos Numéricos resuelto: error, bisección, Newton, Gauss-Seidel, interpolación, Simpson y Euler frente a Runge-Kutta.</p>
+      <span class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-link">Leer entrada</span>
+    </a>
+  
+    <a href="/blog/examen-fisica-i-ingenieria-resuelto/" class="nebula-card group flex h-full flex-col rounded-3xl p-7 transition-transform hover:-translate-y-1">
+      
+    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
+      <span class="rounded-full border border-spark/40 bg-spark/10 px-3 py-1 font-medium uppercase tracking-[0.18em] text-spark">Física y Química</span>
+      <span>2026-12-06</span>
+      <span>6 min de lectura</span>
+    </div>
+  
+      <h3 class="mt-5 font-display font-semibold leading-snug text-foreground text-lg transition-colors group-hover:text-spark">Examen de Física I de ingeniería resuelto paso a paso</h3>
+      <p class="mt-3 grow text-sm leading-relaxed text-muted-foreground">Modelo de examen de Física I resuelto: proyectiles, plano inclinado con rozamiento, trabajo y energía, choques, rotación, oscilaciones y estática.</p>
+      <span class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-link">Leer entrada</span>
+    </a>
+  
     <a href="/blog/matlab-fzero-integral-trapz-ingenieria/" class="nebula-card group flex h-full flex-col rounded-3xl p-7 transition-transform hover:-translate-y-1">
       
     <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
@@ -158,32 +185,6 @@ end</code></pre></section>
   
       <h3 class="mt-5 font-display font-semibold leading-snug text-foreground text-lg transition-colors group-hover:text-spark">MATLAB fzero, integral y trapz: raíces e integración numérica con datos de Ingeniería</h3>
       <p class="mt-3 grow text-sm leading-relaxed text-muted-foreground">Cómo usar fzero, integral y trapz en MATLAB para Ingeniería: intervalos con cambio de signo, integración de funciones, datos experimentales no uniformes y validación.</p>
-      <span class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-link">Leer entrada</span>
-    </a>
-  
-    <a href="/blog/matlab-sistemas-lineales-condicionamiento-ingenieria/" class="nebula-card group flex h-full flex-col rounded-3xl p-7 transition-transform hover:-translate-y-1">
-      
-    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
-      <span class="rounded-full border border-spark/40 bg-spark/10 px-3 py-1 font-medium uppercase tracking-[0.18em] text-spark">Matemáticas universitarias</span>
-      <span>2026-11-27</span>
-      <span>4 min de lectura</span>
-    </div>
-  
-      <h3 class="mt-5 font-display font-semibold leading-snug text-foreground text-lg transition-colors group-hover:text-spark">MATLAB para sistemas lineales en Ingeniería: barra inversa, rango y condicionamiento</h3>
-      <p class="mt-3 grow text-sm leading-relaxed text-muted-foreground">Guía práctica de MATLAB para sistemas lineales de Ingeniería: operador A\\b, sistemas sobredeterminados, residuo, rango, condicionamiento y errores numéricos.</p>
-      <span class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-link">Leer entrada</span>
-    </a>
-  
-    <a href="/blog/ecuaciones-diferenciales-identificar-metodo-correcto/" class="nebula-card group flex h-full flex-col rounded-3xl p-7 transition-transform hover:-translate-y-1">
-      
-    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
-      <span class="rounded-full border border-spark/40 bg-spark/10 px-3 py-1 font-medium uppercase tracking-[0.18em] text-spark">Matemáticas universitarias</span>
-      <span>2026-06-17</span>
-      <span>3 min de lectura</span>
-    </div>
-  
-      <h3 class="mt-5 font-display font-semibold leading-snug text-foreground text-lg transition-colors group-hover:text-spark">Ecuaciones diferenciales: cómo identificar el método correcto paso a paso</h3>
-      <p class="mt-3 grow text-sm leading-relaxed text-muted-foreground">Aprende a identificar el método correcto en ecuaciones diferenciales: separables, lineales, exactas y de segundo orden con ejemplos.</p>
       <span class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-link">Leer entrada</span>
     </a>
   </div>

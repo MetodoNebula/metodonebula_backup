@@ -1,6 +1,272 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Blog de Método Nebula</title><link>https://metodonebula.es/blog/</link><description>Guías académicas y de carrera de Método Nebula.</description>
     <item>
+      <title>A-Levels o IB: cuál elegir si vives en España</title>
+      <link>https://metodonebula.es/blog/a-level-o-ib-cual-elegir-espana/</link>
+      <guid>https://metodonebula.es/blog/a-level-o-ib-cual-elegir-espana/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Diferencias reales entre A-Levels y Bachillerato Internacional para familias en España: carga, especialización, acceso a la universidad y perfil de alumno.</description>
+    </item>
+    <item>
+      <title>A-Level: estructura de los papers y cómo prepararlos</title>
+      <link>https://metodonebula.es/blog/a-level-papers-estructura-como-prepararlos/</link>
+      <guid>https://metodonebula.es/blog/a-level-papers-estructura-como-prepararlos/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cómo funcionan los A-Levels: AS y A2, exámenes lineales, consejos reales de preparación con past papers y mark schemes, y diferencias con el Bachillerato.</description>
+    </item>
+    <item>
+      <title>Acceder a la universidad española con el IB: cómo funciona</title>
+      <link>https://metodonebula.es/blog/acceso-universidad-espanola-con-ib-unedasiss/</link>
+      <guid>https://metodonebula.es/blog/acceso-universidad-espanola-con-ib-unedasiss/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cómo se accede a una universidad española con el Diploma del IB: la acreditación UNEDasiss, la nota de acceso, las ponderaciones y qué conviene decidir en 1º.</description>
+    </item>
+    <item>
+      <title>Exámenes de enero en la universidad: plan de cuatro semanas</title>
+      <link>https://metodonebula.es/blog/convocatoria-enero-universidad-plan-cuatro-semanas/</link>
+      <guid>https://metodonebula.es/blog/convocatoria-enero-universidad-plan-cuatro-semanas/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Plan de cuatro semanas para la convocatoria de enero: cómo repartir las asignaturas, qué priorizar cuando no llegas a todo y cómo usar los exámenes anteriores.</description>
+    </item>
+    <item>
+      <title>Qué asignaturas elegir en la fase voluntaria de Selectividad</title>
+      <link>https://metodonebula.es/blog/elegir-asignaturas-fase-voluntaria-selectividad/</link>
+      <guid>https://metodonebula.es/blog/elegir-asignaturas-fase-voluntaria-selectividad/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cómo elegir las materias de la fase voluntaria de Selectividad: ponderaciones, rendimiento por hora de estudio y errores que cuestan puntos de admisión.</description>
+    </item>
+    <item>
+      <title>Examen de Álgebra Lineal resuelto: modelo de primer curso</title>
+      <link>https://metodonebula.es/blog/examen-algebra-lineal-resuelto-universidad/</link>
+      <guid>https://metodonebula.es/blog/examen-algebra-lineal-resuelto-universidad/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Álgebra Lineal resuelto: sistemas con parámetro, determinantes, diagonalización, núcleo e imagen, subespacios y Gram-Schmidt.</description>
+    </item>
+    <item>
+      <title>Examen de Bioestadística resuelto para grados de salud</title>
+      <link>https://metodonebula.es/blog/examen-bioestadistica-resuelto-universidad/</link>
+      <guid>https://metodonebula.es/blog/examen-bioestadistica-resuelto-universidad/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Bioestadística resuelto: tipos de variable, sensibilidad y especificidad, intervalos, t de Student, t apareada, chi-cuadrado y elección de prueba.</description>
+    </item>
+    <item>
+      <title>Examen de Cálculo II resuelto: modelo de varias variables</title>
+      <link>https://metodonebula.es/blog/examen-calculo-ii-resuelto-universidad/</link>
+      <guid>https://metodonebula.es/blog/examen-calculo-ii-resuelto-universidad/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Cálculo II resuelto: derivadas parciales, extremos, multiplicadores de Lagrange, integrales dobles, cambio de orden y teorema de Green.</description>
+    </item>
+    <item>
+      <title>Examen de Ecuaciones Diferenciales resuelto paso a paso</title>
+      <link>https://metodonebula.es/blog/examen-ecuaciones-diferenciales-resuelto-universidad/</link>
+      <guid>https://metodonebula.es/blog/examen-ecuaciones-diferenciales-resuelto-universidad/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Ecuaciones Diferenciales resuelto: separables, lineales, exactas, coeficientes indeterminados, resonancia, Laplace y un modelo aplicado.</description>
+    </item>
+    <item>
+      <title>Examen de Estadística de universidad resuelto paso a paso</title>
+      <link>https://metodonebula.es/blog/examen-estadistica-universidad-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-estadistica-universidad-resuelto/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Estadística universitaria resuelto: descriptiva, Bayes, binomial y Poisson, normal, intervalos de confianza, contrastes y regresión.</description>
+    </item>
+    <item>
+      <title>Examen de Estructuras de Datos y Algoritmos resuelto</title>
+      <link>https://metodonebula.es/blog/examen-estructuras-datos-algoritmos-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-estructuras-datos-algoritmos-resuelto/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Estructuras de Datos resuelto: complejidad, árboles binarios, tablas hash, montículos, grafos, programación dinámica y código probado.</description>
+    </item>
+    <item>
+      <title>Examen de Física de 2º de Bachillerato: modelo resuelto</title>
+      <link>https://metodonebula.es/blog/examen-fisica-2-bachillerato-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-fisica-2-bachillerato-resuelto/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Física de 2º de Bachillerato resuelto: gravitación, campo eléctrico, magnetismo, inducción, ondas, óptica y efecto fotoeléctrico.</description>
+    </item>
+    <item>
+      <title>Examen de Física I de ingeniería resuelto paso a paso</title>
+      <link>https://metodonebula.es/blog/examen-fisica-i-ingenieria-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-fisica-i-ingenieria-resuelto/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Física I resuelto: proyectiles, plano inclinado con rozamiento, trabajo y energía, choques, rotación, oscilaciones y estática.</description>
+    </item>
+    <item>
+      <title>Examen de Física II resuelto: electromagnetismo paso a paso</title>
+      <link>https://metodonebula.es/blog/examen-fisica-ii-electromagnetismo-resuelto-universidad/</link>
+      <guid>https://metodonebula.es/blog/examen-fisica-ii-electromagnetismo-resuelto-universidad/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Física II resuelto: ley de Gauss, potencial, circuitos RC, ley de Ampère, inducción, corriente alterna y corriente de desplazamiento.</description>
+    </item>
+    <item>
+      <title>Examen de Física y Química de 3º ESO: modelo resuelto</title>
+      <link>https://metodonebula.es/blog/examen-fisica-quimica-3-eso-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-fisica-quimica-3-eso-resuelto/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Física y Química de 3º ESO resuelto: unidades, densidad, disoluciones, átomo, formulación y ajuste de reacciones.</description>
+    </item>
+    <item>
+      <title>Examen de Física y Química de 4º ESO: modelo resuelto</title>
+      <link>https://metodonebula.es/blog/examen-fisica-quimica-4-eso-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-fisica-quimica-4-eso-resuelto/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Física y Química de 4º ESO resuelto: cinemática, dinámica, energía, potencia, ley de Ohm y cálculos con el mol.</description>
+    </item>
+    <item>
+      <title>Examen de Fundamentos de Programación resuelto: C y Python</title>
+      <link>https://metodonebula.es/blog/examen-fundamentos-programacion-resuelto-universidad/</link>
+      <guid>https://metodonebula.es/blog/examen-fundamentos-programacion-resuelto-universidad/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Fundamentos de Programación resuelto en C y Python: trazas, bucles, funciones, recursividad, vectores, cadenas, matrices y complejidad.</description>
+    </item>
+    <item>
+      <title>Examen de Matemática Discreta resuelto paso a paso</title>
+      <link>https://metodonebula.es/blog/examen-matematica-discreta-resuelto-universidad/</link>
+      <guid>https://metodonebula.es/blog/examen-matematica-discreta-resuelto-universidad/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Matemática Discreta resuelto: lógica, contrarrecíproco, inducción, combinatoria, relaciones de equivalencia, grafos y aritmética modular.</description>
+    </item>
+    <item>
+      <title>Examen de Matemáticas de 1º ESO: modelo resuelto</title>
+      <link>https://metodonebula.es/blog/examen-matematicas-1-eso-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-matematicas-1-eso-resuelto/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo completo de examen de Matemáticas de 1º ESO con ocho ejercicios, soluciones paso a paso y criterios de corrección.</description>
+    </item>
+    <item>
+      <title>Examen de Matemáticas de 4º ESO académicas: modelo resuelto</title>
+      <link>https://metodonebula.es/blog/examen-matematicas-4-eso-academicas-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-matematicas-4-eso-academicas-resuelto/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Matemáticas académicas de 4º ESO resuelto: radicales, polinomios, ecuaciones, funciones, trigonometría y probabilidad.</description>
+    </item>
+    <item>
+      <title>Examen de Matemáticas de 4º ESO aplicadas: modelo resuelto</title>
+      <link>https://metodonebula.es/blog/examen-matematicas-4-eso-aplicadas-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-matematicas-4-eso-aplicadas-resuelto/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Matemáticas aplicadas de 4º ESO resuelto: porcentajes, interés compuesto, sistemas, funciones, semejanza y estadística.</description>
+    </item>
+    <item>
+      <title>Examen de Matemáticas CCSS I de 1º de Bachillerato: modelo resuelto</title>
+      <link>https://metodonebula.es/blog/examen-matematicas-ccss-i-1-bachillerato-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-matematicas-ccss-i-1-bachillerato-resuelto/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Matemáticas Aplicadas a las CCSS I resuelto: interés compuesto, sistemas, inecuaciones, funciones, estadística y probabilidad.</description>
+    </item>
+    <item>
+      <title>Examen de Matemáticas I de 1º de Bachillerato: modelo resuelto</title>
+      <link>https://metodonebula.es/blog/examen-matematicas-i-1-bachillerato-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-matematicas-i-1-bachillerato-resuelto/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Matemáticas I de 1º de Bachillerato resuelto: logaritmos, trigonometría, inecuaciones, rectas, límites y derivadas.</description>
+    </item>
+    <item>
+      <title>Examen de Matemáticas II de 2º de Bachillerato: modelo resuelto</title>
+      <link>https://metodonebula.es/blog/examen-matematicas-ii-2-bachillerato-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-matematicas-ii-2-bachillerato-resuelto/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Matemáticas II de 2º de Bachillerato resuelto: matrices, sistemas con parámetro, geometría del espacio, límites, optimización e integrales.</description>
+    </item>
+    <item>
+      <title>Examen de Métodos Numéricos resuelto paso a paso</title>
+      <link>https://metodonebula.es/blog/examen-metodos-numericos-resuelto-universidad/</link>
+      <guid>https://metodonebula.es/blog/examen-metodos-numericos-resuelto-universidad/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Métodos Numéricos resuelto: error, bisección, Newton, Gauss-Seidel, interpolación, Simpson y Euler frente a Runge-Kutta.</description>
+    </item>
+    <item>
+      <title>Examen de Química de 2º de Bachillerato: modelo resuelto</title>
+      <link>https://metodonebula.es/blog/examen-quimica-2-bachillerato-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-quimica-2-bachillerato-resuelto/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Química de 2º de Bachillerato resuelto: estructura atómica, termoquímica, equilibrio, ácido-base, redox y volumetrías.</description>
+    </item>
+    <item>
+      <title>Examen de Química General universitaria resuelto paso a paso</title>
+      <link>https://metodonebula.es/blog/examen-quimica-general-universidad-resuelto/</link>
+      <guid>https://metodonebula.es/blog/examen-quimica-general-universidad-resuelto/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Modelo de examen de Química General resuelto: reactivo limitante, gases, termoquímica, cinética, equilibrio, disoluciones reguladoras y redox.</description>
+    </item>
+    <item>
+      <title>IB Economics: cómo responder los papers y no perder puntos</title>
+      <link>https://metodonebula.es/blog/ib-economics-papers-como-responder/</link>
+      <guid>https://metodonebula.es/blog/ib-economics-papers-como-responder/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Estructura de los papers de IB Economics SL y HL, qué pide cada command term, el papel de los diagramas y cómo se evalúa el Internal Assessment.</description>
+    </item>
+    <item>
+      <title>Mocks del IB en enero: cómo prepararlos y para qué sirven</title>
+      <link>https://metodonebula.es/blog/ib-mocks-enero-como-prepararlos/</link>
+      <guid>https://metodonebula.es/blog/ib-mocks-enero-como-prepararlos/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Qué son los mocks del IB, para qué los usan los colegios y las universidades, y cómo preparar los de enero en Mathematics, Physics y Chemistry.</description>
+    </item>
+    <item>
+      <title>La nota del IB: cómo se calculan los 45 puntos del Diploma</title>
+      <link>https://metodonebula.es/blog/ib-nota-final-45-puntos-como-se-calcula/</link>
+      <guid>https://metodonebula.es/blog/ib-nota-final-45-puntos-como-se-calcula/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cómo se forma la nota del Diploma del IB: seis asignaturas de 1 a 7, los tres puntos del núcleo, el mínimo para obtener el título y qué decisiones mueven la nota.</description>
+    </item>
+    <item>
+      <title>Qué es el IGCSE y cómo funciona para familias en España</title>
+      <link>https://metodonebula.es/blog/igcse-que-es-como-funciona-familias-espana/</link>
+      <guid>https://metodonebula.es/blog/igcse-que-es-como-funciona-familias-espana/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Qué es el IGCSE, a qué cursos equivale, en qué se diferencia Core y Extended, cómo se califica y qué decisiones toman las familias de colegios británicos en España.</description>
+    </item>
+    <item>
+      <title>Matemáticas II o Aplicadas a las CCSS: cuál elegir para Selectividad</title>
+      <link>https://metodonebula.es/blog/matematicas-ii-o-aplicadas-ccss-cual-elegir-selectividad/</link>
+      <guid>https://metodonebula.es/blog/matematicas-ii-o-aplicadas-ccss-cual-elegir-selectividad/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Diferencias reales entre Matemáticas II y Matemáticas Aplicadas a las CCSS II en Selectividad: temario, tipo de examen, ponderaciones y qué grados exigen cada una.</description>
+    </item>
+    <item>
+      <title>Nota de admisión de Selectividad: cómo se calcula de verdad</title>
+      <link>https://metodonebula.es/blog/nota-admision-selectividad-como-se-calcula-ponderaciones/</link>
+      <guid>https://metodonebula.es/blog/nota-admision-selectividad-como-se-calcula-ponderaciones/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cómo se calcula la nota de acceso y la nota de admisión de Selectividad, qué son las ponderaciones 0,1 y 0,2, y por qué el máximo es 14 y no 10.</description>
+    </item>
+    <item>
+      <title>Cómo aprobar la recuperación de Matemáticas de ESO en dos semanas</title>
+      <link>https://metodonebula.es/blog/recuperacion-matematicas-eso-plan-dos-semanas/</link>
+      <guid>https://metodonebula.es/blog/recuperacion-matematicas-eso-plan-dos-semanas/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Plan día a día para preparar la recuperación de Matemáticas de ESO en enero: qué entra, en qué orden estudiarlo y qué dejar fuera.</description>
+    </item>
+    <item>
+      <title>Recuperación de Matemáticas II: los 8 ejercicios que más caen</title>
+      <link>https://metodonebula.es/blog/recuperacion-matematicas-ii-2-bachillerato-ejercicios-que-mas-caen/</link>
+      <guid>https://metodonebula.es/blog/recuperacion-matematicas-ii-2-bachillerato-ejercicios-que-mas-caen/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Los ocho ejercicios que más se repiten en las recuperaciones de Matemáticas II de 2º de Bachillerato, con el procedimiento tipo de cada uno.</description>
+    </item>
+    <item>
+      <title>Recuperar una asignatura en la convocatoria extraordinaria</title>
+      <link>https://metodonebula.es/blog/recuperar-asignatura-universidad-segunda-convocatoria/</link>
+      <guid>https://metodonebula.es/blog/recuperar-asignatura-universidad-segunda-convocatoria/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cómo preparar la convocatoria extraordinaria de una asignatura universitaria: leer el examen suspenso, decidir qué repetir y qué cambiar, y planificar el tiempo real.</description>
+    </item>
+    <item>
+      <title>Cómo recuperar Física y Química de ESO: qué entra de verdad y cómo estudiarlo</title>
+      <link>https://metodonebula.es/blog/recuperar-fisica-quimica-eso-que-entra-como-estudiar/</link>
+      <guid>https://metodonebula.es/blog/recuperar-fisica-quimica-eso-que-entra-como-estudiar/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Guía para preparar la recuperación de Física y Química de ESO: qué entra en el examen, en qué orden estudiarlo y qué errores cuestan la nota.</description>
+    </item>
+    <item>
+      <title>Cómo recuperar Matemáticas de 1º de Bachillerato: plan de 15 días</title>
+      <link>https://metodonebula.es/blog/recuperar-matematicas-1-bachillerato-plan-15-dias/</link>
+      <guid>https://metodonebula.es/blog/recuperar-matematicas-1-bachillerato-plan-15-dias/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Plan de 15 días para recuperar Matemáticas de 1º de Bachillerato: qué bloques priorizar, cómo estudiarlos y qué dejar fuera.</description>
+    </item>
+    <item>
       <title>A-Level Maths: parametric differentiation and tangent equations worked examples</title>
       <link>https://metodonebula.es/blog/a-level-maths-parametric-differentiation-tangents-en/</link>
       <guid>https://metodonebula.es/blog/a-level-maths-parametric-differentiation-tangents-en/</guid>
@@ -19,7 +285,7 @@
       <link>https://metodonebula.es/blog/pau-biologia-enzimas-inhibicion-graficas/</link>
       <guid>https://metodonebula.es/blog/pau-biologia-enzimas-inhibicion-graficas/</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Interpreta gráficas de actividad enzimática, saturación e inhibición competitiva y no competitiva con ejemplos para la PAU.</description>
+      <description>Interpreta gráficas de actividad enzimática, saturación e inhibición competitiva y no competitiva con ejercicios resueltos para la PAU.</description>
     </item>
     <item>
       <title>Método de elementos finitos: una barra unidimensional desde rigidez hasta desplazamientos</title>
@@ -292,7 +558,7 @@
       <link>https://metodonebula.es/blog/series-numericas-criterios-convergencia-universidad/</link>
       <guid>https://metodonebula.es/blog/series-numericas-criterios-convergencia-universidad/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Aprende a decidir la convergencia de series numéricas en Cálculo universitario: comparación, cociente, raíz, alternadas y errores frecuentes de examen.</description>
+      <description>Decide la convergencia de series numéricas en Cálculo universitario: tabla de criterios, comparación, cociente, raíz, integral, alternadas y 8 ejemplos resueltos.</description>
     </item>
     <item>
       <title>Clases de Didáctica de las Matemáticas para Magisterio: cómo preparar la asignatura</title>
@@ -964,7 +1230,7 @@
       <link>https://metodonebula.es/blog/examen-calculo-1-ingenieria-simulacro-resuelto/</link>
       <guid>https://metodonebula.es/blog/examen-calculo-1-ingenieria-simulacro-resuelto/</guid>
       <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Simulacro de examen de Cálculo I para Ingeniería con límites, derivadas, integrales y crecimiento: soluciones, errores y criterios de corrección.</description>
+      <description>Simulacro de examen de Cálculo I para Ingeniería resuelto: límites, derivadas, integrales, optimización, partes y criterios de corrección reales.</description>
     </item>
     <item>
       <title>Método de Newton-Raphson: raíces, convergencia y errores en Cálculo Numérico</title>
@@ -985,7 +1251,7 @@
       <link>https://metodonebula.es/blog/examen-matematicas-3-eso-modelo-resuelto/</link>
       <guid>https://metodonebula.es/blog/examen-matematicas-3-eso-modelo-resuelto/</guid>
       <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Practica Matemáticas de 3º ESO con un modelo de examen resuelto: ecuaciones, funciones, proporcionalidad y comprobaciones.</description>
+      <description>Modelo completo de examen de Matemáticas de 3º ESO resuelto: notación científica, polinomios, ecuaciones, sistemas, funciones y progresiones.</description>
     </item>
     <item>
       <title>GCSE Maths Simultaneous Equations: 5 Worked Exam Questions</title>
@@ -1034,7 +1300,7 @@
       <link>https://metodonebula.es/blog/examen-matematicas-2-eso-modelo-resuelto/</link>
       <guid>https://metodonebula.es/blog/examen-matematicas-2-eso-modelo-resuelto/</guid>
       <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Practica un examen global de Matemáticas de 2º ESO con fracciones, proporcionalidad, geometría y soluciones explicadas.</description>
+      <description>Modelo completo de examen de Matemáticas de 2º ESO resuelto: fracciones, proporcionalidad, porcentajes, potencias, ecuaciones y geometría.</description>
     </item>
     <item>
       <title>GCSE Maths: transformations and vectors without getting lost on the grid</title>

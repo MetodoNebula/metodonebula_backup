@@ -7,7 +7,7 @@ tag: Estadística
 category: Estadística
 relatedService: /clases-particulares/estadistica-universidad/
 relatedPosts: "examen-estadistica-universidad-resuelto,estadistica-desde-cero-para-elegir-contrastes,como-estudiar-matematicas-sin-memorizar,derivadas-integrales-universitarias-prueba-nivel-ejercicios-resueltos"
-image: /favicon.svg
+image: "/assets/latex/bayes-frequency-tree.svg"
 ---
 
 La probabilidad condicionada y el teorema de Bayes aparecen en asignaturas de Estadística, Ingeniería, Economía, Ciencia de Datos y Biomedicina. El problema no suele ser la fórmula, sino saber qué evento está condicionado por cuál.
@@ -19,6 +19,8 @@ P(A|B)=\frac{P(A\cap B)}{P(B)}
 $$
 
 siempre que \(P(B)>0\). Se lee: probabilidad de \(A\) sabiendo que ha ocurrido \(B\).
+
+![Árbol de frecuencias naturales sobre 10 000 personas para un test de una enfermedad rara](/assets/latex/bayes-frequency-tree.svg)
 
 ## Teorema de Bayes
 

@@ -8,12 +8,14 @@ tag: "Estadística"
 category: "Estadística"
 relatedService: "/clases-particulares/estadistica-universidad/"
 relatedPosts: "regresion-lineal-anova-cuando-utilizar-interpretar-resultados,econometria-desde-cero-interpretar-regresion,que-prueba-estadistica-utilizar-guia-test-correcto"
-image: "/favicon.svg"
+image: "/assets/latex/logistic-odds-probability.svg"
 ---
 
 La regresión logística se utiliza cuando la respuesta tiene dos resultados posibles: aprobar o no, presentar una condición o no, comprar o no. No predice directamente una cantidad continua; modeliza la probabilidad de que ocurra un resultado, siempre entre cero y uno.
 
 > **Respuesta directa.** En regresión logística, un coeficiente describe el cambio en los log-odds. Al exponentiarlo obtenemos un odds ratio: valores mayores que uno se asocian con odds más altas del resultado, y valores menores que uno con odds más bajas, manteniendo las demás variables constantes.
+
+![Curva logística que relaciona el logit, los odds y la probabilidad](/assets/latex/logistic-odds-probability.svg)
 
 ## Del modelo a una probabilidad
 

@@ -551,3 +551,41 @@ diagrama es un `<img src>` independiente.
 
 Quedan 206 artículos con `image: /favicon.svg`, de ellos 85 de universidad.
 
+### Séptima tanda de diciembre de 2026: segunda remesa de diagramas de universidad
+
+Diez diagramas más, con el mismo pipeline y la misma paleta. El peso va a estadística aplicada,
+que es donde más consultas hay sin imagen propia:
+
+| Artículo | Diagrama |
+| --- | --- |
+| `anova-un-factor-post-hoc-ejercicios-universidad` | `anova-variance-decomposition` |
+| `regresion-logistica-odds-ratio-interpretacion` | `logistic-odds-probability` |
+| `regresion-multiple-r2-ajustado-multicolinealidad` | `adjusted-r2-overfitting` |
+| `potencia-estadistica-tamano-muestral-como-interpretar` | `power-alpha-beta` |
+| `probabilidad-condicionada-bayes-problemas-resueltos` | `bayes-frequency-tree` |
+| `newton-raphson-raices-error-convergencia-ingenieria` | `newton-raphson-iteration` |
+| `oscilador-armonico-amortiguado-ecuaciones-diferenciales-ingenieria` | `damped-oscillator-regimes` |
+| `sql-joins-inner-left-ejercicios-resueltos` | `sql-join-inner-left` |
+| `normalizacion-bases-datos-1fn-2fn-3fn` | `normalization-1nf-3nf` |
+| `examen-estructuras-datos-algoritmos-resuelto` | `dijkstra-shortest-paths` |
+
+Todos los valores dibujados están comprobados con script: las iteraciones de Newton-Raphson sobre
+`x^3-x-1`, las soluciones exactas de los tres regímenes del oscilador, la serie de R² y R² ajustado
+con `n=30`, las frecuencias naturales del problema de Bayes (190 de 582 positivos) y el Dijkstra
+completo del examen.
+
+El diagrama del examen de Estructuras de Datos no va al principio sino junto al apartado de
+Dijkstra, que es donde se usa.
+
+**Error de contenido corregido de paso.** En `examen-estructuras-datos-algoritmos-resuelto` se decía
+que el camino alternativo hasta F era «A-C-D-F (14)». Ese camino cuesta 16; el que cuesta 14 es
+A-C-B-D-F. Corregido.
+
+**Otra trampa de revisión.** El `python -m http.server` de un solo hilo corta conexiones cuando la
+hoja de contacto pide diez SVG a la vez, y el `<img>` afectado aparece en blanco con
+`naturalWidth` 0. Parece un SVG roto y no lo es: se confirma abriéndolo suelto o mirando la consola
+(`ERR_CONNECTION_RESET`).
+
+Quedan 196 artículos con `image: /favicon.svg`, de ellos 73 de universidad: 44 de Matemáticas
+universitarias, 12 de Estadística, 11 de Economía y ADE, 5 de Programación y datos y 1 de carrera.
+

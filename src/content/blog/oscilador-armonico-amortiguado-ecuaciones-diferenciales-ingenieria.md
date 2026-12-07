@@ -8,12 +8,14 @@ tag: "Ecuaciones diferenciales"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/matematicas-universidad/"
 relatedPosts: "examen-fisica-ii-electromagnetismo-resuelto-universidad,examen-ecuaciones-diferenciales-resuelto-universidad,ecuaciones-diferenciales-identificar-metodo-correcto,series-taylor-maclaurin-ejercicios-resueltos"
-image: "/favicon.svg"
+image: "/assets/latex/damped-oscillator-regimes.svg"
 ---
 
 El oscilador masa–muelle amortiguado conecta Ecuaciones Diferenciales, Física y Vibraciones. El enunciado puede hablar de una suspensión, un sensor o una máquina, pero el modelo básico es el mismo: inercia, fuerza recuperadora y rozamiento proporcional a la velocidad.
 
 > **Respuesta directa.** El modelo libre amortiguado es $m x''+c x'+kx=0$. La relación entre $c^2$ y $4mk$ decide si el movimiento oscila, vuelve al equilibrio lo más rápido posible o vuelve sin oscilar.
+
+![Los tres regímenes de un oscilador amortiguado: subamortiguado, crítico y sobreamortiguado](/assets/latex/damped-oscillator-regimes.svg)
 
 ## Construir el modelo físico
 

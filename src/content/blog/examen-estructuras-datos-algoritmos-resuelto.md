@@ -8,7 +8,7 @@ tag: "Universidad"
 category: "Programación y datos"
 relatedService: "/clases-particulares/estructuras-datos-algoritmos-universidad/"
 relatedPosts: "examen-fundamentos-programacion-resuelto-universidad,examen-matematica-discreta-resuelto-universidad,python-listas-diccionarios-funciones-ejercicios-universidad"
-image: "/favicon.svg"
+image: "/assets/latex/dijkstra-shortest-paths.svg"
 ---
 
 En Fundamentos de Programación se corrige si el programa funciona. En Estructuras de Datos se corrige la decisión: qué estructura, con qué coste y por qué. Mucha gente llega a esta asignatura programando bien y suspende el primer parcial sin entender qué ha pasado.
@@ -214,6 +214,8 @@ print(dfs(G, "A"))
 
 La diferencia es toda la estructura: BFS usa una **cola** y explora por niveles, por lo que en un grafo no ponderado da caminos mínimos en número de aristas. DFS usa una **pila** (aquí implícita en la recursión) y baja hasta el fondo antes de retroceder.
 
+![Grafo ponderado del examen con el árbol de caminos mínimos desde A y las distancias definitivas](/assets/latex/dijkstra-shortest-paths.svg)
+
 **Dijkstra.** Sobre la versión ponderada con A-B 4, A-C 2, B-C 1, B-D 5, C-D 8, C-E 10, D-E 2, D-F 6, E-F 3, las distancias mínimas desde A son:
 
 | Vértice | A | B | C | D | E | F |
@@ -222,7 +224,7 @@ La diferencia es toda la estructura: BFS usa una **cola** y explora por niveles,
 
 El orden en que se fijan definitivamente los vértices es A(0), C(2), B(3), D(8), E(10), F(13).
 
-**Los dos detalles que deciden el apartado.** El camino hasta B no es la arista directa A-B de peso 4, sino A-C-B con peso 3: por eso Dijkstra no es un recorrido voraz ingenuo sobre las aristas salientes. Y el camino hasta F no es A-C-D-F (14) sino A-C-B-D-E-F (13). Si en el examen se escribe directamente el peso de la arista, el apartado se pierde entero.
+**Los dos detalles que deciden el apartado.** El camino hasta B no es la arista directa A-B de peso 4, sino A-C-B con peso 3: por eso Dijkstra no es un recorrido voraz ingenuo sobre las aristas salientes. Y el camino hasta F no es A-C-B-D-F (14) sino A-C-B-D-E-F (13). Si en el examen se escribe directamente el peso de la arista, el apartado se pierde entero.
 
 Conviene además poder decir el coste: $O((V + E)\log V)$ con cola de prioridad, y que Dijkstra **no es válido con pesos negativos**, caso en el que hay que usar Bellman-Ford.
 

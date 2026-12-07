@@ -1,0 +1,44 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,>=Latex,x=1.15cm,y=5.2cm,
+  campana/.style={thick,domain=-3.6:6.2,samples=200,smooth}]
+  \def\crit{1.645}
+
+  % region beta: bajo H1 a la izquierda del critico
+  \fill[spark!25,domain=-1:\crit,samples=90,smooth,variable=\x]
+    plot (\x,{exp(-(\x-2.6)*(\x-2.6)/2)/2.5066}) -- (\crit,0) -- (-1,0) -- cycle;
+  % region alfa: bajo H0 a la derecha del critico
+  \fill[nebula!30,domain=\crit:4.2,samples=90,smooth,variable=\x]
+    plot (\x,{exp(-\x*\x/2)/2.5066}) -- (4.2,0) -- (\crit,0) -- cycle;
+
+  \draw[nebula,campana] plot (\x,{exp(-\x*\x/2)/2.5066});
+  \draw[spark,campana]  plot (\x,{exp(-(\x-2.6)*(\x-2.6)/2)/2.5066});
+
+  \draw[->,ink!55] (-3.8,0)--(6.4,0) node[right,text=ink] {estadístico};
+  \draw[ink,very thick,densely dashed] (\crit,-.03)--(\crit,.45);
+  \node[text=ink,anchor=north,font=\sffamily\small] at (1.645,-.012) {valor crítico};
+
+  \node[text=nebula,anchor=south] at (0,.42) {$H_0$ cierta};
+  \node[text=spark,anchor=south] at (2.95,.42) {$H_1$ cierta};
+
+  \node[text=nebula] at (2.75,.085) {$\alpha$};
+  \draw[->,nebula!70] (2.68,.075)--(2.05,.022);
+  \node[text=spark] at (.45,.085) {$\beta$};
+  \draw[->,spark!80] (.55,.075)--(1.25,.025);
+
+  \draw[->,ink!70] (4.9,.3)--(3.3,.16);
+  \node[text=ink,anchor=west,align=left] at (4.95,.3)
+    {potencia $=1-\beta$:\\ área de $H_1$ a la\\ derecha del crítico};
+
+  \node[draw=ink!30,rounded corners=4pt,fill=white,inner sep=7pt,text=ink,anchor=north,align=center]
+    at (1.3,-.075)
+    {Bajar $\alpha$ mueve el crítico a la derecha y sube $\beta$.\\
+     Subir $n$ estrecha las dos campanas y baja $\beta$ sin tocar $\alpha$};
+\end{tikzpicture}
+\end{document}

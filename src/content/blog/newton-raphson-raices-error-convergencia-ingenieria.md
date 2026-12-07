@@ -8,12 +8,14 @@ tag: "Métodos numéricos"
 category: "Matemáticas universitarias"
 relatedService: "/clases-particulares/calculo-universitario/"
 relatedPosts: "examen-metodos-numericos-resuelto-universidad,examen-fisica-i-ingenieria-resuelto,matlab-fzero-integral-trapz-ingenieria,matlab-sistemas-lineales-condicionamiento-ingenieria"
-image: "/favicon.svg"
+image: "/assets/latex/newton-raphson-iteration.svg"
 ---
 
 Newton-Raphson encuentra una raíz de $f(x)=0$ sustituyendo la curva por su recta tangente. Es rápido cerca de una raíz simple, pero esa rapidez no autoriza a empezar desde cualquier punto ni a parar porque dos números “se parecen”.
 
 > **Objetivo.** Aplicar Newton-Raphson con un criterio de parada verificable, interpretar la semilla inicial y detectar los casos en que conviene cambiar de método.
+
+![Dos iteraciones de Newton-Raphson sobre la curva y sus rectas tangentes](/assets/latex/newton-raphson-iteration.svg)
 
 ## De la tangente a la iteración
 

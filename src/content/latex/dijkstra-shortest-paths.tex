@@ -1,0 +1,49 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,>=Latex,x=1.5cm,y=1.25cm,
+  v/.style={draw=ink!45,circle,fill=white,inner sep=0pt,minimum size=.72cm,text=ink},
+  peso/.style={fill=white,inner sep=1.5pt,text=ink,font=\sffamily\small},
+  arbol/.style={nebula,very thick},
+  otra/.style={ink!35}]
+  \node[v,draw=spark,very thick] (A) at (0,1.6)   {A};
+  \node[v] (B) at (2.3,3.2) {B};
+  \node[v] (C) at (2.3,0)   {C};
+  \node[v] (D) at (4.8,1.6) {D};
+  \node[v] (E) at (7.1,3.2) {E};
+  \node[v] (F) at (7.1,0)   {F};
+
+  % aristas fuera del arbol de caminos minimos
+  \draw[otra] (A)--(B) node[peso,midway] {4};
+  \draw[otra] (C)--(D) node[peso,midway] {8};
+  \draw[otra] (C) to[bend right=28] node[peso,pos=.84] {10} (E);
+  \draw[otra] (D)--(F) node[peso,midway] {6};
+
+  % arbol de caminos minimos desde A
+  \draw[arbol] (A)--(C) node[peso,midway] {2};
+  \draw[arbol] (C)--(B) node[peso,midway] {1};
+  \draw[arbol] (B)--(D) node[peso,midway] {5};
+  \draw[arbol] (D)--(E) node[peso,midway] {2};
+  \draw[arbol] (E)--(F) node[peso,midway] {3};
+
+  \node[text=spark,anchor=south east,font=\sffamily\small] at (-.2,1.95) {$d=0$};
+  \node[text=nebula,anchor=south,font=\sffamily\small] at (2.3,3.62) {$d=3$};
+  \node[text=nebula,anchor=north,font=\sffamily\small] at (2.3,-.42) {$d=2$};
+  \node[text=nebula,anchor=north,fill=white,inner sep=2pt,font=\sffamily\small] at (4.8,1.18) {$d=8$};
+  \node[text=nebula,anchor=south,font=\sffamily\small] at (7.1,3.62) {$d=10$};
+  \node[text=nebula,anchor=north,font=\sffamily\small] at (7.1,-.42) {$d=13$};
+
+  \node[draw=ink!30,rounded corners=4pt,fill=white,inner sep=7pt,text=ink,anchor=north,align=center]
+    at (3.55,-1.0)
+    {Orden en que se fijan: A(0), C(2), B(3), D(8), E(10), F(13).\\
+     A B no se llega por la arista directa de peso 4, sino por A-C-B con 3;
+     y a F no por A-C-B-D-F (14)\\ sino por A-C-B-D-E-F (13)};
+  \node[text=ink,anchor=south,align=center] at (3.55,4.1)
+    {En trazo grueso, el árbol de caminos mínimos desde A};
+\end{tikzpicture}
+\end{document}

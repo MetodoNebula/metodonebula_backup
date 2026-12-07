@@ -8,12 +8,14 @@ tag: "SQL y datos"
 category: "Programación y datos"
 relatedService: "/formacion-it/python-sql-data-engineering/"
 relatedPosts: "normalizacion-bases-datos-1fn-2fn-3fn,python-y-sql-para-empezar-en-datos,primer-proyecto-python-principiantes-datos"
-image: "/favicon.svg"
+image: "/assets/latex/sql-join-inner-left.svg"
 ---
 
 Los JOIN no se dominan memorizando una sintaxis. La pregunta importante es qué filas quieres conservar cuando no existe una coincidencia. Si sabes responder eso antes de escribir SQL, elegir entre INNER JOIN y LEFT JOIN se vuelve mecánico.
 
 > **Respuesta directa.** INNER JOIN conserva solo las filas que tienen pareja en ambas tablas. LEFT JOIN conserva todas las filas de la tabla situada a la izquierda y muestra NULL cuando no encuentra pareja en la derecha.
+
+![Dos tablas y el resultado de un INNER JOIN frente a un LEFT JOIN con fila sin pareja](/assets/latex/sql-join-inner-left.svg)
 
 ## Dos tablas para pensar el problema
 

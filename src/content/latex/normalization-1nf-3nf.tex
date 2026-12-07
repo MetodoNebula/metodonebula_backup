@@ -1,0 +1,43 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,>=Latex,
+  paso/.style={draw=nebula,very thick,rounded corners=4pt,fill=white,inner sep=7pt,
+               text width=3cm,minimum height=1.1cm,align=center,text=ink},
+  quita/.style={draw=ink!30,rounded corners=4pt,fill=white,inner sep=6pt,
+                text width=4cm,align=center,text=ink,font=\sffamily\small}]
+  \node[paso,draw=ink!45] (t0) at (0,0) {Tabla sin normalizar};
+  \node[paso] (t1) at (4.3,0) {1FN};
+  \node[paso] (t2) at (8.6,0) {2FN};
+  \node[paso,draw=spark] (t3) at (12.9,0) {3FN};
+
+  \draw[->,nebula,very thick] (t0)--(t1);
+  \draw[->,nebula,very thick] (t1)--(t2);
+  \draw[->,spark,very thick]  (t2)--(t3);
+
+  \node[quita] at (2.15,2.0) {valores atómicos:\\ fuera listas y celdas múltiples};
+  \node[quita] at (6.45,2.0) {fuera dependencias \textbf{parciales} de una clave compuesta};
+  \node[quita] at (10.75,2.0) {fuera dependencias \textbf{transitivas} entre campos no clave};
+
+  \draw[ink!45] (2.15,1.4)--(2.15,.6);
+  \draw[ink!45] (6.45,1.4)--(6.45,.6);
+  \draw[ink!45] (10.75,1.4)--(10.75,.6);
+
+  \node[quita,draw=none] at (2.15,-1.5)
+    {un teléfono por fila, no 611 y 622 en la misma celda};
+  \node[quita,draw=none] at (6.45,-1.5)
+    {si la clave es (pedido, producto), el nombre del producto sale a su tabla};
+  \node[quita,draw=none] at (10.75,-1.5)
+    {si ciudad depende de código postal, se separa};
+
+  \node[text=ink,anchor=north,align=center] at (6.45,-2.5)
+    {Cada forma normal elimina un tipo concreto de redundancia, y con ella
+    sus anomalías de inserción,\\ borrado y actualización. Se avanza en orden:
+    no se llega a 3FN sin pasar por 2FN};
+\end{tikzpicture}
+\end{document}

@@ -8,12 +8,14 @@ tag: "Inferencia estadística"
 category: "Estadística"
 relatedService: "/clases-particulares/estadistica-universidad/"
 relatedPosts: "regresion-lineal-anova-cuando-utilizar-interpretar-resultados,t-student-psicologia-ejercicios-resueltos,que-prueba-estadistica-utilizar-guia-test-correcto"
-image: "/favicon.svg"
+image: "/assets/latex/anova-variance-decomposition.svg"
 ---
 
 Un ANOVA de un factor responde a una pregunta concreta: ¿hay evidencia de que las medias de tres o más grupos no sean todas iguales? No indica por sí solo qué grupos difieren ni sustituye la interpretación del tamaño del efecto.
 
 > **Respuesta directa.** Si el ANOVA es significativo, rechazas que todas las medias poblacionales sean iguales. Después necesitas comparaciones post hoc para localizar las diferencias, con un método que controle el error de realizar varias pruebas.
+
+![Descomposición de la variación entre grupos y dentro de los grupos en un ANOVA de un factor](/assets/latex/anova-variance-decomposition.svg)
 
 ## Cuándo usar un ANOVA de un factor
 

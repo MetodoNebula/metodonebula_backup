@@ -8,12 +8,14 @@ tag: "Inferencia estadística"
 category: "Estadística"
 relatedService: "/clases-particulares/estadistica-universidad/"
 relatedPosts: "p-valor-intervalo-confianza-tamano-efecto-ejemplo,que-prueba-estadistica-utilizar-guia-test-correcto,t-student-psicologia-ejercicios-resueltos"
-image: "/favicon.svg"
+image: "/assets/latex/power-alpha-beta.svg"
 ---
 
 Un resultado no significativo no demuestra automáticamente que «no haya efecto». En Estadística universitaria, esa conclusión depende de cuánto efecto buscabas, cuántos datos tenías y cuánta variabilidad había en la muestra. Ahí entran la potencia estadística y el tamaño muestral.
 
 > **Respuesta directa.** La potencia es la probabilidad de detectar un efecto real de un tamaño concreto. Si una prueba no resulta significativa con una muestra pequeña, puede significar que no hay evidencia suficiente, no que el efecto sea exactamente cero.
+
+![Distribuciones bajo la hipótesis nula y la alternativa con las regiones alfa y beta](/assets/latex/power-alpha-beta.svg)
 
 ## Los cuatro elementos que van juntos
 

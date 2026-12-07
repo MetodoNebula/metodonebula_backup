@@ -1,0 +1,43 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,>=Latex,x=26cm,y=4cm]
+  \draw[->,ink!55] (1.283,0)--(1.535,0) node[right,text=ink] {$x$};
+
+  \draw[nebula,very thick,domain=1.288:1.525,samples=140,smooth]
+    plot (\x,{\x*\x*\x-\x-1});
+  \node[text=nebula,anchor=south east] at (1.523,1.0) {$f(x)=x^{3}-x-1$};
+
+  % tangente en x0=1.5
+  \draw[spark,thick] (1.3415,-.0362)--(1.513,.9498);
+  % tangente en x1=1.3478
+  \draw[spark,thick] (1.3185,-.0298)--(1.3700,.2994);
+
+  \draw[ink!45,densely dashed] (1.5,0)--(1.5,.875);
+  \draw[ink!45,densely dashed] (1.3478,0)--(1.3478,.1007);
+
+  \fill[nebula] (1.5,.875) circle (2pt);
+  \fill[nebula] (1.3478,.1007) circle (2pt);
+  \fill[ink] (1.5,0) circle (1.8pt);
+  \fill[ink] (1.3478,0) circle (1.8pt);
+  \fill[spark] (1.3252,0) circle (1.8pt);
+
+  \node[text=ink,anchor=north,font=\sffamily\small] at (1.5,-.05) {$x_0$};
+  \node[text=ink,anchor=north,font=\sffamily\small] at (1.3505,-.05) {$x_1$};
+  \node[text=spark,anchor=north east,font=\sffamily\small] at (1.3245,-.05) {$x_2$};
+
+  \node[draw=ink!30,rounded corners=4pt,fill=white,inner sep=6pt,text=ink,
+        anchor=north west] at (1.2885,1.02)
+    {$x_{n+1}=x_n-\dfrac{f(x_n)}{f'(x_n)}$};
+
+  \node[text=ink,anchor=north,align=center] at (1.405,-.19)
+    {$x_0=1{,}5$\quad $x_1=1{,}347826$\quad $x_2=1{,}325200$\quad raíz $=1{,}324718$\\[2pt]
+     Cada iteración sustituye la curva por su tangente y toma el corte con el eje:\\
+     en dos pasos ya hay cuatro cifras correctas};
+\end{tikzpicture}
+\end{document}

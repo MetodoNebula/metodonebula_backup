@@ -1,0 +1,37 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily\small,>=Latex,
+  tabla/.style={draw=ink!30,rounded corners=4pt,fill=white,inner sep=7pt,
+                align=left,text=ink},
+  res/.style={draw=nebula,very thick,rounded corners=4pt,fill=white,inner sep=7pt,
+              align=left,text=ink}]
+  \node[tabla] (cli) at (0,1.9)
+    {\textbf{clientes}\\[2pt] 1 \quad Ana\\ 2 \quad Luis\\ 3 \quad Sara};
+  \node[tabla] (ped) at (0,-1.6)
+    {\textbf{pedidos}\\[2pt] 1 \quad 50\\ 1 \quad 20\\ 3 \quad 30};
+
+  \node[res] (inner) at (5.4,1.9)
+    {\textbf{INNER JOIN} \quad 3 filas\\[2pt]
+     Ana \quad 50\\ Ana \quad 20\\ Sara \quad 30};
+  \node[res,draw=spark] (left) at (5.4,-1.6)
+    {\textbf{LEFT JOIN} \quad 4 filas\\[2pt]
+     Ana \quad 50\\ Ana \quad 20\\ \textbf{Luis} \quad \textbf{NULL}\\ Sara \quad 30};
+
+  \draw[->,nebula,thick] (cli.east) to[bend left=12] (inner.west);
+  \draw[->,nebula,thick] (ped.east) to[bend right=22] (inner.west);
+  \draw[->,spark,thick] (cli.east) to[bend right=22] (left.west);
+  \draw[->,spark,thick] (ped.east) to[bend right=12] (left.west);
+
+  \node[text=ink,anchor=north,align=center,font=\sffamily] at (2.8,-3.5)
+    {Luis no tiene pedidos. INNER lo descarta; LEFT lo conserva con NULL.\\
+     Ana aparece dos veces en los dos: un JOIN multiplica filas cuando la clave se repite};
+  \node[text=ink,anchor=south,align=center,font=\sffamily] at (2.8,3.5)
+    {\texttt{ON clientes.id = pedidos.id\_cliente}};
+\end{tikzpicture}
+\end{document}

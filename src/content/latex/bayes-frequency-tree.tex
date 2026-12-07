@@ -1,0 +1,40 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,>=Latex,
+  caja/.style={draw=ink!30,rounded corners=4pt,fill=white,inner sep=6pt,
+               align=center,text=ink,minimum width=2.5cm},
+  positiva/.style={draw=nebula,very thick,rounded corners=4pt,fill=white,inner sep=6pt,
+              align=center,text=ink,minimum width=2.5cm}]
+  \node[caja,draw=ink!55,very thick] (todos) at (0,0) {10\,000 personas};
+
+  \node[caja] (enf) at (4.6,1.9) {200 enfermas\\ \footnotesize (prevalencia 2\,\%)};
+  \node[caja] (san) at (4.6,-1.9) {9\,800 sanas};
+
+  \node[positiva] (tp) at (9.4,3.1) {190 positivas};
+  \node[caja] (fn) at (9.4,.9)  {10 negativas};
+  \node[positiva] (fp) at (9.4,-.9)  {392 positivas};
+  \node[caja] (tn) at (9.4,-3.1) {9\,408 negativas};
+
+  \draw[->,ink!60] (todos)--(enf);
+  \draw[->,ink!60] (todos)--(san);
+  \draw[->,nebula,thick] (enf)--(tp) node[midway,above,sloped,text=nebula,font=\sffamily\small] {95\,\%};
+  \draw[->,ink!50] (enf)--(fn);
+  \draw[->,nebula,thick] (san)--(fp) node[midway,above,sloped,text=nebula,font=\sffamily\small] {4\,\%};
+  \draw[->,ink!50] (san)--(tn);
+
+  \node[draw=spark,very thick,rounded corners=4pt,fill=white,inner sep=7pt,
+        text=ink,align=center,anchor=north] at (4.6,-3.4)
+    {Positivos totales: $190+392=582$\\[3pt]
+     $P(E\mid+)=\dfrac{190}{582}\approx 0{,}33$};
+
+  \node[text=ink,anchor=south,align=center] at (4.6,3.9)
+    {Los falsos positivos de un grupo enorme superan a los verdaderos de un grupo pequeño:\\
+     por eso un test muy sensible sobre una enfermedad rara acierta solo un tercio de las veces};
+\end{tikzpicture}
+\end{document}

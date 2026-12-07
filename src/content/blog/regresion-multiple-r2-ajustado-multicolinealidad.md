@@ -8,12 +8,14 @@ tag: "Estadística"
 category: "Estadística"
 relatedService: "/clases-particulares/estadistica-universidad/"
 relatedPosts: "regresion-logistica-odds-ratio-interpretacion,regresion-lineal-anova-cuando-utilizar-interpretar-resultados,econometria-desde-cero-interpretar-regresion"
-image: "/favicon.svg"
+image: "/assets/latex/adjusted-r2-overfitting.svg"
 ---
 
 La regresión múltiple estudia la relación entre una respuesta cuantitativa y varios predictores. Añadir variables no garantiza un modelo mejor: hay que interpretar cada coeficiente condicionando por las demás variables y revisar si el modelo resulta estable.
 
 > **Respuesta directa.** En $Y=\beta_0+\beta_1X_1+\beta_2X_2+\varepsilon$, $\beta_1$ representa el cambio medio esperado en $Y$ por una unidad de $X_1$, manteniendo $X_2$ constante. R² ajustado penaliza variables que no mejoran suficientemente el ajuste; el VIF ayuda a detectar colinealidad.
+
+![R² siempre creciente frente a R² ajustado, que alcanza un máximo y después baja](/assets/latex/adjusted-r2-overfitting.svg)
 
 ## Coeficientes condicionados
 

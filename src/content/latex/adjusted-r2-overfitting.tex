@@ -1,0 +1,41 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,>=Latex,x=1.5cm,y=11cm]
+  \draw[->,ink!55] (.6,.44)--(7.7,.44) node[right,text=ink] {predictores $k$};
+  \draw[->,ink!55] (.6,.44)--(.6,.78) node[above,text=ink] {};
+
+  \foreach \k in {1,2,3,4,5,6,7}
+    \draw[ink!45] (\k,.44)--(\k,.432) node[below,text=ink,font=\sffamily\small] {\k};
+  \foreach \pos/\etiq in {.45/{0{,}45}, .50/{0{,}50}, .55/{0{,}55}, .60/{0{,}60}, .65/{0{,}65}, .70/{0{,}70}}
+    \draw[ink!45] (.6,\pos)--(.58,\pos) node[left,text=ink,font=\sffamily\small] {$\etiq$};
+
+  % R2: siempre sube
+  \draw[nebula,very thick] (1,.500)--(2,.620)--(3,.680)--(4,.700)--(5,.705)--(6,.708)--(7,.709);
+  \foreach \k/\v in {1/.500,2/.620,3/.680,4/.700,5/.705,6/.708,7/.709}
+    \fill[nebula] (\k,\v) circle (1.8pt);
+  \node[text=nebula,anchor=west,fill=white,inner sep=2pt] at (7.05,.709) {$R^2$};
+
+  % R2 ajustado: sube y baja
+  \draw[spark,very thick] (1,.482)--(2,.592)--(3,.643)--(4,.652)--(5,.644)--(6,.632)--(7,.616);
+  \foreach \k/\v in {1/.482,2/.592,3/.643,4/.652,5/.644,6/.632,7/.616}
+    \fill[spark] (\k,\v) circle (1.8pt);
+  \node[text=spark,anchor=west,fill=white,inner sep=2pt] at (7.05,.616) {$R^2$ ajustado};
+
+  \draw[ink!50,densely dashed] (4,.44)--(4,.652);
+  \node[text=ink,anchor=south,fill=white,inner sep=2pt,align=center] at (4,.658)
+    {máximo del ajustado:\\ aquí dejan de compensar};
+
+  \node[draw=ink!30,rounded corners=4pt,fill=white,inner sep=7pt,text=ink,anchor=north]
+    at (4.2,.404)
+    {$R^2_{\text{aj}}=1-(1-R^2)\dfrac{n-1}{n-k-1}$\quad (aquí $n=30$)};
+  \node[text=ink,anchor=south,align=center] at (4.2,.775)
+    {Añadir un predictor nunca baja $R^2$, aunque sea ruido:\\
+     por eso $R^2$ no sirve para comparar modelos con distinto número de variables};
+\end{tikzpicture}
+\end{document}

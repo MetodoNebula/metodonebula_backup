@@ -8,12 +8,14 @@ tag: "SQL y datos"
 category: "Programación y datos"
 relatedService: "/formacion-it/python-sql-data-engineering/"
 relatedPosts: "python-y-sql-para-empezar-en-datos,primer-proyecto-python-principiantes-datos,transicion-al-sector-it-en-6-meses"
-image: "/favicon.svg"
+image: "/assets/latex/normalization-1nf-3nf.svg"
 ---
 
 Normalizar una base de datos consiste en separar hechos que dependen de cosas distintas. El objetivo no es tener muchas tablas: es evitar que una modificación deje datos contradictorios, que una inserción requiera inventar valores o que un borrado elimine información que aún necesitas.
 
 > **Respuesta directa.** La 1FN exige valores atómicos; la 2FN elimina dependencias de una parte de una clave compuesta; la 3FN elimina dependencias transitivas entre atributos no clave. Antes de dividir tablas, identifica la clave y escribe qué atributo determina a cuál.
+
+![Cadena de normalización de 1FN a 3FN con la redundancia que elimina cada paso](/assets/latex/normalization-1nf-3nf.svg)
 
 ## Una tabla que mezcla hechos
 

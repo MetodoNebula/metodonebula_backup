@@ -1,0 +1,35 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{nebula}{HTML}{6366F1}
+\definecolor{spark}{HTML}{14B8A6}
+\definecolor{ink}{HTML}{334155}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,>=Latex,x=.78cm,y=3cm]
+  \draw[->,ink!55] (-4.4,0)--(4.6,0) node[below right,text=ink] {$z$};
+  \draw[->,ink!55] (-4.4,0)--(-4.4,1.22) node[above,text=ink] {$p$};
+
+  \draw[ink!35,densely dashed] (-4.4,1)--(4.4,1);
+  \node[text=ink,anchor=east,font=\sffamily\small] at (-4.5,1) {$1$};
+  \node[text=ink,anchor=east,font=\sffamily\small] at (-4.5,.5) {$0{,}5$};
+  \node[text=ink,anchor=east,font=\sffamily\small] at (-4.5,0) {$0$};
+
+  \draw[nebula,very thick,domain=-4.4:4.4,samples=160,smooth]
+    plot (\x,{1/(1+exp(-\x))});
+
+  \draw[ink!45,densely dashed] (0,0)--(0,.5)--(-4.4,.5);
+  \fill[nebula] (0,.5) circle (2.2pt);
+  \node[text=nebula,anchor=south east,fill=white,inner sep=2pt] at (-.25,.56) {$z=0\Rightarrow p=0{,}5$};
+
+  \node[draw=spark,very thick,rounded corners=4pt,fill=white,inner sep=6pt,
+        text=ink,anchor=north,align=center] at (0,-.1)
+    {$\operatorname{logit}(p)=\ln\dfrac{p}{1-p}=z
+      \qquad\Longleftrightarrow\qquad p=\dfrac{1}{1+e^{-z}}$};
+
+  \node[text=ink,anchor=north,align=center] at (0,-.5)
+    {El coeficiente es lineal en el \emph{logit}, no en la probabilidad:
+     $e^{\beta_1}$ es el odds ratio.\\
+     Con OR${}=2$, una probabilidad de $0{,}20$ (odds $0{,}25$) pasa a odds $0{,}50$, es decir $p=0{,}33$};
+\end{tikzpicture}
+\end{document}
